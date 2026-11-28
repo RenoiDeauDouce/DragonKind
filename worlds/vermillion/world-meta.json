@@ -13,7 +13,139 @@
   "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes. Les reliefs et grands phénomènes sont originels ; les dragons vrais sont la cause unique de quelques événements spectaculaires (pluie de lave, comètes de glace, secousses franches, orages secs, trombes en meute).",
   "generationSpeed": "collaborative",
   "creationDate": "2026-11-28",
-  "calendar": "À définir en couche 10",
+  "calendar": {
+    "yearLength": 360,
+    "structure": "Douze lunes de 30 jours. L'année s'ouvre à la grande marée de printemps. Tous les noms de lunes viennent de la lune, de la mer ou de la Vermeille.",
+    "months": [
+      {
+        "number": 1,
+        "name": "Vive-Eau",
+        "name_en": "Springtide",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Grande marée de printemps ; la Marche des Marégens."
+      },
+      {
+        "number": 2,
+        "name": "Frai",
+        "name_en": "Spawning",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Les poissons fraient ; semailles à terre."
+      },
+      {
+        "number": 3,
+        "name": "Mer-Belle",
+        "name_en": "Fairsea",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Mer calme ; meilleure saison de navigation."
+      },
+      {
+        "number": 4,
+        "name": "Pleine-Mer",
+        "name_en": "Highwater",
+        "days": 30,
+        "season": "été",
+        "notes": "Solstice d'été, sommet de l'année."
+      },
+      {
+        "number": 5,
+        "name": "Lune-Rousse",
+        "name_en": "Russetmoon",
+        "days": 30,
+        "season": "été",
+        "notes": "Moissons. La mer commence à rougir dans les derniers jours."
+      },
+      {
+        "number": 6,
+        "name": "Carmin",
+        "name_en": "Carmine",
+        "days": 30,
+        "season": "été",
+        "notes": "Cœur de la saison rouge : pêche interdite, eau opaque."
+      },
+      {
+        "number": 7,
+        "name": "Mer-Rendue",
+        "name_en": "Yielding",
+        "days": 30,
+        "season": "automne",
+        "notes": "Grande marée d'automne : la mer se retire au plus loin. Fin de la saison rouge. Fête du Solde, où chacun règle ses dettes."
+      },
+      {
+        "number": 8,
+        "name": "Houle",
+        "name_en": "Swell",
+        "days": 30,
+        "season": "automne",
+        "notes": "Longues houles ; convois de grain."
+      },
+      {
+        "number": 9,
+        "name": "Embruns",
+        "name_en": "Spindrift",
+        "days": 30,
+        "season": "automne",
+        "notes": "Gros temps ; regel dans le nord."
+      },
+      {
+        "number": 10,
+        "name": "Lune-Longue",
+        "name_en": "Longmoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Solstice d'hiver ; longue nuit à Givrefeu."
+      },
+      {
+        "number": 11,
+        "name": "Lune-Pâle",
+        "name_en": "Palemoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."
+      },
+      {
+        "number": 12,
+        "name": "Eaux-Neuves",
+        "name_en": "Newwater",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Fonte et débâcle ; crues."
+      }
+    ],
+    "weekLength": 15,
+    "weekNote": "On ne compte pas en semaines mais en quinzaines de marée : la vive-eau (jours 1 à 15) et la morte-eau (jours 16 à 30) de chaque lune.",
+    "red_season": "Des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, environ six semaines. Le sang-de-mer, un plancton rouge, teinte l'océan sur toutes les côtes. Poissons et coquillages deviennent toxiques, l'eau opaque cache les hauts-fonds, et tous les peuples y voient le temps où l'on règle ses comptes. Elle s'allonge depuis quelques années.",
+    "yearEpochs": {
+      "dominant": {
+        "name": "an du Jusant",
+        "name_en": "Year of the Ebb",
+        "year0Event": "Le Jour sans Jusant",
+        "currentYear": 1247
+      },
+      "alternative": [
+        {
+          "name": "an de la Compagnie",
+          "used_by": "Kessar",
+          "year0Event": "Fondation de la compagnie (1202)",
+          "currentYear": 45
+        },
+        {
+          "name": "an de l'Alliance",
+          "used_by": "l'Ambre",
+          "year0Event": "Union des villes marchandes (950)",
+          "currentYear": 297
+        }
+      ]
+    },
+    "currentDate": {
+      "year": 1247,
+      "month": "Lune-Rousse",
+      "day": 12
+    },
+    "start_note": "Le jeu commence le 12 de Lune-Rousse 1247, à la veille de la saison rouge."
+  },
   "seed": {
     "summary": "Grail, un jeune homme, cherche sa voie dans Vermillion. Il porte des pouvoirs draconiques dont il ignore l'origine et qui lui échappent par moments. Ce pouvoir refait surface dans un monde où cinq puissances, des seigneurs de guerre, des pirates et des maisons princières se disputent le continent ; chacune veut le capturer, l'éteindre ou s'en servir.",
     "coreTension": "Le retour d'un pouvoir draconique porté par un humain, que chaque faction veut capturer, éteindre ou exploiter.",
@@ -71,9 +203,10 @@
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
-    "inProgress": 10
+    "inProgress": 11
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",

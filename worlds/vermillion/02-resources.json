@@ -67,7 +67,7 @@
       ],
       "strategic_value": "La pierre rouge en grande quantité conditionne le rail et la grande métallurgie. Les cinq variétés font partie de la vie courante ; leur renchérissement est une crise du quotidien.",
       "supply_chain": "Pierre rouge : extraite en galeries autour des Souffleurs, chargée sur wagons, consommée sur le plateau ou descendue par la Brèche aux Salines et la Descente des Nuées. Les autres variétés sont récoltées par de petites équipes en terres vives, à haut risque, et vendues au poids.",
-      "daily_use": "Usage quotidien de tous les habitants : chaufferettes et poêles (rouge), glacières (blanche), coins à fendre (grise), lampes (bleue), lests et flotteurs (noire). Vendue à l'éclat chez les éclatiers. Détail en 09-technology.json.",
+      "daily_use": "Usage quotidien de tous les habitants : chaufferettes et poêles (rouge), glacières (blanche), coins à fendre (grise), lampes (bleue), lests et flotteurs (noire). Vendue à l'éclat chez les tailleurs de vif. Détail en 09-technology.json.",
       "game_use": "Matière des énigmes et du combat."
     },
     {

@@ -478,10 +478,6 @@
       "shard"
     ],
     [
-      "éclatier",
-      "shardmonger"
-    ],
-    [
       "le débordement",
       "the overflow"
     ],
@@ -492,6 +488,10 @@
     [
       "la dette",
       "the debt"
+    ],
+    [
+      "tailleur de vif",
+      "quickcutter"
     ]
   ],
   "events": [
@@ -526,6 +526,14 @@
     [
       "l'Éveil",
       "the Rousing"
+    ],
+    [
+      "le Solde (fête)",
+      "the Settling (festival)"
+    ],
+    [
+      "le Royaume Entier",
+      "the Whole Kingdom"
     ]
   ],
   "laws_and_institutions": [
@@ -725,6 +733,78 @@
     [
       "le Jour du Bilan",
       "Reckoning Day"
+    ]
+  ],
+  "ages": [
+    [
+      "L'Âge d'azur",
+      "The Azure Age"
+    ],
+    [
+      "L'Âge d'écume",
+      "The Foam Age"
+    ],
+    [
+      "L'Âge de nacre",
+      "The Pearl Age"
+    ],
+    [
+      "L'Âge de sel",
+      "The Salt Age"
+    ],
+    [
+      "L'Âge vermeil",
+      "The Vermeil Age"
+    ]
+  ],
+  "months": [
+    [
+      "Vive-Eau",
+      "Springtide"
+    ],
+    [
+      "Frai",
+      "Spawning"
+    ],
+    [
+      "Mer-Belle",
+      "Fairsea"
+    ],
+    [
+      "Pleine-Mer",
+      "Highwater"
+    ],
+    [
+      "Lune-Rousse",
+      "Russetmoon"
+    ],
+    [
+      "Carmin",
+      "Carmine"
+    ],
+    [
+      "Mer-Rendue",
+      "Yielding"
+    ],
+    [
+      "Houle",
+      "Swell"
+    ],
+    [
+      "Embruns",
+      "Spindrift"
+    ],
+    [
+      "Lune-Longue",
+      "Longmoon"
+    ],
+    [
+      "Lune-Pâle",
+      "Palemoon"
+    ],
+    [
+      "Eaux-Neuves",
+      "Newwater"
     ]
   ]
 }

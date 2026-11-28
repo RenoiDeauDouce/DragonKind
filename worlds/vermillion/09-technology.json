@@ -20,7 +20,7 @@
       {"stone": "bleue", "dragon": "Nimbe", "in_hand": "Crépite, retient la foudre", "daily_use": "Lampes, allume-feu", "industrial_use": "Signaux lumineux le long du rail", "puzzle_use": "Alimenter un mécanisme, relier deux points par un arc", "combat_use": "Décharge, éblouissement"},
       {"stone": "noire", "dragon": "Hadal", "in_hand": "Pèse ou s'allège selon la profondeur", "daily_use": "Lests et flotteurs de pêche, seaux de puits, contrepoids", "industrial_use": "Plongée, renflouage", "puzzle_use": "Faire monter ou couler une plateforme, équilibrer un contrepoids", "combat_use": "Entraver, alourdir"}
     ],
-    "in_daily_life": "La pierre vive est partout, en petites quantités : chaque foyer a ses éclats, achetés chez un éclatier. Un éclat rouge de ménage coûte environ 1 sou et dure une semaine. Ce qui est rare et qui s'épuise, ce sont les grandes quantités : le rail en brûle des wagons entiers. La hausse des prix touche donc tout le monde, et pas seulement Kessar.",
+    "in_daily_life": "La pierre vive est partout, en petites quantités : chaque foyer a ses éclats, achetés chez un tailleur de vif. Un éclat rouge de ménage coûte environ 1 sou et dure une semaine. Ce qui est rare et qui s'épuise, ce sont les grandes quantités : le rail en brûle des wagons entiers. La hausse des prix touche donc tout le monde, et pas seulement Kessar.",
     "in_game": "Matière des énigmes et du combat. Objets à charges limitées, que l'on recharge avec des éclats trouvés ou achetés. L'équipement permet de tenir tête aux adversaires, jamais de les dominer.",
     "interaction_rule": {
       "principle": "La pierre vive et le sang-vif viennent de la même source et réagissent l'un à l'autre.",
@@ -100,7 +100,7 @@
   },
   "ripple_effects": {
     "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de l'Éveil.",
-    "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'éclatier est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
+    "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'tailleur de vif est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
     "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Kessar est née de cette équation.",
     "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et asservis. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
     "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la Mesure.",
