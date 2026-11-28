@@ -124,7 +124,7 @@
   },
   "migration_history": [
     {"name": "Le Jour sans Jusant", "when": "Très ancien", "description": "La terre basse des Estrans a été noyée. Ses habitants sont restés sur l'eau et sont devenus les Marégens. Ils en gardent le souvenir et des cartes de villes sous l'eau."},
-    {"name": "Le Grand Départ", "when": "Il y a environ huit siècles", "description": "Des Rivains du nord quittent Deux-Rives pour Givrefeu et deviennent les Givrins. Cause à fixer en couche 10."},
+    {"name": "Prendre le Large", "when": "Il y a environ huit siècles", "description": "Des Rivains du nord quittent Deux-Rives pour Givrefeu et deviennent les Givrins. Cause à fixer en couche 10."},
     {"name": "La Ruée rouge", "when": "Depuis quarante ans", "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."}
   ],
   "frictions": [

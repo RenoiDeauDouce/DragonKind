@@ -5,7 +5,8 @@
     "Une faction garde la même initiale en français et en anglais ; sept initiales différentes (K, A, T, C, S, F, B).",
     "Lieux et peuples : noms imagés, traduits par paires.",
     "Noms propres inventés (continents, villes, maisons, espèces) : identiques dans les deux langues, sans accent.",
-    "Un événement se nomme par une image, jamais par « guerre de » ou « affaire de »."
+    "Un événement se nomme par une image, jamais par « guerre de » ou « affaire de ».",
+    "La mer nomme ce qui appartient à tous : lunes, âges, chapitres, étapes et événements de la chronique commune. Chaque peuple garde ses propres images pour ce qui lui est propre (le tissu pour les Rivains)."
   ],
   "factions": [
     {
@@ -500,20 +501,20 @@
       "the Day Without Ebb"
     ],
     [
-      "le Grand Départ",
-      "the Long Leaving"
+      "Prendre le Large",
+      "Taking to Sea"
     ],
     [
       "la Ruée rouge",
       "the Red Rush"
     ],
     [
-      "les Ponts Tombés",
-      "the Fallen Bridges"
+      "le Sabordage",
+      "the Scuttling"
     ],
     [
-      "la Signature",
-      "the Signing"
+      "le Coup de filet",
+      "the Haul"
     ],
     [
       "la Marée des Cent Coques",
@@ -524,8 +525,8 @@
       "the New Line"
     ],
     [
-      "l'Éveil",
-      "the Rousing"
+      "Lever le Fond",
+      "Raising the Deep"
     ],
     [
       "le Solde (fête)",
@@ -805,6 +806,69 @@
     [
       "Eaux-Neuves",
       "Newwater"
+    ]
+  ],
+  "events_pending": [
+    {
+      "fr": "la Ruée rouge",
+      "en": "the Red Rush",
+      "note": "Nom en cours de discussion : le Grand Banc, la Montaison ou la Ruée rouge."
+    }
+  ],
+  "chapters": [
+    [
+      "Basses Eaux",
+      "Low Water"
+    ],
+    [
+      "Sang-de-Mer",
+      "Seablood"
+    ],
+    [
+      "Eaux Captives",
+      "Captive Waters"
+    ],
+    [
+      "Grand Frais",
+      "Gale Warning"
+    ],
+    [
+      "Lames de Fond",
+      "Groundswell"
+    ],
+    [
+      "Mer Croisée",
+      "Cross Sea"
+    ],
+    [
+      "le Chalut (fil)",
+      "the Trawl (thread)"
+    ],
+    [
+      "le Brûlot (fil)",
+      "the Fireship (thread)"
+    ],
+    [
+      "Mer de Verre (quête isolée)",
+      "Glass Sea (side quest)"
+    ]
+  ],
+  "chapter_stages": [
+    [
+      "Larguer",
+      "Cast Off"
+    ],
+    [
+      "Tenir le cap",
+      "Hold Course"
+    ],
+    [
+      "Essuyer le grain",
+      "Weather the Squall"
+    ],
+    [
+      "Toucher terre",
+      "Landfall"
     ]
   ]
 }

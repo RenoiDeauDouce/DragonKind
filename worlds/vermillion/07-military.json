@@ -88,14 +88,14 @@
   ],
   "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Cordée 600, Kessar 200, Trois Lames 150. Rares, chères, décisives en reconnaissance et en coup de main.",
   "recent_wars": [
-    {"name": "Les Ponts Tombés", "years_ago": 25, "cause": "Kessar veut une route sûre vers la mer des Estrans.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
-    {"name": "La Signature", "years_ago": 12, "cause": "L'Ambre fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
+    {"name": "Le Sabordage", "years_ago": 25, "cause": "Kessar veut une route sûre vers la mer des Estrans.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
+    {"name": "Le Coup de filet", "years_ago": 12, "cause": "L'Ambre fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
     {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "Kessar veut briser le sel marin et les péages des Sondeurs.", "outcome": "Les Sondeurs retirent leurs pilotes ; la flotte louée par Kessar se perd sur les bancs en une marée.", "resentment": "Kessar cherche depuis à voler les cartes des Veines."}
   ],
   "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (Kessar). Arbalètes et navires : Ambre. Arcs composites et cordages : Mille Piliers. Lames d'obsidienne : Givrefeu.",
   "mercenaries": ["Compagnies soldées de l'Ambre", "Capitaines de concession de Kessar", "Champions à gages de la Rive Haute"],
   "conventions": [
-    {"name": "L'interdit de l'Éveil", "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.", "status": "Seule règle de guerre admise par tous. Destinée à être violée."},
+    {"name": "L'interdit de Lever le Fond", "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.", "status": "Seule règle de guerre admise par tous. Destinée à être violée."},
     {"name": "Loi de l'Hôte", "text": "Trois jours de sûreté à qui a partagé une table.", "status": "Rive Haute ; respectée par imitation ailleurs."},
     {"name": "Rançon", "text": "On rançonne les gens de rang ; les autres sont relâchés désarmés ou enrôlés.", "status": "Usage général."}
   ]

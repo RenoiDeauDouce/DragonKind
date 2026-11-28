@@ -35,15 +35,15 @@
   "eras": [
     {"name": "L'Âge d'azur", "name_en": "The Azure Age", "range": "Avant l'an 0", "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire.", "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.", "how_known": "Légende. Les Marégens en gardent des cartes."},
     {"name": "L'Âge d'écume", "name_en": "The Foam Age", "range": "0 à 400", "definition": "Le Jour sans Jusant : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples ; le Dû se fragmente avec eux.", "key_events": [{"year": 0, "event": "Le Jour sans Jusant."}, {"year": "vers 150", "event": "Les premiers pilotes cartographient les Veines ; origine des Sondeurs."}, {"year": "vers 300", "event": "Premiers ponts entre piliers ; origine de la Cordée."}], "how_known": "Traditions orales divergentes."},
-    {"name": "L'Âge de nacre", "name_en": "The Pearl Age", "range": "400 à 930", "definition": "Une couronne unit Deux-Rives, le Royaume Entier, et fonde l'Église du Raccord. Âge d'éclat et de grands travaux.", "key_events": [{"year": 400, "event": "Maelle la Couseuse réunit les deux rives par serment et fonde le Raccord."}, {"year": 440, "event": "Le Grand Départ : ceux du nord refusent les mines de la couronne et partent pour Givrefeu, menés par Tarn le Diseur."}, {"year": "vers 700", "event": "Le Conseil des maîtres pilotes se constitue."}], "how_known": "Chroniques des Couseurs, partiales."},
+    {"name": "L'Âge de nacre", "name_en": "The Pearl Age", "range": "400 à 930", "definition": "Une couronne unit Deux-Rives, le Royaume Entier, et fonde l'Église du Raccord. Âge d'éclat et de grands travaux.", "key_events": [{"year": 400, "event": "Maelle la Couseuse réunit les deux rives par serment et fonde le Raccord."}, {"year": 440, "event": "Prendre le Large : ceux du nord refusent les mines de la couronne et partent pour Givrefeu, menés par Tarn le Diseur."}, {"year": "vers 700", "event": "Le Conseil des maîtres pilotes se constitue."}], "how_known": "Chroniques des Couseurs, partiales."},
     {"name": "L'Âge de sel", "name_en": "The Salt Age", "range": "930 à 1202", "definition": "Le dernier roi rompt son serment envers la rive d'en face. Le royaume se brise en villes marchandes d'un côté, en capitaines de l'autre.", "key_events": [{"year": 930, "event": "Le roi Orvan, dit le Décousu, rompt le serment de Maelle. Guerre entre les rives."}, {"year": 950, "event": "Les villes marchandes s'unissent : naissance de l'Ambre."}, {"year": "vers 960", "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Lames. Le schisme du Raccord se fige."}, {"year": "1000 à 1200", "event": "Seigneuries du Haut-Sel ; essor du commerce marégen ; longue rivalité des rives."}], "how_known": "Archives écrites de l'Ambre à partir de 950."},
     {"name": "L'Âge vermeil", "name_en": "The Vermeil Age", "range": "1202 à aujourd'hui", "definition": "La première machine à pierre rouge, le rail, Kessar.", "key_events": [
       {"year": 1202, "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."},
       {"year": 1207, "event": "Début de la Ruée rouge."},
-      {"year": 1222, "event": "Les Ponts Tombés : Kessar prend le haut de la Descente des Nuées."},
+      {"year": 1222, "event": "Le Sabordage : Kessar prend le haut de la Descente des Nuées."},
       {"year": 1227, "event": "Les dernières seigneuries du Haut-Sel se soumettent."},
       {"year": 1232, "event": "Premières armes à feu. Mort d'Ilsa Kessar."},
-      {"year": 1235, "event": "La Signature : l'Ambre s'empare du Seuil."},
+      {"year": 1235, "event": "Le Coup de filet : l'Ambre s'empare du Seuil."},
       {"year": 1240, "event": "La Marée des Cent Coques."},
       {"year": 1242, "event": "Premières concessions sur Givrefeu."},
       {"year": 1245, "event": "Chantier de la Voie Neuve."},
@@ -52,19 +52,19 @@
   ],
   "historical_figures": [
     {"name": "Maelle la Couseuse", "era": "Âge de nacre", "role": "Première reine du Royaume Entier, fondatrice du Raccord.", "memory": "Sainte pour les deux obédiences, qui se disputent son héritage."},
-    {"name": "Tarn le Diseur", "era": "Âge de nacre", "role": "Mène le Grand Départ en 440.", "memory": "Premier Diseur ; chaque Diseur récite encore ses mots."},
+    {"name": "Tarn le Diseur", "era": "Âge de nacre", "role": "Mène l'exil dit Prendre le Large en 440.", "memory": "Premier Diseur ; chaque Diseur récite encore ses mots."},
     {"name": "Orvan le Décousu", "era": "Âge de sel", "role": "Dernier roi ; rompt son serment en 930.", "memory": "Son nom est une insulte ; le rite annuel du Décousu vient de lui. Chaque rive affirme qu'il a trahi l'autre."},
     {"name": "Ilsa Kessar", "era": "Âge vermeil", "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.", "memory": "Kessar la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."}
   ],
   "cause_effect_chains": [
     "Jour sans Jusant → dispersion → cinq peuples et cinq morceaux du Dû.",
-    "Mines du Royaume Entier → Grand Départ → la Trêve des Givrins → refus actuel des concessions.",
-    "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → la Signature de 1235.",
+    "Mines du Royaume Entier → Prendre le Large → la Trêve des Givrins → refus actuel des concessions.",
+    "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
     "Machine d'Ilsa Kessar → Ruée rouge → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
   "present_consequences": [
     {"past": "Le serment rompu de l'an 930", "present": "La haine entre les rives et le rite du Décousu."},
-    {"past": "Le Grand Départ", "present": "Voir des mines s'ouvrir à Givrefeu, c'est voir revenir ce que les Givrins ont fui il y a huit siècles."},
+    {"past": "Prendre le Large", "present": "Voir des mines s'ouvrir à Givrefeu, c'est voir revenir ce que les Givrins ont fui il y a huit siècles."},
     {"past": "Ilsa Kessar", "present": "Kessar porte le nom d'une morte dont on trahit peut-être l'intention."}
   ],
   "open_mysteries": ["Ce qui a causé le Jour sans Jusant", "Qui a gravé les inscriptions du Haut-Sel", "Quand et pourquoi l'Endormi est mort", "Pourquoi la saison rouge s'allonge", "Ce qu'Orvan a réellement fait en 930"],
