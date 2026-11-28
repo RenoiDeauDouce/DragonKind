@@ -12,11 +12,11 @@
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
     "natural_permanent": ["chaînes de montagnes", "volcans", "rift et séismes ordinaires", "calotte de glace", "marées géantes", "floraison rouge de l'océan", "moussons", "ouragans", "crues glaciaires"],
     "draconic_only": [
-      {"event": "Pluie de lave", "dragon": "braise", "description": "Projection de roche fondue sur des dizaines de kilomètres, hors de toute éruption."},
-      {"event": "Comètes de glace", "dragon": "givre", "description": "Blocs de glace précipités depuis la haute altitude, en salves."},
-      {"event": "Secousses franches", "dragon": "faille", "description": "Séismes brefs, peu profonds et très localisés, y compris sur un sol géologiquement stable."},
-      {"event": "Orages secs", "dragon": "orage", "description": "Foudre sans pluie, en nappes, qui embrase la végétation et aveugle les montures volantes."},
-      {"event": "Trombes en meute", "dragon": "abysse", "description": "Groupes de trombes marines qui se déplacent contre le vent."}
+      {"event": "Pluie de lave", "dragon": "Téphra", "description": "Projection de roche fondue sur des dizaines de kilomètres, hors de toute éruption."},
+      {"event": "Comètes de glace", "dragon": "Sérac", "description": "Blocs de glace précipités depuis la haute altitude, en salves."},
+      {"event": "Secousses franches", "dragon": "Horst", "description": "Séismes brefs, peu profonds et très localisés, y compris sur un sol géologiquement stable."},
+      {"event": "Orages secs", "dragon": "Nimbe", "description": "Foudre sans pluie, en nappes, qui embrase la végétation et aveugle les montures volantes."},
+      {"event": "Trombes en meute", "dragon": "Hadal", "description": "Groupes de trombes marines qui se déplacent contre le vent."}
     ],
     "on_dragon_death": "Les événements draconiques cessent sur le territoire du dragon tué. Le paysage et les phénomènes naturels restent."
   },
@@ -269,7 +269,7 @@
     "supernatural_creatures": [
       {"species": "Vouivre", "territory": "Partout sauf la calotte ; meutes de 5 à 30 sur un domaine de 20 à 50 km.", "power_tier": "Rang 1", "ecology": "Taille d'un cheval, deux ailes, intelligence animale. Niche en falaise ou en pilier. Chasse le bétail, craint les drakes. Les sous-espèces suivent le milieu : vouivre de sel, de brume, de récif, de suie."},
       {"species": "Drake", "territory": "Un individu ou un couple par domaine de 30 à 80 km.", "power_tier": "Rang 2", "ecology": "Gros prédateur, sans ailes ou planeur, de 6 à 12 m. Adapté à son milieu : drake de lave, de glace, de sable salé, de récif, de gouffre. Rusé, territorial, mémoire longue. Prédateur dominant de sa zone."},
-      {"species": "Dragon vrai", "territory": "Plus de 200 km de rayon ; quelques dizaines d'individus dans tout le monde connu.", "power_tier": "Rang 3", "ecology": "Intelligent, très longue vie. Lié à un milieu : braise, givre, faille, orage, abysse. Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Nombre exact, noms et territoires fixés en couches 9 et 13."}
+      {"species": "Dragon vrai", "territory": "Plus de 200 km de rayon ; quelques dizaines d'individus dans tout le monde connu.", "power_tier": "Rang 3", "ecology": "Intelligent, très longue vie. Cinq espèces, chacune liée à un milieu et dotée d'un caractère : Téphra (braise, rancunier), Nimbe (orage, orgueilleux), Hadal (abysse, possessif), Horst (faille, intransigeant), Sérac (givre, scrupuleux). Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Nombre exact, noms et territoires fixés en couches 9 et 13."}
     ],
     "notable_fauna": [
       {"species": "Sang-de-mer", "description": "Plancton rouge dont la floraison de fin d'été teinte l'océan et rend les coquillages toxiques.", "region": "La Vermeille"},

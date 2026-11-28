@@ -422,26 +422,6 @@
       "true dragon"
     ],
     [
-      "braise",
-      "ember"
-    ],
-    [
-      "givre",
-      "frost"
-    ],
-    [
-      "faille",
-      "rift"
-    ],
-    [
-      "orage",
-      "storm"
-    ],
-    [
-      "abysse",
-      "abyss"
-    ],
-    [
       "pierre vive",
       "quickstone"
     ],
@@ -598,6 +578,129 @@
     [
       "bon du rail",
       "rail scrip"
+    ]
+  ],
+  "dragon_kinds": [
+    {
+      "fr": "Téphra",
+      "en": "Tephra",
+      "character_fr": "le Rancunier",
+      "character_en": "the Grudging",
+      "former": "braise"
+    },
+    {
+      "fr": "Nimbe",
+      "en": "Nimbus",
+      "character_fr": "l'Orgueilleux",
+      "character_en": "the Proud",
+      "former": "orage"
+    },
+    {
+      "fr": "Hadal",
+      "en": "Hadal",
+      "character_fr": "le Possessif",
+      "character_en": "the Possessive",
+      "former": "abysse"
+    },
+    {
+      "fr": "Horst",
+      "en": "Horst",
+      "character_fr": "l'Intransigeant",
+      "character_en": "the Unbending",
+      "former": "faille"
+    },
+    {
+      "fr": "Sérac",
+      "en": "Serac",
+      "character_fr": "le Scrupuleux",
+      "character_en": "the Exacting",
+      "former": "givre"
+    }
+  ],
+  "beliefs": [
+    [
+      "le Dû",
+      "the Due"
+    ],
+    [
+      "le Compte",
+      "the Tally"
+    ],
+    [
+      "la Mesure",
+      "the Measure"
+    ],
+    [
+      "les Deux Sens",
+      "the Two Ways"
+    ],
+    [
+      "l'Astre prêteur",
+      "the Lending Star"
+    ],
+    [
+      "l'astre pâle",
+      "the pale star"
+    ],
+    [
+      "le Raccord",
+      "the Mending"
+    ],
+    [
+      "les Couseurs",
+      "the Menders"
+    ],
+    [
+      "le Décousu",
+      "the Unstitched"
+    ],
+    [
+      "la Trêve",
+      "the Truce"
+    ],
+    [
+      "la Lâchée",
+      "the Loosing"
+    ],
+    [
+      "le Giron",
+      "the Fold"
+    ],
+    [
+      "le Chœur",
+      "the Choir"
+    ],
+    [
+      "la Parenté",
+      "the Kinship"
+    ],
+    [
+      "l'Endormi",
+      "the Sleeper-Below"
+    ],
+    [
+      "la Pesée des Sources",
+      "the Weighing of Springs"
+    ],
+    [
+      "la Nuit des Lanternes",
+      "the Night of Lanterns"
+    ],
+    [
+      "la Marche",
+      "the Walk"
+    ],
+    [
+      "le Jour des Bornes",
+      "Marker Day"
+    ],
+    [
+      "le Premier Soleil",
+      "First Sun"
+    ],
+    [
+      "le Jour du Bilan",
+      "Reckoning Day"
     ]
   ]
 }
