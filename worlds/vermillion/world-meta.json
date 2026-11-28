@@ -65,9 +65,11 @@
     "validated": [
       1,
       2,
-      3
+      3,
+      4,
+      5
     ],
-    "inProgress": 4
+    "inProgress": 6
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",

@@ -1,0 +1,95 @@
+{
+  "layer": 5,
+  "title": "Gouvernement et lois",
+  "status": "validated",
+  "dominant_philosophies": "Le contrat (Régie, Ambre), la coutume (Ligue, Givrefeu), l'épreuve (Maisons Hautes, Pilotie, Traîne). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+  "entities": [
+    {
+      "entity_id": "regie",
+      "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
+      "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
+      "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
+      "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
+      "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
+      "rights": "La terre appartient à la Régie ; on ne possède que son bail. Les Aîrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+      "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
+      "signature_laws": [
+        {"name": "Loi du Souffle", "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.", "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."},
+        {"name": "Règle des Mues", "text": "Tout Aîrin trouvé sur une concession appartient au concessionnaire.", "reveals": "L'espèce est traitée comme un outil de prospection."},
+        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que la Régie n'a jamais osé abolir."}
+      ]
+    },
+    {
+      "entity_id": "ambre",
+      "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
+      "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
+      "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
+      "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
+      "real_power": "Le Banc des Changeurs, par la dette, et à travers lui la Régie.",
+      "rights": "Tout homme ou femme libre peut contracter. Les Lacustres de la rive ouest paient l'impôt sans siéger.",
+      "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
+      "signature_laws": [
+        {"name": "Règle de l'Écrit", "text": "Nul n'est tenu par une parole, seulement par un écrit signé.", "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Givrefeu ont cédé des concessions."}
+      ]
+    },
+    {
+      "entity_id": "maisons_hautes",
+      "government_type": "Trois maisons seigneuriales souveraines, réunies au besoin à la Haute-Table, où la décision exige l'accord des trois.",
+      "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
+      "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
+      "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
+      "real_power": "Les chefs de maison et leurs capitaines de bannière ; les héritières commandent déjà leurs propres troupes.",
+      "rights": "Seuls les cavaliers libres portent les armes et plaident. Les Lacustres de la rive est sont protégés, non représentés.",
+      "corruption": "Le mot n'a pas de sens : on donne et on reçoit selon le rang.",
+      "signature_laws": [
+        {"name": "Droit de défi", "text": "Tout cavalier libre peut contester un jugement par les armes, en personne ou par champion.", "reveals": "Le droit appartient à qui sait se battre ou payer un champion."},
+        {"name": "Loi de l'Hôte", "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.", "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."}
+      ]
+    },
+    {
+      "entity_id": "ligue",
+      "government_type": "Confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
+      "succession": "Par choix des anciens du clan.",
+      "legal_system": "Coutume. Les litiges entre clans se règlent par arbitrage d'un troisième pilier.",
+      "bureaucracy": "Aucune ; comptes tenus en cordelettes à nœuds.",
+      "real_power": "Les clans qui tiennent les ponts les plus fréquentés et les tambours de signalisation.",
+      "rights": "Les Chuintes sont interdits de séjour sur les sommets à la nuit tombée.",
+      "corruption": "Les rentes de la Régie versées à certains clans du Haut.",
+      "signature_laws": [
+        {"name": "Loi des Trois Jours", "text": "Couper un pont sans l'avoir annoncé au tambour pendant trois jours est le seul crime puni de « descente ».", "reveals": "L'alliance est un ouvrage ; la trahison est un sabotage. La descente est l'exil au fond du gouffre, pays des morts."}
+      ]
+    },
+    {
+      "entity_id": "pilotie",
+      "government_type": "Conseil de maîtres pilotes, une quarantaine, présidé à tour de rôle par marée de vive-eau.",
+      "succession": "Par épreuve : mener un navire à travers les Veines, de nuit, sans carte.",
+      "legal_system": "Droit de la mer coutumier, jugé par trois pilotes.",
+      "bureaucracy": "Bureaux de péage à la Gorge et aux principales Veines.",
+      "real_power": "Les familles qui détiennent les cartes des Veines.",
+      "rights": "Tout Marégen né sur une Ferme a voix aux assemblées de son rocher.",
+      "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
+      "signature_laws": [
+        {"name": "Droit d'échouage", "text": "Toute coque posée sur un banc à basse mer appartient au premier qui l'atteint à pied, sauf si l'équipage reste à bord.", "reveals": "Les équipages ne quittent jamais leur navire ; certains vivent de provoquer les échouages."}
+      ]
+    },
+    {
+      "entity_id": "givrefeu",
+      "government_type": "Assemblée libre, le Dit, réunie chaque été au Champ du Dit. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
+      "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
+      "legal_system": "Loi orale ; peine la plus lourde : la mise hors la loi, qui laisse le condamné sans protection.",
+      "signature_laws": [
+        {"name": "Loi de la Glace qui Parle", "text": "Nul ne creuse sous la calotte sans le vote du Dit.", "reveals": "Les Givrins savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."}
+      ]
+    },
+    {
+      "entity_id": "traine",
+      "government_type": "Confrérie de capitaines. Un navire, une voix.",
+      "succession": "Un équipage élit et dépose son capitaine.",
+      "legal_system": "L'Accord de la Traîne, une vingtaine d'articles.",
+      "signature_laws": [
+        {"name": "Article premier", "text": "Pas de roi sur la Traîne.", "reveals": "Tout capitaine qui prend trop d'ascendant est abandonné par les autres."},
+        {"name": "Article de la Part", "text": "Chaque prise se partage à parts égales, le capitaine n'en recevant que deux.", "reveals": "Attire les déserteurs de toutes les flottes."}
+      ]
+    }
+  ]
+}
