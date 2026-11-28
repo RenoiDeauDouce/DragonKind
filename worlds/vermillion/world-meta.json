@@ -71,14 +71,16 @@
       6,
       7
     ],
-    "inProgress": "passe de nommage, puis 8"
+    "inProgress": 8
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
     "Monde majoritairement humain ; les espèces pensantes non humaines sont des minorités méprisées.",
     "Éviter les motifs des Zelda N64 (voir seed.noGo)."
   ],
-  "pendingWork": [
-    "Passe de nommage des factions et des événements, demandée par l'auteur, à répercuter dans tous les fichiers"
-  ]
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "lexicon": "names.json"
 }

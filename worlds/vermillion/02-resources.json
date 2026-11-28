@@ -12,11 +12,11 @@
         {"type": "Terres vives", "description": "Territoires de dragons vivants. Le gisement croît encore. Y creuser provoque le dragon, ses drakes et ses vouivres."}
       ],
       "varieties": [
-        {"name": "Pierre rouge", "dragon": "braise", "property": "Brûle très longtemps, très chaud, sans fumée. Combustible du rail, des forges et des fonderies.", "locations": ["Haut-Sel, autour des Souffleurs (plus grandes terres mortes connues)", "Givrefeu, sous la calotte (terres vives)", "La Traîne, Tête-Ardente (terres vives)", "Cordillère du Couchant, Trône-Fumant (terres vives)"]},
+        {"name": "Pierre rouge", "dragon": "braise", "property": "Brûle très longtemps, très chaud, sans fumée. Combustible du rail, des forges et des fonderies.", "locations": ["Haut-Sel, autour des Souffleurs (plus grandes terres mortes connues)", "Givrefeu, sous la calotte (terres vives)", "Le Sillage, Tête-Ardente (terres vives)", "Cordillère du Couchant, Trône-Fumant (terres vives)"]},
         {"name": "Pierre blanche", "dragon": "givre", "property": "Produit un froid durable. Conserve vivres, glace et remèdes ; permet le transport de denrées fraîches.", "locations": ["Givrefeu, fjords du nord (terres vives)", "Glaciers de la Cordillère du Levant (terres mortes, petites)"]},
         {"name": "Pierre grise", "dragon": "faille", "property": "Libère une onde de choc à la percussion. Charges de mine, de carrière et de siège.", "locations": ["Rift de Deux-Rives, le long des Lèvres (terres vives et mortes mêlées)"]},
         {"name": "Pierre bleue", "dragon": "orage", "property": "Retient la foudre et la rend d'un coup ou lentement.", "locations": ["Sommets des Mille Piliers (terres vives)", "Crêtes de la Rive Haute (terres mortes, rares)"]},
-        {"name": "Pierre noire", "dragon": "abysse", "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.", "locations": ["Veines des Estrans (terres vives)", "Fond de la mer Étroite (inaccessible sans pierre noire)"]}
+        {"name": "Pierre noire", "dragon": "abysse", "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.", "locations": ["Veines des Estrans (terres vives)", "Fond de la mer Fendue (inaccessible sans pierre noire)"]}
       ],
       "strategic_value": "La pierre rouge conditionne le rail et la grande métallurgie. Les quatre autres variétés sont rares et donnent un avantage tactique ou commercial à qui les détient.",
       "supply_chain": "Pierre rouge : extraite en galeries autour des Souffleurs, chargée sur wagons, consommée sur le plateau ou descendue par la Brèche aux Salines et la Descente des Nuées. Les autres variétés sont récoltées par de petites équipes en terres vives, à haut risque, et vendues au poids."
@@ -30,20 +30,20 @@
     {"resource": "Sel marin", "locations": [{"region": "Estrans, marais salants des bancs hauts", "controller": "", "abundance": "forte, saisonnière", "extraction_method": "évaporation ; dépend du soleil et de la marée"}], "strategic_value": "Concurrent direct du sel gemme, proche des consommateurs.", "dependencies": ["été sec"], "supply_chain": "Récolte d'été, cabotage vers Deux-Rives et les Mille Piliers."},
     {"resource": "Cuivre, étain, argent", "locations": [{"region": "Cordillère du Couchant et bords du Haut-Sel", "controller": "", "abundance": "forte", "extraction_method": "mines de filon en haute altitude"}], "strategic_value": "Bronze, monnaie, câbles.", "dependencies": ["bois d'étayage importé", "vivres importés"], "supply_chain": "Fonderies du plateau alimentées en pierre rouge, lingots vers les deux côtes."},
     {"resource": "Fer", "locations": [{"region": "Rive Haute (Deux-Rives)", "controller": "", "abundance": "forte", "extraction_method": "mines à ciel ouvert et galeries"}, {"region": "Givrefeu, sables noirs", "controller": "", "abundance": "moyenne", "extraction_method": "lavage des sables"}], "strategic_value": "Armes, outils, rails. Le Haut-Sel n'en a pas.", "dependencies": ["combustible : la Rive Haute brûle du charbon de bois faute de pierre rouge"], "supply_chain": "Barres et rails vers le Seuil, puis par mer."},
-    {"resource": "Soufre", "locations": [{"region": "Haut-Sel, Givrefeu, la Traîne", "controller": "", "abundance": "forte", "extraction_method": "ramassage autour des fumerolles"}], "strategic_value": "Usages à fixer en couche 9.", "dependencies": [], "supply_chain": "Local."},
+    {"resource": "Soufre", "locations": [{"region": "Haut-Sel, Givrefeu, le Sillage", "controller": "", "abundance": "forte", "extraction_method": "ramassage autour des fumerolles"}], "strategic_value": "Usages à fixer en couche 9.", "dependencies": [], "supply_chain": "Local."},
     {"resource": "Nitrates", "locations": [{"region": "Côte des Os (Ostrane)", "controller": "", "abundance": "forte", "extraction_method": "grattage des croûtes du désert"}], "strategic_value": "Engrais ; autres usages à fixer en couche 9.", "dependencies": ["eau apportée par bateau"], "supply_chain": "Ports de la côte ouest."},
     {"resource": "Charbon", "locations": [], "strategic_value": "Quasi absent du monde : seulement tourbe (nord de Deux-Rives) et lignite pauvre. Cette absence rend la pierre rouge indispensable au rail.", "dependencies": [], "supply_chain": ""}
   ],
   "agricultural_zones": [
     {"zone": "Sept Miroirs (Deux-Rives)", "production": "Blé, orge, légumes ; rendements très élevés sur cendre volcanique. Grenier du monde, excédentaire.", "exports_to": ["Estrans", "Haut-Sel", "Givrefeu"]},
     {"zone": "Rive d'Ambre", "production": "Élevage laitier, vergers, miel, lin, chanvre."},
-    {"zone": "Côtes de la mer Étroite", "production": "Vin, huile d'olive, fruits secs."},
+    {"zone": "Côtes de la mer Fendue", "production": "Vin, huile d'olive, fruits secs."},
     {"zone": "Rive Haute", "production": "Chevaux, moutons, seigle."},
     {"zone": "Mille Piliers", "production": "Riz en terrasses sur les sommets, épices, thé, plantes médicinales ; guano des grottes comme engrais. Autosuffisant, peu d'excédent faute de terres plates."},
     {"zone": "Haut-Sel", "production": "Laineux, tubercules d'altitude près de la Blanche-Morte. Déficitaire en grain."},
     {"zone": "Estrans", "production": "Pêche, coquillages, crabe marcheur, agneau de pré salé, algues. Déficitaire en grain."},
     {"zone": "Givrefeu", "production": "Pêche, baleine, phoque, moutons ; légumes dans les Chaudières. Fortement déficitaire."},
-    {"zone": "La Traîne", "production": "Canne à sucre, épices, fruits ; sols volcaniques riches sur les îles hautes."}
+    {"zone": "Le Sillage", "production": "Canne à sucre, épices, fruits ; sols volcaniques riches sur les îles hautes."}
   ],
   "timber_resources": [
     {"resource": "Chêne de marine", "region": "Rive d'Ambre", "status": "Surexploité : les grands fûts se font rares."},
@@ -53,7 +53,7 @@
   ],
   "water_sources": [
     {"region": "Haut-Sel", "status": "Rare. La Blanche-Morte, quelques sources chaudes, neige des cordillères. Qui tient l'eau tient le plateau."},
-    {"region": "Estrans", "status": "Rare. Citernes de pluie sur les Fermes, sources sous-marines connues des seuls pilotes."},
+    {"region": "Estrans", "status": "Rare. Citernes de pluie sur les Rocs, sources sous-marines connues des seuls pilotes."},
     {"region": "Dormantes", "status": "Pluie seulement."},
     {"region": "Côte des Os", "status": "Aucune : brouillard capté par filets, eau livrée par mer."},
     {"region": "Ailleurs", "status": "Abondante."}

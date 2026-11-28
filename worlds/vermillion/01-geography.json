@@ -6,7 +6,7 @@
     "known_world": "Trois continents (Ostrane, Deux-Rives, Givrefeu) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, les Estrans. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
     "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
     "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir des Estrans.",
-    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Deux-Rives est déchirée par un rift jeune orienté nord-sud. Givrefeu est posée sur la dorsale océanique. La Traîne est une chaîne de point chaud. Les Estrans sont un plateau continental ennoyé."
+    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Deux-Rives est déchirée par un rift jeune orienté nord-sud. Givrefeu est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Les Estrans sont un plateau continental ennoyé."
   },
   "dragon_rule": {
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -86,7 +86,7 @@
     {
       "name": "Deux-Rives",
       "area_description": "Continent de l'est, tempéré, 2 800 km du nord au sud (25° à 55° N) sur 1 500 km de large, fendu dans sa longueur par un rift. La moitié ouest est la Rive d'Ambre, la moitié est la Rive Haute.",
-      "climate_zones": ["tempéré océanique (Rive d'Ambre)", "tempéré continental (Rive Haute)", "subtropical à étés secs (sud, autour de la mer Étroite)", "subarctique (extrême nord)"],
+      "climate_zones": ["tempéré océanique (Rive d'Ambre)", "tempéré continental (Rive Haute)", "subtropical à étés secs (sud, autour de la mer Fendue)", "subarctique (extrême nord)"],
       "mountain_ranges": [
         {
           "name": "Les Lèvres",
@@ -94,7 +94,7 @@
           "length": "2 300 km de chaque côté",
           "key_passes": [
             {"name": "Les Marches de l'Ambre", "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."},
-            {"name": "Le Seuil", "strategic_value": "Isthme de 40 km entre le dernier lac et la mer Étroite. Tout ce qui passe des lacs à la mer y est transbordé. Point le plus disputé du continent."}
+            {"name": "Le Seuil", "strategic_value": "Isthme de 40 km entre le dernier lac et la mer Fendue. Tout ce qui passe des lacs à la mer y est transbordé. Point le plus disputé du continent."}
           ],
           "resources": []
         }
@@ -103,7 +103,7 @@
         {
           "name": "La Chaîne",
           "source": "Premier des Sept Miroirs, alimenté par les neiges du nord",
-          "mouth": "Mer Étroite, par les rapides du Seuil",
+          "mouth": "Mer Fendue, par les rapides du Seuil",
           "length": "1 400 km, lacs compris",
           "tributaries": ["torrents des Lèvres"],
           "settlements_on_river": [],
@@ -125,13 +125,13 @@
         "Les Sept Miroirs : sept lacs de rift profonds (jusqu'à 1 200 m), longs de 80 à 400 km, aux rives de cendre volcanique très fertiles. Grenier du monde.",
         "Rive d'Ambre : collines boisées, bocage, forêts de feuillus ; climat doux et pluvieux.",
         "Rive Haute : plateau plus sec et plus froid, prairies à vent, hivers rudes.",
-        "Mer Étroite : bras de mer de 900 km sur 60, entre deux falaises ; côtes à vignes et oliviers.",
+        "Mer Fendue : bras de mer de 900 km sur 60, entre deux falaises ; côtes à vignes et oliviers.",
         "Nord : taïga et tourbières."
       ],
-      "natural_hazards": ["séismes ordinaires du rift", "éruptions des volcans des Lèvres", "dégazages mortels de certains lacs profonds", "tempêtes d'hiver encaissées dans la mer Étroite", "mascaret de l'Ambre"],
+      "natural_hazards": ["séismes ordinaires du rift", "éruptions des volcans des Lèvres", "dégazages mortels de certains lacs profonds", "tempêtes d'hiver encaissées dans la mer Fendue", "mascaret de l'Ambre"],
       "notable_features": [
         "Le Seuil : isthme de transbordement entre lacs et mer.",
-        "Le Miroir-Noir : sixième lac, saturé de gaz ; ses rives basses sont inhabitées après la catastrophe qui a tué un village entier en une nuit.",
+        "Le Miroir-Mort : sixième lac, saturé de gaz ; ses rives basses sont inhabitées après la catastrophe qui a tué un village entier en une nuit.",
         "Les Sources-Mères : centaines de sources chaudes le long du rift.",
         "Le continent s'écarte de quelques centimètres par an : les bornes anciennes des deux rives ne s'alignent plus."
       ]
@@ -181,25 +181,25 @@
   ],
   "oceans_and_seas": [
     {"name": "La Vermeille", "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Givrefeu, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."},
-    {"name": "Mer des Estrans", "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Deux-Rives, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Fermes) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines)."},
-    {"name": "Mer Étroite", "description": "Bras de mer du rift de Deux-Rives, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."},
+    {"name": "Mer des Estrans", "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Deux-Rives, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines)."},
+    {"name": "Mer Fendue", "description": "Bras de mer du rift de Deux-Rives, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."},
     {"name": "Mer de Verre", "description": "Mer polaire au nord de Givrefeu, prise par la banquise huit mois par an."}
   ],
   "archipelagos": [
-    {"name": "La Traîne", "description": "Chaîne de point chaud de soixante îles volcaniques alignées sur 2 600 km vers le sud-est et le large inexploré. La plus jeune, Tête-Ardente, est en éruption ; les plus anciennes sont des îles basses érodées. Climat tropical, sur la route des ouragans."},
+    {"name": "Le Sillage", "description": "Chaîne de point chaud de soixante îles volcaniques alignées sur 2 600 km vers le sud-est et le large inexploré. La plus jeune, Tête-Ardente, est en éruption ; les plus anciennes sont des îles basses érodées. Climat tropical, sur la route des ouragans."},
     {"name": "Les Dormantes", "description": "Environ 200 atolls coralliens au sud des Estrans. Lagons, passes étroites, aucune eau douce hors la pluie."},
     {"name": "Les Esquilles", "description": "Chapelet d'écueils et d'îlots basaltiques au large de Givrefeu, noyés de brume, colonies d'oiseaux et de phoques."}
   ],
   "strategic_chokepoints": [
-    {"name": "Le Seuil (Deux-Rives)", "value": "Isthme de 40 km entre les lacs et la mer Étroite ; tout le grain des Sept Miroirs y transite."},
-    {"name": "Les Dents", "value": "Passe de 18 km à l'entrée de la mer Étroite."},
+    {"name": "Le Seuil (Deux-Rives)", "value": "Isthme de 40 km entre les lacs et la mer Fendue ; tout le grain des Sept Miroirs y transite."},
+    {"name": "Les Dents", "value": "Passe de 18 km à l'entrée de la mer Fendue."},
     {"name": "La Descente des Nuées (Ostrane)", "value": "Seule route carrossable entre le Haut-Sel et les Mille Piliers."},
     {"name": "La Brèche aux Salines (Ostrane)", "value": "Seul accès du Haut-Sel à l'océan ouest."},
     {"name": "Les Veines des Estrans", "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."},
     {"name": "La Gorge", "value": "Ouverture sud de l'entonnoir des Estrans, 300 km entre Ostrane et Deux-Rives, où le flot entre et sort."},
     {"name": "La Traverse de Suie (Givrefeu)", "value": "Seule route terrestre à travers l'île."}
   ],
-  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur les Mille Piliers et le sud des Estrans. Ouragans en fin d'été sur la Traîne et les Dormantes. Le courant chaud tempère le sud de Givrefeu. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
+  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur les Mille Piliers et le sud des Estrans. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Givrefeu. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
   "seasonal_patterns": [
     {
       "region": "Haut-Sel",
@@ -226,10 +226,10 @@
     {
       "region": "Deux-Rives",
       "seasons": [
-        {"name": "Printemps", "months": "3 mois", "weather": "Doux, pluvieux à l'ouest.", "travel_impact": "Routes boueuses.", "agricultural_impact": "Semailles.", "naval_impact": "Lacs et mer Étroite navigables."},
+        {"name": "Printemps", "months": "3 mois", "weather": "Doux, pluvieux à l'ouest.", "travel_impact": "Routes boueuses.", "agricultural_impact": "Semailles.", "naval_impact": "Lacs et mer Fendue navigables."},
         {"name": "Été", "months": "3 mois", "weather": "Chaud, sec au sud.", "travel_impact": "Saison des campagnes militaires.", "agricultural_impact": "Moissons autour des lacs.", "naval_impact": "Meilleure saison."},
         {"name": "Automne", "months": "3 mois", "weather": "Pluies, brouillards sur les lacs.", "travel_impact": "Convois de grain vers le Seuil.", "agricultural_impact": "Vendanges, labours.", "naval_impact": "Premières tempêtes."},
-        {"name": "Hiver", "months": "3 mois", "weather": "Neige sur la Rive Haute et le nord ; tempêtes encaissées dans la mer Étroite.", "travel_impact": "Rive Haute difficile.", "agricultural_impact": "Morte saison.", "naval_impact": "Mer Étroite dangereuse, les Dents presque infranchissables par gros temps."}
+        {"name": "Hiver", "months": "3 mois", "weather": "Neige sur la Rive Haute et le nord ; tempêtes encaissées dans la mer Fendue.", "travel_impact": "Rive Haute difficile.", "agricultural_impact": "Morte saison.", "naval_impact": "Mer Fendue dangereuse, les Dents presque infranchissables par gros temps."}
       ]
     },
     {
@@ -242,7 +242,7 @@
       ]
     },
     {
-      "region": "La Traîne et les Dormantes",
+      "region": "Le Sillage et les Dormantes",
       "seasons": [
         {"name": "Alizés", "months": "8 mois", "weather": "Chaud, vent régulier.", "travel_impact": "Sans contrainte.", "agricultural_impact": "Cultures toute l'année sur les îles hautes.", "naval_impact": "Navigation idéale."},
         {"name": "Saison des ouragans", "months": "4 mois, fin d'été et automne", "weather": "Deux à cinq ouragans par an.", "travel_impact": "Îles isolées.", "agricultural_impact": "Récoltes et villages détruits certaines années.", "naval_impact": "Les flottes restent au port ; qui sort prend la mer seul."}
@@ -262,7 +262,7 @@
     "apex_predators": [
       {"species": "Ours des glaces", "biome": "Côtes et banquise de Givrefeu", "threat_level": "Élevé", "behavior": "Solitaire, chasse l'homme sans crainte."},
       {"species": "Chat-brume", "biome": "Forêt de nuages et gouffres des Mille Piliers", "threat_level": "Élevé", "behavior": "Félin grimpeur, embuscade depuis les parois."},
-      {"species": "Requin-lame", "biome": "Mer Étroite et Veines des Estrans", "threat_level": "Élevé", "behavior": "Suit le flot dans les chenaux, attaque les échoués."},
+      {"species": "Requin-lame", "biome": "Mer Fendue et Veines des Estrans", "threat_level": "Élevé", "behavior": "Suit le flot dans les chenaux, attaque les échoués."},
       {"species": "Loup des vents", "biome": "Rive Haute", "threat_level": "Moyen", "behavior": "Meutes ; redoutable en hiver."},
       {"species": "Condor du sel", "biome": "Haut-Sel", "threat_level": "Faible pour l'homme valide", "behavior": "Charognard géant, suit les convois en difficulté."}
     ],
