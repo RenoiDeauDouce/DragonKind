@@ -6,11 +6,11 @@
   "worldMode": "fictional",
   "genre": "Fantasy d'action-aventure",
   "tone": "Haute en couleur et rapide, avec des enjeux politiques réels : aucune faction n'est entièrement bonne ou mauvaise",
-  "scale": "Un continent et ses mers, cinq puissances",
+  "scale": "Trois continents (Ostrane, Deux-Rives, Givrefeu), une mer de hauts-fonds (les Estrans), un océan unique (la Vermeille), trois archipels ; cinq puissances",
   "techLevel": "Épées et voiles, avec un rail naissant, rare et stratégique",
   "hasSupernatural": true,
   "supernaturalType": "magic",
-  "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes, liées aux cataclysmes (pluie de lave, comètes de glace, séismes).",
+  "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes. Les reliefs et grands phénomènes sont originels ; les dragons vrais sont la cause unique de quelques événements spectaculaires (pluie de lave, comètes de glace, secousses franches, orages secs, trombes en meute).",
   "generationSpeed": "collaborative",
   "creationDate": "2026-11-28",
   "calendar": "À définir en couche 10",
@@ -42,7 +42,29 @@
         "Instrument de musique magique, voyage dans le temps, cycle de trois jours, pouvoir divin tripartite"
       ]
     },
-    "activities": ["courir", "sauter", "grimper", "chevaucher", "naviguer", "voler", "prendre un train", "déjouer des pièges", "course sur glace", "lutter contre un dragon", "dévaler une avalanche", "combat à l'épée", "invoquer des dragons", "pluie de lave", "comètes de glace", "séismes"]
+    "activities": [
+      "courir",
+      "sauter",
+      "grimper",
+      "chevaucher",
+      "naviguer",
+      "voler",
+      "prendre un train",
+      "déjouer des pièges",
+      "course sur glace",
+      "lutter contre un dragon",
+      "dévaler une avalanche",
+      "combat à l'épée",
+      "invoquer des dragons",
+      "pluie de lave",
+      "comètes de glace",
+      "séismes"
+    ]
   },
-  "layersStatus": {"validated": [], "inProgress": 1}
+  "layersStatus": {
+    "validated": [
+      1
+    ],
+    "inProgress": 2
+  }
 }
