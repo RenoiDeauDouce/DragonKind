@@ -281,6 +281,10 @@
     {
       "name": "Loueurs de Mues",
       "power": "Trafiquants d'Eyrins prospecteurs ; légaux sur le plateau, clandestins ailleurs."
+    },
+    {
+      "name": "Éclatiers",
+      "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
     }
   ],
   "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Kessar prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
@@ -308,7 +312,7 @@
   ],
   "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Eyrins et Susurs hors de l'échelle.",
   "black_markets": [
-    "Variétés rares de pierre vive (blanche, grise, bleue, noire)",
+    "Pierre vive volée ou extraite sans concession, vendue sous le prix",
     "Location et vente d'Eyrins prospecteurs hors du plateau",
     "Œufs et jeunes vouivres",
     "Copies des cartes des Veines",
