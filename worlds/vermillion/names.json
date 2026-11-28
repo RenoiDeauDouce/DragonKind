@@ -505,8 +505,8 @@
       "Taking to Sea"
     ],
     [
-      "la Ruée rouge",
-      "the Red Rush"
+      "la Montaison",
+      "the Red Run"
     ],
     [
       "le Sabordage",
@@ -808,13 +808,6 @@
       "Newwater"
     ]
   ],
-  "events_pending": [
-    {
-      "fr": "la Ruée rouge",
-      "en": "the Red Rush",
-      "note": "Nom en cours de discussion : le Grand Banc, la Montaison ou la Ruée rouge."
-    }
-  ],
   "chapters": [
     [
       "Basses Eaux",
@@ -869,6 +862,126 @@
     [
       "Toucher terre",
       "Landfall"
+    ]
+  ],
+  "characters": [
+    [
+      "Bess",
+      "Tailleuse de vif"
+    ],
+    [
+      "Rikk",
+      "Pisteur eyrin"
+    ],
+    [
+      "Anselme Dorn",
+      "Lettré de la Parenté"
+    ],
+    [
+      "Corvin Halde",
+      "Directeur général de Kessar"
+    ],
+    [
+      "Maud Kessar",
+      "Ingénieure, détentrice d'une Part"
+    ],
+    [
+      "Ansel Rusk",
+      "Capitaine de concession"
+    ],
+    [
+      "Yma Tarsal",
+      "Maîtresse de l'Eau"
+    ],
+    [
+      "Silas Orme",
+      "Juriste"
+    ],
+    [
+      "Ysolde Ferrande",
+      "Héritière de la maison Ferrande"
+    ],
+    [
+      "Brune Corvaine",
+      "Héritière de la maison Corvaine"
+    ],
+    [
+      "Mahaut Estoc",
+      "Héritière de la maison Estoc"
+    ],
+    [
+      "Tavi des Tambours",
+      "Ancienne de Cime-aux-Tambours"
+    ],
+    [
+      "Oren du Delta",
+      "Chef de clan marchand"
+    ],
+    [
+      "Siss",
+      "Messager susur"
+    ],
+    [
+      "Edda Marne",
+      "Maîtresse pilote"
+    ],
+    [
+      "Coll Varech",
+      "Naufrageur"
+    ],
+    [
+      "Halvar",
+      "Diseur des Fermes Franches"
+    ],
+    [
+      "Signe",
+      "Fermière"
+    ],
+    [
+      "Isha Vell",
+      "Capitaine, voix de la Bordée"
+    ]
+  ],
+  "dragon_names": [
+    [
+      "Vieille-Braise",
+      "Old Ember",
+      "Téphra"
+    ],
+    [
+      "Le Fanal",
+      "The Beacon",
+      "Téphra"
+    ],
+    [
+      "La Retenue",
+      "The Withheld",
+      "Sérac"
+    ],
+    [
+      "Blanc-Silence",
+      "Whitehush",
+      "Sérac"
+    ],
+    [
+      "L'Entier",
+      "The Whole One",
+      "Horst"
+    ],
+    [
+      "L'Aïeul des Cimes",
+      "Grandfather Crest",
+      "Nimbe"
+    ],
+    [
+      "La Preneuse",
+      "The Taker",
+      "Hadal"
+    ],
+    [
+      "L'Endormi",
+      "The Sleeper-Below",
+      "Téphra (mort)"
     ]
   ]
 }

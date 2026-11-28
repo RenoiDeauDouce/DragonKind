@@ -39,7 +39,7 @@
     {"name": "L'Âge de sel", "name_en": "The Salt Age", "range": "930 à 1202", "definition": "Le dernier roi rompt son serment envers la rive d'en face. Le royaume se brise en villes marchandes d'un côté, en capitaines de l'autre.", "key_events": [{"year": 930, "event": "Le roi Orvan, dit le Décousu, rompt le serment de Maelle. Guerre entre les rives."}, {"year": 950, "event": "Les villes marchandes s'unissent : naissance de l'Ambre."}, {"year": "vers 960", "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Lames. Le schisme du Raccord se fige."}, {"year": "1000 à 1200", "event": "Seigneuries du Haut-Sel ; essor du commerce marégen ; longue rivalité des rives."}], "how_known": "Archives écrites de l'Ambre à partir de 950."},
     {"name": "L'Âge vermeil", "name_en": "The Vermeil Age", "range": "1202 à aujourd'hui", "definition": "La première machine à pierre rouge, le rail, Kessar.", "key_events": [
       {"year": 1202, "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."},
-      {"year": 1207, "event": "Début de la Ruée rouge."},
+      {"year": 1207, "event": "Début de la Montaison."},
       {"year": 1222, "event": "Le Sabordage : Kessar prend le haut de la Descente des Nuées."},
       {"year": 1227, "event": "Les dernières seigneuries du Haut-Sel se soumettent."},
       {"year": 1232, "event": "Premières armes à feu. Mort d'Ilsa Kessar."},
@@ -60,7 +60,7 @@
     "Jour sans Jusant → dispersion → cinq peuples et cinq morceaux du Dû.",
     "Mines du Royaume Entier → Prendre le Large → la Trêve des Givrins → refus actuel des concessions.",
     "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
-    "Machine d'Ilsa Kessar → Ruée rouge → épuisement des terres mortes → pression sur les terres vives et les terres libres."
+    "Machine d'Ilsa Kessar → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
   "present_consequences": [
     {"past": "Le serment rompu de l'an 930", "present": "La haine entre les rives et le rite du Décousu."},

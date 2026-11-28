@@ -51,7 +51,7 @@
       "misbeliefs": "Tiennent les gens d'en bas pour mous, à cause de l'air épais.",
       "subgroups": [
         {"name": "Vieux-Sel", "description": "Familles présentes depuis toujours : éleveurs, sauniers, maîtres de l'eau."},
-        {"name": "Poumons-courts", "description": "Arrivés d'en bas depuis quarante ans avec la Ruée rouge : mineurs, cheminots, fondeurs. Entassés dans les villes minières autour des Souffleurs. Leurs enfants nés sur le plateau ne sont acceptés par aucun des deux mondes."}
+        {"name": "Poumons-courts", "description": "Arrivés d'en bas depuis quarante ans avec la Montaison : mineurs, cheminots, fondeurs. Entassés dans les villes minières autour des Souffleurs. Leurs enfants nés sur le plateau ne sont acceptés par aucun des deux mondes."}
       ],
       "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
       "literacy": "Moyenne ; forte dans les compagnies du rail."
@@ -125,7 +125,7 @@
   "migration_history": [
     {"name": "Le Jour sans Jusant", "when": "Très ancien", "description": "La terre basse des Estrans a été noyée. Ses habitants sont restés sur l'eau et sont devenus les Marégens. Ils en gardent le souvenir et des cartes de villes sous l'eau."},
     {"name": "Prendre le Large", "when": "Il y a environ huit siècles", "description": "Des Rivains du nord quittent Deux-Rives pour Givrefeu et deviennent les Givrins. Cause à fixer en couche 10."},
-    {"name": "La Ruée rouge", "when": "Depuis quarante ans", "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."}
+    {"name": "La Montaison", "when": "Depuis quarante ans", "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."}
   ],
   "frictions": [
     {"axis": "Vieux-Sel contre Poumons-courts", "question": "À qui appartient le plateau : à ceux qui y vivent depuis toujours ou à ceux qui le font tourner ?"},
