@@ -7,7 +7,7 @@
   "genre": "Fantasy d'action-aventure",
   "tone": "Haute en couleur et rapide, avec des enjeux politiques réels : aucune faction n'est entièrement bonne ou mauvaise",
   "scale": "Trois continents (Ostrane, Deux-Rives, Givrefeu), une mer de hauts-fonds (les Estrans), un océan unique (la Vermeille), trois archipels ; cinq puissances",
-  "techLevel": "Épées et voiles, avec un rail naissant, rare et stratégique",
+  "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
   "hasSupernatural": true,
   "supernaturalType": "magic",
   "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes. Les reliefs et grands phénomènes sont originels ; les dragons vrais sont la cause unique de quelques événements spectaculaires (pluie de lave, comètes de glace, secousses franches, orages secs, trombes en meute).",
@@ -67,13 +67,18 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
     ],
-    "inProgress": 6
+    "inProgress": "passe de nommage, puis 8"
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
     "Monde majoritairement humain ; les espèces pensantes non humaines sont des minorités méprisées.",
     "Éviter les motifs des Zelda N64 (voir seed.noGo)."
+  ],
+  "pendingWork": [
+    "Passe de nommage des factions et des événements, demandée par l'auteur, à répercuter dans tous les fichiers"
   ]
 }

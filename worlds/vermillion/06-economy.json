@@ -1,0 +1,71 @@
+{
+  "layer": 6,
+  "title": "Économie et commerce",
+  "status": "validated",
+  "naming_note": "Les noms de factions et d'événements sont provisoires : une passe de nommage est en cours à la demande de l'auteur.",
+  "development_level": "Économie marchande préindustrielle, avec un îlot industriel sur le Haut-Sel (rail, fonderies). Inégalités fortes. Le protectionnisme par péage est la norme.",
+  "currencies": [
+    {"name": "Écu", "issuer": "République d'Ambre", "material": "Argent, extrait presque entièrement du Haut-Sel", "subdivision": "1 écu = 20 sous", "acceptance": "Partout dans le monde connu ; monnaie de référence.", "notes": "La Régie tient la source du métal de la monnaie d'autrui."},
+    {"name": "Bon du rail", "issuer": "Régie du Haut-Sel", "material": "Papier imprimé", "acceptance": "Valeur pleine dans les magasins de la Régie seulement ; décote de 30 à 50 % ailleurs.", "notes": "Les salaires du plateau sont payés en bons. Contrefaçon active."},
+    {"name": "Perle", "issuer": "Aucun ; pêchée aux Dormantes", "acceptance": "Grosse monnaie aux Estrans et à la Traîne ; une perle ronde vaut 5 à 40 écus."},
+    {"name": "Brique de sel", "issuer": "Aucun", "acceptance": "Mille Piliers et Haut-Sel rural ; une brique vaut environ 2 sous."},
+    {"name": "Troc et comptes de mémoire", "issuer": "Aucun", "acceptance": "Givrefeu ; les dettes sont récitées au Dit."}
+  ],
+  "labor_anchors": [
+    {"region": "Haut-Sel (villes minières)", "currency": "bons du rail", "daily_common_wage": "8 sous en bons", "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."},
+    {"region": "Estrans", "currency": "écu", "daily_common_wage": "5 sous", "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."},
+    {"region": "Rive d'Ambre", "currency": "écu", "daily_common_wage": "4 sous", "purchasing_power_notes": "Référence. Un repas simple : un demi-sou. Une nuit d'auberge : 1 sou. Une épée ordinaire : 3 écus. Un cheval de selle : 15 écus."},
+    {"region": "Sept Miroirs", "currency": "écu", "daily_common_wage": "3 sous", "purchasing_power_notes": "Nourriture très bon marché."},
+    {"region": "Rive Haute", "currency": "écu, redevances en nature", "daily_common_wage": "2 sous, nourri et logé", "purchasing_power_notes": "Peu de numéraire en circulation."},
+    {"region": "Mille Piliers", "currency": "briques de sel, riz", "daily_common_wage": "Équivalent de 2 sous", "purchasing_power_notes": "Le sel et le fer y valent le double."},
+    {"region": "Givrefeu", "currency": "troc", "daily_common_wage": "Équivalent de 3 sous en poisson et laine", "purchasing_power_notes": "Le grain et le bois y valent le triple en hiver."},
+    {"region": "La Traîne", "currency": "écu, perles, parts de prise", "daily_common_wage": "Variable ; une part de prise moyenne équivaut à 4 sous par jour de mer", "purchasing_power_notes": "Métaux et armes chers."}
+  ],
+  "trade_routes": [
+    {"name": "Route du grain", "path": ["Sept Miroirs", "le Seuil", "mer Étroite", "les Dents", "la Gorge", "Veines des Estrans", "Basse-Sourde", "basse Sourde", "pied de la Descente des Nuées", "Hauteporte", "rail jusqu'à Souffleterre"], "goods": "Grain, farine, bière", "tolls": ["Seuil (Ambre)", "Dents (Estoc)", "Gorge et Veines (Pilotie)", "Descente (clans en bas, Régie en haut)"], "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de l'Ambre et le fleuve jusqu'à Miellane."},
+    {"name": "Route rouge", "path": ["Souffleterre", "Brèche aux Salines", "Port-Salin", "océan par le sud d'Ostrane", "la Gorge", "Miellane"], "goods": "Pierre rouge, cuivre, étain, argent, sel gemme", "tolls": ["Gorge (Pilotie)"], "stakes": "Proie favorite de la Confrérie de la Traîne."},
+    {"name": "Route du fer", "path": ["Hautfer", "lacs", "le Seuil", "puis route du grain"], "goods": "Barres, rails, armes", "tolls": ["Seuil"], "stakes": "Les Maisons vendent à la Régie le fer de son rail."},
+    {"name": "Route du bois", "path": ["gouffres des Mille Piliers", "câbles et flottage", "Basse-Sourde", "chantiers des Estrans et de Chênaie"], "goods": "Bois durs, ébène-fer", "tolls": ["delta (clans)"], "stakes": "Condition des flottes."},
+    {"name": "Route du nord", "path": ["Suie-Havre", "côte nord de Deux-Rives ou nord des Estrans à marée haute", "Miellane"], "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois", "tolls": [], "stakes": "Fermée aux ports du nord six mois par an."}
+  ],
+  "exports_imports": [
+    {"entity": "regie", "exports": ["pierre rouge", "métaux et argent", "sel gemme"], "imports": ["grain", "fer", "bois"]},
+    {"entity": "ambre", "exports": ["grain de la rive ouest", "navires et fret", "vin et huile"], "imports": ["pierre rouge", "métaux", "bois de marine"]},
+    {"entity": "maisons_hautes", "exports": ["fer et armes", "chevaux", "grain de la rive est"], "imports": ["argent", "sel", "étoffes"]},
+    {"entity": "ligue", "exports": ["bois", "épices et thé", "guano"], "imports": ["fer", "sel", "étoffes"]},
+    {"entity": "pilotie", "exports": ["pilotage et péages", "sel marin", "perles"], "imports": ["bois", "grain", "pierre"]},
+    {"entity": "givrefeu", "exports": ["huile de baleine", "soufre et obsidienne", "poisson séché"], "imports": ["grain", "bois", "fer"]},
+    {"entity": "traine", "exports": ["sucre", "épices", "prises revendues"], "imports": ["métaux", "armes", "bois d'œuvre"]}
+  ],
+  "organizations": [
+    {"name": "Les Douze Parts", "power": "Capital de la Régie."},
+    {"name": "Banc des Changeurs", "power": "Banque et crédit de l'Ambre ; relais de la Régie."},
+    {"name": "Familles de pilotes", "power": "Détiennent les cartes des Veines."},
+    {"name": "Fraternités du rail", "power": "Mineurs et cheminots ; caisses de secours, capacité de grève."},
+    {"name": "Loueurs de Mues", "power": "Trafiquants d'Aîrins prospecteurs ; légaux sur le plateau, clandestins ailleurs."}
+  ],
+  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. La Régie prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+  "taxation": [
+    {"entity": "regie", "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."},
+    {"entity": "ambre", "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Lacustres."},
+    {"entity": "maisons_hautes", "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."},
+    {"entity": "ligue", "method": "Droit de pont et de câble, perçu par chaque clan."},
+    {"entity": "pilotie", "method": "Péage au tonnage et pilotage obligatoire."}
+  ],
+  "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Aîrins et Chuintes hors de l'échelle.",
+  "black_markets": [
+    "Variétés rares de pierre vive (blanche, grise, bleue, noire)",
+    "Location et vente d'Aîrins prospecteurs hors du plateau",
+    "Œufs et jeunes vouivres",
+    "Copies des cartes des Veines",
+    "Faux bons du rail",
+    "Armes à feu hors des arsenaux autorisés"
+  ],
+  "crises_in_progress": [
+    {"name": "Dette ambrine", "description": "Les intérêts absorbent un quart des recettes de la République ; la Régie peut exiger des gages."},
+    {"name": "Hausse de la pierre rouge", "description": "Environ 8 % par an depuis six ans ; signe caché de l'épuisement."},
+    {"name": "Concurrence des deux sels", "description": "Sel gemme contre sel marin ; a déjà provoqué une guerre."},
+    {"name": "Ligne Miellane-Seuil", "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de la Régie."}
+  ],
+  "vulnerabilities": ["Régie : mono-ressource à durée limitée, grain importé", "Ambre : dette, bois", "Maisons Hautes : numéraire", "Pilotie : pêche en déclin, secret unique", "Ligue : fer et sel importés", "Givrefeu : grain d'hiver"]
+}
