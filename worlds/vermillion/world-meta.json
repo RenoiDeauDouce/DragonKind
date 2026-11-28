@@ -1,0 +1,48 @@
+{
+  "worldId": "vermillion",
+  "worldName": "Vermillion",
+  "projectName": "Dragonkind",
+  "language": "fr",
+  "worldMode": "fictional",
+  "genre": "Fantasy d'action-aventure",
+  "tone": "Haute en couleur et rapide, avec des enjeux politiques réels : aucune faction n'est entièrement bonne ou mauvaise",
+  "scale": "Un continent et ses mers, cinq puissances",
+  "techLevel": "Épées et voiles, avec un rail naissant, rare et stratégique",
+  "hasSupernatural": true,
+  "supernaturalType": "magic",
+  "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes, liées aux cataclysmes (pluie de lave, comètes de glace, séismes).",
+  "generationSpeed": "collaborative",
+  "creationDate": "2026-11-28",
+  "calendar": "À définir en couche 10",
+  "seed": {
+    "summary": "Grail, un jeune homme, cherche sa voie dans Vermillion. Il porte des pouvoirs draconiques dont il ignore l'origine et qui lui échappent par moments. Ce pouvoir refait surface dans un monde où cinq puissances, des seigneurs de guerre, des pirates et des maisons princières se disputent le continent ; chacune veut le capturer, l'éteindre ou s'en servir.",
+    "coreTension": "Le retour d'un pouvoir draconique porté par un humain, que chaque faction veut capturer, éteindre ou exploiter.",
+    "validatedHypotheses": [
+      "Plus Grail use de son pouvoir, plus il est repérable : ses adversaires s'adaptent, s'équipent et attirent des créatures draconiques.",
+      "Les princesses guerrières sont des cheffes de guerre et des héritières en compétition, jamais un décor ni une récompense.",
+      "Une puissance industrielle exploite une ressource d'origine draconique pour faire rouler le rail, ce qui lie l'économie au secret de Grail."
+    ],
+    "designPillars": [
+      "Action avant tout",
+      "Progression non linéaire : des tâches liées aux factions, abordables dans plusieurs ordres",
+      "Adversaires qui apprennent et s'organisent au rythme du héros",
+      "Équipement qui compense la montée des adversaires sans jamais la dépasser",
+      "Récit porté par les rencontres avec des personnages alliés, neutres et ennemis"
+    ],
+    "noGo": {
+      "reference": "The Legend of Zelda sur N64 (Ocarina of Time, Majora's Mask)",
+      "avoid": [
+        "Héros élu par une prophétie, muet, au destin écrit",
+        "Princesse à sauver et antagoniste unique incarnant le mal",
+        "Boucle donjon, objet-clé, boss dans un ordre imposé",
+        "Objet qui rend le héros dominant",
+        "Ennemis figés du début à la fin",
+        "Récit porté par des cinématiques et un compagnon-guide",
+        "Plaine centrale vide reliant des zones thématiques closes",
+        "Instrument de musique magique, voyage dans le temps, cycle de trois jours, pouvoir divin tripartite"
+      ]
+    },
+    "activities": ["courir", "sauter", "grimper", "chevaucher", "naviguer", "voler", "prendre un train", "déjouer des pièges", "course sur glace", "lutter contre un dragon", "dévaler une avalanche", "combat à l'épée", "invoquer des dragons", "pluie de lave", "comètes de glace", "séismes"]
+  },
+  "layersStatus": {"validated": [], "inProgress": 1}
+}
