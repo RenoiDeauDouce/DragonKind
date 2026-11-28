@@ -63,8 +63,9 @@
   },
   "layersStatus": {
     "validated": [
-      1
+      1,
+      2
     ],
-    "inProgress": 2
+    "inProgress": 3
   }
 }
