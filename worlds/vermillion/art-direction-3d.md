@@ -113,3 +113,37 @@ Dites-moi laquelle, et j'écris la spécification de caméra et de niveaux qui e
 - Le combat : en temps réel, comme le brief le demandait, ou à l'arrêt.
 - Les animaux debout : personnages secondaires ou peuple à part.
 - L'allègement de la bible, proposé et pas encore tranché.
+
+## Caméra isométrique (tranché le 2026-11-29)
+
+**Réglage.** Caméra orthographique, inclinée de 30 degrés, orientée à 45 degrés, rotation du joueur par quarts de tour. L'orthographie est ce qui donne la lecture en tuiles ; une caméra en perspective, même inclinée pareil, ne produit pas le même effet.
+
+**Taille à l'écran.** À une distance de jeu normale, un personnage de trois têtes occupe environ 200 pixels de haut sur un écran de 1080. Son visage en fait 40, et un détail de moins de 5 pixels est invisible.
+
+### Trois conséquences
+
+**1. On voit le dessus des personnages.** C'est la particularité de l'isométrie, et elle renverse les priorités. Les épaules, le dessus de la tête et la coiffure portent toute la reconnaissance ; le visage ne se voit presque pas. Un personnage doit donc être identifiable par sa silhouette vue de haut.
+
+**2. Le détail fin ne sert à rien en jeu.** Les coutures, les boucles et les rivets disparaissent. Ils gardent leur utilité dans les portraits de dialogue et les gros plans, pas ailleurs. La texture doit donc être lisible à deux échelles : de grands aplats contrastés qui tiennent à 200 pixels, et du détail fin qui n'apparaît qu'en gros plan.
+
+**3. La rotation par quarts de tour impose les quatre côtés.** Aucun angle ne peut être bâclé, mais l'animation faciale devient inutile : l'expression passe par la pose et par deux ou trois textures de visage interchangeables.
+
+### Budget ajusté
+
+Les chiffres de la passe précédente restent valables : ils donnent de la marge pour les gros plans et les portraits. Deux économies s'ajoutent, propres à l'isométrie.
+
+| Poste | Économie |
+|---|---|
+| Animation faciale | Supprimée. Textures de visage échangées à la place. |
+| Dessous des pieds, intérieur des manches, plante des mains | Non modélisés, jamais vus |
+| Ombres portées | Une tache douce projetée suffit pour les figurants |
+
+### Une tension à régler
+
+Notre monde est vertical : les Mille Piliers, les gouffres, les parois à escalader. Or l'isométrie supporte mal la verticalité, parce que les étages se masquent les uns les autres. Trois réponses possibles, par ordre de coût :
+
+1. **Effacer les obstacles** entre la caméra et le personnage, par transparence. C'est la solution la plus courante et la moins chère.
+2. **Découper les niveaux par paliers**, avec un changement de hauteur de caméra au passage d'un étage.
+3. **Limiter la verticalité au décor**, en gardant le jeu sur un seul plan.
+
+Je recommande la première, et de réserver la troisième aux chapitres qui s'y prêtent. À trancher avant de dessiner le moindre niveau.
