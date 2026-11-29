@@ -13,24 +13,55 @@
 
 **Décisions acquises.** La production est en chibi 3D. Les proportions sont chibi, et non les proportions trapues que je recommandais. Je note que vous avez tranché contre mon avis, ce qui clôt la question.
 
-## Spécification du personnage
+## L'entre-deux (deuxième passe, 2026-11-29)
 
-**Proportions.** Trois têtes de haut. La tête fait environ un tiers de la hauteur totale, les mains sont larges, les pieds courts et épais. Les épaules ne dépassent pas une tête et demie de large.
+L'auteur a ensuite précisé sa cible avec trois images : le modèle anguleux à maillage apparent, l'illustration très détaillée sous filigrane, et un modèle chibi lisse et rond. La consigne : modéliser comme le troisième, avec le niveau de détail du deuxième, en trouvant le milieu.
 
-**Visage.** Peint dans la texture, sans géométrie : pas de globes oculaires, pas de bouche modélisée. Les sourcils et les yeux portent toute l'expression.
+**Mise en garde.** Le troisième modèle est celui d'un personnage de jeu connu, immédiatement reconnaissable. Il sert de repère technique, pour les proportions, le lissage et la lisibilité. Son habillement, sa coiffure et sa silhouette ne doivent pas être repris.
 
-**Cheveux.** Une forme pleine, en blocs taillés, jamais de mèches séparées. C'est la pièce qui distingue le plus vite deux personnages, donc elle doit être interchangeable.
+### La règle des trois niveaux
 
-**Budget technique.**
+C'est elle qui tranche l'entre-deux, élément par élément.
 
-| Élément | Cible |
-|---|---|
-| Corps complet | 1 500 à 3 000 triangles |
-| Arme ou accessoire | 100 à 400 triangles |
-| Texture | Un seul atlas de 512 pixels, peint à la main, visage compris |
-| Matériau | Un seul, sans carte de relief ni de rugosité |
+| Niveau | Ce qui le porte | Exemples |
+|---|---|---|
+| **La silhouette** | La géométrie | Épaulières, écharpe, sacoches, pointes de cheveux, arme |
+| **La matière et le contraste** | La texture peinte | Cuir contre métal, usure, salissures, plis de tissu |
+| **Le petit détail** | La texture seule | Boucles, coutures, rivets, lacets, visage |
 
-Un atlas de 512 pixels suffit à cette échelle et divise par quatre le temps de peinture par rapport à 1 024. Passer à 1 024 seulement pour Grail et les sept dragons.
+**Le seuil.** Tout ce qui, à l'échelle du personnage, mesure moins de trois centimètres est peint et non modélisé. Une boucle de ceinture est peinte ; une sacoche qui dépasse du corps est modélisée.
+
+**Le lissage.** C'est la différence principale entre le modèle anguleux et la cible. Aucune facette ne doit se voir sur la tête, les épaules ni les membres : les formes sont rondes et pleines. C'est ce qui coûte des polygones, et c'est là qu'il faut les dépenser.
+
+### Budget technique révisé
+
+| Élément | Cible | Remarque |
+|---|---|---|
+| Grail | 6 000 à 8 000 triangles | Le seul personnage à ce niveau |
+| Personnage secondaire | 3 000 à 4 000 triangles | Les vingt personnages de la couche 12 |
+| Figurant | 1 500 à 2 500 triangles | Foule, gardes, mineurs |
+| Arme ou accessoire | 300 à 800 triangles | Présenté séparément |
+| Texture, Grail | Un atlas de 1 024 pixels | Visage compris |
+| Texture, les autres | Un atlas de 512 pixels | |
+| Matériaux | Un seul par personnage | Couleur peinte, plus une carte de relief sur les seules pièces de métal |
+| Ombrage | Doux, à bandes larges | Pas de rendu physique réaliste |
+
+Ces chiffres doublent ceux de ma première passe, qui visaient le modèle anguleux. C'est le prix du lissage, et il reste modeste.
+
+### Grail, élément par élément
+
+| Élément | Modélisé | Peint |
+|---|---|---|
+| Tête et visage | Volume lisse, oreilles | Yeux, sourcils, bouche, rougeur des joues |
+| Cheveux | Mèches en blocs ronds, trois ou quatre pointes nettes | Dégradé de la racine aux pointes |
+| Tablier de tailleur de vif | Le pan qui pend devant | Brûlures, taches, coutures |
+| Bandoulière à pierres | La sangle et les cinq pastilles | Les couleurs des cinq pierres, les attaches |
+| Bandes aux avant-bras | L'épaisseur de l'enroulement | Les tours de bande, l'usure, puis les écailles qui apparaissent |
+| Ceinture et sacoche | La sacoche | Boucles, rivets, lanières |
+| Bottes | Le volume, le revers | Lacets, semelle, boue |
+| Lame courbe | Entièrement | Le fil, les ébréchures |
+
+**Les quatre états de Grail** se font tous en repeignant l'atlas, sans toucher au modèle : bandes intactes, bandes effilochées, premières écailles visibles, écailles installées.
 
 **Livrable par personnage.** Une planche de tour de modèle : trois quarts, face, dos, accessoires présentés à part.
 
@@ -65,7 +96,7 @@ L'allure du héros de l'image sous filigrane, cheveux bruns en pointes, écharpe
 Ils échappent à la méthode modulaire et constituent le gros du travail de modélisation.
 
 - **Vouivres et drakes** sont des créatures ordinaires : un gabarit chacun, décliné par la texture selon les cinq espèces.
-- **Les sept dragons vrais** sont des personnages à part entière. Un modèle par dragon, avec un budget plus élevé, autour de dix mille triangles et un atlas de 1 024.
+- **Les sept dragons vrais** sont des personnages à part entière. Un modèle par dragon, autour de quinze mille triangles et un atlas de 2 048, puisqu'ils occupent l'écran entier pendant l'étreinte.
 - **L'étreinte** impose une contrainte forte : Grail s'accroche, grimpe et tient sur le corps du dragon. Il faut donc que chaque dragon ait des prises nettes, crêtes, écailles saillantes, cornes, et une échelle qui rende l'escalade crédible, soit au moins quinze fois la taille de Grail.
 
 ## Question ouverte
