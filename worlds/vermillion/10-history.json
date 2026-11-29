@@ -6,67 +6,314 @@
     "yearLength": 360,
     "structure": "Douze lunes de 30 jours. L'année s'ouvre à la grande marée de printemps. Tous les noms de lunes viennent de la lune, de la mer ou de la Vermeille.",
     "months": [
-      {"number": 1, "name": "Vive-Eau", "name_en": "Springtide", "days": 30, "season": "printemps", "notes": "Grande marée de printemps ; la Marche des Marégens."},
-      {"number": 2, "name": "Frai", "name_en": "Spawning", "days": 30, "season": "printemps", "notes": "Les poissons fraient ; semailles à terre."},
-      {"number": 3, "name": "Mer-Belle", "name_en": "Fairsea", "days": 30, "season": "printemps", "notes": "Mer calme ; meilleure saison de navigation."},
-      {"number": 4, "name": "Pleine-Mer", "name_en": "Highwater", "days": 30, "season": "été", "notes": "Solstice d'été, sommet de l'année."},
-      {"number": 5, "name": "Lune-Rousse", "name_en": "Russetmoon", "days": 30, "season": "été", "notes": "Moissons. La mer commence à rougir dans les derniers jours."},
-      {"number": 6, "name": "Carmin", "name_en": "Carmine", "days": 30, "season": "été", "notes": "Cœur de la saison rouge : pêche interdite, eau opaque."},
-      {"number": 7, "name": "Mer-Rendue", "name_en": "Yielding", "days": 30, "season": "automne", "notes": "Grande marée d'automne : la mer se retire au plus loin. Fin de la saison rouge. Fête du Solde, où chacun règle ses dettes."},
-      {"number": 8, "name": "Houle", "name_en": "Swell", "days": 30, "season": "automne", "notes": "Longues houles ; convois de grain."},
-      {"number": 9, "name": "Embruns", "name_en": "Spindrift", "days": 30, "season": "automne", "notes": "Gros temps ; regel dans le nord."},
-      {"number": 10, "name": "Lune-Longue", "name_en": "Longmoon", "days": 30, "season": "hiver", "notes": "Solstice d'hiver ; longue nuit à Givrefeu."},
-      {"number": 11, "name": "Lune-Pâle", "name_en": "Palemoon", "days": 30, "season": "hiver", "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."},
-      {"number": 12, "name": "Eaux-Neuves", "name_en": "Newwater", "days": 30, "season": "hiver", "notes": "Fonte et débâcle ; crues."}
+      {
+        "number": 1,
+        "name": "Vive-Eau",
+        "name_en": "Springtide",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Grande marée de printemps ; la Marche des Marégens."
+      },
+      {
+        "number": 2,
+        "name": "Frai",
+        "name_en": "Spawning",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Les poissons fraient ; semailles à terre."
+      },
+      {
+        "number": 3,
+        "name": "Mer-Belle",
+        "name_en": "Fairsea",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Mer calme ; meilleure saison de navigation."
+      },
+      {
+        "number": 4,
+        "name": "Pleine-Mer",
+        "name_en": "Highwater",
+        "days": 30,
+        "season": "été",
+        "notes": "Solstice d'été, sommet de l'année."
+      },
+      {
+        "number": 5,
+        "name": "Lune-Rousse",
+        "name_en": "Russetmoon",
+        "days": 30,
+        "season": "été",
+        "notes": "Moissons. La mer commence à rougir dans les derniers jours."
+      },
+      {
+        "number": 6,
+        "name": "Carmin",
+        "name_en": "Carmine",
+        "days": 30,
+        "season": "été",
+        "notes": "Cœur de la saison rouge : pêche interdite, eau opaque."
+      },
+      {
+        "number": 7,
+        "name": "Mer-Rendue",
+        "name_en": "Yielding",
+        "days": 30,
+        "season": "automne",
+        "notes": "Grande marée d'automne : la mer se retire au plus loin. Fin de la saison rouge. Fête du Solde, où chacun règle ses dettes."
+      },
+      {
+        "number": 8,
+        "name": "Houle",
+        "name_en": "Swell",
+        "days": 30,
+        "season": "automne",
+        "notes": "Longues houles ; convois de grain."
+      },
+      {
+        "number": 9,
+        "name": "Embruns",
+        "name_en": "Spindrift",
+        "days": 30,
+        "season": "automne",
+        "notes": "Gros temps ; regel dans le nord."
+      },
+      {
+        "number": 10,
+        "name": "Lune-Longue",
+        "name_en": "Longmoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Solstice d'hiver ; longue nuit à Givrefeu."
+      },
+      {
+        "number": 11,
+        "name": "Lune-Pâle",
+        "name_en": "Palemoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."
+      },
+      {
+        "number": 12,
+        "name": "Eaux-Neuves",
+        "name_en": "Newwater",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Fonte et débâcle ; crues."
+      }
     ],
     "weekLength": 15,
     "weekNote": "On ne compte pas en semaines mais en quinzaines de marée : la vive-eau (jours 1 à 15) et la morte-eau (jours 16 à 30) de chaque lune.",
     "red_season": "Des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, environ six semaines. Le sang-de-mer, un plancton rouge, teinte l'océan sur toutes les côtes. Poissons et coquillages deviennent toxiques, l'eau opaque cache les hauts-fonds, et tous les peuples y voient le temps où l'on règle ses comptes. Elle s'allonge depuis quelques années.",
     "yearEpochs": {
-      "dominant": {"name": "an du Jusant", "name_en": "Year of the Ebb", "year0Event": "Le Jour sans Jusant", "currentYear": 1247},
+      "dominant": {
+        "name": "an de la Marée",
+        "name_en": "Year of the Tide",
+        "year0Event": "La Dernière Marée",
+        "currentYear": 1247,
+        "scholarly_name": "l'Échéance"
+      },
       "alternative": [
-        {"name": "an de la Compagnie", "used_by": "Kessar", "year0Event": "Fondation de la compagnie (1202)", "currentYear": 45},
-        {"name": "an de l'Alliance", "used_by": "l'Ambre", "year0Event": "Union des villes marchandes (950)", "currentYear": 297}
+        {
+          "name": "an de la Compagnie",
+          "used_by": "Kessar",
+          "year0Event": "Fondation de la compagnie (1202)",
+          "currentYear": 45
+        },
+        {
+          "name": "an de l'Alliance",
+          "used_by": "l'Ambre",
+          "year0Event": "Union des villes marchandes (950)",
+          "currentYear": 297
+        }
       ]
     },
-    "currentDate": {"year": 1247, "month": "Lune-Rousse", "day": 12},
+    "currentDate": {
+      "year": 1247,
+      "month": "Lune-Rousse",
+      "day": 12
+    },
     "start_note": "Le jeu commence le 12 de Lune-Rousse 1247, à la veille de la saison rouge."
   },
   "eras": [
-    {"name": "L'Âge d'azur", "name_en": "The Azure Age", "range": "Avant l'an 0", "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire.", "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.", "how_known": "Légende. Les Marégens en gardent des cartes."},
-    {"name": "L'Âge d'écume", "name_en": "The Foam Age", "range": "0 à 400", "definition": "Le Jour sans Jusant : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples ; le Dû se fragmente avec eux.", "key_events": [{"year": 0, "event": "Le Jour sans Jusant."}, {"year": "vers 150", "event": "Les premiers pilotes cartographient les Veines ; origine des Sondeurs."}, {"year": "vers 300", "event": "Premiers ponts entre piliers ; origine de la Cordée."}], "how_known": "Traditions orales divergentes."},
-    {"name": "L'Âge de nacre", "name_en": "The Pearl Age", "range": "400 à 930", "definition": "Une couronne unit Deux-Rives, le Royaume Entier, et fonde l'Église du Raccord. Âge d'éclat et de grands travaux.", "key_events": [{"year": 400, "event": "Maelle la Couseuse réunit les deux rives par serment et fonde le Raccord."}, {"year": 440, "event": "Prendre le Large : ceux du nord refusent les mines de la couronne et partent pour Givrefeu, menés par Tarn le Diseur."}, {"year": "vers 700", "event": "Le Conseil des maîtres pilotes se constitue."}], "how_known": "Chroniques des Couseurs, partiales."},
-    {"name": "L'Âge de sel", "name_en": "The Salt Age", "range": "930 à 1202", "definition": "Le dernier roi rompt son serment envers la rive d'en face. Le royaume se brise en villes marchandes d'un côté, en capitaines de l'autre.", "key_events": [{"year": 930, "event": "Le roi Orvan, dit le Décousu, rompt le serment de Maelle. Guerre entre les rives."}, {"year": 950, "event": "Les villes marchandes s'unissent : naissance de l'Ambre."}, {"year": "vers 960", "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Lames. Le schisme du Raccord se fige."}, {"year": "1000 à 1200", "event": "Seigneuries du Haut-Sel ; essor du commerce marégen ; longue rivalité des rives."}], "how_known": "Archives écrites de l'Ambre à partir de 950."},
-    {"name": "L'Âge vermeil", "name_en": "The Vermeil Age", "range": "1202 à aujourd'hui", "definition": "La première machine à pierre rouge, le rail, Kessar.", "key_events": [
-      {"year": 1202, "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."},
-      {"year": 1207, "event": "Début de la Montaison."},
-      {"year": 1222, "event": "Le Sabordage : Kessar prend le haut de la Descente des Nuées."},
-      {"year": 1227, "event": "Les dernières seigneuries du Haut-Sel se soumettent."},
-      {"year": 1232, "event": "Premières armes à feu. Mort d'Ilsa Kessar."},
-      {"year": 1235, "event": "Le Coup de filet : l'Ambre s'empare du Seuil."},
-      {"year": 1240, "event": "La Marée des Cent Coques."},
-      {"year": 1242, "event": "Premières concessions sur Givrefeu."},
-      {"year": 1245, "event": "Chantier de la Voie Neuve."},
-      {"year": 1247, "event": "Présent. 12 de Lune-Rousse."}
-    ], "how_known": "Mémoire vivante."}
+    {
+      "name": "L'Âge d'azur",
+      "name_en": "The Azure Age",
+      "range": "Avant l'an 0",
+      "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire.",
+      "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.",
+      "how_known": "Légende. Les Marégens en gardent des cartes."
+    },
+    {
+      "name": "L'Âge d'écume",
+      "name_en": "The Foam Age",
+      "range": "0 à 400",
+      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples ; le Dû se fragmente avec eux.",
+      "key_events": [
+        {
+          "year": 0,
+          "event": "La Dernière Marée."
+        },
+        {
+          "year": "vers 150",
+          "event": "Les premiers pilotes cartographient les Veines ; origine des Sondeurs."
+        },
+        {
+          "year": "vers 300",
+          "event": "Premiers ponts entre piliers ; origine de la Cordée."
+        }
+      ],
+      "how_known": "Traditions orales divergentes."
+    },
+    {
+      "name": "L'Âge de nacre",
+      "name_en": "The Pearl Age",
+      "range": "400 à 930",
+      "definition": "Une couronne unit Deux-Rives, le Royaume Entier, et fonde l'Église du Raccord. Âge d'éclat et de grands travaux.",
+      "key_events": [
+        {
+          "year": 400,
+          "event": "Maelle la Couseuse réunit les deux rives par serment et fonde le Raccord."
+        },
+        {
+          "year": 440,
+          "event": "Prendre le Large : ceux du nord refusent les mines de la couronne et partent pour Givrefeu, menés par Tarn le Diseur."
+        },
+        {
+          "year": "vers 700",
+          "event": "Le Conseil des maîtres pilotes se constitue."
+        }
+      ],
+      "how_known": "Chroniques des Couseurs, partiales."
+    },
+    {
+      "name": "L'Âge de sel",
+      "name_en": "The Salt Age",
+      "range": "930 à 1202",
+      "definition": "Le dernier roi rompt son serment envers la rive d'en face. Le royaume se brise en villes marchandes d'un côté, en capitaines de l'autre.",
+      "key_events": [
+        {
+          "year": 930,
+          "event": "Le roi Orvan, dit le Décousu, rompt le serment de Maelle. Guerre entre les rives."
+        },
+        {
+          "year": 950,
+          "event": "Les villes marchandes s'unissent : naissance de l'Ambre."
+        },
+        {
+          "year": "vers 960",
+          "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Lames. Le schisme du Raccord se fige."
+        },
+        {
+          "year": "1000 à 1200",
+          "event": "Seigneuries du Haut-Sel ; essor du commerce marégen ; longue rivalité des rives."
+        }
+      ],
+      "how_known": "Archives écrites de l'Ambre à partir de 950."
+    },
+    {
+      "name": "L'Âge vermeil",
+      "name_en": "The Vermeil Age",
+      "range": "1202 à aujourd'hui",
+      "definition": "La première machine à pierre rouge, le rail, Kessar.",
+      "key_events": [
+        {
+          "year": 1202,
+          "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."
+        },
+        {
+          "year": 1207,
+          "event": "Début de la Montaison."
+        },
+        {
+          "year": 1222,
+          "event": "Le Sabordage : Kessar prend le haut de la Descente des Nuées."
+        },
+        {
+          "year": 1227,
+          "event": "Les dernières seigneuries du Haut-Sel se soumettent."
+        },
+        {
+          "year": 1232,
+          "event": "Premières armes à feu. Mort d'Ilsa Kessar."
+        },
+        {
+          "year": 1235,
+          "event": "Le Coup de filet : l'Ambre s'empare du Seuil."
+        },
+        {
+          "year": 1240,
+          "event": "La Marée des Cent Coques."
+        },
+        {
+          "year": 1242,
+          "event": "Premières concessions sur Givrefeu."
+        },
+        {
+          "year": 1245,
+          "event": "Chantier de la Voie Neuve."
+        },
+        {
+          "year": 1247,
+          "event": "Présent. 12 de Lune-Rousse."
+        }
+      ],
+      "how_known": "Mémoire vivante."
+    }
   ],
   "historical_figures": [
-    {"name": "Maelle la Couseuse", "era": "Âge de nacre", "role": "Première reine du Royaume Entier, fondatrice du Raccord.", "memory": "Sainte pour les deux obédiences, qui se disputent son héritage."},
-    {"name": "Tarn le Diseur", "era": "Âge de nacre", "role": "Mène l'exil dit Prendre le Large en 440.", "memory": "Premier Diseur ; chaque Diseur récite encore ses mots."},
-    {"name": "Orvan le Décousu", "era": "Âge de sel", "role": "Dernier roi ; rompt son serment en 930.", "memory": "Son nom est une insulte ; le rite annuel du Décousu vient de lui. Chaque rive affirme qu'il a trahi l'autre."},
-    {"name": "Ilsa Kessar", "era": "Âge vermeil", "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.", "memory": "Kessar la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."}
+    {
+      "name": "Maelle la Couseuse",
+      "era": "Âge de nacre",
+      "role": "Première reine du Royaume Entier, fondatrice du Raccord.",
+      "memory": "Sainte pour les deux obédiences, qui se disputent son héritage."
+    },
+    {
+      "name": "Tarn le Diseur",
+      "era": "Âge de nacre",
+      "role": "Mène l'exil dit Prendre le Large en 440.",
+      "memory": "Premier Diseur ; chaque Diseur récite encore ses mots."
+    },
+    {
+      "name": "Orvan le Décousu",
+      "era": "Âge de sel",
+      "role": "Dernier roi ; rompt son serment en 930.",
+      "memory": "Son nom est une insulte ; le rite annuel du Décousu vient de lui. Chaque rive affirme qu'il a trahi l'autre."
+    },
+    {
+      "name": "Ilsa Kessar",
+      "era": "Âge vermeil",
+      "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.",
+      "memory": "Kessar la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
+    }
   ],
   "cause_effect_chains": [
-    "Jour sans Jusant → dispersion → cinq peuples et cinq morceaux du Dû.",
+    "Dernière Marée → dispersion → cinq peuples et cinq morceaux du Dû.",
     "Mines du Royaume Entier → Prendre le Large → la Trêve des Givrins → refus actuel des concessions.",
     "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
     "Machine d'Ilsa Kessar → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
   "present_consequences": [
-    {"past": "Le serment rompu de l'an 930", "present": "La haine entre les rives et le rite du Décousu."},
-    {"past": "Prendre le Large", "present": "Voir des mines s'ouvrir à Givrefeu, c'est voir revenir ce que les Givrins ont fui il y a huit siècles."},
-    {"past": "Ilsa Kessar", "present": "Kessar porte le nom d'une morte dont on trahit peut-être l'intention."}
+    {
+      "past": "Le serment rompu de l'an 930",
+      "present": "La haine entre les rives et le rite du Décousu."
+    },
+    {
+      "past": "Prendre le Large",
+      "present": "Voir des mines s'ouvrir à Givrefeu, c'est voir revenir ce que les Givrins ont fui il y a huit siècles."
+    },
+    {
+      "past": "Ilsa Kessar",
+      "present": "Kessar porte le nom d'une morte dont on trahit peut-être l'intention."
+    }
   ],
-  "open_mysteries": ["Ce qui a causé le Jour sans Jusant", "Qui a gravé les inscriptions du Haut-Sel", "Quand et pourquoi l'Endormi est mort", "Pourquoi la saison rouge s'allonge", "Ce qu'Orvan a réellement fait en 930"],
-  "mysteries_note": "Résolues en couche 13."
+  "open_mysteries": [
+    "Ce qui a causé la Dernière Marée",
+    "Qui a gravé les inscriptions du Haut-Sel",
+    "Quand et pourquoi l'Endormi est mort",
+    "Pourquoi la saison rouge s'allonge",
+    "Ce qu'Orvan a réellement fait en 930"
+  ],
+  "mysteries_note": "Résolues en 13-secrets.json."
 }

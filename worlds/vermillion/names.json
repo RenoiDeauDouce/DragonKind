@@ -497,8 +497,8 @@
   ],
   "events": [
     [
-      "le Jour sans Jusant",
-      "the Day Without Ebb"
+      "la Dernière Marée",
+      "the Last Tide"
     ],
     [
       "Prendre le Large",
@@ -535,6 +535,10 @@
     [
       "le Royaume Entier",
       "the Whole Kingdom"
+    ],
+    [
+      "l'Échéance (nom savant de la Dernière Marée, employé par les lettrés et la Parenté)",
+      "the Reckoning (scholarly name of the Last Tide)"
     ]
   ],
   "laws_and_institutions": [
@@ -982,6 +986,54 @@
       "L'Endormi",
       "The Sleeper-Below",
       "Téphra (mort)"
+    ]
+  ],
+  "main_plot": [
+    [
+      "Je ne suis pas d'ici",
+      "Not From Here"
+    ],
+    [
+      "Ce n'est pas à moi",
+      "Not Mine"
+    ],
+    [
+      "D'autres l'ont porté",
+      "Others Bore It"
+    ],
+    [
+      "Ils sont devenus eux",
+      "They Became Them"
+    ],
+    [
+      "La dette court toujours",
+      "The Debt Still Runs"
+    ],
+    [
+      "les Garants",
+      "the Sureties"
+    ],
+    [
+      "le gage",
+      "the pledge"
+    ],
+    [
+      "la Galerie Neuf",
+      "Gallery Nine"
+    ]
+  ],
+  "parts": [
+    [
+      "Amont",
+      "Upstream"
+    ],
+    [
+      "Estran",
+      "Strand"
+    ],
+    [
+      "Grand Large",
+      "Far Offing"
     ]
   ]
 }

@@ -402,13 +402,13 @@
       "due": {
         "creditor": "L'astre pâle",
         "owed": "La terre prêtée",
-        "sanction": "Le Jour sans Jusant : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine des Estrans est sous l'eau depuis ce jour.",
+        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine des Estrans est sous l'eau depuis ce jour.",
         "dragon": "Hadal, le Possessif"
       },
       "knowledge": "Les tables de marée, exactes à quelques minutes ; l'existence de villes sous l'eau.",
       "believed_content": {
         "type": "créance (au double sens : croyance et titre de dette)",
-        "text": "Chaque marée est un prêt de l'astre pâle. Le Jour sans Jusant fut la saisie d'une dette impayée."
+        "text": "Chaque marée est un prêt de l'astre pâle. La Dernière Marée fut la saisie d'une dette impayée."
       },
       "attitudes": [
         {

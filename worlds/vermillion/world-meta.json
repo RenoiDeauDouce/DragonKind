@@ -119,10 +119,11 @@
     "red_season": "Des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, environ six semaines. Le sang-de-mer, un plancton rouge, teinte l'océan sur toutes les côtes. Poissons et coquillages deviennent toxiques, l'eau opaque cache les hauts-fonds, et tous les peuples y voient le temps où l'on règle ses comptes. Elle s'allonge depuis quelques années.",
     "yearEpochs": {
       "dominant": {
-        "name": "an du Jusant",
-        "name_en": "Year of the Ebb",
-        "year0Event": "Le Jour sans Jusant",
-        "currentYear": 1247
+        "name": "an de la Marée",
+        "name_en": "Year of the Tide",
+        "year0Event": "La Dernière Marée",
+        "currentYear": 1247,
+        "scholarly_name": "l'Échéance"
       },
       "alternative": [
         {
@@ -206,14 +207,16 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ],
-    "inProgress": 13
+    "inProgress": "audit de cohérence"
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
     "Monde majoritairement humain ; les espèces pensantes non humaines sont des minorités méprisées.",
-    "Éviter les motifs des Zelda N64 (voir seed.noGo)."
+    "Éviter les motifs des Zelda N64 (voir seed.noGo).",
+    "Le jeu peut sortir en plusieurs parties (Amont, Estran, Grand Large), chacune non linéaire à l'intérieur."
   ],
   "languages": [
     "fr",
