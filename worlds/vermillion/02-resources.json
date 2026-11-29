@@ -168,7 +168,7 @@
           "extraction_method": "ramassage autour des fumerolles"
         }
       ],
-      "strategic_value": "Usages à fixer en couche 9.",
+      "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : Kessar en consomme de plus en plus.",
       "dependencies": [],
       "supply_chain": "Local."
     },
@@ -182,7 +182,7 @@
           "extraction_method": "grattage des croûtes du désert"
         }
       ],
-      "strategic_value": "Engrais ; autres usages à fixer en couche 9.",
+      "strategic_value": "Engrais des terres pauvres et salaison des viandes. Personne n'a songé à en faire une poudre : dans ce monde, c'est la pierre grise qui propulse.",
       "dependencies": [
         "eau apportée par bateau"
       ],
@@ -341,7 +341,7 @@
     {
       "resource": "Pêche des Estrans",
       "horizon": "En cours",
-      "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle à fixer en couche 13."
+      "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle en 13-secrets.json."
     }
   ]
 }

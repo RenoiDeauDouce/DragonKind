@@ -17,7 +17,7 @@
         "Hauteporte (tête de la Descente des Nuées)",
         "Port-Salin (Côte des Os)"
       ],
-      "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau saliers pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt ans et s'est donné les attributs d'un État.",
+      "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau saliers pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
       "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de l'Ambre.",
       "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
       "internal_factions": [
@@ -43,7 +43,7 @@
           {
             "priority": "securiser_de_nouvelles_terres_vives",
             "rank": 1,
-            "notes": "Question de survie à vingt ou trente ans. Cibles : Givrefeu, le Sillage, le Trône-Fumant."
+            "notes": "Question de survie à vingt ou trente ans. Cibles : le gisement rouge enfoui sous la calotte de Givrefeu, Tête-Ardente sur le Sillage, le Trône-Fumant."
           },
           {
             "priority": "tenir_les_routes_du_grain",
@@ -127,7 +127,7 @@
           {
             "toward": "fermes_franches",
             "stance": "predateur_patient",
-            "basis": "Terres vives",
+            "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Sérac vivant",
             "would_shift_if": "Les Fermes Franches trouvent un protecteur."
           },
           {

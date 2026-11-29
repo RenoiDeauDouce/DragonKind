@@ -89,7 +89,7 @@
     "name_fr": "Sang-vif",
     "name_en": "Quickblood",
     "bearer": "Grail seul. Aucun peuple humain n'a de don draconique.",
-    "understanding": "Mystérieux pour tous, lui compris. Les règles ci-dessous sont celles du monde ; leur origine est fixée en couche 13.",
+    "understanding": "Mystérieux pour tous, lui compris. Les règles ci-dessous sont celles du monde ; leur origine est en 13-secrets.json.",
     "registers": [
       {
         "kind": "Téphra",
@@ -202,7 +202,7 @@
     ]
   },
   "dragon_quests": {
-    "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur contenu est écrit en couches 11 à 13.",
+    "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur cadre figure dans les étapes des chapitres (11-tensions.json) et dans la trame (13-secrets.json) ; le détail de chaque quête reste à écrire.",
     "order": "Libre.",
     "reward": "Le registre de l'espèce s'il manque encore, et le droit d'appeler ce dragon."
   },

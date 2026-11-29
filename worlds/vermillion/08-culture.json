@@ -13,7 +13,7 @@
       "preuve possible : ce qui ferait basculer la croyance en savoir ou la détruirait",
       "usages : gestes, fêtes, tabous et lois, chacun rattaché au contenu, à une attitude ou à la preuve"
     ],
-    "true_status": "Le statut réel de chaque croyance (vraie, fausse, vraie en partie) est fixé en couche 13 et n'apparaît jamais ici.",
+    "true_status": "Le statut réel de chaque croyance (vraie, fausse, vraie en partie) figure en 13-secrets.json et n'apparaît jamais ici.",
     "character_rule": "Chaque peuple a fini par ressembler à son créancier : pour écrire un personnage, partir du trait de caractère du dragon lié."
   },
   "common_root": {
@@ -787,7 +787,7 @@
       }
     ],
     "repression": "Kessar la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
-    "true_status": "À fixer en couche 13 : vraie en partie, fausse sur un point important."
+    "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
   },
   "beliefs_about_grail": [
     {

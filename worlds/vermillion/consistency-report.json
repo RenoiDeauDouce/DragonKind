@@ -101,5 +101,25 @@
       "point": "Fin du jeu",
       "detail": "Trois pistes consignées, aucune fixée."
     }
-  ]
+  ],
+  "second_pass": {
+    "date": "2026-11-29",
+    "method": "Contrôle par script des identifiants et des renvois sur les 18 fichiers, puis relecture croisée.",
+    "structural_result": "Aucune référence cassée : factions, personnages, dragons, chapitres et parties concordent.",
+    "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
+    "fixed": [
+      "Durée de la soumission du Haut-Sel : vingt-cinq ans et non vingt.",
+      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Marégens sont ceux qui sont restés.",
+      "Langues : trois branches d'un même parler ancien, et non trois familles.",
+      "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
+      "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
+      "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
+      "Formulation des visées de Kessar sur Givrefeu alignée sur le gisement rouge sous la glace."
+    ],
+    "still_open": [
+      "Le détail des sept quêtes de dragon reste à écrire.",
+      "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
+      "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux."
+    ]
+  }
 }

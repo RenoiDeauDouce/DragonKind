@@ -1836,7 +1836,7 @@
             "ponctuellement ailleurs"
           ],
           "uses": "Monture volante, messagerie, guerre.",
-          "cultural_importance": "Rare, chère, difficile à élever en captivité ; le dressage sera précisé en couches 8 et 9."
+          "cultural_importance": "Rare, chère, difficile à élever en captivité ; le dressage est décrit en 09-technology.json."
         }
       ],
       "apex_predators": [
@@ -2085,7 +2085,7 @@
             "extraction_method": "ramassage autour des fumerolles"
           }
         ],
-        "strategic_value": "Usages à fixer en couche 9.",
+        "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : Kessar en consomme de plus en plus.",
         "dependencies": [],
         "supply_chain": "Local."
       },
@@ -2099,7 +2099,7 @@
             "extraction_method": "grattage des croûtes du désert"
           }
         ],
-        "strategic_value": "Engrais ; autres usages à fixer en couche 9.",
+        "strategic_value": "Engrais des terres pauvres et salaison des viandes. Personne n'a songé à en faire une poudre : dans ce monde, c'est la pierre grise qui propulse.",
         "dependencies": [
           "eau apportée par bateau"
         ],
@@ -2258,7 +2258,7 @@
       {
         "resource": "Pêche des Estrans",
         "horizon": "En cours",
-        "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle à fixer en couche 13."
+        "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle en 13-secrets.json."
       }
     ]
   },
@@ -2286,7 +2286,7 @@
         "name": "Eyrins",
         "exonym": "les Mues (injure courante, devenue le nom usuel chez les humains)",
         "population": "Environ 150 000",
-        "physical": "1,10 à 1,30 m, écailleux, sans ailes, queue courte, yeux à pupille fendue. Parents lointains des dragons. Supportent mieux que les humains la chaleur, le froid ou la pression selon la terre vive où ils sont nés.",
+        "physical": "1,10 à 1,30 m, écailleux, sans ailes, queue courte, yeux à pupille fendue. Ils ont l'allure de parents lointains des dragons, et tout le monde les prend pour tels. Supportent mieux que les humains la chaleur, le froid ou la pression selon la terre vive où ils sont nés.",
         "lifespan": "Environ 40 ans",
         "innate_abilities": "Sentent la pierre vive à travers la roche, à plusieurs dizaines de mètres, et en distinguent la variété. Aucun autre pouvoir.",
         "habitat": "Terres vives, au voisinage des dragons vrais, qui les tolèrent. Les drakes et vouivres de l'aire les ignorent. Villages troglodytes appelés nichées.",
@@ -2295,7 +2295,7 @@
         "human_view": "Crus nés des mues de dragon. Tenus pour vermine, voleurs d'œufs et espions des dragons. Enrôlés de force comme prospecteurs dans les mines de pierre vive, vendus et loués.",
         "misbeliefs_about_humans": "Croient que les humains ne sentent rien du tout et s'étonnent qu'ils survivent.",
         "language": "L'eyrin, sifflé et claqué ; presque aucun humain ne le parle.",
-        "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction (crainte, révérence, hostilité) dépend de la nichée ; à préciser en couches 9, 12 et 13.",
+        "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction dépend de la nichée. Voir 08-culture.json (ce que chacun croit de Grail), 12-npcs.json (Rikk) et 13-secrets.json (leur origine).",
         "title_link": "Ce sont eux la « parenté des dragons » du titre Dragonkind."
       },
       {
@@ -2351,7 +2351,7 @@
         "name": "Marégens",
         "region": "Estrans",
         "population": "1,8 million",
-        "identity": "Comptent le temps en marées, non en jours. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
+        "identity": "Comptent le temps en marées, non en jours. Seuls à être restés sur les lieux de l'ancienne plaine. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
         "misbeliefs": "Plaignent les continentaux, « prisonniers du sol », et les croient lents d'esprit.",
         "subgroups": [
           {
@@ -2417,9 +2417,10 @@
       }
     ],
     "languages": {
-      "families": [
+      "common_origin": "Toutes les langues humaines descendent du parler de la plaine d'avant la Dernière Marée. Douze siècles de séparation en ont fait trois branches, dont les locuteurs ne se comprennent plus.",
+      "branches": [
         {
-          "name": "Ostranien",
+          "name": "Branche ostranienne",
           "members": [
             "salier",
             "perché"
@@ -2427,19 +2428,20 @@
           "note": "Cousins éloignés, non intercompréhensibles."
         },
         {
-          "name": "Rivain",
+          "name": "Branche rivaine",
           "members": [
             "rivain (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
-            "givrin (vieux rameau isolé depuis huit siècles)"
+            "givrin (rameau isolé depuis huit siècles)"
           ]
         },
         {
-          "name": "Marin",
+          "name": "Branche marine",
           "members": [
             "marégen",
             "dormantin",
             "créole du Sillage"
-          ]
+          ],
+          "note": "La plus proche du parler ancien."
         }
       ],
       "non_human": [
@@ -2448,7 +2450,7 @@
       ],
       "lingua_franca": "Le parler-de-flot, sabir marégen compris dans tous les ports.",
       "dead_languages": [
-        "Langue des inscriptions du Haut-Sel, que personne ne lit plus. Nature fixée en couches 10 et 13."
+        "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions du Haut-Sel. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
       ],
       "scripts": [
         "Alphabet rivain (le plus répandu)",
@@ -2460,13 +2462,13 @@
     "migration_history": [
       {
         "name": "La Dernière Marée",
-        "when": "Très ancien",
-        "description": "La terre basse des Estrans a été noyée. Ses habitants sont restés sur l'eau et sont devenus les Marégens. Ils en gardent le souvenir et des cartes de villes sous l'eau."
+        "when": "An 0, il y a 1 247 ans",
+        "description": "La plaine basse des Estrans est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Marégens, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
       },
       {
         "name": "Prendre le Large",
         "when": "Il y a environ huit siècles",
-        "description": "Des Rivains du nord quittent Deux-Rives pour Givrefeu et deviennent les Givrins. Cause à fixer en couche 10."
+        "description": "En 440, des Rivains du nord refusent les mines du Royaume Entier, quittent Deux-Rives pour Givrefeu et deviennent les Givrins (voir 10-history.json)."
       },
       {
         "name": "La Montaison",
@@ -2509,7 +2511,7 @@
           "Hauteporte (tête de la Descente des Nuées)",
           "Port-Salin (Côte des Os)"
         ],
-        "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau saliers pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt ans et s'est donné les attributs d'un État.",
+        "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau saliers pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
         "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de l'Ambre.",
         "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
         "internal_factions": [
@@ -2535,7 +2537,7 @@
             {
               "priority": "securiser_de_nouvelles_terres_vives",
               "rank": 1,
-              "notes": "Question de survie à vingt ou trente ans. Cibles : Givrefeu, le Sillage, le Trône-Fumant."
+              "notes": "Question de survie à vingt ou trente ans. Cibles : le gisement rouge enfoui sous la calotte de Givrefeu, Tête-Ardente sur le Sillage, le Trône-Fumant."
             },
             {
               "priority": "tenir_les_routes_du_grain",
@@ -2619,7 +2621,7 @@
             {
               "toward": "fermes_franches",
               "stance": "predateur_patient",
-              "basis": "Terres vives",
+              "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Sérac vivant",
               "would_shift_if": "Les Fermes Franches trouvent un protecteur."
             },
             {
@@ -3768,7 +3770,7 @@
       "makers": "Arsenaux de Kessar à Trois-Fours ; quelques armuriers ambrins sous licence.",
       "spread": "Environ 1 500 tireurs chez Kessar, quelques centaines dans les compagnies soldées de l'Ambre, des pièces volées au Sillage. Les Trois Lames les méprisent, la Cordée les interdit sur les ponts.",
       "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
-      "open_question": "Comportement des armes à feu à proximité d'un pouvoir draconique : à fixer en couche 9."
+      "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
     },
     "forces": [
       {
@@ -3924,7 +3926,7 @@
         "preuve possible : ce qui ferait basculer la croyance en savoir ou la détruirait",
         "usages : gestes, fêtes, tabous et lois, chacun rattaché au contenu, à une attitude ou à la preuve"
       ],
-      "true_status": "Le statut réel de chaque croyance (vraie, fausse, vraie en partie) est fixé en couche 13 et n'apparaît jamais ici.",
+      "true_status": "Le statut réel de chaque croyance (vraie, fausse, vraie en partie) figure en 13-secrets.json et n'apparaît jamais ici.",
       "character_rule": "Chaque peuple a fini par ressembler à son créancier : pour écrire un personnage, partir du trait de caractère du dragon lié."
     },
     "common_root": {
@@ -4698,7 +4700,7 @@
         }
       ],
       "repression": "Kessar la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
-      "true_status": "À fixer en couche 13 : vraie en partie, fausse sur un point important."
+      "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
     },
     "beliefs_about_grail": [
       {
@@ -4839,7 +4841,7 @@
       "name_fr": "Sang-vif",
       "name_en": "Quickblood",
       "bearer": "Grail seul. Aucun peuple humain n'a de don draconique.",
-      "understanding": "Mystérieux pour tous, lui compris. Les règles ci-dessous sont celles du monde ; leur origine est fixée en couche 13.",
+      "understanding": "Mystérieux pour tous, lui compris. Les règles ci-dessous sont celles du monde ; leur origine est en 13-secrets.json.",
       "registers": [
         {
           "kind": "Téphra",
@@ -4952,7 +4954,7 @@
       ]
     },
     "dragon_quests": {
-      "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur contenu est écrit en couches 11 à 13.",
+      "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur cadre figure dans les étapes des chapitres (11-tensions.json) et dans la trame (13-secrets.json) ; le détail de chaque quête reste à écrire.",
       "order": "Libre.",
       "reward": "Le registre de l'espèce s'il manque encore, et le droit d'appeler ce dragon."
     },
@@ -5209,8 +5211,8 @@
       {
         "name": "L'Âge d'azur",
         "name_en": "The Azure Age",
-        "range": "Avant l'an 0",
-        "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire.",
+        "range": "Avant l'an 0 ; plusieurs millénaires",
+        "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
         "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.",
         "how_known": "Légende. Les Marégens en gardent des cartes."
       },
@@ -5218,7 +5220,7 @@
         "name": "L'Âge d'écume",
         "name_en": "The Foam Age",
         "range": "0 à 400",
-        "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples ; le Dû se fragmente avec eux.",
+        "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; le Dû se fragmente avec eux. Les Marégens sont ceux qui sont restés sur l'eau.",
         "key_events": [
           {
             "year": 0,
@@ -7224,7 +7226,7 @@
       },
       {
         "id": "eyrins",
-        "truth": "Les Eyrins descendent des Garants. Porter le gage de génération en génération les a transformés. Les humains méprisent donc les descendants de ceux qui avaient répondu pour eux. Ce sont eux le « Dragonkind » du titre. Plus longtemps Grail garde le gage, plus il change."
+        "truth": "Les Eyrins descendent des Garants. Le pacte a duré des millénaires : porter le gage pendant des centaines de générations les a transformés, jusqu'à leur donner l'allure de parents des dragons. Les humains méprisent donc les descendants de ceux qui avaient répondu pour eux. Ce sont eux le « Dragonkind » du titre. Sur Grail, le changement est bien plus rapide, parce qu'il porte seul le gage entier d'un dragon vrai."
       },
       {
         "id": "derniere_maree",
@@ -8186,6 +8188,26 @@
         "point": "Fin du jeu",
         "detail": "Trois pistes consignées, aucune fixée."
       }
-    ]
+    ],
+    "second_pass": {
+      "date": "2026-11-29",
+      "method": "Contrôle par script des identifiants et des renvois sur les 18 fichiers, puis relecture croisée.",
+      "structural_result": "Aucune référence cassée : factions, personnages, dragons, chapitres et parties concordent.",
+      "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
+      "fixed": [
+        "Durée de la soumission du Haut-Sel : vingt-cinq ans et non vingt.",
+        "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Marégens sont ceux qui sont restés.",
+        "Langues : trois branches d'un même parler ancien, et non trois familles.",
+        "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
+        "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
+        "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
+        "Formulation des visées de Kessar sur Givrefeu alignée sur le gisement rouge sous la glace."
+      ],
+      "still_open": [
+        "Le détail des sept quêtes de dragon reste à écrire.",
+        "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
+        "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux."
+      ]
+    }
   }
 }

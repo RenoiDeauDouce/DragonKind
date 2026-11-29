@@ -4,7 +4,13 @@
   "status": "validated",
   "total_population": "Environ 32 millions dans le monde connu, très majoritairement humains.",
   "production_constraint": "Cinq peuples humains (un par ensemble), deux espèces non humaines, trois frictions : le tout doit rester réalisable par une seule personne.",
-  "excluded_archetypes": ["peuple de roche", "peuple-poisson", "enfants des bois", "plantes pensantes", "peuple de guerrières du désert"],
+  "excluded_archetypes": [
+    "peuple de roche",
+    "peuple-poisson",
+    "enfants des bois",
+    "plantes pensantes",
+    "peuple de guerrières du désert"
+  ],
   "species": [
     {
       "name": "Humains",
@@ -16,7 +22,7 @@
       "name": "Eyrins",
       "exonym": "les Mues (injure courante, devenue le nom usuel chez les humains)",
       "population": "Environ 150 000",
-      "physical": "1,10 à 1,30 m, écailleux, sans ailes, queue courte, yeux à pupille fendue. Parents lointains des dragons. Supportent mieux que les humains la chaleur, le froid ou la pression selon la terre vive où ils sont nés.",
+      "physical": "1,10 à 1,30 m, écailleux, sans ailes, queue courte, yeux à pupille fendue. Ils ont l'allure de parents lointains des dragons, et tout le monde les prend pour tels. Supportent mieux que les humains la chaleur, le froid ou la pression selon la terre vive où ils sont nés.",
       "lifespan": "Environ 40 ans",
       "innate_abilities": "Sentent la pierre vive à travers la roche, à plusieurs dizaines de mètres, et en distinguent la variété. Aucun autre pouvoir.",
       "habitat": "Terres vives, au voisinage des dragons vrais, qui les tolèrent. Les drakes et vouivres de l'aire les ignorent. Villages troglodytes appelés nichées.",
@@ -25,7 +31,7 @@
       "human_view": "Crus nés des mues de dragon. Tenus pour vermine, voleurs d'œufs et espions des dragons. Enrôlés de force comme prospecteurs dans les mines de pierre vive, vendus et loués.",
       "misbeliefs_about_humans": "Croient que les humains ne sentent rien du tout et s'étonnent qu'ils survivent.",
       "language": "L'eyrin, sifflé et claqué ; presque aucun humain ne le parle.",
-      "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction (crainte, révérence, hostilité) dépend de la nichée ; à préciser en couches 9, 12 et 13.",
+      "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction dépend de la nichée. Voir 08-culture.json (ce que chacun croit de Grail), 12-npcs.json (Rikk) et 13-secrets.json (leur origine).",
       "title_link": "Ce sont eux la « parenté des dragons » du titre Dragonkind."
     },
     {
@@ -50,8 +56,14 @@
       "identity": "Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
       "misbeliefs": "Tiennent les gens d'en bas pour mous, à cause de l'air épais.",
       "subgroups": [
-        {"name": "Vieux-Sel", "description": "Familles présentes depuis toujours : éleveurs, sauniers, maîtres de l'eau."},
-        {"name": "Poumons-courts", "description": "Arrivés d'en bas depuis quarante ans avec la Montaison : mineurs, cheminots, fondeurs. Entassés dans les villes minières autour des Souffleurs. Leurs enfants nés sur le plateau ne sont acceptés par aucun des deux mondes."}
+        {
+          "name": "Vieux-Sel",
+          "description": "Familles présentes depuis toujours : éleveurs, sauniers, maîtres de l'eau."
+        },
+        {
+          "name": "Poumons-courts",
+          "description": "Arrivés d'en bas depuis quarante ans avec la Montaison : mineurs, cheminots, fondeurs. Entassés dans les villes minières autour des Souffleurs. Leurs enfants nés sur le plateau ne sont acceptés par aucun des deux mondes."
+        }
       ],
       "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
       "literacy": "Moyenne ; forte dans les compagnies du rail."
@@ -62,7 +74,12 @@
       "population": "5 millions",
       "identity": "Un clan par pilier, des ponts de corde et des câbles entre voisins. Riz, épices, poisson de rivière, thé. Bâtissent en bois et bambou, en encorbellement au-dessus du vide. On s'insulte en criant d'un sommet à l'autre et l'écho fait partie de la blague. Le fond des gouffres est le pays des morts : on y descend les défunts, on n'en remonte rien.",
       "misbeliefs": "Pensent que les gens des terres plates n'ont pas d'équilibre, donc pas de parole.",
-      "subgroups": [{"name": "Gens du delta", "description": "Perchés descendus vivre dans les mangroves de la Sourde, pêcheurs et bateliers, regardés de haut."}],
+      "subgroups": [
+        {
+          "name": "Gens du delta",
+          "description": "Perchés descendus vivre dans les mangroves de la Sourde, pêcheurs et bateliers, regardés de haut."
+        }
+      ],
       "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
       "literacy": "Faible ; cordelettes à nœuds pour les comptes."
     },
@@ -70,9 +87,14 @@
       "name": "Marégens",
       "region": "Estrans",
       "population": "1,8 million",
-      "identity": "Comptent le temps en marées, non en jours. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
+      "identity": "Comptent le temps en marées, non en jours. Seuls à être restés sur les lieux de l'ancienne plaine. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
       "misbeliefs": "Plaignent les continentaux, « prisonniers du sol », et les croient lents d'esprit.",
-      "subgroups": [{"name": "Dormantins", "description": "Marégens des atolls, plongeurs de perles."}],
+      "subgroups": [
+        {
+          "name": "Dormantins",
+          "description": "Marégens des atolls, plongeurs de perles."
+        }
+      ],
       "diaspora": "Pilotes marégens dans tous les ports du monde.",
       "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
       "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille."
@@ -83,9 +105,24 @@
       "population": "21 millions",
       "identity": "Le peuple le plus nombreux, une seule langue, trois visages régionaux.",
       "subgroups": [
-        {"name": "Lacustres", "region": "Sept Miroirs", "population": "9 millions", "description": "Paysannerie dense et prospère, attachée à son lac plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."},
-        {"name": "Ambrins", "region": "Rive d'Ambre", "population": "7,5 millions avec la côte ouest de la mer Fendue", "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."},
-        {"name": "Hauts-Riviens", "region": "Rive Haute", "population": "4,5 millions avec la côte est de la mer Fendue", "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."}
+        {
+          "name": "Lacustres",
+          "region": "Sept Miroirs",
+          "population": "9 millions",
+          "description": "Paysannerie dense et prospère, attachée à son lac plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
+        },
+        {
+          "name": "Ambrins",
+          "region": "Rive d'Ambre",
+          "population": "7,5 millions avec la côte ouest de la mer Fendue",
+          "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."
+        },
+        {
+          "name": "Hauts-Riviens",
+          "region": "Rive Haute",
+          "population": "4,5 millions avec la côte est de la mer Fendue",
+          "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
+        }
       ],
       "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Lacustres lourds et sans ambition.",
       "urbanization": "Forte sur la Rive d'Ambre, moyenne autour des lacs, faible sur la Rive Haute.",
@@ -109,28 +146,85 @@
     }
   ],
   "minor_populations": [
-    {"name": "Ports de la Côte des Os", "population": "0,5 million", "description": "Comptoirs mêlés de Saliers, de Marégens et d'Ambrins."}
+    {
+      "name": "Ports de la Côte des Os",
+      "population": "0,5 million",
+      "description": "Comptoirs mêlés de Saliers, de Marégens et d'Ambrins."
+    }
   ],
   "languages": {
-    "families": [
-      {"name": "Ostranien", "members": ["salier", "perché"], "note": "Cousins éloignés, non intercompréhensibles."},
-      {"name": "Rivain", "members": ["rivain (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)", "givrin (vieux rameau isolé depuis huit siècles)"]},
-      {"name": "Marin", "members": ["marégen", "dormantin", "créole du Sillage"]}
+    "common_origin": "Toutes les langues humaines descendent du parler de la plaine d'avant la Dernière Marée. Douze siècles de séparation en ont fait trois branches, dont les locuteurs ne se comprennent plus.",
+    "branches": [
+      {
+        "name": "Branche ostranienne",
+        "members": [
+          "salier",
+          "perché"
+        ],
+        "note": "Cousins éloignés, non intercompréhensibles."
+      },
+      {
+        "name": "Branche rivaine",
+        "members": [
+          "rivain (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
+          "givrin (rameau isolé depuis huit siècles)"
+        ]
+      },
+      {
+        "name": "Branche marine",
+        "members": [
+          "marégen",
+          "dormantin",
+          "créole du Sillage"
+        ],
+        "note": "La plus proche du parler ancien."
+      }
     ],
-    "non_human": ["eyrin", "susur"],
+    "non_human": [
+      "eyrin",
+      "susur"
+    ],
     "lingua_franca": "Le parler-de-flot, sabir marégen compris dans tous les ports.",
-    "dead_languages": ["Langue des inscriptions du Haut-Sel, que personne ne lit plus. Nature fixée en couches 10 et 13."],
-    "scripts": ["Alphabet rivain (le plus répandu)", "Signes de pilote marégens", "Cordelettes à nœuds des Perchés", "Entailles de sel des Saliers"]
+    "dead_languages": [
+      "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions du Haut-Sel. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
+    ],
+    "scripts": [
+      "Alphabet rivain (le plus répandu)",
+      "Signes de pilote marégens",
+      "Cordelettes à nœuds des Perchés",
+      "Entailles de sel des Saliers"
+    ]
   },
   "migration_history": [
-    {"name": "La Dernière Marée", "when": "Très ancien", "description": "La terre basse des Estrans a été noyée. Ses habitants sont restés sur l'eau et sont devenus les Marégens. Ils en gardent le souvenir et des cartes de villes sous l'eau."},
-    {"name": "Prendre le Large", "when": "Il y a environ huit siècles", "description": "Des Rivains du nord quittent Deux-Rives pour Givrefeu et deviennent les Givrins. Cause à fixer en couche 10."},
-    {"name": "La Montaison", "when": "Depuis quarante ans", "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."}
+    {
+      "name": "La Dernière Marée",
+      "when": "An 0, il y a 1 247 ans",
+      "description": "La plaine basse des Estrans est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Marégens, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
+    },
+    {
+      "name": "Prendre le Large",
+      "when": "Il y a environ huit siècles",
+      "description": "En 440, des Rivains du nord refusent les mines du Royaume Entier, quittent Deux-Rives pour Givrefeu et deviennent les Givrins (voir 10-history.json)."
+    },
+    {
+      "name": "La Montaison",
+      "when": "Depuis quarante ans",
+      "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."
+    }
   ],
   "frictions": [
-    {"axis": "Vieux-Sel contre Poumons-courts", "question": "À qui appartient le plateau : à ceux qui y vivent depuis toujours ou à ceux qui le font tourner ?"},
-    {"axis": "Rive d'Ambre contre Rive Haute", "question": "Marchands contre maisons guerrières, avec les paysans des lacs au milieu, qui nourrissent les deux."},
-    {"axis": "Humains contre Eyrins et Susurs", "question": "On les méprise et on ne peut pas se passer d'eux."}
+    {
+      "axis": "Vieux-Sel contre Poumons-courts",
+      "question": "À qui appartient le plateau : à ceux qui y vivent depuis toujours ou à ceux qui le font tourner ?"
+    },
+    {
+      "axis": "Rive d'Ambre contre Rive Haute",
+      "question": "Marchands contre maisons guerrières, avec les paysans des lacs au milieu, qui nourrissent les deux."
+    },
+    {
+      "axis": "Humains contre Eyrins et Susurs",
+      "question": "On les méprise et on ne peut pas se passer d'eux."
+    }
   ],
   "friction_level": "Tensions fortes mais sans haine héréditaire : des alliances restent possibles en jeu."
 }

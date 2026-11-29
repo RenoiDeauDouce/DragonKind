@@ -13,7 +13,7 @@
     "makers": "Arsenaux de Kessar à Trois-Fours ; quelques armuriers ambrins sous licence.",
     "spread": "Environ 1 500 tireurs chez Kessar, quelques centaines dans les compagnies soldées de l'Ambre, des pièces volées au Sillage. Les Trois Lames les méprisent, la Cordée les interdit sur les ponts.",
     "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
-    "open_question": "Comportement des armes à feu à proximité d'un pouvoir draconique : à fixer en couche 9."
+    "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
   },
   "forces": [
     {

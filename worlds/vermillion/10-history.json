@@ -140,8 +140,8 @@
     {
       "name": "L'Âge d'azur",
       "name_en": "The Azure Age",
-      "range": "Avant l'an 0",
-      "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire.",
+      "range": "Avant l'an 0 ; plusieurs millénaires",
+      "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
       "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.",
       "how_known": "Légende. Les Marégens en gardent des cartes."
     },
@@ -149,7 +149,7 @@
       "name": "L'Âge d'écume",
       "name_en": "The Foam Age",
       "range": "0 à 400",
-      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples ; le Dû se fragmente avec eux.",
+      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; le Dû se fragmente avec eux. Les Marégens sont ceux qui sont restés sur l'eau.",
       "key_events": [
         {
           "year": 0,
