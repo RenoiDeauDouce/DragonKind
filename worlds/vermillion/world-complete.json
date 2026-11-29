@@ -6,7 +6,7 @@
     "language": "fr",
     "worldMode": "fictional",
     "genre": "Fantasy d'action-aventure",
-    "tone": "Haute en couleur et rapide, avec des enjeux politiques réels : aucune faction n'est entièrement bonne ou mauvaise",
+    "tone": "Haute en couleur, rapide et volontiers drôle, avec des enjeux réels : aucune faction n'est entièrement bonne ou mauvaise. Registre allégé le 2026-11-29 pour s'accorder aux références visuelles : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
     "scale": "Trois continents (Ostrane, Deux-Rives, Givrefeu), une mer de hauts-fonds (les Estrans), un océan unique (la Vermeille), trois archipels ; cinq puissances",
     "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
     "hasSupernatural": true,
@@ -1569,7 +1569,7 @@
           "Toundra au nord."
         ],
         "natural_hazards": [
-          "crues glaciaires soudaines quand un volcan s'éveille sous la glace",
+          "crues glaciaires soudaines quand un volcan s'éveille sous la glace : on les entend venir et la vallée a le temps de monter, les granges et les ponts non",
           "éruptions sous-glaciaires et nuages de cendres",
           "avalanches de neige et de séracs",
           "crevasses",
@@ -2248,7 +2248,7 @@
         "dependent_entity": "Haut-Sel",
         "resource_needed": "Grain",
         "supplier": "Sept Miroirs, par le Seuil, les Estrans et la Descente des Nuées",
-        "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus les affame."
+        "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus met les villes minières au pain sec et au chômage : les galeries ferment, les salaires cessent, et tout le plateau s'arrête avant que personne n'y meure."
       },
       {
         "dependent_entity": "Haut-Sel",
@@ -2301,7 +2301,7 @@
       {
         "resource": "Pêche des Estrans",
         "horizon": "En cours",
-        "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle en 13-secrets.json."
+        "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; les fins d'été sont de plus en plus maigres. Cause réelle en 13-secrets.json."
       }
     ]
   },
@@ -2335,7 +2335,7 @@
         "habitat": "Terres vives, au voisinage des dragons vrais, qui les tolèrent. Les drakes et vouivres de l'aire les ignorent. Villages troglodytes appelés nichées.",
         "society": "Nichées de 50 à 300 individus, menées par les plus vieilles femelles. Chaque nichée se dit attachée à un dragon précis, qu'elle nomme l'Aîné.",
         "food_building_humor_fear": "Mangent insectes, œufs, lichens, charognes laissées par les drakes. Creusent et maçonnent à la salive et à la cendre. Humour d'imitation : ils singent les humains à la perfection. Ils craignent par-dessus tout le silence d'une aire dont l'Aîné est mort.",
-        "human_view": "Crus nés des mues de dragon. Tenus pour vermine, voleurs d'œufs et espions des dragons. Enrôlés de force comme prospecteurs dans les mines de pierre vive, vendus et loués.",
+        "human_view": "Crus nés des mues de dragon. Tenus pour chapardeurs et porte-malheur. Embauchés comme prospecteurs dans les mines de pierre vive, payés le tiers d'un humain, logés à part et roulés sur chaque contrat, qu'ils ne savent pas lire. Ils le rendent bien : un Eyrin mécontent trouve toujours un filon là où il n'y a rien.",
         "misbeliefs_about_humans": "Croient que les humains ne sentent rien du tout et s'étonnent qu'ils survivent.",
         "language": "L'eyrin, sifflé et claqué ; presque aucun humain ne le parle.",
         "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction dépend de la nichée. Voir 08-culture.json (ce que chacun croit de Grail), 12-npcs.json (Rikk) et 13-secrets.json (leur origine).",
@@ -2530,7 +2530,7 @@
       },
       {
         "axis": "Humains contre Eyrins et Susurs",
-        "question": "On les méprise et on ne peut pas se passer d'eux."
+        "question": "On les paie mal, on se moque d'eux, et on ne peut pas se passer d'eux. Eux le savent très bien."
       }
     ],
     "friction_level": "Tensions fortes mais sans haine héréditaire : des alliances restent possibles en jeu."
@@ -3063,10 +3063,10 @@
           },
           "internal_pressures": [
             {
-              "pressure": "disette_de_saison_rouge",
+              "pressure": "soudure_de_saison_rouge",
               "severity": "medium",
-              "description": "Chaque année plus longue.",
-              "breaking_point": "Deux saisons rouges de trois mois : émeutes sur les Rocs, départs vers le Sillage."
+              "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
+              "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Sondeurs perdent leurs équipages."
             }
           ],
           "decision_tendencies": {
@@ -3330,8 +3330,8 @@
           },
           {
             "name": "Règle des Mues",
-            "text": "Tout Eyrin trouvé sur une concession appartient au concessionnaire.",
-            "reveals": "L'espèce est traitée comme un outil de prospection."
+            "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.",
+            "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."
           },
           {
             "name": "Charte de l'Eau",
@@ -3417,7 +3417,7 @@
         "entity_id": "fermes_franches",
         "government_type": "Assemblée libre, le Dit, réunie chaque été au Champ du Dit. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
         "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
-        "legal_system": "Loi orale ; peine la plus lourde : la mise hors la loi, qui laisse le condamné sans protection.",
+        "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
         "signature_laws": [
           {
             "name": "Loi de la Glace qui Parle",
@@ -3727,8 +3727,8 @@
         "power": "Mineurs et cheminots ; caisses de secours, capacité de grève."
       },
       {
-        "name": "Loueurs de Mues",
-        "power": "Trafiquants d'Eyrins prospecteurs ; légaux sur le plateau, clandestins ailleurs."
+        "name": "Courtiers de nichée",
+        "power": "Placent les prospecteurs eyrins auprès des concessions et gardent la moitié de leur paie au passage. Parfaitement légaux sur le plateau, mal vus partout ailleurs."
       },
       {
         "name": "Tailleurs de vif",
@@ -3761,7 +3761,7 @@
     "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Eyrins et Susurs hors de l'échelle.",
     "black_markets": [
       "Pierre vive volée ou extraite sans concession, vendue sous le prix",
-      "Location et vente d'Eyrins prospecteurs hors du plateau",
+      "Contrats de prospection passés directement avec une nichée, sans courtier et sans retenue",
       "Œufs et jeunes vouivres",
       "Copies des cartes des Veines",
       "Faux bons du rail",
@@ -4535,7 +4535,7 @@
         "due": {
           "creditor": "Les Séracs",
           "owed": "La glace intacte : on ne perce ni la calotte ni le sol gelé, jamais plus bas qu'un fer de bêche.",
-          "sanction": "La Lâchée : la glace relâche d'un coup l'eau qu'elle retenait, et la crue emporte la vallée et ses fermes.",
+          "sanction": "La Lâchée : la glace relâche d'un coup l'eau qu'elle retenait. On entend venir la crue et l'on a le temps de monter ; elle emporte les granges, les ponts et les bêtes, et il faut dix ans pour s'en remettre.",
           "dragon": "Sérac, le Scrupuleux"
         },
         "knowledge": "Les Séracs existent. Des crues ont suivi des percements. Des lacs se cachent sous la glace.",
@@ -5103,7 +5103,7 @@
       "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de Lever le Fond.",
       "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'tailleur de vif est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
       "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Kessar est née de cette équation.",
-      "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et asservis. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
+      "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et payés le tiers d'un humain. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
       "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la Mesure.",
       "hard_constraints": [
         "Un humain ne peut pas tuer seul un dragon vrai",
@@ -5542,7 +5542,7 @@
           {
             "entity_id": "sondeurs",
             "role": "defender",
-            "motivation": "Nourrir les Rocs : doubler les péages ou fermer la Gorge."
+            "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
           },
           {
             "entity_id": "kessar",
@@ -5562,12 +5562,12 @@
         ],
         "current_state": "La mer rougit plus tôt que jamais ; les réserves des Rocs sont basses.",
         "ticking_clock": {
-          "description": "La disette de saison rouge.",
+          "description": "Les vaches maigres de la saison rouge : poisson séché, prix doublés, humeur exécrable.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "La Gorge ferme, le plateau a faim, Kessar tente de forcer le passage une seconde fois."
+          "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, Kessar tente de forcer le passage une seconde fois."
         },
         "stages": {
-          "Larguer": "Grail arrive aux Estrans pendant la Marche et voit la disette.",
+          "Larguer": "Grail arrive aux Estrans pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
           "Tenir le cap": "Il sert de messager, de voleur de cartes ou de pilote d'occasion.",
           "Essuyer le grain": "Dans les Veines, il trouve le Hadal et comprend ce qui retient la mer rouge.",
           "Toucher terre": "La Gorge reste ouverte, ferme, ou change de mains."
@@ -5625,7 +5625,7 @@
         "ticking_clock": {
           "description": "L'arrivée des foreuses sous la calotte.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte une vallée, et les Givrins prennent les armes."
+          "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Givrins prennent les armes pour la première fois depuis huit siècles."
         },
         "stages": {
           "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
@@ -5645,7 +5645,7 @@
           {
             "path": "Le forage a lieu",
             "likelihood": "selon le joueur",
-            "consequences": "La Lâchée ; guerre d'hiver."
+            "consequences": "La Lâchée emporte la vallée basse ; guerre d'hiver."
           }
         ]
       },
@@ -5706,7 +5706,7 @@
           {
             "path": "Les ponts sont coupés",
             "likelihood": "selon le joueur",
-            "consequences": "Le plateau a faim ; Kessar occupe la Descente jusqu'au delta."
+            "consequences": "Les galeries du plateau ferment faute de vivres ; Kessar occupe la Descente jusqu'au delta."
           }
         ]
       },
@@ -5886,7 +5886,7 @@
       "situation": "Élevé par Bess dans sa boutique de taille. Parle, doute, plaisante ; n'est élu par rien ni personne. Porte le sang-vif du registre Téphra sans savoir pourquoi.",
       "wants": "Faire son chemin ailleurs que dans une ville minière.",
       "needs": "Savoir d'où il vient et ce que son pouvoir lui coûtera.",
-      "fears": "Le débordement : blesser quelqu'un sans l'avoir voulu.",
+      "fears": "Le débordement : blesser quelqu'un sans l'avoir voulu. Il en plaisante d'autant plus qu'il y pense tout le temps.",
       "voice": {
         "vocabulary_level": "simple",
         "verbal_habits": [
@@ -5970,10 +5970,11 @@
         "name": "Rikk",
         "title": "Pisteur eyrin",
         "age": 14,
+        "age_note": "Quatorze ans, soit l'âge adulte chez les Eyrins, qui vivent une quarantaine d'années.",
         "chapter": "Le Chalut",
-        "appearance": "Un mètre vingt, écailles gris-cendre, collier de fer au numéro de concession, narines toujours en mouvement.",
+        "appearance": "Un mètre vingt, écailles gris-cendre, plaque de cuivre au numéro de contrat pendue au cou, qu'il fait tourner quand il s'ennuie, narines toujours en mouvement.",
         "location": "Itinérant, avec la compagnie de Rusk",
-        "faction": "kessar (enrôlé de force)",
+        "faction": "kessar (sous contrat de sept ans, qu'il n'a pas lu et dont il lui en reste six)",
         "personality": {
           "strengths": [
             "flair infaillible",
@@ -5982,7 +5983,7 @@
           ],
           "flaws": [
             "fataliste",
-            "ment aux humains par principe"
+            "ment aux humains par principe et par plaisir"
           ],
           "mannerisms": "Imite la voix de celui qui vient de parler.",
           "wants": "Retrouver sa nichée du Trône-Fumant.",
@@ -5990,7 +5991,7 @@
           "fears": "Le silence d'une aire."
         },
         "position": {
-          "official_role": "Outil de prospection, propriété d'une concession",
+          "official_role": "Prospecteur sous contrat, placé par un courtier de nichée qui garde la moitié de sa paie",
           "real_power": "Seul capable de suivre Grail à la trace.",
           "power_source": "personal"
         },
@@ -6113,13 +6114,13 @@
             "incorruptible pour lui-même"
           ],
           "flaws": [
-            "ment au nom du bien commun",
+            "a arrondi un chiffre il y a six ans et ment depuis par incapacité à revenir en arrière",
             "ne voit les gens qu'en colonnes"
           ],
           "mannerisms": "Arrondit tous les chiffres à voix haute, et les note exacts.",
           "wants": "Gagner dix ans.",
-          "needs": "Admettre que le mensonge a une échéance.",
-          "fears": "La panique."
+          "needs": "Admettre qu'il a commencé par arrondir un chiffre et qu'il ne sait plus s'arrêter.",
+          "fears": "La panique, et qu'on relise ses livres."
         },
         "position": {
           "official_role": "Élu des Douze Parts",
@@ -6148,7 +6149,7 @@
           "Sait ce qui s'est passé en Galerie Neuf (voir 13)."
         ],
         "treatment_of_subordinates": "Courtois, exact, sans chaleur ; n'oublie aucun nom ni aucune faute.",
-        "memorable_trait": "« Dix ans. Donnez-moi dix ans et personne n'aura faim. »",
+        "memorable_trait": "« Dix ans. Donnez-moi dix ans et personne ne perdra sa place. »",
         "voice": {
           "vocabulary_level": "educated",
           "verbal_habits": [
@@ -6394,7 +6395,8 @@
           ],
           "flaws": [
             "sans loyauté",
-            "méprise ceux qui ne lisent pas"
+            "méprise ceux qui ne lisent pas",
+            "signe trop de contrats pour se rappeler ce qu'il a mis dans chacun"
           ],
           "mannerisms": "Tend toujours la plume avant d'avoir fini d'expliquer.",
           "wants": "Gagner.",
@@ -6676,7 +6678,7 @@
           ],
           "mannerisms": "Ne parle à personne placé plus bas qu'elle.",
           "wants": "Couper les ponts vers l'ouest.",
-          "needs": "Voir que couper affame aussi les siens.",
+          "needs": "Voir que couper ruine aussi les siens.",
           "fears": "Une seconde humiliation."
         },
         "position": {
@@ -7063,7 +7065,7 @@
           "mannerisms": "Dit « un peu » pour tout.",
           "wants": "Nourrir ses enfants.",
           "needs": "Être entendue avant d'être jugée.",
-          "fears": "La mise hors la loi."
+          "fears": "Le retrait du Dit : qu'on cesse de nommer ses enfants dans la récitation."
         },
         "position": {
           "official_role": "Fermière libre",
@@ -7730,7 +7732,7 @@
           },
           {
             "choice": "Les ponts sont coupés",
-            "consequences": "La Descente des Nuées est fermée et le plateau a faim. Kessar marche sur le delta."
+            "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. Kessar marche sur le delta."
           },
           {
             "choice": "La tour reste, l'Aïeul a été tenu",
@@ -8946,6 +8948,77 @@
         "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
         "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux.",
         "Les sept quêtes de dragon sont rédigées (14-dragon-quests.json) mais pas encore validées par l'auteur."
+      ]
+    },
+    "tone_pass": {
+      "date": "2026-11-29",
+      "decision": "L'auteur a choisi le ton de ses références visuelles : plus léger. Les enjeux et la trame sont conservés ; c'est le registre qui change.",
+      "principle": "On remplace la cruauté par l'injustice ordinaire, et la mort par la ruine. Les factions restent dangereuses, les lois restent perfides, personne ne devient gentil.",
+      "changes": [
+        {
+          "layer": 3,
+          "was": "Eyrins enrôlés de force, vendus et loués",
+          "now": "Eyrins embauchés, payés le tiers d'un humain, roulés sur des contrats qu'ils ne savent pas lire, et qui le rendent bien"
+        },
+        {
+          "layer": 5,
+          "was": "Règle des Mues : tout Eyrin trouvé sur une concession lui appartient",
+          "now": "Un Eyrin ne peut être embauché que par le concessionnaire où sa nichée est recensée : une entrave à la concurrence présentée comme une protection"
+        },
+        {
+          "layer": 5,
+          "was": "Peine givrine : la mise hors la loi",
+          "now": "Le retrait du Dit : le Diseur cesse de vous nommer, donc vos droits et vos dettes ne sont plus dits. On ne vous chasse pas, on vous oublie à voix haute."
+        },
+        {
+          "layer": 6,
+          "was": "Loueurs de Mues, trafiquants d'Eyrins",
+          "now": "Courtiers de nichée, qui gardent la moitié de la paie"
+        },
+        {
+          "layer": "2, 4, 11, 14",
+          "was": "Famine et disette",
+          "now": "Pénurie : pain sec, chômage, prix doublés, galeries fermées. Personne ne meurt de faim."
+        },
+        {
+          "layer": "1, 8, 11",
+          "was": "La Lâchée emporte une vallée",
+          "now": "On l'entend venir et l'on a le temps de monter : elle emporte granges, ponts et bêtes, et il faut dix ans pour s'en remettre"
+        },
+        {
+          "layer": 12,
+          "was": "Corvin Halde ment froidement au nom du bien commun",
+          "now": "Il a arrondi un chiffre il y a six ans et ment depuis par incapacité à revenir en arrière"
+        },
+        {
+          "layer": 12,
+          "was": "Silas Orme dépouille les illettrés",
+          "now": "Il reste perfide, mais signe trop de contrats pour se rappeler ce qu'il a mis dans chacun : c'est ainsi qu'il se fait prendre"
+        },
+        {
+          "layer": 12,
+          "was": "Rikk porte un collier de fer au numéro de concession",
+          "now": "Plaque de cuivre au numéro de contrat, qu'il fait tourner quand il s'ennuie ; sous contrat de sept ans qu'il n'a pas lu"
+        },
+        {
+          "layer": 12,
+          "was": "Grail redoute le débordement",
+          "now": "Il le redoute toujours, et il en plaisante d'autant plus qu'il y pense tout le temps"
+        }
+      ],
+      "unchanged": [
+        "La trame principale et ses cinq révélations",
+        "Les six chapitres et leurs enjeux",
+        "Les profils réactifs et les points de rupture",
+        "Les secrets de la couche 13",
+        "La Dernière Marée, qui reste une catastrophe"
+      ],
+      "cascade_checked": [
+        "1 vers 2 et 11",
+        "3 vers 4, 5 et 8",
+        "5 vers 6",
+        "11 vers 12",
+        "12 vers 13 et 14"
       ]
     }
   }

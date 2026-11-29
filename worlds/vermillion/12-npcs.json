@@ -13,285 +13,1373 @@
     "situation": "Élevé par Bess dans sa boutique de taille. Parle, doute, plaisante ; n'est élu par rien ni personne. Porte le sang-vif du registre Téphra sans savoir pourquoi.",
     "wants": "Faire son chemin ailleurs que dans une ville minière.",
     "needs": "Savoir d'où il vient et ce que son pouvoir lui coûtera.",
-    "fears": "Le débordement : blesser quelqu'un sans l'avoir voulu.",
-    "voice": {"vocabulary_level": "simple", "verbal_habits": ["compte tout, par habitude du plateau", "plaisante quand il a peur"], "emotional_default": "earnest", "speech_rhythm": "clipped", "cultural_voice_notes": "Parle salier des villes : dit la dette à voix basse, comme les enfants de mineurs."}
+    "fears": "Le débordement : blesser quelqu'un sans l'avoir voulu. Il en plaisante d'autant plus qu'il y pense tout le temps.",
+    "voice": {
+      "vocabulary_level": "simple",
+      "verbal_habits": [
+        "compte tout, par habitude du plateau",
+        "plaisante quand il a peur"
+      ],
+      "emotional_default": "earnest",
+      "speech_rhythm": "clipped",
+      "cultural_voice_notes": "Parle salier des villes : dit la dette à voix basse, comme les enfants de mineurs."
+    }
   },
   "npcs": [
     {
-      "npc_id": "bess", "name": "Bess", "title": "Tailleuse de vif", "age": 58, "chapter": "Autour de Grail",
+      "npc_id": "bess",
+      "name": "Bess",
+      "title": "Tailleuse de vif",
+      "age": 58,
+      "chapter": "Autour de Grail",
       "appearance": "Petite, épaules larges, lunettes de taille relevées sur le front, doigts tachés de cinq couleurs.",
-      "location": "Trois-Fours", "faction": "kessar (habitante, sans fonction)",
-      "personality": {"strengths": ["patiente", "sait se taire", "connaît chaque pierre au toucher"], "flaws": ["surprotectrice", "ment par omission"], "mannerisms": "Tapote un éclat contre sa dent pour l'écouter.", "wants": "Que Grail reste discret et vivant.", "needs": "Lui dire enfin ce qu'elle sait.", "fears": "Qu'on vienne le chercher."},
-      "position": {"official_role": "Boutiquière", "real_power": "Aucun pouvoir ; tout le quartier lui doit un service.", "power_source": "personal"},
-      "relationships": [{"with": "grail", "type": "family", "notes": "L'a élevé."}, {"with": "maud_kessar", "type": "ally", "notes": "L'a connue enfant dans les ateliers."}],
+      "location": "Trois-Fours",
+      "faction": "kessar (habitante, sans fonction)",
+      "personality": {
+        "strengths": [
+          "patiente",
+          "sait se taire",
+          "connaît chaque pierre au toucher"
+        ],
+        "flaws": [
+          "surprotectrice",
+          "ment par omission"
+        ],
+        "mannerisms": "Tapote un éclat contre sa dent pour l'écouter.",
+        "wants": "Que Grail reste discret et vivant.",
+        "needs": "Lui dire enfin ce qu'elle sait.",
+        "fears": "Qu'on vienne le chercher."
+      },
+      "position": {
+        "official_role": "Boutiquière",
+        "real_power": "Aucun pouvoir ; tout le quartier lui doit un service.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "grail",
+          "type": "family",
+          "notes": "L'a élevé."
+        },
+        {
+          "with": "maud_kessar",
+          "type": "ally",
+          "notes": "L'a connue enfant dans les ateliers."
+        }
+      ],
       "current_agenda": "Faire partir Grail du plateau avant que le Chalut ne remonte jusqu'à lui.",
-      "secrets": ["Sait où et comment elle a trouvé Grail (voir 13, origine de Grail)."],
+      "secrets": [
+        "Sait où et comment elle a trouvé Grail (voir 13, origine de Grail)."
+      ],
       "treatment_of_subordinates": "Paie ses apprentis en écus, jamais en bons.",
       "memorable_trait": "« Un éclat, ça s'écoute avant de se tailler. »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["proverbes saliers", "ne finit pas ses phrases quand le sujet la gêne"], "emotional_default": "guarded", "speech_rhythm": "measured", "cultural_voice_notes": "Poumon-court de naissance, parle comme une Vieux-Sel par choix."},
-      "reactive_profile": {"priorities": ["protéger Grail", "garder la boutique"], "tendencies": "Fuit le conflit, cache, détourne.", "breaking_point": "Si Grail est pris, elle dit tout à qui peut l'aider, même à une ennemie."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "proverbes saliers",
+          "ne finit pas ses phrases quand le sujet la gêne"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Poumon-court de naissance, parle comme une Vieux-Sel par choix."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "protéger Grail",
+          "garder la boutique"
+        ],
+        "tendencies": "Fuit le conflit, cache, détourne.",
+        "breaking_point": "Si Grail est pris, elle dit tout à qui peut l'aider, même à une ennemie."
+      }
     },
     {
-      "npc_id": "rikk", "name": "Rikk", "title": "Pisteur eyrin", "age": 14, "chapter": "Le Chalut",
-      "appearance": "Un mètre vingt, écailles gris-cendre, collier de fer au numéro de concession, narines toujours en mouvement.",
-      "location": "Itinérant, avec la compagnie de Rusk", "faction": "kessar (enrôlé de force)",
-      "personality": {"strengths": ["flair infaillible", "imitateur", "endurant"], "flaws": ["fataliste", "ment aux humains par principe"], "mannerisms": "Imite la voix de celui qui vient de parler.", "wants": "Retrouver sa nichée du Trône-Fumant.", "needs": "Choisir un camp de lui-même.", "fears": "Le silence d'une aire."},
-      "position": {"official_role": "Outil de prospection, propriété d'une concession", "real_power": "Seul capable de suivre Grail à la trace.", "power_source": "personal"},
-      "relationships": [{"with": "ansel_rusk", "type": "vassal", "notes": "Maître qu'il ne déteste pas tout à fait."}, {"with": "grail", "type": "rival", "notes": "Le sent comme un Aîné ; ne sait pas s'il doit le livrer ou le suivre."}],
+      "npc_id": "rikk",
+      "name": "Rikk",
+      "title": "Pisteur eyrin",
+      "age": 14,
+      "age_note": "Quatorze ans, soit l'âge adulte chez les Eyrins, qui vivent une quarantaine d'années.",
+      "chapter": "Le Chalut",
+      "appearance": "Un mètre vingt, écailles gris-cendre, plaque de cuivre au numéro de contrat pendue au cou, qu'il fait tourner quand il s'ennuie, narines toujours en mouvement.",
+      "location": "Itinérant, avec la compagnie de Rusk",
+      "faction": "kessar (sous contrat de sept ans, qu'il n'a pas lu et dont il lui en reste six)",
+      "personality": {
+        "strengths": [
+          "flair infaillible",
+          "imitateur",
+          "endurant"
+        ],
+        "flaws": [
+          "fataliste",
+          "ment aux humains par principe et par plaisir"
+        ],
+        "mannerisms": "Imite la voix de celui qui vient de parler.",
+        "wants": "Retrouver sa nichée du Trône-Fumant.",
+        "needs": "Choisir un camp de lui-même.",
+        "fears": "Le silence d'une aire."
+      },
+      "position": {
+        "official_role": "Prospecteur sous contrat, placé par un courtier de nichée qui garde la moitié de sa paie",
+        "real_power": "Seul capable de suivre Grail à la trace.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "ansel_rusk",
+          "type": "vassal",
+          "notes": "Maître qu'il ne déteste pas tout à fait."
+        },
+        {
+          "with": "grail",
+          "type": "rival",
+          "notes": "Le sent comme un Aîné ; ne sait pas s'il doit le livrer ou le suivre."
+        }
+      ],
       "current_agenda": "Mène Rusk vers Grail, avec un jour de retard à chaque fois.",
-      "secrets": ["Indique de faux filons et de fausses pistes (voir 13)."],
+      "secrets": [
+        "Indique de faux filons et de fausses pistes (voir 13)."
+      ],
       "treatment_of_subordinates": "Sans objet.",
       "memorable_trait": "Répond aux ordres avec la voix exacte de celui qui les donne.",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["phrases courtes", "imite ses interlocuteurs", "sifflements d'eyrin quand il est ému"], "emotional_default": "dry", "speech_rhythm": "clipped", "cultural_voice_notes": "Parle des odeurs comme d'autres des couleurs."},
-      "reactive_profile": {"priorities": ["survivre", "protéger l'aire du Trône-Fumant"], "tendencies": "Obéit en apparence, sabote en détail.", "breaking_point": "Si Kessar creuse l'aire de son Aîné, il passe du côté de Grail."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "phrases courtes",
+          "imite ses interlocuteurs",
+          "sifflements d'eyrin quand il est ému"
+        ],
+        "emotional_default": "dry",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Parle des odeurs comme d'autres des couleurs."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "survivre",
+          "protéger l'aire du Trône-Fumant"
+        ],
+        "tendencies": "Obéit en apparence, sabote en détail.",
+        "breaking_point": "Si Kessar creuse l'aire de son Aîné, il passe du côté de Grail."
+      }
     },
     {
-      "npc_id": "anselme_dorn", "name": "Anselme Dorn", "title": "Lettré de la Parenté", "age": 60, "chapter": "Autour de Grail",
+      "npc_id": "anselme_dorn",
+      "name": "Anselme Dorn",
+      "title": "Lettré de la Parenté",
+      "age": 60,
+      "chapter": "Autour de Grail",
       "appearance": "Grand, voûté, doigts noirs d'encre et de charbon d'estampage, deux doigts souvent posés sur son propre poignet.",
-      "location": "Itinérant ; cache à Miellane", "faction": "la Parenté (clandestine)",
-      "personality": {"strengths": ["érudit", "honnête devant un fait"], "flaws": ["traite les gens comme des pièces à conviction", "naïf sur ses compagnons"], "mannerisms": "Demande la permission avant de toucher quoi que ce soit, puis touche.", "wants": "Examiner Grail.", "needs": "Accepter une preuve qui contredit ce qu'il a cru toute sa vie.", "fears": "Avoir eu tort pendant quarante ans."},
-      "position": {"official_role": "Ancien Couseur, défroqué", "real_power": "Le seul à savoir lire quelques signes des inscriptions.", "power_source": "personal"},
-      "relationships": [{"with": "grail", "type": "patron", "notes": "Protecteur intéressé."}, {"with": "siss", "type": "ally", "notes": "Soupçonne que le Chœur en sait plus que ses estampages."}],
+      "location": "Itinérant ; cache à Miellane",
+      "faction": "la Parenté (clandestine)",
+      "personality": {
+        "strengths": [
+          "érudit",
+          "honnête devant un fait"
+        ],
+        "flaws": [
+          "traite les gens comme des pièces à conviction",
+          "naïf sur ses compagnons"
+        ],
+        "mannerisms": "Demande la permission avant de toucher quoi que ce soit, puis touche.",
+        "wants": "Examiner Grail.",
+        "needs": "Accepter une preuve qui contredit ce qu'il a cru toute sa vie.",
+        "fears": "Avoir eu tort pendant quarante ans."
+      },
+      "position": {
+        "official_role": "Ancien Couseur, défroqué",
+        "real_power": "Le seul à savoir lire quelques signes des inscriptions.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "grail",
+          "type": "patron",
+          "notes": "Protecteur intéressé."
+        },
+        {
+          "with": "siss",
+          "type": "ally",
+          "notes": "Soupçonne que le Chœur en sait plus que ses estampages."
+        }
+      ],
       "current_agenda": "Rapprocher Grail des inscriptions du Haut-Sel.",
-      "secrets": ["Ses compagnons veulent enlever Grail (voir 13)."],
+      "secrets": [
+        "Ses compagnons veulent enlever Grail (voir 13)."
+      ],
       "treatment_of_subordinates": "Poli avec tous, distrait avec chacun.",
       "memorable_trait": "« Je ne vous demande pas d'y croire. Je vous demande de regarder. »",
-      "voice": {"vocabulary_level": "scholarly", "verbal_habits": ["cite ses sources", "se corrige lui-même"], "emotional_default": "earnest", "speech_rhythm": "measured", "cultural_voice_notes": "Ambrin : distingue toujours ce qui est écrit de ce qui est dit."},
-      "reactive_profile": {"priorities": ["la preuve", "la survie des estampages"], "tendencies": "Préfère persuader ; cède à la force.", "breaking_point": "Si la vérité contredit la Parenté, il la publie quand même."}
+      "voice": {
+        "vocabulary_level": "scholarly",
+        "verbal_habits": [
+          "cite ses sources",
+          "se corrige lui-même"
+        ],
+        "emotional_default": "earnest",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Ambrin : distingue toujours ce qui est écrit de ce qui est dit."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la preuve",
+          "la survie des estampages"
+        ],
+        "tendencies": "Préfère persuader ; cède à la force.",
+        "breaking_point": "Si la vérité contredit la Parenté, il la publie quand même."
+      }
     },
     {
-      "npc_id": "corvin_halde", "name": "Corvin Halde", "title": "Directeur général de Kessar", "age": 58, "chapter": "Basses Eaux",
+      "npc_id": "corvin_halde",
+      "name": "Corvin Halde",
+      "title": "Directeur général de Kessar",
+      "age": 58,
+      "chapter": "Basses Eaux",
       "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
-      "location": "Souffleterre", "faction": "kessar",
-      "personality": {"strengths": ["calme", "prévoyant", "incorruptible pour lui-même"], "flaws": ["ment au nom du bien commun", "ne voit les gens qu'en colonnes"], "mannerisms": "Arrondit tous les chiffres à voix haute, et les note exacts.", "wants": "Gagner dix ans.", "needs": "Admettre que le mensonge a une échéance.", "fears": "La panique."},
-      "position": {"official_role": "Élu des Douze Parts", "real_power": "Tient le Livre fermé ; révocable par huit Parts.", "power_source": "economic"},
-      "relationships": [{"with": "maud_kessar", "type": "rival", "notes": "L'a formée ; elle le menace."}, {"with": "ansel_rusk", "type": "patron", "notes": "Lui a confié le Chalut sans lui dire pourquoi."}, {"with": "silas_orme", "type": "patron", "notes": "Le paie en secret."}],
+      "location": "Souffleterre",
+      "faction": "kessar",
+      "personality": {
+        "strengths": [
+          "calme",
+          "prévoyant",
+          "incorruptible pour lui-même"
+        ],
+        "flaws": [
+          "a arrondi un chiffre il y a six ans et ment depuis par incapacité à revenir en arrière",
+          "ne voit les gens qu'en colonnes"
+        ],
+        "mannerisms": "Arrondit tous les chiffres à voix haute, et les note exacts.",
+        "wants": "Gagner dix ans.",
+        "needs": "Admettre qu'il a commencé par arrondir un chiffre et qu'il ne sait plus s'arrêter.",
+        "fears": "La panique, et qu'on relise ses livres."
+      },
+      "position": {
+        "official_role": "Élu des Douze Parts",
+        "real_power": "Tient le Livre fermé ; révocable par huit Parts.",
+        "power_source": "economic"
+      },
+      "relationships": [
+        {
+          "with": "maud_kessar",
+          "type": "rival",
+          "notes": "L'a formée ; elle le menace."
+        },
+        {
+          "with": "ansel_rusk",
+          "type": "patron",
+          "notes": "Lui a confié le Chalut sans lui dire pourquoi."
+        },
+        {
+          "with": "silas_orme",
+          "type": "patron",
+          "notes": "Le paie en secret."
+        }
+      ],
       "current_agenda": "Ouvrir une terre vive avant le Jour du Bilan ; retrouver Grail.",
-      "secrets": ["Sait ce qui s'est passé en Galerie Neuf (voir 13)."],
+      "secrets": [
+        "Sait ce qui s'est passé en Galerie Neuf (voir 13)."
+      ],
       "treatment_of_subordinates": "Courtois, exact, sans chaleur ; n'oublie aucun nom ni aucune faute.",
-      "memorable_trait": "« Dix ans. Donnez-moi dix ans et personne n'aura faim. »",
-      "voice": {"vocabulary_level": "educated", "verbal_habits": ["chiffres ronds", "jamais de « je crois »"], "emotional_default": "dry", "speech_rhythm": "measured", "cultural_voice_notes": "La Mesure : salue par un chiffre, conclut par « c'est noté »."},
-      "reactive_profile": {"priorities": ["éviter la panique", "trouver des terres vives", "tenir les Parts"], "tendencies": "Achète, endette, n'emploie la force qu'en dernier et par capitaine interposé.", "breaking_point": "Si le chiffre devient public, il sacrifie tout scrupule pour saisir une terre vive."}
+      "memorable_trait": "« Dix ans. Donnez-moi dix ans et personne ne perdra sa place. »",
+      "voice": {
+        "vocabulary_level": "educated",
+        "verbal_habits": [
+          "chiffres ronds",
+          "jamais de « je crois »"
+        ],
+        "emotional_default": "dry",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "La Mesure : salue par un chiffre, conclut par « c'est noté »."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "éviter la panique",
+          "trouver des terres vives",
+          "tenir les Parts"
+        ],
+        "tendencies": "Achète, endette, n'emploie la force qu'en dernier et par capitaine interposé.",
+        "breaking_point": "Si le chiffre devient public, il sacrifie tout scrupule pour saisir une terre vive."
+      }
     },
     {
-      "npc_id": "maud_kessar", "name": "Maud Kessar", "title": "Ingénieure, détentrice d'une Part", "age": 34, "chapter": "Basses Eaux",
+      "npc_id": "maud_kessar",
+      "name": "Maud Kessar",
+      "title": "Ingénieure, détentrice d'une Part",
+      "age": 34,
+      "chapter": "Basses Eaux",
       "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
-      "location": "Souffleterre", "faction": "kessar",
-      "personality": {"strengths": ["rigoureuse", "courageuse", "aimée des mineurs"], "flaws": ["raide", "croit qu'un chiffre vrai suffit à tout régler"], "mannerisms": "Signe tout, même un billet à un ami.", "wants": "Afficher le vrai chiffre.", "needs": "Mesurer ce que la vérité déclenchera.", "fears": "Trahir le nom qu'elle porte."},
-      "position": {"official_role": "Ingénieure en chef des galeries", "real_power": "Une Part sur douze ; la confiance des Fraternités.", "power_source": "personal"},
-      "relationships": [{"with": "corvin_halde", "type": "rival", "notes": "Son ancien maître."}, {"with": "bess", "type": "ally", "notes": ""}, {"with": "yma_tarsal", "type": "ally", "notes": "Alliance de circonstance."}],
+      "location": "Souffleterre",
+      "faction": "kessar",
+      "personality": {
+        "strengths": [
+          "rigoureuse",
+          "courageuse",
+          "aimée des mineurs"
+        ],
+        "flaws": [
+          "raide",
+          "croit qu'un chiffre vrai suffit à tout régler"
+        ],
+        "mannerisms": "Signe tout, même un billet à un ami.",
+        "wants": "Afficher le vrai chiffre.",
+        "needs": "Mesurer ce que la vérité déclenchera.",
+        "fears": "Trahir le nom qu'elle porte."
+      },
+      "position": {
+        "official_role": "Ingénieure en chef des galeries",
+        "real_power": "Une Part sur douze ; la confiance des Fraternités.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "corvin_halde",
+          "type": "rival",
+          "notes": "Son ancien maître."
+        },
+        {
+          "with": "bess",
+          "type": "ally",
+          "notes": ""
+        },
+        {
+          "with": "yma_tarsal",
+          "type": "ally",
+          "notes": "Alliance de circonstance."
+        }
+      ],
       "current_agenda": "Faire lire le chiffre exact au Jour du Bilan.",
-      "secrets": ["Cherche le dernier carnet d'Ilsa (voir 13)."],
+      "secrets": [
+        "Cherche le dernier carnet d'Ilsa (voir 13)."
+      ],
       "treatment_of_subordinates": "Descend dans les galeries avec ses équipes ; exigeante.",
       "memorable_trait": "« Ma grand-mère a bâti une machine. Pas un mensonge. »",
-      "voice": {"vocabulary_level": "educated", "verbal_habits": ["chiffres exacts à la décimale", "nomme les gens par leur prénom"], "emotional_default": "earnest", "speech_rhythm": "clipped", "cultural_voice_notes": "La Mesure, prise au sérieux."},
-      "reactive_profile": {"priorities": ["la vérité du chiffre", "la sécurité des mineurs"], "tendencies": "Affronte de face ; mauvaise conspiratrice.", "breaking_point": "Si elle lit le carnet d'Ilsa, elle voudra arrêter le rail, pas seulement dire le chiffre."}
+      "voice": {
+        "vocabulary_level": "educated",
+        "verbal_habits": [
+          "chiffres exacts à la décimale",
+          "nomme les gens par leur prénom"
+        ],
+        "emotional_default": "earnest",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "La Mesure, prise au sérieux."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la vérité du chiffre",
+          "la sécurité des mineurs"
+        ],
+        "tendencies": "Affronte de face ; mauvaise conspiratrice.",
+        "breaking_point": "Si elle lit le carnet d'Ilsa, elle voudra arrêter le rail, pas seulement dire le chiffre."
+      }
     },
     {
-      "npc_id": "ansel_rusk", "name": "Ansel Rusk", "title": "Capitaine de concession", "age": 41, "chapter": "Le Chalut",
+      "npc_id": "ansel_rusk",
+      "name": "Ansel Rusk",
+      "title": "Capitaine de concession",
+      "age": 41,
+      "chapter": "Le Chalut",
       "appearance": "Trapu, souffle court d'ancien mineur, manteau de cuir cousu de poches d'éclats de cinq couleurs.",
-      "location": "Itinérant", "faction": "kessar",
-      "personality": {"strengths": ["méthodique", "apprend de chaque échec", "tient parole envers ses hommes"], "flaws": ["ne demande jamais pourquoi", "rancunier"], "mannerisms": "Après chaque rencontre, note ce qui a raté.", "wants": "Capturer Grail et obtenir une Part.", "needs": "Savoir ce qu'il chasse.", "fears": "Redescendre à la mine."},
-      "position": {"official_role": "Capitaine salarié", "real_power": "Seigneur de guerre de fait sur ses concessions.", "power_source": "military"},
-      "relationships": [{"with": "corvin_halde", "type": "vassal", "notes": ""}, {"with": "rikk", "type": "patron", "notes": "Le traite mieux que les autres capitaines, ce qui reste mal."}, {"with": "grail", "type": "enemy", "notes": "L'adversaire qui progresse au rythme du héros."}],
+      "location": "Itinérant",
+      "faction": "kessar",
+      "personality": {
+        "strengths": [
+          "méthodique",
+          "apprend de chaque échec",
+          "tient parole envers ses hommes"
+        ],
+        "flaws": [
+          "ne demande jamais pourquoi",
+          "rancunier"
+        ],
+        "mannerisms": "Après chaque rencontre, note ce qui a raté.",
+        "wants": "Capturer Grail et obtenir une Part.",
+        "needs": "Savoir ce qu'il chasse.",
+        "fears": "Redescendre à la mine."
+      },
+      "position": {
+        "official_role": "Capitaine salarié",
+        "real_power": "Seigneur de guerre de fait sur ses concessions.",
+        "power_source": "military"
+      },
+      "relationships": [
+        {
+          "with": "corvin_halde",
+          "type": "vassal",
+          "notes": ""
+        },
+        {
+          "with": "rikk",
+          "type": "patron",
+          "notes": "Le traite mieux que les autres capitaines, ce qui reste mal."
+        },
+        {
+          "with": "grail",
+          "type": "enemy",
+          "notes": "L'adversaire qui progresse au rythme du héros."
+        }
+      ],
       "current_agenda": "Resserrer le filet ; équiper sa compagnie contre chaque registre que Grail montre.",
-      "secrets": ["Ignore l'origine de Grail ; c'est sa faille (voir 13)."],
+      "secrets": [
+        "Ignore l'origine de Grail ; c'est sa faille (voir 13)."
+      ],
       "treatment_of_subordinates": "Dur, juste, paie à l'heure.",
       "memorable_trait": "« La dernière fois, c'était le feu. Cette fois j'ai apporté du blanc. »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["phrases d'atelier", "tousse avant de menacer"], "emotional_default": "dry", "speech_rhythm": "clipped", "cultural_voice_notes": "Poumon-court : compte en wagons."},
-      "reactive_profile": {"priorities": ["la capture", "ses hommes", "sa Part"], "tendencies": "Adapte son équipement à chaque rencontre ; ne viole pas l'interdit de lui-même.", "breaking_point": "S'il apprend la Galerie Neuf, il peut lâcher Halde."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "phrases d'atelier",
+          "tousse avant de menacer"
+        ],
+        "emotional_default": "dry",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Poumon-court : compte en wagons."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la capture",
+          "ses hommes",
+          "sa Part"
+        ],
+        "tendencies": "Adapte son équipement à chaque rencontre ; ne viole pas l'interdit de lui-même.",
+        "breaking_point": "S'il apprend la Galerie Neuf, il peut lâcher Halde."
+      }
     },
     {
-      "npc_id": "yma_tarsal", "name": "Yma Tarsal", "title": "Maîtresse de l'Eau", "age": 67, "chapter": "Basses Eaux",
+      "npc_id": "yma_tarsal",
+      "name": "Yma Tarsal",
+      "title": "Maîtresse de l'Eau",
+      "age": 67,
+      "chapter": "Basses Eaux",
       "appearance": "Droite, visage tanné, sceau d'eau en cuivre au cou.",
-      "location": "Miroir", "faction": "kessar (Vieux-Sel)",
-      "personality": {"strengths": ["mémoire des dettes", "patience"], "flaws": ["méprise les gens d'en bas", "rancunière"], "mannerisms": "Nomme sa dette avant chaque gorgée, lentement.", "wants": "Reprendre le plateau.", "needs": "Reconnaître que les enfants des mineurs sont du plateau.", "fears": "La source qui tarit."},
-      "position": {"official_role": "Gardienne du sceau", "real_power": "Veto sur toute prise d'eau.", "power_source": "religious"},
-      "relationships": [{"with": "corvin_halde", "type": "rival", "notes": ""}, {"with": "maud_kessar", "type": "ally", "notes": ""}],
+      "location": "Miroir",
+      "faction": "kessar (Vieux-Sel)",
+      "personality": {
+        "strengths": [
+          "mémoire des dettes",
+          "patience"
+        ],
+        "flaws": [
+          "méprise les gens d'en bas",
+          "rancunière"
+        ],
+        "mannerisms": "Nomme sa dette avant chaque gorgée, lentement.",
+        "wants": "Reprendre le plateau.",
+        "needs": "Reconnaître que les enfants des mineurs sont du plateau.",
+        "fears": "La source qui tarit."
+      },
+      "position": {
+        "official_role": "Gardienne du sceau",
+        "real_power": "Veto sur toute prise d'eau.",
+        "power_source": "religious"
+      },
+      "relationships": [
+        {
+          "with": "corvin_halde",
+          "type": "rival",
+          "notes": ""
+        },
+        {
+          "with": "maud_kessar",
+          "type": "ally",
+          "notes": ""
+        }
+      ],
       "current_agenda": "Refuser l'eau de l'expédition du Trône-Fumant.",
-      "secrets": ["Les sources baissent pour une raison qu'elle connaît (voir 13)."],
+      "secrets": [
+        "Les sources baissent pour une raison qu'elle connaît (voir 13)."
+      ],
       "treatment_of_subordinates": "Juste avec les Vieux-Sel, froide avec les autres.",
       "memorable_trait": "« Tu as bu ? À qui ? »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["dictons", "silences longs"], "emotional_default": "guarded", "speech_rhythm": "measured", "cultural_voice_notes": "Salière : tout en dettes et en mesures."},
-      "reactive_profile": {"priorities": ["l'eau", "les Vieux-Sel"], "tendencies": "Refuse, attend, fait payer.", "breaking_point": "Une source morte la jette contre Kessar ouvertement."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "dictons",
+          "silences longs"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Salière : tout en dettes et en mesures."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "l'eau",
+          "les Vieux-Sel"
+        ],
+        "tendencies": "Refuse, attend, fait payer.",
+        "breaking_point": "Une source morte la jette contre Kessar ouvertement."
+      }
     },
     {
-      "npc_id": "silas_orme", "name": "Silas Orme", "title": "Juriste", "age": 45, "chapter": "Mer Croisée, Eaux Captives",
+      "npc_id": "silas_orme",
+      "name": "Silas Orme",
+      "title": "Juriste",
+      "age": 45,
+      "chapter": "Mer Croisée, Eaux Captives",
       "appearance": "Élégant, sourire égal, étui à plumes en argent.",
-      "location": "Miellane, en déplacement", "faction": "ambre",
-      "personality": {"strengths": ["brillant", "infatigable", "ne ment jamais par écrit"], "flaws": ["sans loyauté", "méprise ceux qui ne lisent pas"], "mannerisms": "Tend toujours la plume avant d'avoir fini d'expliquer.", "wants": "Gagner.", "needs": "Rien qu'il sache.", "fears": "Un témoin qui parle bien."},
-      "position": {"official_role": "Conseil du Banc des Changeurs", "real_power": "Auteur des contrats qui déplacent des frontières.", "power_source": "political"},
-      "relationships": [{"with": "corvin_halde", "type": "vassal", "notes": "Payé en secret."}, {"with": "brune_corvaine", "type": "enemy", "notes": "A rédigé le contrat du Coup de filet."}, {"with": "signe", "type": "enemy", "notes": "Lui a fait signer la concession."}],
+      "location": "Miellane, en déplacement",
+      "faction": "ambre",
+      "personality": {
+        "strengths": [
+          "brillant",
+          "infatigable",
+          "ne ment jamais par écrit"
+        ],
+        "flaws": [
+          "sans loyauté",
+          "méprise ceux qui ne lisent pas",
+          "signe trop de contrats pour se rappeler ce qu'il a mis dans chacun"
+        ],
+        "mannerisms": "Tend toujours la plume avant d'avoir fini d'expliquer.",
+        "wants": "Gagner.",
+        "needs": "Rien qu'il sache.",
+        "fears": "Un témoin qui parle bien."
+      },
+      "position": {
+        "official_role": "Conseil du Banc des Changeurs",
+        "real_power": "Auteur des contrats qui déplacent des frontières.",
+        "power_source": "political"
+      },
+      "relationships": [
+        {
+          "with": "corvin_halde",
+          "type": "vassal",
+          "notes": "Payé en secret."
+        },
+        {
+          "with": "brune_corvaine",
+          "type": "enemy",
+          "notes": "A rédigé le contrat du Coup de filet."
+        },
+        {
+          "with": "signe",
+          "type": "enemy",
+          "notes": "Lui a fait signer la concession."
+        }
+      ],
       "current_agenda": "Blinder les concessions de Givrefeu ; préparer l'acte qui gagera le Seuil à Kessar.",
-      "secrets": ["Travaille pour Kessar contre l'Ambre (voir 13)."],
+      "secrets": [
+        "Travaille pour Kessar contre l'Ambre (voir 13)."
+      ],
       "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
       "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
-      "voice": {"vocabulary_level": "scholarly", "verbal_habits": ["clauses", "« aux termes de »"], "emotional_default": "cheerful", "speech_rhythm": "flowing", "cultural_voice_notes": "Ambrin : ce qui n'est pas écrit n'a pas eu lieu."},
-      "reactive_profile": {"priorities": ["gagner", "rester couvert"], "tendencies": "Ne se bat jamais ; piège.", "breaking_point": "Pris à son propre contrat, il se retourne contre son payeur."}
+      "voice": {
+        "vocabulary_level": "scholarly",
+        "verbal_habits": [
+          "clauses",
+          "« aux termes de »"
+        ],
+        "emotional_default": "cheerful",
+        "speech_rhythm": "flowing",
+        "cultural_voice_notes": "Ambrin : ce qui n'est pas écrit n'a pas eu lieu."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "gagner",
+          "rester couvert"
+        ],
+        "tendencies": "Ne se bat jamais ; piège.",
+        "breaking_point": "Pris à son propre contrat, il se retourne contre son payeur."
+      }
     },
     {
-      "npc_id": "ysolde_ferrande", "name": "Ysolde Ferrande", "title": "Héritière de la maison Ferrande", "age": 20, "chapter": "Lames de Fond",
+      "npc_id": "ysolde_ferrande",
+      "name": "Ysolde Ferrande",
+      "title": "Héritière de la maison Ferrande",
+      "age": 20,
+      "chapter": "Lames de Fond",
       "appearance": "Bras de forgeronne, tablier de cuir sur sa cotte, cheveux noués sous un bandeau brûlé.",
-      "location": "Hautfer", "faction": "trois_lames",
-      "personality": {"strengths": ["posée", "juge bien les gens", "forge ses propres armes"], "flaws": ["trop prudente", "vend à l'ennemi"], "mannerisms": "Éprouve du pouce le fil de toute lame qu'on lui tend.", "wants": "La paix qui fait vendre le fer.", "needs": "Choisir avant qu'on choisisse pour elle.", "fears": "La ruine des forges."},
-      "position": {"official_role": "Héritière par l'Épreuve", "real_power": "Commande 3 000 lances et les ateliers.", "power_source": "economic"},
-      "relationships": [{"with": "brune_corvaine", "type": "rival", "notes": ""}, {"with": "mahaut_estoc", "type": "rival", "notes": ""}],
+      "location": "Hautfer",
+      "faction": "trois_lames",
+      "personality": {
+        "strengths": [
+          "posée",
+          "juge bien les gens",
+          "forge ses propres armes"
+        ],
+        "flaws": [
+          "trop prudente",
+          "vend à l'ennemi"
+        ],
+        "mannerisms": "Éprouve du pouce le fil de toute lame qu'on lui tend.",
+        "wants": "La paix qui fait vendre le fer.",
+        "needs": "Choisir avant qu'on choisisse pour elle.",
+        "fears": "La ruine des forges."
+      },
+      "position": {
+        "official_role": "Héritière par l'Épreuve",
+        "real_power": "Commande 3 000 lances et les ateliers.",
+        "power_source": "economic"
+      },
+      "relationships": [
+        {
+          "with": "brune_corvaine",
+          "type": "rival",
+          "notes": ""
+        },
+        {
+          "with": "mahaut_estoc",
+          "type": "rival",
+          "notes": ""
+        }
+      ],
       "current_agenda": "Empêcher une guerre que sa maison ne peut pas payer.",
-      "secrets": ["Ses rails sont dans la Voie Neuve (voir 13)."],
+      "secrets": [
+        "Ses rails sont dans la Voie Neuve (voir 13)."
+      ],
       "treatment_of_subordinates": "Travaille à la forge avec ses gens.",
       "memorable_trait": "« Une lame mal trempée casse au premier coup. Une alliance aussi. »",
-      "voice": {"vocabulary_level": "educated", "verbal_habits": ["images de forge", "parle peu"], "emotional_default": "guarded", "speech_rhythm": "measured", "cultural_voice_notes": "Haute-Rivaine : annonce sa maison d'abord."},
-      "reactive_profile": {"priorities": ["les forges", "la paix"], "tendencies": "Temporise.", "breaking_point": "Si le rail passe le Seuil, elle se bat."}
+      "voice": {
+        "vocabulary_level": "educated",
+        "verbal_habits": [
+          "images de forge",
+          "parle peu"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Haute-Rivaine : annonce sa maison d'abord."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "les forges",
+          "la paix"
+        ],
+        "tendencies": "Temporise.",
+        "breaking_point": "Si le rail passe le Seuil, elle se bat."
+      }
     },
     {
-      "npc_id": "brune_corvaine", "name": "Brune Corvaine", "title": "Héritière de la maison Corvaine", "age": 20, "chapter": "Lames de Fond, Mer Croisée",
+      "npc_id": "brune_corvaine",
+      "name": "Brune Corvaine",
+      "title": "Héritière de la maison Corvaine",
+      "age": 20,
+      "chapter": "Lames de Fond, Mer Croisée",
       "appearance": "Cavalière sèche, cicatrice à l'arcade, monte sans selle par bravade.",
-      "location": "Corvelande", "faction": "trois_lames",
-      "personality": {"strengths": ["courage", "fidélité absolue à sa parole", "meneuse"], "flaws": ["vengeresse", "ne lit pas"], "mannerisms": "Pose la main sur sa lame quand elle promet.", "wants": "Reprendre le Seuil.", "needs": "Distinguer la justice de la revanche.", "fears": "Que son père meure sans l'avoir vue gagner."},
-      "position": {"official_role": "Héritière par l'Épreuve", "real_power": "Commande déjà la cavalerie de Corvaine.", "power_source": "military"},
-      "relationships": [{"with": "silas_orme", "type": "enemy", "notes": ""}, {"with": "ysolde_ferrande", "type": "rival", "notes": ""}, {"with": "mahaut_estoc", "type": "rival", "notes": "Amitié d'enfance."}],
+      "location": "Corvelande",
+      "faction": "trois_lames",
+      "personality": {
+        "strengths": [
+          "courage",
+          "fidélité absolue à sa parole",
+          "meneuse"
+        ],
+        "flaws": [
+          "vengeresse",
+          "ne lit pas"
+        ],
+        "mannerisms": "Pose la main sur sa lame quand elle promet.",
+        "wants": "Reprendre le Seuil.",
+        "needs": "Distinguer la justice de la revanche.",
+        "fears": "Que son père meure sans l'avoir vue gagner."
+      },
+      "position": {
+        "official_role": "Héritière par l'Épreuve",
+        "real_power": "Commande déjà la cavalerie de Corvaine.",
+        "power_source": "military"
+      },
+      "relationships": [
+        {
+          "with": "silas_orme",
+          "type": "enemy",
+          "notes": ""
+        },
+        {
+          "with": "ysolde_ferrande",
+          "type": "rival",
+          "notes": ""
+        },
+        {
+          "with": "mahaut_estoc",
+          "type": "rival",
+          "notes": "Amitié d'enfance."
+        }
+      ],
       "current_agenda": "Monter un raid sur le chantier de la Voie Neuve.",
-      "secrets": ["Le contrat du Seuil cache une clause (voir 13)."],
+      "secrets": [
+        "Le contrat du Seuil cache une clause (voir 13)."
+      ],
       "treatment_of_subordinates": "Partage tout, exige tout.",
       "memorable_trait": "« Le papier ne saigne pas. Moi, si. »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["jure", "images de chevaux"], "emotional_default": "earnest", "speech_rhythm": "clipped", "cultural_voice_notes": "Haute-Rivaine : « dis-le devant témoins »."},
-      "reactive_profile": {"priorities": ["le Seuil", "l'honneur de son père"], "tendencies": "Charge.", "breaking_point": "À la mort de son père, elle attaque, unie ou seule."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "jure",
+          "images de chevaux"
+        ],
+        "emotional_default": "earnest",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Haute-Rivaine : « dis-le devant témoins »."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "le Seuil",
+          "l'honneur de son père"
+        ],
+        "tendencies": "Charge.",
+        "breaking_point": "À la mort de son père, elle attaque, unie ou seule."
+      }
     },
     {
-      "npc_id": "mahaut_estoc", "name": "Mahaut Estoc", "title": "Héritière de la maison Estoc", "age": 20, "chapter": "Lames de Fond, le Brûlot",
+      "npc_id": "mahaut_estoc",
+      "name": "Mahaut Estoc",
+      "title": "Héritière de la maison Estoc",
+      "age": 20,
+      "chapter": "Lames de Fond, le Brûlot",
       "appearance": "Sourire rapide, bottes de mer, sabre court de bord, bijoux de prise.",
-      "location": "Roc-aux-Dents", "faction": "trois_lames",
-      "personality": {"strengths": ["charme", "audace", "sens du vent"], "flaws": ["joue double", "se lasse vite"], "mannerisms": "Lance une pièce avant de décider, et triche.", "wants": "Sauver le péage des Dents.", "needs": "Choisir un camp sans porte de sortie.", "fears": "L'ennui et la pauvreté, dans cet ordre."},
-      "position": {"official_role": "Héritière par l'Épreuve", "real_power": "Commande les 35 navires de course.", "power_source": "military"},
-      "relationships": [{"with": "isha_vell", "type": "ally", "notes": "Partage les prises."}, {"with": "brune_corvaine", "type": "rival", "notes": "Amitié d'enfance."}, {"with": "ysolde_ferrande", "type": "rival", "notes": ""}],
+      "location": "Roc-aux-Dents",
+      "faction": "trois_lames",
+      "personality": {
+        "strengths": [
+          "charme",
+          "audace",
+          "sens du vent"
+        ],
+        "flaws": [
+          "joue double",
+          "se lasse vite"
+        ],
+        "mannerisms": "Lance une pièce avant de décider, et triche.",
+        "wants": "Sauver le péage des Dents.",
+        "needs": "Choisir un camp sans porte de sortie.",
+        "fears": "L'ennui et la pauvreté, dans cet ordre."
+      },
+      "position": {
+        "official_role": "Héritière par l'Épreuve",
+        "real_power": "Commande les 35 navires de course.",
+        "power_source": "military"
+      },
+      "relationships": [
+        {
+          "with": "isha_vell",
+          "type": "ally",
+          "notes": "Partage les prises."
+        },
+        {
+          "with": "brune_corvaine",
+          "type": "rival",
+          "notes": "Amitié d'enfance."
+        },
+        {
+          "with": "ysolde_ferrande",
+          "type": "rival",
+          "notes": ""
+        }
+      ],
       "current_agenda": "Faire échouer la Voie Neuve par la mer.",
-      "secrets": ["Négocie avec Kessar (voir 13)."],
+      "secrets": [
+        "Négocie avec Kessar (voir 13)."
+      ],
       "treatment_of_subordinates": "Familière, généreuse en prises, oublieuse des noms.",
       "memorable_trait": "« Pile, je t'aide. Face, je t'aide quand même, mais tu me devras. »",
-      "voice": {"vocabulary_level": "mixed", "verbal_habits": ["parler-de-flot mêlé au rivain", "taquine"], "emotional_default": "cheerful", "speech_rhythm": "flowing", "cultural_voice_notes": "Images de mer plus que de chevaux."},
-      "reactive_profile": {"priorities": ["le péage", "sa liberté"], "tendencies": "Garde deux fers au feu.", "breaking_point": "Démasquée, elle choisit le camp qui lui pardonne."}
+      "voice": {
+        "vocabulary_level": "mixed",
+        "verbal_habits": [
+          "parler-de-flot mêlé au rivain",
+          "taquine"
+        ],
+        "emotional_default": "cheerful",
+        "speech_rhythm": "flowing",
+        "cultural_voice_notes": "Images de mer plus que de chevaux."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "le péage",
+          "sa liberté"
+        ],
+        "tendencies": "Garde deux fers au feu.",
+        "breaking_point": "Démasquée, elle choisit le camp qui lui pardonne."
+      }
     },
     {
-      "npc_id": "tavi", "name": "Tavi des Tambours", "title": "Ancienne de Cime-aux-Tambours", "age": 70, "chapter": "Grand Frais",
+      "npc_id": "tavi",
+      "name": "Tavi des Tambours",
+      "title": "Ancienne de Cime-aux-Tambours",
+      "age": 70,
+      "chapter": "Grand Frais",
       "appearance": "Minuscule, voix énorme, baguettes de tambour à la ceinture.",
-      "location": "Cime-aux-Tambours", "faction": "cordee",
-      "personality": {"strengths": ["autorité", "mémoire du Sabordage"], "flaws": ["inflexible", "méprise le delta et les Susurs"], "mannerisms": "Ne parle à personne placé plus bas qu'elle.", "wants": "Couper les ponts vers l'ouest.", "needs": "Voir que couper affame aussi les siens.", "fears": "Une seconde humiliation."},
-      "position": {"official_role": "Ancienne de pilier", "real_power": "Tient les tambours de signalisation du Haut.", "power_source": "religious"},
-      "relationships": [{"with": "oren", "type": "rival", "notes": ""}, {"with": "siss", "type": "patron", "notes": "L'emploie et le méprise."}],
+      "location": "Cime-aux-Tambours",
+      "faction": "cordee",
+      "personality": {
+        "strengths": [
+          "autorité",
+          "mémoire du Sabordage"
+        ],
+        "flaws": [
+          "inflexible",
+          "méprise le delta et les Susurs"
+        ],
+        "mannerisms": "Ne parle à personne placé plus bas qu'elle.",
+        "wants": "Couper les ponts vers l'ouest.",
+        "needs": "Voir que couper ruine aussi les siens.",
+        "fears": "Une seconde humiliation."
+      },
+      "position": {
+        "official_role": "Ancienne de pilier",
+        "real_power": "Tient les tambours de signalisation du Haut.",
+        "power_source": "religious"
+      },
+      "relationships": [
+        {
+          "with": "oren",
+          "type": "rival",
+          "notes": ""
+        },
+        {
+          "with": "siss",
+          "type": "patron",
+          "notes": "L'emploie et le méprise."
+        }
+      ],
       "current_agenda": "Obtenir le vote de coupure au Grand Nœud.",
-      "secrets": ["A coupé elle-même un pont en 1222 (voir 13)."],
+      "secrets": [
+        "A coupé elle-même un pont en 1222 (voir 13)."
+      ],
       "treatment_of_subordinates": "Protectrice des siens, dure aux autres.",
       "memorable_trait": "« Monte, si tu veux qu'on t'entende. »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["crie ses répliques vers le vide", "nœuds et hauteurs"], "emotional_default": "guarded", "speech_rhythm": "clipped", "cultural_voice_notes": "Perchée : on ne discute pas d'en bas."},
-      "reactive_profile": {"priorities": ["la cime", "l'honneur des clans du Haut"], "tendencies": "Coupe plutôt que négocie.", "breaking_point": "Si la tour est abaissée, elle renonce à couper."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "crie ses répliques vers le vide",
+          "nœuds et hauteurs"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Perchée : on ne discute pas d'en bas."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la cime",
+          "l'honneur des clans du Haut"
+        ],
+        "tendencies": "Coupe plutôt que négocie.",
+        "breaking_point": "Si la tour est abaissée, elle renonce à couper."
+      }
     },
     {
-      "npc_id": "oren", "name": "Oren du Delta", "title": "Chef de clan marchand", "age": 38, "chapter": "Grand Frais",
+      "npc_id": "oren",
+      "name": "Oren du Delta",
+      "title": "Chef de clan marchand",
+      "age": 38,
+      "chapter": "Grand Frais",
       "appearance": "Vêtu de soie ambrine, pieds nus de batelier.",
-      "location": "Basse-Sourde", "faction": "cordee",
-      "personality": {"strengths": ["conciliant", "polyglotte"], "flaws": ["vénal", "se croit plus malin qu'il n'est"], "mannerisms": "Noue et dénoue une cordelette en parlant.", "wants": "Que le commerce continue.", "needs": "Cesser de prendre l'argent des deux mains.", "fears": "La descente."},
-      "position": {"official_role": "Voix des clans du Delta", "real_power": "Tient le port du bois.", "power_source": "economic"},
-      "relationships": [{"with": "tavi", "type": "rival", "notes": ""}, {"with": "corvin_halde", "type": "vassal", "notes": "Rente."}],
+      "location": "Basse-Sourde",
+      "faction": "cordee",
+      "personality": {
+        "strengths": [
+          "conciliant",
+          "polyglotte"
+        ],
+        "flaws": [
+          "vénal",
+          "se croit plus malin qu'il n'est"
+        ],
+        "mannerisms": "Noue et dénoue une cordelette en parlant.",
+        "wants": "Que le commerce continue.",
+        "needs": "Cesser de prendre l'argent des deux mains.",
+        "fears": "La descente."
+      },
+      "position": {
+        "official_role": "Voix des clans du Delta",
+        "real_power": "Tient le port du bois.",
+        "power_source": "economic"
+      },
+      "relationships": [
+        {
+          "with": "tavi",
+          "type": "rival",
+          "notes": ""
+        },
+        {
+          "with": "corvin_halde",
+          "type": "vassal",
+          "notes": "Rente."
+        }
+      ],
       "current_agenda": "Faire échouer le vote de coupure.",
-      "secrets": ["Touche une rente de Kessar (voir 13)."],
+      "secrets": [
+        "Touche une rente de Kessar (voir 13)."
+      ],
       "treatment_of_subordinates": "Familier, mauvais payeur.",
       "memorable_trait": "« Un pont coupé ne rapporte à personne. »",
-      "voice": {"vocabulary_level": "mixed", "verbal_habits": ["parler-de-flot", "flatte"], "emotional_default": "cheerful", "speech_rhythm": "flowing", "cultural_voice_notes": "Perché du delta : moins de cérémonie sur les hauteurs."},
-      "reactive_profile": {"priorities": ["le commerce", "sa peau"], "tendencies": "Négocie avec tous.", "breaking_point": "Démasqué au Grand Nœud, il fuit vers Kessar."}
+      "voice": {
+        "vocabulary_level": "mixed",
+        "verbal_habits": [
+          "parler-de-flot",
+          "flatte"
+        ],
+        "emotional_default": "cheerful",
+        "speech_rhythm": "flowing",
+        "cultural_voice_notes": "Perché du delta : moins de cérémonie sur les hauteurs."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "le commerce",
+          "sa peau"
+        ],
+        "tendencies": "Négocie avec tous.",
+        "breaking_point": "Démasqué au Grand Nœud, il fuit vers Kessar."
+      }
     },
     {
-      "npc_id": "siss", "name": "Siss", "title": "Messager susur", "age": 19, "chapter": "Grand Frais",
+      "npc_id": "siss",
+      "name": "Siss",
+      "title": "Messager susur",
+      "age": 19,
+      "chapter": "Grand Frais",
       "appearance": "Frêle, membrane repliée sous une cape, grandes oreilles, yeux plissés au jour.",
-      "location": "Gouffres des Mille Piliers", "faction": "aucune (colonie de la Nuit de la Sourde)",
-      "personality": {"strengths": ["connaît toutes les routes d'en bas", "mémoire du chant", "courage discret"], "flaws": ["méfiant envers tout humain", "sort mal en plein jour"], "mannerisms": "Fredonne pour mesurer une salle.", "wants": "Qu'on écoute le Chœur.", "needs": "Admettre qu'il manque des parties au chant.", "fears": "Le feu en galerie."},
-      "position": {"official_role": "Porteur d'offrandes et de messages", "real_power": "Seul lien entre les clans quand les ponts tombent.", "power_source": "personal"},
-      "relationships": [{"with": "tavi", "type": "vassal", "notes": ""}, {"with": "anselme_dorn", "type": "ally", "notes": ""}],
+      "location": "Gouffres des Mille Piliers",
+      "faction": "aucune (colonie de la Nuit de la Sourde)",
+      "personality": {
+        "strengths": [
+          "connaît toutes les routes d'en bas",
+          "mémoire du chant",
+          "courage discret"
+        ],
+        "flaws": [
+          "méfiant envers tout humain",
+          "sort mal en plein jour"
+        ],
+        "mannerisms": "Fredonne pour mesurer une salle.",
+        "wants": "Qu'on écoute le Chœur.",
+        "needs": "Admettre qu'il manque des parties au chant.",
+        "fears": "Le feu en galerie."
+      },
+      "position": {
+        "official_role": "Porteur d'offrandes et de messages",
+        "real_power": "Seul lien entre les clans quand les ponts tombent.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "tavi",
+          "type": "vassal",
+          "notes": ""
+        },
+        {
+          "with": "anselme_dorn",
+          "type": "ally",
+          "notes": ""
+        }
+      ],
       "current_agenda": "Retrouver une partie perdue du chant.",
-      "secrets": ["Le Chœur contient ce que les inscriptions disent (voir 13)."],
+      "secrets": [
+        "Le Chœur contient ce que les inscriptions disent (voir 13)."
+      ],
       "treatment_of_subordinates": "Sans objet.",
       "memorable_trait": "Répète la dernière phrase entendue, une octave plus haut, pour s'en souvenir.",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["parle bas", "décrit les lieux par leur écho"], "emotional_default": "guarded", "speech_rhythm": "flowing", "cultural_voice_notes": "Susur : dit « ma partie » pour « mon souvenir »."},
-      "reactive_profile": {"priorities": ["sa colonie", "le chant"], "tendencies": "Guide qui le respecte ; égare les autres.", "breaking_point": "Traité en égal, il ouvre les routes souterraines."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "parle bas",
+          "décrit les lieux par leur écho"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "flowing",
+        "cultural_voice_notes": "Susur : dit « ma partie » pour « mon souvenir »."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "sa colonie",
+          "le chant"
+        ],
+        "tendencies": "Guide qui le respecte ; égare les autres.",
+        "breaking_point": "Traité en égal, il ouvre les routes souterraines."
+      }
     },
     {
-      "npc_id": "edda_marne", "name": "Edda Marne", "title": "Maîtresse pilote", "age": 55, "chapter": "Sang-de-Mer",
+      "npc_id": "edda_marne",
+      "name": "Edda Marne",
+      "title": "Maîtresse pilote",
+      "age": 55,
+      "chapter": "Sang-de-Mer",
       "appearance": "Large, peau salée, plomb de sonde tatoué au poignet.",
-      "location": "Hautroc", "faction": "sondeurs",
-      "personality": {"strengths": ["sang-froid", "meilleure pilote de sa génération"], "flaws": ["cynique", "ne croit qu'à la sonde"], "mannerisms": "Donne l'heure en marées, à la minute.", "wants": "Nourrir les Rocs sans guerre.", "needs": "Dire aux siens ce qu'elle a vu au large.", "fears": "Une seconde Marée des Cent Coques, cette fois contre elle."},
-      "position": {"official_role": "Préside le Conseil cette vive-eau", "real_power": "Détient une des cartes maîtresses des Veines.", "power_source": "political"},
-      "relationships": [{"with": "coll_varech", "type": "enemy", "notes": ""}, {"with": "isha_vell", "type": "family", "notes": "Cousine."}],
+      "location": "Hautroc",
+      "faction": "sondeurs",
+      "personality": {
+        "strengths": [
+          "sang-froid",
+          "meilleure pilote de sa génération"
+        ],
+        "flaws": [
+          "cynique",
+          "ne croit qu'à la sonde"
+        ],
+        "mannerisms": "Donne l'heure en marées, à la minute.",
+        "wants": "Nourrir les Rocs sans guerre.",
+        "needs": "Dire aux siens ce qu'elle a vu au large.",
+        "fears": "Une seconde Marée des Cent Coques, cette fois contre elle."
+      },
+      "position": {
+        "official_role": "Préside le Conseil cette vive-eau",
+        "real_power": "Détient une des cartes maîtresses des Veines.",
+        "power_source": "political"
+      },
+      "relationships": [
+        {
+          "with": "coll_varech",
+          "type": "enemy",
+          "notes": ""
+        },
+        {
+          "with": "isha_vell",
+          "type": "family",
+          "notes": "Cousine."
+        }
+      ],
       "current_agenda": "Décider de la fermeture de la Gorge.",
-      "secrets": ["Sait d'où part la mer rouge (voir 13)."],
+      "secrets": [
+        "Sait d'où part la mer rouge (voir 13)."
+      ],
       "treatment_of_subordinates": "Exigeante en mer, indulgente à terre.",
       "memorable_trait": "« La sonde dit moins. »",
-      "voice": {"vocabulary_level": "educated", "verbal_habits": ["jamais « toujours » ni « jamais »", "prêts et marées"], "emotional_default": "dry", "speech_rhythm": "measured", "cultural_voice_notes": "Marégenne : « bon flot »."},
-      "reactive_profile": {"priorities": ["les Rocs", "le secret des Veines"], "tendencies": "Neutre par calcul.", "breaking_point": "Vol des cartes : elle retire tous les pilotes."}
+      "voice": {
+        "vocabulary_level": "educated",
+        "verbal_habits": [
+          "jamais « toujours » ni « jamais »",
+          "prêts et marées"
+        ],
+        "emotional_default": "dry",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Marégenne : « bon flot »."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "les Rocs",
+          "le secret des Veines"
+        ],
+        "tendencies": "Neutre par calcul.",
+        "breaking_point": "Vol des cartes : elle retire tous les pilotes."
+      }
     },
     {
-      "npc_id": "coll_varech", "name": "Coll Varech", "title": "Naufrageur", "age": 40, "chapter": "Sang-de-Mer",
+      "npc_id": "coll_varech",
+      "name": "Coll Varech",
+      "title": "Naufrageur",
+      "age": 40,
+      "chapter": "Sang-de-Mer",
       "appearance": "Maigre, cuissardes, fanal sourd à la ceinture.",
-      "location": "Bancs de Veine-Close", "faction": "sondeurs (en marge)",
-      "personality": {"strengths": ["connaît les bancs à pied", "sans peur"], "flaws": ["cupide", "lâche devant plus fort"], "mannerisms": "Regarde toujours où est la mer avant de répondre.", "wants": "S'enrichir.", "needs": "Rien d'avouable.", "fears": "Le flot qui revient."},
-      "position": {"official_role": "Aucun", "real_power": "Chef d'une bande d'échoueurs.", "power_source": "personal"},
-      "relationships": [{"with": "edda_marne", "type": "enemy", "notes": ""}, {"with": "ansel_rusk", "type": "vassal", "notes": "Client."}],
+      "location": "Bancs de Veine-Close",
+      "faction": "sondeurs (en marge)",
+      "personality": {
+        "strengths": [
+          "connaît les bancs à pied",
+          "sans peur"
+        ],
+        "flaws": [
+          "cupide",
+          "lâche devant plus fort"
+        ],
+        "mannerisms": "Regarde toujours où est la mer avant de répondre.",
+        "wants": "S'enrichir.",
+        "needs": "Rien d'avouable.",
+        "fears": "Le flot qui revient."
+      },
+      "position": {
+        "official_role": "Aucun",
+        "real_power": "Chef d'une bande d'échoueurs.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "edda_marne",
+          "type": "enemy",
+          "notes": ""
+        },
+        {
+          "with": "ansel_rusk",
+          "type": "vassal",
+          "notes": "Client."
+        }
+      ],
       "current_agenda": "Vendre une copie des cartes des Veines.",
-      "secrets": ["A déjà vendu un fragment (voir 13)."],
+      "secrets": [
+        "A déjà vendu un fragment (voir 13)."
+      ],
       "treatment_of_subordinates": "Partage mal.",
       "memorable_trait": "« C'est prêté jusqu'au flot. Et le flot, c'est moi qui le connais. »",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["ricane", "parler-de-flot"], "emotional_default": "cheerful", "speech_rhythm": "rambling", "cultural_voice_notes": "Marégen des bancs."},
-      "reactive_profile": {"priorities": ["l'argent", "sa peau"], "tendencies": "Trahit au plus offrant.", "breaking_point": "Menacé, il livre son acheteur."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "ricane",
+          "parler-de-flot"
+        ],
+        "emotional_default": "cheerful",
+        "speech_rhythm": "rambling",
+        "cultural_voice_notes": "Marégen des bancs."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "l'argent",
+          "sa peau"
+        ],
+        "tendencies": "Trahit au plus offrant.",
+        "breaking_point": "Menacé, il livre son acheteur."
+      }
     },
     {
-      "npc_id": "halvar", "name": "Halvar", "title": "Diseur des Fermes Franches", "age": 72, "chapter": "Eaux Captives",
+      "npc_id": "halvar",
+      "name": "Halvar",
+      "title": "Diseur des Fermes Franches",
+      "age": 72,
+      "chapter": "Eaux Captives",
       "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
-      "location": "Le Champ du Dit", "faction": "fermes_franches",
-      "personality": {"strengths": ["mémoire sans faute", "impartial"], "flaws": ["prisonnier de la lettre", "cache ce qu'il ne sait pas dire"], "mannerisms": "Cite, ne reformule jamais.", "wants": "Que la Trêve soit tenue au mot près.", "needs": "Dire tous les mots, y compris ceux qui font peur.", "fears": "Se tromper d'un mot."},
-      "position": {"official_role": "Diseur à vie", "real_power": "Aucun commandement ; ce qu'il récite fait loi.", "power_source": "religious"},
-      "relationships": [{"with": "signe", "type": "family", "notes": "Sa nièce."}],
+      "location": "Le Champ du Dit",
+      "faction": "fermes_franches",
+      "personality": {
+        "strengths": [
+          "mémoire sans faute",
+          "impartial"
+        ],
+        "flaws": [
+          "prisonnier de la lettre",
+          "cache ce qu'il ne sait pas dire"
+        ],
+        "mannerisms": "Cite, ne reformule jamais.",
+        "wants": "Que la Trêve soit tenue au mot près.",
+        "needs": "Dire tous les mots, y compris ceux qui font peur.",
+        "fears": "Se tromper d'un mot."
+      },
+      "position": {
+        "official_role": "Diseur à vie",
+        "real_power": "Aucun commandement ; ce qu'il récite fait loi.",
+        "power_source": "religious"
+      },
+      "relationships": [
+        {
+          "with": "signe",
+          "type": "family",
+          "notes": "Sa nièce."
+        }
+      ],
       "current_agenda": "Réunir le Dit avant l'arrivée des foreuses.",
-      "secrets": ["Une clause de la Trêve qu'il ne récite plus (voir 13)."],
+      "secrets": [
+        "Une clause de la Trêve qu'il ne récite plus (voir 13)."
+      ],
       "treatment_of_subordinates": "Égal avec tous.",
       "memorable_trait": "« Ce n'est pas tout à fait ce qui a été dit. »",
-      "voice": {"vocabulary_level": "educated", "verbal_habits": ["litote", "citations exactes"], "emotional_default": "guarded", "speech_rhythm": "measured", "cultural_voice_notes": "Givrin : aucun mot de trop."},
-      "reactive_profile": {"priorities": ["la lettre de la Trêve", "l'unité du Dit"], "tendencies": "Attend le vote.", "breaking_point": "Sommé en public de tout réciter, il récite tout."}
+      "voice": {
+        "vocabulary_level": "educated",
+        "verbal_habits": [
+          "litote",
+          "citations exactes"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "measured",
+        "cultural_voice_notes": "Givrin : aucun mot de trop."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la lettre de la Trêve",
+          "l'unité du Dit"
+        ],
+        "tendencies": "Attend le vote.",
+        "breaking_point": "Sommé en public de tout réciter, il récite tout."
+      }
     },
     {
-      "npc_id": "signe", "name": "Signe", "title": "Fermière", "age": 33, "chapter": "Eaux Captives",
+      "npc_id": "signe",
+      "name": "Signe",
+      "title": "Fermière",
+      "age": 33,
+      "chapter": "Eaux Captives",
       "appearance": "Mains gercées, manteau rapiécé, trois enfants dans ses jambes.",
-      "location": "Une ferme de la côte sud", "faction": "fermes_franches",
-      "personality": {"strengths": ["dure à la peine", "franche"], "flaws": ["fière", "ne demande jamais d'aide"], "mannerisms": "Dit « un peu » pour tout.", "wants": "Nourrir ses enfants.", "needs": "Être entendue avant d'être jugée.", "fears": "La mise hors la loi."},
-      "position": {"official_role": "Fermière libre", "real_power": "Sa signature a ouvert la concession.", "power_source": "personal"},
-      "relationships": [{"with": "halvar", "type": "family", "notes": ""}, {"with": "silas_orme", "type": "enemy", "notes": ""}],
+      "location": "Une ferme de la côte sud",
+      "faction": "fermes_franches",
+      "personality": {
+        "strengths": [
+          "dure à la peine",
+          "franche"
+        ],
+        "flaws": [
+          "fière",
+          "ne demande jamais d'aide"
+        ],
+        "mannerisms": "Dit « un peu » pour tout.",
+        "wants": "Nourrir ses enfants.",
+        "needs": "Être entendue avant d'être jugée.",
+        "fears": "Le retrait du Dit : qu'on cesse de nommer ses enfants dans la récitation."
+      },
+      "position": {
+        "official_role": "Fermière libre",
+        "real_power": "Sa signature a ouvert la concession.",
+        "power_source": "personal"
+      },
+      "relationships": [
+        {
+          "with": "halvar",
+          "type": "family",
+          "notes": ""
+        },
+        {
+          "with": "silas_orme",
+          "type": "enemy",
+          "notes": ""
+        }
+      ],
       "current_agenda": "Faire annuler sa signature, sans savoir comment.",
-      "secrets": ["Ce qu'on lui a lu n'est pas ce qu'elle a signé (voir 13)."],
+      "secrets": [
+        "Ce qu'on lui a lu n'est pas ce qu'elle a signé (voir 13)."
+      ],
       "treatment_of_subordinates": "Sans objet.",
       "memorable_trait": "« L'hiver a été un peu long. » Elle a perdu son mari.",
-      "voice": {"vocabulary_level": "simple", "verbal_habits": ["litote", "silences"], "emotional_default": "guarded", "speech_rhythm": "clipped", "cultural_voice_notes": "Givrine."},
-      "reactive_profile": {"priorities": ["ses enfants", "son nom"], "tendencies": "Endure.", "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Dit."}
+      "voice": {
+        "vocabulary_level": "simple",
+        "verbal_habits": [
+          "litote",
+          "silences"
+        ],
+        "emotional_default": "guarded",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Givrine."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "ses enfants",
+          "son nom"
+        ],
+        "tendencies": "Endure.",
+        "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Dit."
+      }
     },
     {
-      "npc_id": "isha_vell", "name": "Isha Vell", "title": "Capitaine, voix de la Bordée", "age": 36, "chapter": "Le Brûlot",
+      "npc_id": "isha_vell",
+      "name": "Isha Vell",
+      "title": "Capitaine, voix de la Bordée",
+      "age": 36,
+      "chapter": "Le Brûlot",
       "appearance": "Cheveux rasés, manteau d'officier ambrin retourné, une perle à l'oreille.",
-      "location": "Port-Sans-Roi", "faction": "bordee",
-      "personality": {"strengths": ["tacticienne", "juste dans le partage"], "flaws": ["refuse toute autorité, y compris la sienne", "joueuse"], "mannerisms": "Fait voter son équipage sur tout, même le dîner.", "wants": "Garder Tête-Ardente.", "needs": "Accepter de commander le temps d'une bataille.", "fears": "Devenir une reine."},
-      "position": {"official_role": "Élue des capitaines pour la saison", "real_power": "Parle pour 90 navires tant qu'ils l'écoutent.", "power_source": "military"},
-      "relationships": [{"with": "mahaut_estoc", "type": "ally", "notes": ""}, {"with": "edda_marne", "type": "family", "notes": "Cousine."}],
+      "location": "Port-Sans-Roi",
+      "faction": "bordee",
+      "personality": {
+        "strengths": [
+          "tacticienne",
+          "juste dans le partage"
+        ],
+        "flaws": [
+          "refuse toute autorité, y compris la sienne",
+          "joueuse"
+        ],
+        "mannerisms": "Fait voter son équipage sur tout, même le dîner.",
+        "wants": "Garder Tête-Ardente.",
+        "needs": "Accepter de commander le temps d'une bataille.",
+        "fears": "Devenir une reine."
+      },
+      "position": {
+        "official_role": "Élue des capitaines pour la saison",
+        "real_power": "Parle pour 90 navires tant qu'ils l'écoutent.",
+        "power_source": "military"
+      },
+      "relationships": [
+        {
+          "with": "mahaut_estoc",
+          "type": "ally",
+          "notes": ""
+        },
+        {
+          "with": "edda_marne",
+          "type": "family",
+          "notes": "Cousine."
+        }
+      ],
       "current_agenda": "Rassembler la flotte contre l'expédition de Kessar.",
-      "secrets": ["Ancienne officière de l'Ambre (voir 13)."],
+      "secrets": [
+        "Ancienne officière de l'Ambre (voir 13)."
+      ],
       "treatment_of_subordinates": "Une voix parmi les autres.",
       "memorable_trait": "« Pas de roi. Pas de reine non plus, merci. »",
-      "voice": {"vocabulary_level": "mixed", "verbal_habits": ["parler-de-flot", "ironie"], "emotional_default": "dry", "speech_rhythm": "clipped", "cultural_voice_notes": "Créole du Sillage."},
-      "reactive_profile": {"priorities": ["la liberté du Sillage", "Tête-Ardente"], "tendencies": "Prise et fuite.", "breaking_point": "Débarquement à Tête-Ardente : elle accepte toute alliance."}
+      "voice": {
+        "vocabulary_level": "mixed",
+        "verbal_habits": [
+          "parler-de-flot",
+          "ironie"
+        ],
+        "emotional_default": "dry",
+        "speech_rhythm": "clipped",
+        "cultural_voice_notes": "Créole du Sillage."
+      },
+      "reactive_profile": {
+        "priorities": [
+          "la liberté du Sillage",
+          "Tête-Ardente"
+        ],
+        "tendencies": "Prise et fuite.",
+        "breaking_point": "Débarquement à Tête-Ardente : elle accepte toute alliance."
+      }
     }
   ],
   "true_dragons": [
-    {"dragon_id": "vieille_braise", "kind": "Téphra", "name": "Vieille-Braise", "name_en": "Old Ember", "territory": "Trône-Fumant", "character": "Rancunier", "chapter": "Basses Eaux", "note": "Aîné de la nichée de Rikk."},
-    {"dragon_id": "fanal", "kind": "Téphra", "name": "Le Fanal", "name_en": "The Beacon", "territory": "Tête-Ardente", "character": "Rancunier", "chapter": "Le Brûlot", "note": "Les gens du Sillage se guident sur sa lueur."},
-    {"dragon_id": "retenue", "kind": "Sérac", "name": "La Retenue", "name_en": "The Withheld", "territory": "Sous la Grande Calotte", "character": "Scrupuleux", "chapter": "Eaux Captives", "note": "Tient les lacs cachés."},
-    {"dragon_id": "blanc_silence", "kind": "Sérac", "name": "Blanc-Silence", "name_en": "Whitehush", "territory": "Fjords du nord", "character": "Scrupuleux", "chapter": "Mer de Verre", "note": "Le plus isolé des sept."},
-    {"dragon_id": "entier", "kind": "Horst", "name": "L'Entier", "name_en": "The Whole One", "territory": "Rift de Deux-Rives", "character": "Intransigeant", "chapter": "Mer Croisée", "note": ""},
-    {"dragon_id": "aieul_des_cimes", "kind": "Nimbe", "name": "L'Aïeul des Cimes", "name_en": "Grandfather Crest", "territory": "Au-dessus des Mille Piliers", "character": "Orgueilleux", "chapter": "Grand Frais", "note": ""},
-    {"dragon_id": "preneuse", "kind": "Hadal", "name": "La Preneuse", "name_en": "The Taker", "territory": "Veines des Estrans", "character": "Possessif", "chapter": "Sang-de-Mer", "note": ""}
+    {
+      "dragon_id": "vieille_braise",
+      "kind": "Téphra",
+      "name": "Vieille-Braise",
+      "name_en": "Old Ember",
+      "territory": "Trône-Fumant",
+      "character": "Rancunier",
+      "chapter": "Basses Eaux",
+      "note": "Aîné de la nichée de Rikk."
+    },
+    {
+      "dragon_id": "fanal",
+      "kind": "Téphra",
+      "name": "Le Fanal",
+      "name_en": "The Beacon",
+      "territory": "Tête-Ardente",
+      "character": "Rancunier",
+      "chapter": "Le Brûlot",
+      "note": "Les gens du Sillage se guident sur sa lueur."
+    },
+    {
+      "dragon_id": "retenue",
+      "kind": "Sérac",
+      "name": "La Retenue",
+      "name_en": "The Withheld",
+      "territory": "Sous la Grande Calotte",
+      "character": "Scrupuleux",
+      "chapter": "Eaux Captives",
+      "note": "Tient les lacs cachés."
+    },
+    {
+      "dragon_id": "blanc_silence",
+      "kind": "Sérac",
+      "name": "Blanc-Silence",
+      "name_en": "Whitehush",
+      "territory": "Fjords du nord",
+      "character": "Scrupuleux",
+      "chapter": "Mer de Verre",
+      "note": "Le plus isolé des sept."
+    },
+    {
+      "dragon_id": "entier",
+      "kind": "Horst",
+      "name": "L'Entier",
+      "name_en": "The Whole One",
+      "territory": "Rift de Deux-Rives",
+      "character": "Intransigeant",
+      "chapter": "Mer Croisée",
+      "note": ""
+    },
+    {
+      "dragon_id": "aieul_des_cimes",
+      "kind": "Nimbe",
+      "name": "L'Aïeul des Cimes",
+      "name_en": "Grandfather Crest",
+      "territory": "Au-dessus des Mille Piliers",
+      "character": "Orgueilleux",
+      "chapter": "Grand Frais",
+      "note": ""
+    },
+    {
+      "dragon_id": "preneuse",
+      "kind": "Hadal",
+      "name": "La Preneuse",
+      "name_en": "The Taker",
+      "territory": "Veines des Estrans",
+      "character": "Possessif",
+      "chapter": "Sang-de-Mer",
+      "note": ""
+    }
   ],
-  "dead_dragon": {"dragon_id": "endormi", "kind": "Téphra", "name": "L'Endormi", "name_en": "The Sleeper-Below", "territory": "Les Souffleurs", "note": "Mort. Ses terres mortes sont le gisement de Kessar."}
+  "dead_dragon": {
+    "dragon_id": "endormi",
+    "kind": "Téphra",
+    "name": "L'Endormi",
+    "name_en": "The Sleeper-Below",
+    "territory": "Les Souffleurs",
+    "note": "Mort. Ses terres mortes sont le gisement de Kessar."
+  }
 }

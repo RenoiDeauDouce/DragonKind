@@ -28,7 +28,7 @@
       "habitat": "Terres vives, au voisinage des dragons vrais, qui les tolèrent. Les drakes et vouivres de l'aire les ignorent. Villages troglodytes appelés nichées.",
       "society": "Nichées de 50 à 300 individus, menées par les plus vieilles femelles. Chaque nichée se dit attachée à un dragon précis, qu'elle nomme l'Aîné.",
       "food_building_humor_fear": "Mangent insectes, œufs, lichens, charognes laissées par les drakes. Creusent et maçonnent à la salive et à la cendre. Humour d'imitation : ils singent les humains à la perfection. Ils craignent par-dessus tout le silence d'une aire dont l'Aîné est mort.",
-      "human_view": "Crus nés des mues de dragon. Tenus pour vermine, voleurs d'œufs et espions des dragons. Enrôlés de force comme prospecteurs dans les mines de pierre vive, vendus et loués.",
+      "human_view": "Crus nés des mues de dragon. Tenus pour chapardeurs et porte-malheur. Embauchés comme prospecteurs dans les mines de pierre vive, payés le tiers d'un humain, logés à part et roulés sur chaque contrat, qu'ils ne savent pas lire. Ils le rendent bien : un Eyrin mécontent trouve toujours un filon là où il n'y a rien.",
       "misbeliefs_about_humans": "Croient que les humains ne sentent rien du tout et s'étonnent qu'ils survivent.",
       "language": "L'eyrin, sifflé et claqué ; presque aucun humain ne le parle.",
       "relation_to_grail": "Ils perçoivent Grail comme ils perçoivent la pierre vive. Leur réaction dépend de la nichée. Voir 08-culture.json (ce que chacun croit de Grail), 12-npcs.json (Rikk) et 13-secrets.json (leur origine).",
@@ -223,7 +223,7 @@
     },
     {
       "axis": "Humains contre Eyrins et Susurs",
-      "question": "On les méprise et on ne peut pas se passer d'eux."
+      "question": "On les paie mal, on se moque d'eux, et on ne peut pas se passer d'eux. Eux le savent très bien."
     }
   ],
   "friction_level": "Tensions fortes mais sans haine héréditaire : des alliances restent possibles en jeu."

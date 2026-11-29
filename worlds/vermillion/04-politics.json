@@ -526,10 +526,10 @@
         },
         "internal_pressures": [
           {
-            "pressure": "disette_de_saison_rouge",
+            "pressure": "soudure_de_saison_rouge",
             "severity": "medium",
-            "description": "Chaque année plus longue.",
-            "breaking_point": "Deux saisons rouges de trois mois : émeutes sur les Rocs, départs vers le Sillage."
+            "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
+            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Sondeurs perdent leurs équipages."
           }
         ],
         "decision_tendencies": {

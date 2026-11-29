@@ -288,7 +288,7 @@
       "dependent_entity": "Haut-Sel",
       "resource_needed": "Grain",
       "supplier": "Sept Miroirs, par le Seuil, les Estrans et la Descente des Nuées",
-      "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus les affame."
+      "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus met les villes minières au pain sec et au chômage : les galeries ferment, les salaires cessent, et tout le plateau s'arrête avant que personne n'y meure."
     },
     {
       "dependent_entity": "Haut-Sel",
@@ -341,7 +341,7 @@
     {
       "resource": "Pêche des Estrans",
       "horizon": "En cours",
-      "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle en 13-secrets.json."
+      "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; les fins d'été sont de plus en plus maigres. Cause réelle en 13-secrets.json."
     }
   ]
 }

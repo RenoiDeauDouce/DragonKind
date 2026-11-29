@@ -121,5 +121,76 @@
       "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux.",
       "Les sept quêtes de dragon sont rédigées (14-dragon-quests.json) mais pas encore validées par l'auteur."
     ]
+  },
+  "tone_pass": {
+    "date": "2026-11-29",
+    "decision": "L'auteur a choisi le ton de ses références visuelles : plus léger. Les enjeux et la trame sont conservés ; c'est le registre qui change.",
+    "principle": "On remplace la cruauté par l'injustice ordinaire, et la mort par la ruine. Les factions restent dangereuses, les lois restent perfides, personne ne devient gentil.",
+    "changes": [
+      {
+        "layer": 3,
+        "was": "Eyrins enrôlés de force, vendus et loués",
+        "now": "Eyrins embauchés, payés le tiers d'un humain, roulés sur des contrats qu'ils ne savent pas lire, et qui le rendent bien"
+      },
+      {
+        "layer": 5,
+        "was": "Règle des Mues : tout Eyrin trouvé sur une concession lui appartient",
+        "now": "Un Eyrin ne peut être embauché que par le concessionnaire où sa nichée est recensée : une entrave à la concurrence présentée comme une protection"
+      },
+      {
+        "layer": 5,
+        "was": "Peine givrine : la mise hors la loi",
+        "now": "Le retrait du Dit : le Diseur cesse de vous nommer, donc vos droits et vos dettes ne sont plus dits. On ne vous chasse pas, on vous oublie à voix haute."
+      },
+      {
+        "layer": 6,
+        "was": "Loueurs de Mues, trafiquants d'Eyrins",
+        "now": "Courtiers de nichée, qui gardent la moitié de la paie"
+      },
+      {
+        "layer": "2, 4, 11, 14",
+        "was": "Famine et disette",
+        "now": "Pénurie : pain sec, chômage, prix doublés, galeries fermées. Personne ne meurt de faim."
+      },
+      {
+        "layer": "1, 8, 11",
+        "was": "La Lâchée emporte une vallée",
+        "now": "On l'entend venir et l'on a le temps de monter : elle emporte granges, ponts et bêtes, et il faut dix ans pour s'en remettre"
+      },
+      {
+        "layer": 12,
+        "was": "Corvin Halde ment froidement au nom du bien commun",
+        "now": "Il a arrondi un chiffre il y a six ans et ment depuis par incapacité à revenir en arrière"
+      },
+      {
+        "layer": 12,
+        "was": "Silas Orme dépouille les illettrés",
+        "now": "Il reste perfide, mais signe trop de contrats pour se rappeler ce qu'il a mis dans chacun : c'est ainsi qu'il se fait prendre"
+      },
+      {
+        "layer": 12,
+        "was": "Rikk porte un collier de fer au numéro de concession",
+        "now": "Plaque de cuivre au numéro de contrat, qu'il fait tourner quand il s'ennuie ; sous contrat de sept ans qu'il n'a pas lu"
+      },
+      {
+        "layer": 12,
+        "was": "Grail redoute le débordement",
+        "now": "Il le redoute toujours, et il en plaisante d'autant plus qu'il y pense tout le temps"
+      }
+    ],
+    "unchanged": [
+      "La trame principale et ses cinq révélations",
+      "Les six chapitres et leurs enjeux",
+      "Les profils réactifs et les points de rupture",
+      "Les secrets de la couche 13",
+      "La Dernière Marée, qui reste une catastrophe"
+    ],
+    "cascade_checked": [
+      "1 vers 2 et 11",
+      "3 vers 4, 5 et 8",
+      "5 vers 6",
+      "11 vers 12",
+      "12 vers 13 et 14"
+    ]
   }
 }

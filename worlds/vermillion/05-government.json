@@ -15,7 +15,7 @@
       "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
       "signature_laws": [
         {"name": "Loi du Souffle", "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.", "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."},
-        {"name": "Règle des Mues", "text": "Tout Eyrin trouvé sur une concession appartient au concessionnaire.", "reveals": "L'espèce est traitée comme un outil de prospection."},
+        {"name": "Règle des Mues", "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.", "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."},
         {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que Kessar n'a jamais osé abolir."}
       ]
     },
@@ -76,7 +76,7 @@
       "entity_id": "fermes_franches",
       "government_type": "Assemblée libre, le Dit, réunie chaque été au Champ du Dit. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
       "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
-      "legal_system": "Loi orale ; peine la plus lourde : la mise hors la loi, qui laisse le condamné sans protection.",
+      "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
       "signature_laws": [
         {"name": "Loi de la Glace qui Parle", "text": "Nul ne creuse sous la calotte sans le vote du Dit.", "reveals": "Les Givrins savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."}
       ]
