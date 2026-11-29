@@ -202,9 +202,10 @@
     ]
   },
   "dragon_quests": {
-    "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur cadre figure dans les étapes des chapitres (11-tensions.json) et dans la trame (13-secrets.json) ; le détail de chaque quête reste à écrire.",
-    "order": "Libre.",
-    "reward": "Le registre de l'espèce s'il manque encore, et le droit d'appeler ce dragon."
+    "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée.",
+    "detail": "Voir 14-dragon-quests.json.",
+    "order": "Libre à l'intérieur de chaque partie.",
+    "reward": "Le registre de l'espèce s'il manque encore, sinon sa pleine maîtrise, et le droit d'appeler ce dragon."
   },
   "true_dragons": {
     "living_count": 7,

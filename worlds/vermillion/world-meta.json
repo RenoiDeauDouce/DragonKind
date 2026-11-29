@@ -225,5 +225,6 @@
     "en"
   ],
   "lexicon": "names.json",
-  "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)"
+  "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)",
+  "dragonQuests": "14-dragon-quests.json (proposé, à valider)"
 }

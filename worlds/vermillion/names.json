@@ -1035,5 +1035,47 @@
       "Grand Large",
       "Far Offing"
     ]
+  ],
+  "dragon_quests": [
+    [
+      "Le Convoi du Trône",
+      "The Throne Run",
+      "Vieille-Braise"
+    ],
+    [
+      "Plus haut que le mât",
+      "Higher Than the Mast",
+      "L'Aïeul des Cimes"
+    ],
+    [
+      "Ce que la mer garde",
+      "What the Sea Keeps",
+      "La Preneuse"
+    ],
+    [
+      "Parole tenue",
+      "Word Kept",
+      "L'Entier"
+    ],
+    [
+      "Au mot près",
+      "To the Letter",
+      "La Retenue"
+    ],
+    [
+      "Mer de Verre",
+      "Glass Sea",
+      "Blanc-Silence"
+    ],
+    [
+      "Le Brûlot",
+      "The Fireship",
+      "Le Fanal"
+    ],
+    [
+      "l'étreinte",
+      "the grapple",
+      "affrontement d'un dragon"
+    ]
   ]
 }
