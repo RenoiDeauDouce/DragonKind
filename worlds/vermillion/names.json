@@ -1,0 +1,1039 @@
+{
+  "title": "Lexique bilingue de Vermillion",
+  "status": "validated",
+  "rules": [
+    "Une faction garde la même initiale en français et en anglais ; sept initiales différentes (K, A, T, C, S, F, B).",
+    "Lieux et peuples : noms imagés, traduits par paires.",
+    "Noms propres inventés (continents, villes, maisons, espèces) : identiques dans les deux langues, sans accent.",
+    "Un événement se nomme par une image, jamais par « guerre de » ou « affaire de ».",
+    "La mer nomme ce qui appartient à tous : lunes, âges, chapitres, étapes et événements de la chronique commune. Chaque peuple garde ses propres images pour ce qui lui est propre (le tissu pour les Rivains)."
+  ],
+  "factions": [
+    {
+      "id": "kessar",
+      "fr": "Kessar",
+      "en": "Kessar",
+      "nickname_fr": "le Guichet",
+      "nickname_en": "the Till",
+      "former": "Régie du Haut-Sel"
+    },
+    {
+      "id": "ambre",
+      "fr": "l'Ambre",
+      "en": "Amber",
+      "nickname_fr": "les Bancs",
+      "nickname_en": "the Benches",
+      "former": "République d'Ambre"
+    },
+    {
+      "id": "trois_lames",
+      "fr": "les Trois Lames",
+      "en": "the Three Blades",
+      "houses": [
+        "Ferrande",
+        "Corvaine",
+        "Estoc"
+      ],
+      "former": "Maisons Hautes"
+    },
+    {
+      "id": "cordee",
+      "fr": "la Cordée",
+      "en": "the Cordee",
+      "former": "Ligue des Ponts"
+    },
+    {
+      "id": "sondeurs",
+      "fr": "les Sondeurs",
+      "en": "the Sounders",
+      "former": "Pilotie"
+    },
+    {
+      "id": "fermes_franches",
+      "fr": "les Fermes Franches",
+      "en": "the Free Steads",
+      "assembly_fr": "le Dit",
+      "assembly_en": "the Telling",
+      "former": "Fermes Libres de Givrefeu"
+    },
+    {
+      "id": "bordee",
+      "fr": "la Bordée",
+      "en": "the Broadside",
+      "former": "Confrérie de la Traîne"
+    }
+  ],
+  "places": [
+    [
+      "Vermillion",
+      "Vermillion"
+    ],
+    [
+      "la Vermeille",
+      "the Vermeil"
+    ],
+    [
+      "Ostrane",
+      "Ostrane"
+    ],
+    [
+      "Deux-Rives",
+      "Twinshore"
+    ],
+    [
+      "Givrefeu",
+      "Frostfire"
+    ],
+    [
+      "le Haut-Sel",
+      "Highsalt"
+    ],
+    [
+      "les Mille Piliers",
+      "the Thousand Pillars"
+    ],
+    [
+      "les Estrans",
+      "the Strands"
+    ],
+    [
+      "les Sept Miroirs",
+      "the Seven Mirrors"
+    ],
+    [
+      "la mer Fendue",
+      "the Cleft Sea"
+    ],
+    [
+      "la mer de Verre",
+      "the Glass Sea"
+    ],
+    [
+      "le Sillage",
+      "the Wake"
+    ],
+    [
+      "les Dormantes",
+      "the Sleepers"
+    ],
+    [
+      "les Esquilles",
+      "the Splinters"
+    ],
+    [
+      "les Rocs",
+      "the Rocks"
+    ],
+    [
+      "le Miroir-Mort",
+      "Dead Mirror"
+    ],
+    [
+      "le Miroir-Blanc",
+      "White Mirror"
+    ],
+    [
+      "le Seuil",
+      "the Sill"
+    ],
+    [
+      "les Dents",
+      "the Teeth"
+    ],
+    [
+      "la Gorge",
+      "the Gullet"
+    ],
+    [
+      "les Veines",
+      "the Veins"
+    ],
+    [
+      "la Descente des Nuées",
+      "the Cloudfall"
+    ],
+    [
+      "la Brèche aux Salines",
+      "Saltgap"
+    ],
+    [
+      "la Porte Basse",
+      "Low Gate"
+    ],
+    [
+      "le Pas du Condamné",
+      "Deadman's Step"
+    ],
+    [
+      "la Cordillère du Couchant",
+      "the Sunset Range"
+    ],
+    [
+      "la Cordillère du Levant",
+      "the Sunrise Range"
+    ],
+    [
+      "le Trône-Fumant",
+      "the Smoking Throne"
+    ],
+    [
+      "la Sourde",
+      "the Hush"
+    ],
+    [
+      "la Nuit de la Sourde",
+      "the Hush's Night"
+    ],
+    [
+      "la Blanche-Morte",
+      "the Deadwhite"
+    ],
+    [
+      "les Souffleurs",
+      "the Breathers"
+    ],
+    [
+      "les Courants-Montants",
+      "the Risers"
+    ],
+    [
+      "la Côte des Os",
+      "the Bone Coast"
+    ],
+    [
+      "les Lèvres",
+      "the Lips"
+    ],
+    [
+      "les Marches de l'Ambre",
+      "the Amber Steps"
+    ],
+    [
+      "la Chaîne",
+      "the Chain"
+    ],
+    [
+      "l'Ambre (fleuve)",
+      "the Amber (river)"
+    ],
+    [
+      "la Rive d'Ambre",
+      "Amber Shore"
+    ],
+    [
+      "la Rive Haute",
+      "High Shore"
+    ],
+    [
+      "les Sources-Mères",
+      "the Mother Springs"
+    ],
+    [
+      "la Grande Calotte",
+      "the Great Cap"
+    ],
+    [
+      "la Traverse de Suie",
+      "Soot Road"
+    ],
+    [
+      "les Chaudières",
+      "the Cauldrons"
+    ],
+    [
+      "les Veilleurs",
+      "the Watchers"
+    ],
+    [
+      "la Furieuse",
+      "the Fury"
+    ],
+    [
+      "les Sandres",
+      "the Blacksands"
+    ],
+    [
+      "Tête-Ardente",
+      "Emberhead"
+    ]
+  ],
+  "cities": [
+    [
+      "Souffleterre",
+      "Blowhold"
+    ],
+    [
+      "Miroir",
+      "Mirror"
+    ],
+    [
+      "Hauteporte",
+      "Highgate"
+    ],
+    [
+      "Trois-Fours",
+      "Three Kilns"
+    ],
+    [
+      "Port-Salin",
+      "Saltport"
+    ],
+    [
+      "Miellane",
+      "Miellane"
+    ],
+    [
+      "Chenaie",
+      "Oakyard"
+    ],
+    [
+      "Seuil-Neuf",
+      "Newsill"
+    ],
+    [
+      "Marches-d'Ambre",
+      "Amberstep"
+    ],
+    [
+      "Hautfer",
+      "Highiron"
+    ],
+    [
+      "Corvelande",
+      "Corvelande"
+    ],
+    [
+      "Roc-aux-Dents",
+      "Toothrock"
+    ],
+    [
+      "la Haute-Table",
+      "the High Table"
+    ],
+    [
+      "Pont-Mère",
+      "Motherbridge"
+    ],
+    [
+      "Cime-aux-Tambours",
+      "Drumcrest"
+    ],
+    [
+      "Basse-Sourde",
+      "Lowhush"
+    ],
+    [
+      "Hautroc",
+      "Highrock"
+    ],
+    [
+      "Gorge-Gardée",
+      "Gulletwatch"
+    ],
+    [
+      "Veine-Close",
+      "Closevein"
+    ],
+    [
+      "Perle",
+      "Pearl"
+    ],
+    [
+      "Suie-Havre",
+      "Soothaven"
+    ],
+    [
+      "le Champ du Dit",
+      "the Telling Field"
+    ],
+    [
+      "Port-Sans-Roi",
+      "Kingless Port"
+    ]
+  ],
+  "peoples_and_species": [
+    [
+      "Saliers",
+      "Salters"
+    ],
+    [
+      "Vieux-Sel",
+      "Old Salt"
+    ],
+    [
+      "Poumons-courts",
+      "Shortlungs"
+    ],
+    [
+      "Perchés",
+      "the Perched"
+    ],
+    [
+      "Marégens",
+      "Tidefolk"
+    ],
+    [
+      "Dormantins",
+      "Sleeper divers"
+    ],
+    [
+      "Rivains",
+      "Shorefolk"
+    ],
+    [
+      "Lacustres",
+      "Lakers"
+    ],
+    [
+      "Ambrins",
+      "Amberfolk"
+    ],
+    [
+      "Hauts-Riviens",
+      "Highshorers"
+    ],
+    [
+      "Givrins",
+      "Frostfolk"
+    ],
+    [
+      "gens du Sillage",
+      "Wakefolk"
+    ],
+    [
+      "Eyrins (injure : les Mues)",
+      "Eyrins (slur: Sheds)"
+    ],
+    [
+      "Susurs",
+      "Susurs"
+    ]
+  ],
+  "dragons_and_stone": [
+    [
+      "vouivre",
+      "wyvern"
+    ],
+    [
+      "drake",
+      "drake"
+    ],
+    [
+      "dragon vrai",
+      "true dragon"
+    ],
+    [
+      "pierre vive",
+      "quickstone"
+    ],
+    [
+      "pierre rouge",
+      "red quickstone"
+    ],
+    [
+      "pierre blanche",
+      "white quickstone"
+    ],
+    [
+      "pierre grise",
+      "grey quickstone"
+    ],
+    [
+      "pierre bleue",
+      "blue quickstone"
+    ],
+    [
+      "pierre noire",
+      "black quickstone"
+    ],
+    [
+      "terres vives",
+      "quicklands"
+    ],
+    [
+      "terres mortes",
+      "deadlands"
+    ],
+    [
+      "l'Aîné",
+      "the Elder"
+    ],
+    [
+      "nichée",
+      "clutch"
+    ],
+    [
+      "sang-de-mer",
+      "seablood"
+    ],
+    [
+      "saison rouge",
+      "red season"
+    ],
+    [
+      "sang-vif",
+      "quickblood"
+    ],
+    [
+      "éclat",
+      "shard"
+    ],
+    [
+      "le débordement",
+      "the overflow"
+    ],
+    [
+      "la trace",
+      "the trace"
+    ],
+    [
+      "la dette",
+      "the debt"
+    ],
+    [
+      "tailleur de vif",
+      "quickcutter"
+    ]
+  ],
+  "events": [
+    [
+      "la Dernière Marée",
+      "the Last Tide"
+    ],
+    [
+      "Prendre le Large",
+      "Taking to Sea"
+    ],
+    [
+      "la Montaison",
+      "the Red Run"
+    ],
+    [
+      "le Sabordage",
+      "the Scuttling"
+    ],
+    [
+      "le Coup de filet",
+      "the Haul"
+    ],
+    [
+      "la Marée des Cent Coques",
+      "the Hundred-Hull Tide"
+    ],
+    [
+      "la Voie Neuve",
+      "the New Line"
+    ],
+    [
+      "Lever le Fond",
+      "Raising the Deep"
+    ],
+    [
+      "le Solde (fête)",
+      "the Settling (festival)"
+    ],
+    [
+      "le Royaume Entier",
+      "the Whole Kingdom"
+    ],
+    [
+      "l'Échéance (nom savant de la Dernière Marée, employé par les lettrés et la Parenté)",
+      "the Reckoning (scholarly name of the Last Tide)"
+    ]
+  ],
+  "laws_and_institutions": [
+    [
+      "les Douze Parts",
+      "the Twelve Shares"
+    ],
+    [
+      "les Maîtres de l'Eau",
+      "the Water Masters"
+    ],
+    [
+      "Loi du Souffle",
+      "Law of Breath"
+    ],
+    [
+      "Règle des Mues",
+      "Rule of Sheds"
+    ],
+    [
+      "Charte de l'Eau",
+      "Water Charter"
+    ],
+    [
+      "Règle de l'Écrit",
+      "Rule of Writ"
+    ],
+    [
+      "Succession à l'Épreuve",
+      "Succession by Trial"
+    ],
+    [
+      "Droit de défi",
+      "Right of Challenge"
+    ],
+    [
+      "Loi de l'Hôte",
+      "Guest Law"
+    ],
+    [
+      "Loi des Trois Jours",
+      "Three Days' Law"
+    ],
+    [
+      "la descente",
+      "the lowering"
+    ],
+    [
+      "le Grand Nœud",
+      "the Great Knot"
+    ],
+    [
+      "Droit d'échouage",
+      "Right of Grounding"
+    ],
+    [
+      "Loi de la Glace qui Parle",
+      "Law of the Speaking Ice"
+    ],
+    [
+      "l'Accord du Sillage",
+      "the Wake Accord"
+    ]
+  ],
+  "money": [
+    [
+      "écu",
+      "shield"
+    ],
+    [
+      "sou",
+      "bit"
+    ],
+    [
+      "bon du rail",
+      "rail scrip"
+    ]
+  ],
+  "dragon_kinds": [
+    {
+      "fr": "Téphra",
+      "en": "Tephra",
+      "character_fr": "le Rancunier",
+      "character_en": "the Grudging",
+      "former": "braise"
+    },
+    {
+      "fr": "Nimbe",
+      "en": "Nimbus",
+      "character_fr": "l'Orgueilleux",
+      "character_en": "the Proud",
+      "former": "orage"
+    },
+    {
+      "fr": "Hadal",
+      "en": "Hadal",
+      "character_fr": "le Possessif",
+      "character_en": "the Possessive",
+      "former": "abysse"
+    },
+    {
+      "fr": "Horst",
+      "en": "Horst",
+      "character_fr": "l'Intransigeant",
+      "character_en": "the Unbending",
+      "former": "faille"
+    },
+    {
+      "fr": "Sérac",
+      "en": "Serac",
+      "character_fr": "le Scrupuleux",
+      "character_en": "the Exacting",
+      "former": "givre"
+    }
+  ],
+  "beliefs": [
+    [
+      "le Dû",
+      "the Due"
+    ],
+    [
+      "le Compte",
+      "the Tally"
+    ],
+    [
+      "la Mesure",
+      "the Measure"
+    ],
+    [
+      "les Deux Sens",
+      "the Two Ways"
+    ],
+    [
+      "l'Astre prêteur",
+      "the Lending Star"
+    ],
+    [
+      "l'astre pâle",
+      "the pale star"
+    ],
+    [
+      "le Raccord",
+      "the Mending"
+    ],
+    [
+      "les Couseurs",
+      "the Menders"
+    ],
+    [
+      "le Décousu",
+      "the Unstitched"
+    ],
+    [
+      "la Trêve",
+      "the Truce"
+    ],
+    [
+      "la Lâchée",
+      "the Loosing"
+    ],
+    [
+      "le Giron",
+      "the Fold"
+    ],
+    [
+      "le Chœur",
+      "the Choir"
+    ],
+    [
+      "la Parenté",
+      "the Kinship"
+    ],
+    [
+      "l'Endormi",
+      "the Sleeper-Below"
+    ],
+    [
+      "la Pesée des Sources",
+      "the Weighing of Springs"
+    ],
+    [
+      "la Nuit des Lanternes",
+      "the Night of Lanterns"
+    ],
+    [
+      "la Marche",
+      "the Walk"
+    ],
+    [
+      "le Jour des Bornes",
+      "Marker Day"
+    ],
+    [
+      "le Premier Soleil",
+      "First Sun"
+    ],
+    [
+      "le Jour du Bilan",
+      "Reckoning Day"
+    ]
+  ],
+  "ages": [
+    [
+      "L'Âge d'azur",
+      "The Azure Age"
+    ],
+    [
+      "L'Âge d'écume",
+      "The Foam Age"
+    ],
+    [
+      "L'Âge de nacre",
+      "The Pearl Age"
+    ],
+    [
+      "L'Âge de sel",
+      "The Salt Age"
+    ],
+    [
+      "L'Âge vermeil",
+      "The Vermeil Age"
+    ]
+  ],
+  "months": [
+    [
+      "Vive-Eau",
+      "Springtide"
+    ],
+    [
+      "Frai",
+      "Spawning"
+    ],
+    [
+      "Mer-Belle",
+      "Fairsea"
+    ],
+    [
+      "Pleine-Mer",
+      "Highwater"
+    ],
+    [
+      "Lune-Rousse",
+      "Russetmoon"
+    ],
+    [
+      "Carmin",
+      "Carmine"
+    ],
+    [
+      "Mer-Rendue",
+      "Yielding"
+    ],
+    [
+      "Houle",
+      "Swell"
+    ],
+    [
+      "Embruns",
+      "Spindrift"
+    ],
+    [
+      "Lune-Longue",
+      "Longmoon"
+    ],
+    [
+      "Lune-Pâle",
+      "Palemoon"
+    ],
+    [
+      "Eaux-Neuves",
+      "Newwater"
+    ]
+  ],
+  "chapters": [
+    [
+      "Basses Eaux",
+      "Low Water"
+    ],
+    [
+      "Sang-de-Mer",
+      "Seablood"
+    ],
+    [
+      "Eaux Captives",
+      "Captive Waters"
+    ],
+    [
+      "Grand Frais",
+      "Gale Warning"
+    ],
+    [
+      "Lames de Fond",
+      "Groundswell"
+    ],
+    [
+      "Mer Croisée",
+      "Cross Sea"
+    ],
+    [
+      "le Chalut (fil)",
+      "the Trawl (thread)"
+    ],
+    [
+      "le Brûlot (fil)",
+      "the Fireship (thread)"
+    ],
+    [
+      "Mer de Verre (quête isolée)",
+      "Glass Sea (side quest)"
+    ]
+  ],
+  "chapter_stages": [
+    [
+      "Larguer",
+      "Cast Off"
+    ],
+    [
+      "Tenir le cap",
+      "Hold Course"
+    ],
+    [
+      "Essuyer le grain",
+      "Weather the Squall"
+    ],
+    [
+      "Toucher terre",
+      "Landfall"
+    ]
+  ],
+  "characters": [
+    [
+      "Bess",
+      "Tailleuse de vif"
+    ],
+    [
+      "Rikk",
+      "Pisteur eyrin"
+    ],
+    [
+      "Anselme Dorn",
+      "Lettré de la Parenté"
+    ],
+    [
+      "Corvin Halde",
+      "Directeur général de Kessar"
+    ],
+    [
+      "Maud Kessar",
+      "Ingénieure, détentrice d'une Part"
+    ],
+    [
+      "Ansel Rusk",
+      "Capitaine de concession"
+    ],
+    [
+      "Yma Tarsal",
+      "Maîtresse de l'Eau"
+    ],
+    [
+      "Silas Orme",
+      "Juriste"
+    ],
+    [
+      "Ysolde Ferrande",
+      "Héritière de la maison Ferrande"
+    ],
+    [
+      "Brune Corvaine",
+      "Héritière de la maison Corvaine"
+    ],
+    [
+      "Mahaut Estoc",
+      "Héritière de la maison Estoc"
+    ],
+    [
+      "Tavi des Tambours",
+      "Ancienne de Cime-aux-Tambours"
+    ],
+    [
+      "Oren du Delta",
+      "Chef de clan marchand"
+    ],
+    [
+      "Siss",
+      "Messager susur"
+    ],
+    [
+      "Edda Marne",
+      "Maîtresse pilote"
+    ],
+    [
+      "Coll Varech",
+      "Naufrageur"
+    ],
+    [
+      "Halvar",
+      "Diseur des Fermes Franches"
+    ],
+    [
+      "Signe",
+      "Fermière"
+    ],
+    [
+      "Isha Vell",
+      "Capitaine, voix de la Bordée"
+    ]
+  ],
+  "dragon_names": [
+    [
+      "Vieille-Braise",
+      "Old Ember",
+      "Téphra"
+    ],
+    [
+      "Le Fanal",
+      "The Beacon",
+      "Téphra"
+    ],
+    [
+      "La Retenue",
+      "The Withheld",
+      "Sérac"
+    ],
+    [
+      "Blanc-Silence",
+      "Whitehush",
+      "Sérac"
+    ],
+    [
+      "L'Entier",
+      "The Whole One",
+      "Horst"
+    ],
+    [
+      "L'Aïeul des Cimes",
+      "Grandfather Crest",
+      "Nimbe"
+    ],
+    [
+      "La Preneuse",
+      "The Taker",
+      "Hadal"
+    ],
+    [
+      "L'Endormi",
+      "The Sleeper-Below",
+      "Téphra (mort)"
+    ]
+  ],
+  "main_plot": [
+    [
+      "Je ne suis pas d'ici",
+      "Not From Here"
+    ],
+    [
+      "Ce n'est pas à moi",
+      "Not Mine"
+    ],
+    [
+      "D'autres l'ont porté",
+      "Others Bore It"
+    ],
+    [
+      "Ils sont devenus eux",
+      "They Became Them"
+    ],
+    [
+      "La dette court toujours",
+      "The Debt Still Runs"
+    ],
+    [
+      "les Garants",
+      "the Sureties"
+    ],
+    [
+      "le gage",
+      "the pledge"
+    ],
+    [
+      "la Galerie Neuf",
+      "Gallery Nine"
+    ]
+  ],
+  "parts": [
+    [
+      "Amont",
+      "Upstream"
+    ],
+    [
+      "Estran",
+      "Strand"
+    ],
+    [
+      "Grand Large",
+      "Far Offing"
+    ]
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "layer": 2,
+  "title": "Ressources naturelles",
+  "status": "validated",
+  "scarcity_level": "L'ordinaire suffit mais il est mal réparti : chaque ensemble manque d'au moins une ressource vitale. La pierre vive est présente dans chaque foyer en petits éclats ; ce sont les grandes quantités, celles du rail et des fonderies, qui sont rares et qui s'épuisent. La hausse de son prix touche donc tous les habitants.",
+  "rare_materials": [
+    {
+      "resource": "Pierre vive",
+      "origin": "Un dragon vrai transforme lentement le sous-sol de son territoire. En quelques siècles, la roche se charge d'un minéral actif. La variété dépend du type de dragon.",
+      "deposit_types": [
+        {
+          "type": "Terres mortes",
+          "description": "Anciens territoires de dragons morts ou partis. Extraction sans danger draconique, mais gisement fini qui ne se renouvelle plus."
+        },
+        {
+          "type": "Terres vives",
+          "description": "Territoires de dragons vivants. Le gisement croît encore. Y creuser provoque le dragon, ses drakes et ses vouivres."
+        }
+      ],
+      "varieties": [
+        {
+          "name": "Pierre rouge",
+          "dragon": "Téphra",
+          "property": "Brûle très longtemps, très chaud, sans fumée. Combustible du rail, des forges et des fonderies.",
+          "locations": [
+            "Haut-Sel, autour des Souffleurs (terres mortes de l'Endormi, en voie d'épuisement)",
+            "Givrefeu, sous la Grande Calotte : terres mortes d'un très ancien Téphra, le plus grand gisement intact du monde, mais enfoui sous la glace que tient un Sérac vivant",
+            "Le Sillage, Tête-Ardente (terres vives du Fanal)",
+            "Cordillère du Couchant, Trône-Fumant (terres vives de Vieille-Braise)"
+          ]
+        },
+        {
+          "name": "Pierre blanche",
+          "dragon": "Sérac",
+          "property": "Produit un froid durable. Conserve vivres, glace et remèdes ; permet le transport de denrées fraîches.",
+          "locations": [
+            "Givrefeu, calotte et fjords du nord (terres vives des deux Séracs)",
+            "Glaciers de la Cordillère du Levant (terres mortes, petites)"
+          ]
+        },
+        {
+          "name": "Pierre grise",
+          "dragon": "Horst",
+          "property": "Libère une onde de choc à la percussion. Charges de mine, de carrière et de siège.",
+          "locations": [
+            "Rift de Deux-Rives, le long des Lèvres (terres vives et mortes mêlées)"
+          ]
+        },
+        {
+          "name": "Pierre bleue",
+          "dragon": "Nimbe",
+          "property": "Retient la foudre et la rend d'un coup ou lentement.",
+          "locations": [
+            "Sommets des Mille Piliers (terres vives)",
+            "Crêtes de la Rive Haute (terres mortes, rares)"
+          ]
+        },
+        {
+          "name": "Pierre noire",
+          "dragon": "Hadal",
+          "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.",
+          "locations": [
+            "Veines des Estrans (terres vives de la Preneuse)",
+            "Fond de la mer Fendue (terres mortes, inaccessibles sans pierre noire)"
+          ]
+        }
+      ],
+      "strategic_value": "La pierre rouge en grande quantité conditionne le rail et la grande métallurgie. Les cinq variétés font partie de la vie courante ; leur renchérissement est une crise du quotidien.",
+      "supply_chain": "Pierre rouge : extraite en galeries autour des Souffleurs, chargée sur wagons, consommée sur le plateau ou descendue par la Brèche aux Salines et la Descente des Nuées. Les autres variétés sont récoltées par de petites équipes en terres vives, à haut risque, et vendues au poids.",
+      "daily_use": "Usage quotidien de tous les habitants : chaufferettes et poêles (rouge), glacières (blanche), coins à fendre (grise), lampes (bleue), lests et flotteurs (noire). Vendue à l'éclat chez les tailleurs de vif. Détail en 09-technology.json.",
+      "game_use": "Matière des énigmes et du combat."
+    },
+    {
+      "resource": "Perles des Dormantes",
+      "strategic_value": "Monnaie de prestige ; plongée en apnée dans les lagons.",
+      "supply_chain": "Atolls, puis comptoirs des Estrans."
+    },
+    {
+      "resource": "Bois rares des Mille Piliers",
+      "strategic_value": "Ébène-fer imputrescible pour quilles et traverses ; bois parfumés.",
+      "supply_chain": "Abattage en gouffre, hissage par câble, flottage sur la basse Sourde."
+    },
+    {
+      "resource": "Obsidienne de Givrefeu",
+      "strategic_value": "Lames très tranchantes, outils de chirurgie, verre.",
+      "supply_chain": "Carrières des Veilleurs et de la Traverse de Suie."
+    }
+  ],
+  "mineral_deposits": [
+    {
+      "resource": "Sel gemme",
+      "locations": [
+        {
+          "region": "Haut-Sel, Miroir-Blanc",
+          "controller": "",
+          "abundance": "illimitée",
+          "extraction_method": "découpe en dalles à la surface, en saison sèche"
+        }
+      ],
+      "strategic_value": "Conservation des vivres partout dans le monde.",
+      "dependencies": [
+        "transport par la Brèche aux Salines ou la Descente des Nuées"
+      ],
+      "supply_chain": "Dalles chargées sur laineux ou wagons, descendues vers les deux côtes. Abondant mais cher à descendre."
+    },
+    {
+      "resource": "Sel marin",
+      "locations": [
+        {
+          "region": "Estrans, marais salants des bancs hauts",
+          "controller": "",
+          "abundance": "forte, saisonnière",
+          "extraction_method": "évaporation ; dépend du soleil et de la marée"
+        }
+      ],
+      "strategic_value": "Concurrent direct du sel gemme, proche des consommateurs.",
+      "dependencies": [
+        "été sec"
+      ],
+      "supply_chain": "Récolte d'été, cabotage vers Deux-Rives et les Mille Piliers."
+    },
+    {
+      "resource": "Cuivre, étain, argent",
+      "locations": [
+        {
+          "region": "Cordillère du Couchant et bords du Haut-Sel",
+          "controller": "",
+          "abundance": "forte",
+          "extraction_method": "mines de filon en haute altitude"
+        }
+      ],
+      "strategic_value": "Bronze, monnaie, câbles.",
+      "dependencies": [
+        "bois d'étayage importé",
+        "vivres importés"
+      ],
+      "supply_chain": "Fonderies du plateau alimentées en pierre rouge, lingots vers les deux côtes."
+    },
+    {
+      "resource": "Fer",
+      "locations": [
+        {
+          "region": "Rive Haute (Deux-Rives)",
+          "controller": "",
+          "abundance": "forte",
+          "extraction_method": "mines à ciel ouvert et galeries"
+        },
+        {
+          "region": "Givrefeu, sables noirs",
+          "controller": "",
+          "abundance": "moyenne",
+          "extraction_method": "lavage des sables"
+        }
+      ],
+      "strategic_value": "Armes, outils, rails. Le Haut-Sel n'en a pas.",
+      "dependencies": [
+        "combustible : la Rive Haute brûle du charbon de bois faute de pierre rouge"
+      ],
+      "supply_chain": "Barres et rails vers le Seuil, puis par mer."
+    },
+    {
+      "resource": "Soufre",
+      "locations": [
+        {
+          "region": "Haut-Sel, Givrefeu, le Sillage",
+          "controller": "",
+          "abundance": "forte",
+          "extraction_method": "ramassage autour des fumerolles"
+        }
+      ],
+      "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : Kessar en consomme de plus en plus.",
+      "dependencies": [],
+      "supply_chain": "Local."
+    },
+    {
+      "resource": "Nitrates",
+      "locations": [
+        {
+          "region": "Côte des Os (Ostrane)",
+          "controller": "",
+          "abundance": "forte",
+          "extraction_method": "grattage des croûtes du désert"
+        }
+      ],
+      "strategic_value": "Engrais des terres pauvres et salaison des viandes. Personne n'a songé à en faire une poudre : dans ce monde, c'est la pierre grise qui propulse.",
+      "dependencies": [
+        "eau apportée par bateau"
+      ],
+      "supply_chain": "Ports de la côte ouest."
+    },
+    {
+      "resource": "Charbon",
+      "locations": [],
+      "strategic_value": "Quasi absent du monde : seulement tourbe (nord de Deux-Rives) et lignite pauvre. Cette absence rend la pierre rouge indispensable au rail.",
+      "dependencies": [],
+      "supply_chain": ""
+    }
+  ],
+  "agricultural_zones": [
+    {
+      "zone": "Sept Miroirs (Deux-Rives)",
+      "production": "Blé, orge, légumes ; rendements très élevés sur cendre volcanique. Grenier du monde, excédentaire.",
+      "exports_to": [
+        "Estrans",
+        "Haut-Sel",
+        "Givrefeu"
+      ]
+    },
+    {
+      "zone": "Rive d'Ambre",
+      "production": "Élevage laitier, vergers, miel, lin, chanvre."
+    },
+    {
+      "zone": "Côtes de la mer Fendue",
+      "production": "Vin, huile d'olive, fruits secs."
+    },
+    {
+      "zone": "Rive Haute",
+      "production": "Chevaux, moutons, seigle."
+    },
+    {
+      "zone": "Mille Piliers",
+      "production": "Riz en terrasses sur les sommets, épices, thé, plantes médicinales ; guano des grottes comme engrais. Autosuffisant, peu d'excédent faute de terres plates."
+    },
+    {
+      "zone": "Haut-Sel",
+      "production": "Laineux, tubercules d'altitude près de la Blanche-Morte : assez pour les Vieux-Sel. Les villes minières dépendent du grain importé."
+    },
+    {
+      "zone": "Estrans",
+      "production": "Pêche, coquillages, crabe marcheur, agneau de pré salé, algues. Déficitaire en grain."
+    },
+    {
+      "zone": "Givrefeu",
+      "production": "Pêche, baleine, phoque, moutons ; légumes dans les Chaudières. Fortement déficitaire."
+    },
+    {
+      "zone": "Le Sillage",
+      "production": "Canne à sucre, épices, fruits ; sols volcaniques riches sur les îles hautes."
+    }
+  ],
+  "timber_resources": [
+    {
+      "resource": "Chêne de marine",
+      "region": "Rive d'Ambre",
+      "status": "Surexploité : les grands fûts se font rares."
+    },
+    {
+      "resource": "Bois durs et ébène-fer",
+      "region": "Mille Piliers",
+      "status": "Abondant mais très difficile à sortir des gouffres."
+    },
+    {
+      "resource": "Résineux",
+      "region": "Nord de Deux-Rives",
+      "status": "Abondant, éloigné des chantiers."
+    },
+    {
+      "resource": "Aucun bois",
+      "region": "Haut-Sel, Estrans, Givrefeu",
+      "status": "Dépendance totale à l'importation ; bois flotté à Givrefeu."
+    }
+  ],
+  "water_sources": [
+    {
+      "region": "Haut-Sel",
+      "status": "Rare. La Blanche-Morte, quelques sources chaudes, neige des cordillères. Qui tient l'eau tient le plateau."
+    },
+    {
+      "region": "Estrans",
+      "status": "Rare. Citernes de pluie sur les Rocs, sources sous-marines connues des seuls pilotes."
+    },
+    {
+      "region": "Dormantes",
+      "status": "Pluie seulement."
+    },
+    {
+      "region": "Côte des Os",
+      "status": "Aucune : brouillard capté par filets, eau livrée par mer."
+    },
+    {
+      "region": "Ailleurs",
+      "status": "Abondante."
+    }
+  ],
+  "critical_dependencies": [
+    {
+      "dependent_entity": "Haut-Sel",
+      "resource_needed": "Grain",
+      "supplier": "Sept Miroirs, par le Seuil, les Estrans et la Descente des Nuées",
+      "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus les affame."
+    },
+    {
+      "dependent_entity": "Haut-Sel",
+      "resource_needed": "Fer et bois",
+      "supplier": "Rive Haute (fer), Mille Piliers et Rive d'Ambre (bois)",
+      "vulnerability": "Pas de rail ni d'étais de mine sans importation."
+    },
+    {
+      "dependent_entity": "Deux-Rives",
+      "resource_needed": "Pierre rouge, cuivre, étain, argent",
+      "supplier": "Haut-Sel",
+      "vulnerability": "Sa métallurgie plafonne au charbon de bois ; aucun rail possible sans pierre rouge."
+    },
+    {
+      "dependent_entity": "Estrans",
+      "resource_needed": "Bois de marine, pierre, grain",
+      "supplier": "Rive d'Ambre, Mille Piliers, Sept Miroirs",
+      "vulnerability": "Une flotte se renouvelle tous les vingt ans ; les chênaies d'Ambre s'épuisent."
+    },
+    {
+      "dependent_entity": "Mille Piliers",
+      "resource_needed": "Fer et sel",
+      "supplier": "Rive Haute, Haut-Sel ou Estrans",
+      "vulnerability": "Outils et conserves dépendent de la mer ou de la Descente des Nuées."
+    },
+    {
+      "dependent_entity": "Givrefeu",
+      "resource_needed": "Grain et bois",
+      "supplier": "Sept Miroirs, nord de Deux-Rives",
+      "vulnerability": "Ports du nord fermés six mois ; stocks d'hiver vitaux. En échange, l'île recouvre le plus grand gisement de pierre rouge intact du monde, sous la glace d'un Sérac vivant."
+    },
+    {
+      "dependent_entity": "Tous",
+      "resource_needed": "Sel",
+      "supplier": "Haut-Sel ou Estrans",
+      "vulnerability": "Deux fournisseurs concurrents ; un mauvais été aux Estrans fait flamber le prix du sel gemme."
+    }
+  ],
+  "depletion_risks": [
+    {
+      "resource": "Pierre rouge des terres mortes du Haut-Sel",
+      "horizon": "Une génération de réserves",
+      "consequence": "Pousse les exploitants vers les terres vives, donc vers les dragons vivants."
+    },
+    {
+      "resource": "Chêne de marine de la Rive d'Ambre",
+      "horizon": "Deux à trois décennies",
+      "consequence": "Tension sur les flottes des Estrans ; report sur les bois des Mille Piliers."
+    },
+    {
+      "resource": "Pêche des Estrans",
+      "horizon": "En cours",
+      "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; la disette de fin d'été s'aggrave. Cause réelle en 13-secrets.json."
+    }
+  ]
+}

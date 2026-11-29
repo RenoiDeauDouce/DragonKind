@@ -1,0 +1,319 @@
+{
+  "layer": 9,
+  "title": "Techniques et pouvoir draconique",
+  "status": "validated",
+  "sources_of_extraordinary_capability": [
+    {
+      "source": "Les dragons vrais",
+      "who": "Téphra, Nimbe, Hadal, Horst, Sérac",
+      "nature": "Innée. Chacun produit son événement sur son territoire."
+    },
+    {
+      "source": "La pierre vive",
+      "who": "Tous les habitants, au quotidien",
+      "nature": "Matière-outil : active, instable, qui se consomme."
+    },
+    {
+      "source": "Le sang-vif",
+      "who": "Grail, et lui seul",
+      "nature": "Inné, incompris, sans maître pour l'enseigner."
+    }
+  ],
+  "quickstone": {
+    "name_fr": "Pierre vive",
+    "name_en": "Quickstone",
+    "what_it_is": "Minerai que seuls les dragons vrais produisent. Un dragon qui vit plusieurs siècles au même endroit transforme la roche sous lui ; cette roche garde une part de ce qu'il est. On la trouve uniquement dans le sol d'un territoire de dragon, vivant (terres vives) ou mort (terres mortes).",
+    "appearance": "Caillou terne traversé de veines colorées, qui continue d'agir tout seul.",
+    "unit": "L'éclat : morceau de la taille d'une noix à celle d'un poing. Un éclat se vide à mesure qu'il sert, puis devient une scorie inerte.",
+    "varieties": [
+      {
+        "stone": "rouge",
+        "dragon": "Téphra",
+        "in_hand": "Reste brûlante",
+        "daily_use": "Chaufferettes, poêles, plaques de cuisson, forges de village",
+        "industrial_use": "Combustible du rail et des hauts fourneaux",
+        "puzzle_use": "Fondre la glace, allumer, chauffer un mécanisme",
+        "combat_use": "Lame chauffée, projectile incendiaire"
+      },
+      {
+        "stone": "blanche",
+        "dragon": "Sérac",
+        "in_hand": "Reste glacée",
+        "daily_use": "Glacières, conservation des vivres et des remèdes, compresses",
+        "industrial_use": "Transport de denrées fraîches",
+        "puzzle_use": "Geler une surface d'eau pour passer, figer un mécanisme",
+        "combat_use": "Ralentir, rendre un sol glissant"
+      },
+      {
+        "stone": "grise",
+        "dragon": "Horst",
+        "in_hand": "Vibre, éclate au choc",
+        "daily_use": "Coins à fendre le bois et la pierre, cloches sans battant",
+        "industrial_use": "Charges de mine et de carrière ; propulseur des armes à feu",
+        "puzzle_use": "Briser une paroi fissurée, déclencher une dalle à distance",
+        "combat_use": "Charge de choc, déséquilibrer"
+      },
+      {
+        "stone": "bleue",
+        "dragon": "Nimbe",
+        "in_hand": "Crépite, retient la foudre",
+        "daily_use": "Lampes, allume-feu",
+        "industrial_use": "Signaux lumineux le long du rail",
+        "puzzle_use": "Alimenter un mécanisme, relier deux points par un arc",
+        "combat_use": "Décharge, éblouissement"
+      },
+      {
+        "stone": "noire",
+        "dragon": "Hadal",
+        "in_hand": "Pèse ou s'allège selon la profondeur",
+        "daily_use": "Lests et flotteurs de pêche, seaux de puits, contrepoids",
+        "industrial_use": "Plongée, renflouage",
+        "puzzle_use": "Faire monter ou couler une plateforme, équilibrer un contrepoids",
+        "combat_use": "Entraver, alourdir"
+      }
+    ],
+    "in_daily_life": "La pierre vive est partout, en petites quantités : chaque foyer a ses éclats, achetés chez un tailleur de vif. Un éclat rouge de ménage coûte environ 1 sou et dure une semaine. Ce qui est rare et qui s'épuise, ce sont les grandes quantités : le rail en brûle des wagons entiers. La hausse des prix touche donc tout le monde, et pas seulement Kessar.",
+    "in_game": "Matière des énigmes et du combat. Objets à charges limitées, que l'on recharge avec des éclats trouvés ou achetés. L'équipement permet de tenir tête aux adversaires, jamais de les dominer.",
+    "interaction_rule": {
+      "principle": "La pierre vive et le sang-vif viennent de la même source et réagissent l'un à l'autre.",
+      "same_kind": "Amplification : un registre employé près d'une pierre de la même espèce double de force et risque d'emballer la pierre.",
+      "other_kind": "Étouffement : un registre employé près d'une pierre d'une autre espèce faiblit ou s'éteint.",
+      "consequences": [
+        "Grail ne peut pas user du pouvoir sans réfléchir dans un lieu habité, puisque chaque maison contient des éclats.",
+        "Ses poursuivants apprennent à l'encercler de pierres mêlées pour l'éteindre, ce qui oblige à se battre à l'épée.",
+        "Une énigme peut demander d'amplifier un mécanisme ou d'étouffer un danger en choisissant la bonne pierre."
+      ]
+    }
+  },
+  "quickblood": {
+    "name_fr": "Sang-vif",
+    "name_en": "Quickblood",
+    "bearer": "Grail seul. Aucun peuple humain n'a de don draconique.",
+    "understanding": "Mystérieux pour tous, lui compris. Les règles ci-dessous sont celles du monde ; leur origine est en 13-secrets.json.",
+    "registers": [
+      {
+        "kind": "Téphra",
+        "starting": true,
+        "traversal": "Supporter chaleur et braises",
+        "combat": "Embraser",
+        "at_mastery": "Pluie de lave"
+      },
+      {
+        "kind": "Sérac",
+        "starting": false,
+        "traversal": "Geler une surface d'eau",
+        "combat": "Figer, faire glisser",
+        "at_mastery": "Comètes de glace"
+      },
+      {
+        "kind": "Horst",
+        "starting": false,
+        "traversal": "Briser un obstacle",
+        "combat": "Onde de choc",
+        "at_mastery": "Séisme"
+      },
+      {
+        "kind": "Nimbe",
+        "starting": false,
+        "traversal": "Planer sur les ascendances",
+        "combat": "Foudre",
+        "at_mastery": "Orage sec"
+      },
+      {
+        "kind": "Hadal",
+        "starting": false,
+        "traversal": "Plonger longtemps",
+        "combat": "Pression, entraves",
+        "at_mastery": "Trombes"
+      }
+    ],
+    "starting_register_note": "Grail commence avec le registre du Téphra, l'espèce de l'Endormi, le dragon mort du Haut-Sel. C'est la première énigme de son passé.",
+    "acquisition": "Un registre s'acquiert en rencontrant et en affrontant un dragon vrai de l'espèce, dans l'ordre que le joueur choisit. Affronter le second Téphra ou le second Sérac ne donne pas de registre nouveau : cela porte le registre déjà acquis à sa pleine maîtrise.",
+    "costs": [
+      {
+        "name": "Le débordement",
+        "description": "Le pouvoir monte avec l'usage et l'émotion. Passé un seuil, il agit seul : mauvais registre, mauvaise cible."
+      },
+      {
+        "name": "La trace",
+        "description": "Chaque usage se perçoit de loin. Les Eyrins le sentent, les vouivres et drakes de l'espèce accourent, et toute pierre vive à proximité se dérègle : une arme à feu part seule, une chaudière s'emballe, une lampe éclate.",
+        "design_role": "Cause interne des ennemis qui progressent au rythme du héros : plus il use du pouvoir, mieux on le suit et mieux on s'équipe contre lui."
+      },
+      {
+        "name": "La dette",
+        "description": "Appeler un dragon n'est pas le commander : il vient avec sa volonté et son caractère. Chaque appel laisse à Grail un malus temporaire, à l'image du caractère du dragon appelé."
+      }
+    ],
+    "debt_maluses": [
+      {
+        "kind": "Téphra",
+        "character": "Rancunier",
+        "malus": "La rancune : le seuil de débordement reste abaissé ; le pouvoir déborde plus vite."
+      },
+      {
+        "kind": "Nimbe",
+        "character": "Orgueilleux",
+        "malus": "La préséance : les autres registres sont refusés tant que la dette dure."
+      },
+      {
+        "kind": "Hadal",
+        "character": "Possessif",
+        "malus": "La saisie : une part de l'équipement ou des éclats est retenue."
+      },
+      {
+        "kind": "Horst",
+        "character": "Intransigeant",
+        "malus": "Tout ou rien : plus d'usage partiel, chaque emploi du pouvoir coûte son prix entier."
+      },
+      {
+        "kind": "Sérac",
+        "character": "Scrupuleux",
+        "malus": "La lettre : le corps s'engourdit ; la durée du malus est exacte et ne peut être abrégée par aucun moyen."
+      }
+    ],
+    "debt_design_note": "Les valeurs et durées relèvent du réglage du jeu ; seule la nature de chaque malus est fixée ici.",
+    "hard_limits": [
+      "Ne soigne pas autrui",
+      "Ne permet pas de voler librement, seulement de planer",
+      "Ne crée pas de pierre vive",
+      "Ne lit pas les pensées",
+      "Ne commande pas un dragon",
+      "N'égale jamais un dragon vrai"
+    ],
+    "countermeasures": [
+      "Encerclement par des pierres d'autres espèces",
+      "Eyrins pisteurs",
+      "Filets et entraves de pierre noire",
+      "Attirer une vouivre ou un drake de l'espèce contre lui"
+    ],
+    "progression_axes": [
+      {
+        "axis": "Le corps",
+        "content": "Épée, escalade, monte, navigation, pilotage ; s'améliore par la pratique."
+      },
+      {
+        "axis": "Le sang-vif",
+        "content": "Registres gagnés face aux dragons ; maîtrise gagnée à l'usage."
+      },
+      {
+        "axis": "Les liens",
+        "content": "Chaque croyance sur Grail confirmée ou réfutée ouvre ou ferme une faction (voir 08-culture.json, beliefs_about_grail)."
+      }
+    ]
+  },
+  "dragon_quests": {
+    "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant : rencontrer le dragon, puis l'affronter. Aucune n'est générée. Leur cadre figure dans les étapes des chapitres (11-tensions.json) et dans la trame (13-secrets.json) ; le détail de chaque quête reste à écrire.",
+    "order": "Libre.",
+    "reward": "Le registre de l'espèce s'il manque encore, et le droit d'appeler ce dragon."
+  },
+  "true_dragons": {
+    "living_count": 7,
+    "distribution": [
+      {
+        "kind": "Téphra",
+        "count": 2,
+        "territories": [
+          "Trône-Fumant (Cordillère du Couchant)",
+          "Tête-Ardente (le Sillage)"
+        ]
+      },
+      {
+        "kind": "Sérac",
+        "count": 2,
+        "territories": [
+          "Sous la Grande Calotte (Givrefeu)",
+          "Fjords du nord (Givrefeu)"
+        ]
+      },
+      {
+        "kind": "Horst",
+        "count": 1,
+        "territories": [
+          "Rift de Deux-Rives"
+        ]
+      },
+      {
+        "kind": "Nimbe",
+        "count": 1,
+        "territories": [
+          "Au-dessus des Mille Piliers"
+        ]
+      },
+      {
+        "kind": "Hadal",
+        "count": 1,
+        "territories": [
+          "Veines des Estrans"
+        ]
+      }
+    ],
+    "dead": [
+      {
+        "name": "L'Endormi",
+        "kind": "Téphra",
+        "territory": "Les Souffleurs, Haut-Sel",
+        "note": "Ses terres mortes sont le grand gisement de pierre rouge de Kessar."
+      }
+    ],
+    "speech": "Ils comprennent les humains mais ne parlent pas. Les Eyrins lisent leurs humeurs ; Grail perçoit leur intention comme une sensation.",
+    "names": "Voir 12-npcs.json.",
+    "lifespan": "Plusieurs millénaires. La Preneuse retenait déjà la mer à l'Âge d'azur."
+  },
+  "technology": {
+    "established": [
+      "Hauts fourneaux à pierre rouge",
+      "Rail à vapeur sur le Haut-Sel (environ 2 200 km de voies)",
+      "Imprimerie en Ambre",
+      "Voiliers de haute mer",
+      "Tables de marée et sondage",
+      "Moulins à marée aux Estrans",
+      "Ponts de corde et câbles porteurs aux Mille Piliers",
+      "Chauffage par le sol à Givrefeu"
+    ],
+    "recent_and_unstable": [
+      "Armes à feu propulsées à la pierre grise (un raté sur six, un accident sur trente)",
+      "Signaux lumineux à pierre bleue le long du rail"
+    ],
+    "absent": [
+      "Navires à vapeur : une chaudière s'emballe en mer",
+      "Télégraphe",
+      "Vol mécanique : on ne vole qu'à dos de vouivre"
+    ],
+    "firearms_near_quickblood": "Une arme à feu à moins d'une vingtaine de pas d'un usage du sang-vif se dérègle : elle part seule ou éclate si le registre est Horst, elle fait long feu sinon.",
+    "wyvern_riding": "Une vouivre se dresse dès l'œuf et ne porte que celui qu'elle a connu en naissant. Environ 950 montures dressées dans le monde.",
+    "navigation": "La boussole s'affole près des terres vives ; on navigue aux amers, à la sonde et aux tables.",
+    "medicine": "Plantes des Mille Piliers, chirurgie à l'obsidienne, conservation à la pierre blanche. Aucun soin surnaturel.",
+    "innovation_centers": [
+      {
+        "place": "Souffleterre",
+        "field": "Ingénieurs du rail et des fonderies ; arsenaux de Trois-Fours"
+      },
+      {
+        "place": "Miellane",
+        "field": "Imprimeurs, juristes, cartographes"
+      },
+      {
+        "place": "Pont-Mère",
+        "field": "Câbles, ponts, dressage des vouivres"
+      },
+      {
+        "place": "Hautroc",
+        "field": "Hydrographes et pilotes"
+      }
+    ],
+    "regional_gaps": "Kessar a une génération d'avance en mécanique. La Rive Haute forge mieux que quiconque mais refuse le rail. Les Mille Piliers et Givrefeu importent presque tout leur métal."
+  },
+  "ripple_effects": {
+    "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de Lever le Fond.",
+    "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'tailleur de vif est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
+    "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Kessar est née de cette équation.",
+    "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et asservis. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
+    "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la Mesure.",
+    "hard_constraints": [
+      "Un humain ne peut pas tuer seul un dragon vrai",
+      "Aucun pouvoir ne traverse les distances : il faut voyager",
+      "La mort est définitive",
+      "Un secret reste un secret : aucune divination"
+    ]
+  }
+}

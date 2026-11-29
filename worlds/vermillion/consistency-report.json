@@ -1,0 +1,125 @@
+{
+  "title": "Audit de cohérence entre couches",
+  "date": "2026-11-29",
+  "status": "Aucun point critique ouvert.",
+  "checks_passed": [
+    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (Kessar 1,3 %, Ambre 0,6 %, Trois Lames 0,7 %, Sondeurs 0,3 %). Cordée et Fermes Franches n'ont que des milices de défense.",
+    "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Deux-Rives concordent entre les couches 3 et 4.",
+    "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
+    "Ressources et armées : fer des Trois Lames, chevaux de la Rive Haute, bois de marine de l'Ambre, vouivres des Perchés.",
+    "Routes : le grain, la pierre rouge, le fer et le bois suivent des voies praticables décrites en couche 1.",
+    "Chronologie : toutes les dates relatives des couches 3 à 7 concordent avec les années de la couche 10 (1202, 1207, 1222, 1227, 1232, 1235, 1240, 1242, 1245).",
+    "Âges des personnages : Grail né en 1228, l'année de la Galerie Neuf ; Maud a connu Ilsa ; Tavi avait 45 ans au Sabordage ; les héritières ont passé l'Épreuve à 18 ans.",
+    "Chaque rivalité présente a une racine historique ; chaque faction et chaque personnage a au moins un secret assorti d'un chemin de découverte.",
+    "Liste de contrôle du skill : salaires de référence, voix culturelles, faune, saisons, voix des personnages, profils réactifs, calendrier, mode du monde."
+  ],
+  "issues_found_and_fixed": [
+    {
+      "severity": "critique",
+      "issue": "La couche 1 annonçait quelques dizaines de dragons vrais, la couche 9 en fixe sept.",
+      "layers": [
+        1,
+        9
+      ],
+      "fix": "Couche 1 alignée sur sept."
+    },
+    {
+      "severity": "critique",
+      "issue": "Kessar a besoin de pierre rouge, mais les dragons vivants de Givrefeu sont des Séracs, qui produisent de la pierre blanche.",
+      "layers": [
+        2,
+        4,
+        9,
+        11
+      ],
+      "fix": "Sous la calotte dorment les terres mortes d'un très ancien Téphra, le plus grand gisement rouge intact ; pour l'atteindre, il faut percer la glace que tient un Sérac vivant. Le dilemme du chapitre Eaux Captives en sort renforcé."
+    },
+    {
+      "severity": "important",
+      "issue": "La route du nord entrait dans les Estrans par un côté que la couche 1 ne décrivait pas.",
+      "layers": [
+        1,
+        6
+      ],
+      "fix": "Ajout du Haut-Fond du Nord, franchissable à pleine mer par les fonds plats."
+    },
+    {
+      "severity": "important",
+      "issue": "Nourrir 2,5 millions de personnes par une seule route de montagne n'était pas crédible.",
+      "layers": [
+        2,
+        6
+      ],
+      "fix": "Les Vieux-Sel se suffisent ; seules les villes minières (0,8 million) dépendent du grain importé, soit environ 160 000 tonnes par an par une Descente déjà saturée."
+    },
+    {
+      "severity": "important",
+      "issue": "La Preneuse devait être vivante il y a plus de douze siècles.",
+      "layers": [
+        1,
+        9,
+        13
+      ],
+      "fix": "Longévité des dragons vrais portée explicitement à plusieurs millénaires."
+    },
+    {
+      "severity": "mineur",
+      "issue": "Sept dragons pour cinq registres.",
+      "layers": [
+        9
+      ],
+      "fix": "Le second Téphra et le second Sérac donnent la pleine maîtrise du registre."
+    },
+    {
+      "severity": "mineur",
+      "issue": "La pierre noire du fond de la mer Fendue supposait un Hadal de plus.",
+      "layers": [
+        2
+      ],
+      "fix": "Classée en terres mortes."
+    }
+  ],
+  "open_points_for_the_author": [
+    {
+      "point": "Risque résiduel par rapport au NoGo",
+      "detail": "La structure région, dragon, registre rappelle la boucle donjon, boss, objet des Zelda N64, et les cinq espèces recoupent des éléments classiques (feu, glace, terre, foudre, eau).",
+      "mitigations_in_place": [
+        "aucun donjon obligatoire",
+        "ordre libre",
+        "les dragons ne sont pas tués",
+        "chaque registre vient avec une dette",
+        "l'issue de chaque chapitre varie",
+        "les registres servent le récit par les révélations"
+      ],
+      "suggestion": "Veiller, à la conception des niveaux, à ce qu'un registre ne soit jamais une simple clé ouvrant la zone suivante."
+    },
+    {
+      "point": "Ordre libre et découpage en parties",
+      "detail": "L'ordre n'est libre qu'à l'intérieur de chaque partie si le jeu sort en trois volets."
+    },
+    {
+      "point": "Fin du jeu",
+      "detail": "Trois pistes consignées, aucune fixée."
+    }
+  ],
+  "second_pass": {
+    "date": "2026-11-29",
+    "method": "Contrôle par script des identifiants et des renvois sur les 18 fichiers, puis relecture croisée.",
+    "structural_result": "Aucune référence cassée : factions, personnages, dragons, chapitres et parties concordent.",
+    "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
+    "fixed": [
+      "Durée de la soumission du Haut-Sel : vingt-cinq ans et non vingt.",
+      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Marégens sont ceux qui sont restés.",
+      "Langues : trois branches d'un même parler ancien, et non trois familles.",
+      "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
+      "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
+      "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
+      "Formulation des visées de Kessar sur Givrefeu alignée sur le gisement rouge sous la glace."
+    ],
+    "still_open": [
+      "Le détail des sept quêtes de dragon reste à écrire.",
+      "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
+      "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux."
+    ]
+  }
+}

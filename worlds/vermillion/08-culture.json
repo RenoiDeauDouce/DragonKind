@@ -1,0 +1,839 @@
+{
+  "layer": 8,
+  "title": "Culture et religion",
+  "status": "validated",
+  "principles": {
+    "no_active_gods": "Aucun dieu n'intervient dans Vermillion. Les dragons sont un fait observable que chaque peuple interprète.",
+    "no_prophecy": "Aucune croyance n'annonce ni n'attend qui que ce soit. Grail n'est attendu par personne.",
+    "belief_definition": "Une croyance est le fait de tenir une proposition pour vraie sans preuve absolue. Elle désigne à la fois l'attitude de celui qui croit et le contenu de ce qui est cru.",
+    "belief_structure": [
+      "savoir : ce qui est observé ou mesuré",
+      "contenu cru : la proposition tenue pour vraie, qualifiée (dogme, foi, conviction, certitude, opinion, créance, préjugé, superstition)",
+      "attitudes : le degré et la forme d'adhésion selon les groupes",
+      "preuve possible : ce qui ferait basculer la croyance en savoir ou la détruirait",
+      "usages : gestes, fêtes, tabous et lois, chacun rattaché au contenu, à une attitude ou à la preuve"
+    ],
+    "true_status": "Le statut réel de chaque croyance (vraie, fausse, vraie en partie) figure en 13-secrets.json et n'apparaît jamais ici.",
+    "character_rule": "Chaque peuple a fini par ressembler à son créancier : pour écrire un personnage, partir du trait de caractère du dragon lié."
+  },
+  "common_root": {
+    "name_fr": "Le Dû",
+    "name_en": "The Due",
+    "description": "Très ancienne religion unique dont chaque peuple humain a gardé un morceau. Proposition commune : quelque chose est dû, et le monde punit quand on ne le rend pas. Les cinq sanctions correspondent aux cinq espèces de dragons vrais ; la plupart des humains ne font pas ce rapprochement.",
+    "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Saliers), ancien du pilier (Perchés), maître pilote (Marégens), notaire ou témoin de serment (Rivains), Diseur (Givrins).",
+    "shared_questions": [
+      "D'où vient le monde ?",
+      "Où vont les morts ?",
+      "Qu'est-ce qu'une faute ?",
+      "Comment la répare-t-on ?",
+      "Qui tient le compte ?"
+    ],
+    "shared_calendar": {
+      "moon": "Douze lunes de 30 jours ; l'année s'ouvre à la grande marée de printemps (Vive-Eau).",
+      "season_of_settling": "La saison rouge, des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, est partout le temps où l'on règle ses dettes. Elle s'achève par la fête du Solde. Chaque peuple la célèbre à sa manière : Pesée des Sources, compte des bols, Jour des Bornes, Jour du Bilan, Nuit des Lanternes.",
+      "other_dates": "La Marche des Marégens a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Givrins tombe à la fin de Lune-Pâle.",
+      "detail": "Calendrier complet en 10-history.json."
+    },
+    "shared_rites_of_passage": [
+      {
+        "rite": "Naissance",
+        "common_form": "On inscrit l'enfant au compte.",
+        "variants": {
+          "Saliers": "Première gorgée, bue au nom d'un parrain d'eau.",
+          "Perchés": "L'enfant est porté au mât du sommet.",
+          "Marégens": "Né « sous telle marée », qui devient son second nom.",
+          "Rivains": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
+          "Givrins": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+        }
+      },
+      {
+        "rite": "Âge adulte",
+        "common_form": "On devient capable de devoir.",
+        "variants": {
+          "Saliers": "Première dette d'eau contractée en son nom.",
+          "Perchés": "Tendre seul une corde entre deux piliers.",
+          "Marégens": "Traverser un banc à pied entre deux marées.",
+          "Rivains": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
+          "Givrins": "Passer seul une nuit de la longue nuit."
+        }
+      },
+      {
+        "rite": "Engagement",
+        "common_form": "On lie deux comptes.",
+        "variants": {
+          "Saliers": "Partage d'une source.",
+          "Perchés": "Un pont est tendu entre les deux clans.",
+          "Marégens": "Deux coques amarrées bord à bord pendant une marée.",
+          "Rivains": "Contrat ou serment, pain rompu à deux.",
+          "Givrins": "Annonce au Dit, devant tous."
+        }
+      },
+      {
+        "rite": "Dette soldée",
+        "common_form": "On ferme un compte en public.",
+        "variants": {
+          "Saliers": "L'encoche est grattée de la tablette de sel.",
+          "Perchés": "Le nœud est défait de la cordelette.",
+          "Marégens": "« Rendu au flot » : on jette une pièce à la mer.",
+          "Rivains": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
+          "Givrins": "Le Diseur retire la dette de la récitation."
+        }
+      },
+      {
+        "rite": "Mort",
+        "common_form": "On rend le corps au créancier.",
+        "variants": {
+          "Saliers": "Ensevelis dans le sel, qui les garde.",
+          "Perchés": "Descendus au fond du gouffre.",
+          "Marégens": "Confiés au jusant sur un banc.",
+          "Rivains": "Enterrés face à l'autre rive.",
+          "Givrins": "Sous un tas de pierres, jamais dans un trou."
+        }
+      }
+    ]
+  },
+  "dragon_kinds": [
+    {
+      "former": "braise",
+      "name_fr": "Téphra",
+      "name_en": "Tephra",
+      "character": "Rancunier",
+      "character_en": "Grudging",
+      "behavior": "Patient, n'oublie aucune offense, se venge tard.",
+      "event": "Pluie de lave",
+      "stone": "pierre rouge",
+      "linked_people": "Saliers"
+    },
+    {
+      "former": "orage",
+      "name_fr": "Nimbe",
+      "name_en": "Nimbus",
+      "character": "Orgueilleux",
+      "character_en": "Proud",
+      "behavior": "Susceptible, exige la préséance.",
+      "event": "Orages secs, tempêtes",
+      "stone": "pierre bleue",
+      "linked_people": "Perchés"
+    },
+    {
+      "former": "abysse",
+      "name_fr": "Hadal",
+      "name_en": "Hadal",
+      "character": "Possessif",
+      "character_en": "Possessive",
+      "behavior": "Prend, garde, ne rend jamais.",
+      "event": "Trombes en meute",
+      "stone": "pierre noire",
+      "linked_people": "Marégens"
+    },
+    {
+      "former": "faille",
+      "name_fr": "Horst",
+      "name_en": "Horst",
+      "character": "Intransigeant",
+      "character_en": "Unbending",
+      "behavior": "Tout ou rien, ne tolère aucun arrangement.",
+      "event": "Secousses franches",
+      "stone": "pierre grise",
+      "linked_people": "Rivains"
+    },
+    {
+      "former": "givre",
+      "name_fr": "Sérac",
+      "name_en": "Serac",
+      "character": "Scrupuleux",
+      "character_en": "Exacting",
+      "behavior": "S'en tient à la lettre, au mot près.",
+      "event": "Comètes de glace (événement draconique, sans lien avec la Trêve)",
+      "stone": "pierre blanche",
+      "linked_people": "Givrins"
+    }
+  ],
+  "civilizations": [
+    {
+      "name": "Saliers",
+      "belief_name": "Le Compte",
+      "due": {
+        "creditor": "Le plateau",
+        "owed": "L'eau",
+        "sanction": "La sécheresse, quand la source tarit",
+        "dragon": "Téphra, le Rancunier (l'Endormi, mort)"
+      },
+      "knowledge": "L'eau du plateau est rare et se mesure. La chaleur des Souffleurs vient d'un dragon mort dont on a trouvé les os.",
+      "believed_content": {
+        "type": "conviction",
+        "text": "Toute eau prise crée une dette, que le plateau réclame un jour à celui qui a bu ou à ses enfants."
+      },
+      "attitudes": [
+        {
+          "group": "Vieux-Sel",
+          "type": "conviction"
+        },
+        {
+          "group": "Enfants des villes minières",
+          "type": "opinion"
+        },
+        {
+          "group": "Poumons-courts",
+          "type": "préjugé",
+          "note": "Y voient une superstition de bergers."
+        }
+      ],
+      "possible_proof": "Une source qui baisse, ou non, après un abus.",
+      "usages": [
+        {
+          "name": "La dette dite",
+          "from": "contenu",
+          "description": "Avant de boire, on nomme à voix haute celui à qui l'on doit la gorgée."
+        },
+        {
+          "name": "Le murmure",
+          "from": "attitude",
+          "description": "Les enfants des villes minières la disent à voix basse, les Poumons-courts l'omettent : cela suffit à savoir qui est qui à une table."
+        },
+        {
+          "name": "La Pesée des Sources",
+          "from": "preuve",
+          "description": "Chaque année, à la saison rouge, les Maîtres de l'Eau mesurent les sources en public. Toute baisse est attribuée à un débiteur nommé. La croyance prend l'allure d'un savoir ; c'est la source du pouvoir des Maîtres."
+        },
+        {
+          "name": "La Première Dalle",
+          "from": "contenu",
+          "description": "Fête d'ouverture de la saison du sel : la première dalle découpée est rendue au lac."
+        }
+      ],
+      "taboos": [
+        "Verser de l'eau par terre"
+      ],
+      "answers": {
+        "origin": "Le plateau a prêté son eau aux premiers venus.",
+        "dead": "Dans le sel, qui garde tout.",
+        "fault": "Prendre sans compter.",
+        "repair": "Rendre, avec intérêt, en public.",
+        "keeper": "Les Maîtres de l'Eau."
+      },
+      "gender_roles": "Le droit d'eau se transmet par les femmes ; les troupeaux par les hommes.",
+      "art_architecture": "Maisons de blocs de sel et de brique crue, basses, à cour fermée. Tissages de laine à motifs comptés.",
+      "education": "Comptes et mesures appris tôt ; écoles du rail chez Kessar.",
+      "voice": {
+        "proverbs": [
+          "L'eau se souvient de qui l'a bue.",
+          "Qui compte mal boit seul.",
+          "Le sel garde, le vent emporte.",
+          "On ne doit jamais rien à un homme d'en bas : il ne saurait pas le réclamer."
+        ],
+        "metaphor_sources": "Dettes, mesures, soif, sel, souffle.",
+        "conversational_rituals": {
+          "greeting": "« Tu as bu ? » ; réponse : le nom de celui à qui l'on doit sa dernière gorgée.",
+          "deal_closing": "On boit chacun une gorgée de la gourde de l'autre.",
+          "disagreement": "Pince-sans-rire : « C'est un compte possible. »"
+        },
+        "formality_gradient": "Modéré : on s'adresse aux Maîtres de l'Eau par leur titre, aux autres par leur nom.",
+        "verbal_taboos": [
+          "Ne jamais dire qu'on a soif devant un étranger",
+          "Ne pas annoncer un chiffre qu'on ne peut pas prouver"
+        ]
+      }
+    },
+    {
+      "name": "Kessar",
+      "belief_name": "La Mesure",
+      "relation_to_due": "Négation du Dû : rien n'est dû, tout s'achète. C'est ce qui rend Kessar scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
+      "knowledge": "Tonnages extraits, horaires, salaires.",
+      "believed_content": {
+        "type": "dogme",
+        "text": "Tout se compte ; un dragon est un gisement qui marche ; les réserves suffiront."
+      },
+      "attitudes": [
+        {
+          "group": "Ingénieurs",
+          "type": "certitude"
+        },
+        {
+          "group": "Les Douze Parts",
+          "type": "opinion",
+          "note": "Intéressée ; en doutent en privé."
+        },
+        {
+          "group": "Mineurs",
+          "type": "créance",
+          "note": "Imposée ; récitée sans adhésion."
+        }
+      ],
+      "possible_proof": "Le chiffre réel des réserves.",
+      "usages": [
+        {
+          "name": "Le Tableau",
+          "from": "contenu",
+          "description": "Dans chaque gare, les chiffres du jour sont affichés. On se salue par un nombre : « Combien ? — Douze wagons. »"
+        },
+        {
+          "name": "La signature",
+          "from": "attitude",
+          "description": "Un ingénieur signe ses chiffres de son nom. Les Parts ne parlent qu'en chiffres ronds."
+        },
+        {
+          "name": "Le Livre fermé",
+          "from": "preuve",
+          "description": "Le chiffre des réserves est le seul qui ne s'affiche jamais. Le dogme interdit l'à-peu-près partout, sauf là où le compte exact le détruirait."
+        },
+        {
+          "name": "Le Jour du Bilan",
+          "from": "contenu",
+          "description": "Lecture publique des comptes et distribution des primes, à la saison rouge."
+        }
+      ],
+      "taboos": [
+        "L'à-peu-près",
+        "Parler de dette envers autre chose qu'un créancier humain"
+      ],
+      "voice": {
+        "proverbs": [
+          "Ce qui ne se pèse pas ne se paie pas.",
+          "Un train à l'heure vaut dix prières.",
+          "Rien n'est dû : tout a un prix."
+        ],
+        "metaphor_sources": "Rail, horaires, rendement, pression, tonnage.",
+        "conversational_rituals": {
+          "greeting": "« Combien ? » suivi du chiffre du jour.",
+          "deal_closing": "Signature et tampon.",
+          "disagreement": "« Le chiffre dit autre chose. »"
+        },
+        "formality_gradient": "Par grade : on nomme la fonction avant la personne.",
+        "verbal_taboos": [
+          "Le mot « épuisement »"
+        ]
+      }
+    },
+    {
+      "name": "Perchés",
+      "belief_name": "Les Deux Sens",
+      "due": {
+        "creditor": "La cime",
+        "owed": "La préséance : la première part de toute chose monte au sommet, et rien ne se bâtit plus haut que le mât d'offrande.",
+        "sanction": "Les tempêtes",
+        "dragon": "Nimbe, l'Orgueilleux"
+      },
+      "knowledge": "Un dragon niche au-dessus des piliers et la foudre frappe les sommets.",
+      "believed_content": {
+        "type": "foi pour les morts, superstition pour l'offrande",
+        "text": "Les vivants montent, les morts descendent ; la cime reste clémente tant qu'on lui rend la première part."
+      },
+      "attitudes": [
+        {
+          "group": "Anciens",
+          "type": "foi"
+        },
+        {
+          "group": "Jeunes",
+          "type": "superstition"
+        },
+        {
+          "group": "Clans du delta",
+          "type": "opinion",
+          "note": "Sceptiques, mais ils paient l'offrande."
+        }
+      ],
+      "possible_proof": "Un sommet frappé ou épargné après une offrande oubliée.",
+      "usages": [
+        {
+          "name": "Jamais vers le bas",
+          "from": "contenu",
+          "description": "On ne tend rien à un vivant placé plus bas que soi : on descend à sa hauteur. Seuls les morts reçoivent d'en haut."
+        },
+        {
+          "name": "La part de la cime",
+          "from": "contenu",
+          "description": "Le premier bol de chaque récolte est porté au mât du sommet. Aucun toit ne dépasse le mât."
+        },
+        {
+          "name": "L'offrande déléguée",
+          "from": "attitude",
+          "description": "Les clans du delta paient des Susurs pour la monter à leur place, alors que les Susurs sont interdits de sommet la nuit."
+        },
+        {
+          "name": "Le compte des bols",
+          "from": "preuve",
+          "description": "Après chaque tempête, le clan cherche qui a manqué l'offrande, et il trouve toujours quelqu'un. La croyance ne peut donc jamais être réfutée."
+        },
+        {
+          "name": "La Nuit des Lanternes",
+          "from": "contenu",
+          "description": "À la saison rouge, on descend des lumières dans les gouffres pour les morts."
+        }
+      ],
+      "taboos": [
+        "Remonter un objet tombé au fond",
+        "Bâtir plus haut que le mât"
+      ],
+      "answers": {
+        "origin": "La cime a laissé monter les premiers.",
+        "dead": "En bas, au fond des gouffres.",
+        "fault": "Se servir avant la cime ; s'élever au-dessus d'elle.",
+        "repair": "Une offrande double, portée soi-même.",
+        "keeper": "L'ancien ou l'ancienne du pilier."
+      },
+      "gender_roles": "Anciens des deux sexes ; les ponts sont tissés par les femmes, tendus par les hommes.",
+      "art_architecture": "Bois et bambou en encorbellement, ponts de corde, tambours de signalisation, cordelettes à nœuds.",
+      "education": "Orale et par les nœuds ; apprentissage du vide dès l'enfance.",
+      "voice": {
+        "proverbs": [
+          "Un pont se tient par les deux bouts.",
+          "Qui se sert le premier tombe le premier.",
+          "Le fond ne rend rien.",
+          "On ne discute pas d'en bas."
+        ],
+        "metaphor_sources": "Hauteur, vide, nœuds, cordes, écho, équilibre.",
+        "conversational_rituals": {
+          "greeting": "On se place à la même hauteur avant de parler.",
+          "deal_closing": "Chacun noue un bout de la même corde.",
+          "disagreement": "On crie sa réplique vers le vide : l'écho « répond » à la place de l'offensé."
+        },
+        "formality_gradient": "Fort : on parle d'abord à celui qui se tient le plus haut.",
+        "verbal_taboos": [
+          "Nommer un mort sur un sommet",
+          "Dire « tomber » à propos d'un vivant"
+        ]
+      }
+    },
+    {
+      "name": "Marégens",
+      "belief_name": "L'Astre prêteur",
+      "due": {
+        "creditor": "L'astre pâle",
+        "owed": "La terre prêtée",
+        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine des Estrans est sous l'eau depuis ce jour.",
+        "dragon": "Hadal, le Possessif"
+      },
+      "knowledge": "Les tables de marée, exactes à quelques minutes ; l'existence de villes sous l'eau.",
+      "believed_content": {
+        "type": "créance (au double sens : croyance et titre de dette)",
+        "text": "Chaque marée est un prêt de l'astre pâle. La Dernière Marée fut la saisie d'une dette impayée."
+      },
+      "attitudes": [
+        {
+          "group": "Pêcheurs",
+          "type": "foi"
+        },
+        {
+          "group": "Maîtres pilotes",
+          "type": "opinion",
+          "note": "N'y croient guère et s'en servent."
+        }
+      ],
+      "possible_proof": "Ce que contiennent les villes englouties.",
+      "usages": [
+        {
+          "name": "Rien n'est donné",
+          "from": "contenu",
+          "description": "On ne dit pas « donner » mais « prêter jusqu'au flot ». Le droit d'échouage en découle : ce que le jusant laisse sur le sable est prêté au premier qui l'atteint."
+        },
+        {
+          "name": "La Marche",
+          "from": "contenu",
+          "description": "Aux grandes marées d'équinoxe, on va à pied jusqu'aux ruines et on y laisse une pièce, comme un intérêt."
+        },
+        {
+          "name": "Le relevé",
+          "from": "attitude",
+          "description": "Pendant que les pêcheurs prient, les pilotes profitent de la Marche pour mettre à jour leurs cartes des Veines."
+        },
+        {
+          "name": "Rien ne revient",
+          "from": "preuve",
+          "description": "Il est interdit de rapporter quoi que ce soit des ruines ou d'y creuser. L'usage empêche ainsi de vérifier le récit."
+        }
+      ],
+      "taboos": [
+        "Compter en jours et non en marées",
+        "Rapporter un objet des villes englouties"
+      ],
+      "answers": {
+        "origin": "L'astre pâle a découvert la terre pour un temps.",
+        "dead": "Au jusant, qui les emmène.",
+        "fault": "Garder au-delà du flot.",
+        "repair": "Rendre à la mer.",
+        "keeper": "Les maîtres pilotes."
+      },
+      "gender_roles": "Pilotes des deux sexes ; un navire porte le nom d'une aïeule.",
+      "art_architecture": "Bois importé et os de baleine ; cités serrées sur les Rocs ; tables de marée gravées.",
+      "education": "Lecture des tables et des cartes ; les cartes des Veines sont des secrets de famille.",
+      "voice": {
+        "proverbs": [
+          "Ce que le flot apporte, le jusant le compte.",
+          "Terre ferme, esprit lent.",
+          "On ne possède que ce qu'on peut emporter avant le flot.",
+          "Le brouillard n'a pas d'amis."
+        ],
+        "metaphor_sources": "Marées, prêts, sondes, bancs, brouillard.",
+        "conversational_rituals": {
+          "greeting": "« Bon flot. »",
+          "deal_closing": "« Jusqu'au flot » pour un prêt court, « jusqu'à la vive-eau » pour un long.",
+          "disagreement": "« La sonde dit moins. »"
+        },
+        "formality_gradient": "Faible, sauf envers un maître pilote à son bord.",
+        "verbal_taboos": [
+          "Dire « jamais » ou « toujours » : seule la mer le peut",
+          "Parler des cartes des Veines devant un terrien"
+        ]
+      }
+    },
+    {
+      "name": "Rivains",
+      "belief_name": "Le Raccord",
+      "due": {
+        "creditor": "L'autre rive",
+        "owed": "La promesse tenue en entier : ce qui a été promis à l'autre rive s'exécute au jour dit, sans retard ni rabais ; une promesse tenue à moitié compte comme rompue.",
+        "sanction": "La déchirure",
+        "dragon": "Horst, l'Intransigeant"
+      },
+      "knowledge": "Les deux rives s'écartent de quelques centimètres par an, et on le mesure.",
+      "believed_content": {
+        "type": "dogme",
+        "text": "Le monde était d'une pièce ; une promesse rompue l'a déchiré ; tenir sa parole le recoud."
+      },
+      "schism": "Les deux rives partagent le contenu et s'opposent sur ce qui prouve un engagement. Rive d'Ambre : seul l'écrit en fait foi. Rive Haute : seul le serment prononcé engage, et exiger un écrit est une insulte.",
+      "attitudes": [
+        {
+          "group": "Ambrins",
+          "type": "certitude",
+          "note": "Juridique."
+        },
+        {
+          "group": "Hauts-Riviens",
+          "type": "foi",
+          "note": "Foi jurée."
+        },
+        {
+          "group": "Lacustres",
+          "type": "opinion",
+          "note": "Tiède et pratique."
+        }
+      ],
+      "possible_proof": "Aucune sur l'origine de la déchirure, d'où le report de la preuve sur chaque engagement.",
+      "usages": [
+        {
+          "name": "Rompre à deux",
+          "from": "contenu",
+          "description": "On ne mange pas son pain sans en tendre la moitié."
+        },
+        {
+          "name": "Tout se signe",
+          "from": "attitude",
+          "description": "Rive d'Ambre : mariage, amitié, apprentissage ont leur contrat, et le notaire tient lieu d'officiant. Fondement de la Règle de l'Écrit."
+        },
+        {
+          "name": "La main sur la lame",
+          "from": "attitude",
+          "description": "Rive Haute : on jure devant témoins ; demander un écrit est une insulte qui ouvre le droit de défi."
+        },
+        {
+          "name": "La poignée et l'encoche",
+          "from": "attitude",
+          "description": "Lacs : une poignée de main, puis une entaille au montant de la porte, pour satisfaire les deux rives."
+        },
+        {
+          "name": "Le Jour des Bornes",
+          "from": "preuve",
+          "description": "À la saison rouge, on mesure l'écart de l'année, puis chaque paroisse désigne le Décousu, celui dont la parole rompue en serait la cause. Faute de prouver le dogme, on prouve une faute."
+        }
+      ],
+      "taboos": [
+        "Rompre le pain seul",
+        "Tenir une promesse à moitié"
+      ],
+      "answers": {
+        "origin": "Une seule terre, une seule parole.",
+        "dead": "En terre, face à l'autre rive.",
+        "fault": "La promesse rompue ou tenue à moitié.",
+        "repair": "L'exécution entière, plus un don à l'offensé.",
+        "keeper": "Le notaire (Ambre) ; les témoins du serment (Rive Haute)."
+      },
+      "clergy": "Les Couseurs, seule Église organisée du monde, divisée en deux obédiences qui ne se reconnaissent pas.",
+      "gender_roles": "Égalité devant le contrat sur la Rive d'Ambre ; l'Épreuve ouverte aux filles comme aux fils sur la Rive Haute ; fermes transmises aux fils autour des lacs.",
+      "art_architecture": "Pierre et brique ; halles et études de notaires (Ambre) ; forts à cour et écuries (Rive Haute) ; fermes à greniers sur pilotis (lacs).",
+      "education": "Écoles de ville et de notariat sur la Rive d'Ambre, les plus lettrés du monde ; éducation d'armes et de mémoire sur la Rive Haute.",
+      "voice": {
+        "proverbs": [
+          "Ce qui n'est pas écrit n'a pas eu lieu. (Ambre)",
+          "Le papier ne saigne pas. (Rive Haute)",
+          "Moitié tenue, toute rompue.",
+          "Le lac nourrit les deux rives et n'en épouse aucune. (lacs)"
+        ],
+        "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Lacustres : moissons, eau calme, vent.",
+        "conversational_rituals": {
+          "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Lacustres : on annonce son lac.",
+          "deal_closing": "Signature (Ambre) ; main sur la lame (Rive Haute) ; poignée et encoche (lacs).",
+          "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Hauts-Riviens : « Dis-le devant témoins. »"
+        },
+        "formality_gradient": "Fort sur la Rive Haute (rang et maison), moyen sur la Rive d'Ambre (fonction), faible autour des lacs.",
+        "verbal_taboos": [
+          "Dire « à peu près » d'une promesse",
+          "Rive Haute : demander « par écrit »"
+        ]
+      }
+    },
+    {
+      "name": "Givrins",
+      "belief_name": "La Trêve",
+      "due": {
+        "creditor": "Les Séracs",
+        "owed": "La glace intacte : on ne perce ni la calotte ni le sol gelé, jamais plus bas qu'un fer de bêche.",
+        "sanction": "La Lâchée : la glace relâche d'un coup l'eau qu'elle retenait, et la crue emporte la vallée et ses fermes.",
+        "dragon": "Sérac, le Scrupuleux"
+      },
+      "knowledge": "Les Séracs existent. Des crues ont suivi des percements. Des lacs se cachent sous la glace.",
+      "believed_content": {
+        "type": "conviction",
+        "text": "Les ancêtres ont conclu un marché : « nous laissons la glace entière, elle garde son eau »."
+      },
+      "attitudes": [
+        {
+          "group": "Le plus grand nombre",
+          "type": "certitude",
+          "note": "Tranquille, sans emphase."
+        },
+        {
+          "group": "Signataires de concessions",
+          "type": "opinion",
+          "note": "Contraire et affichée."
+        }
+      ],
+      "possible_proof": "La première mine ouverte sous la calotte.",
+      "usages": [
+        {
+          "name": "Pas plus bas que la bêche",
+          "from": "contenu",
+          "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres. Fondement de la Loi de la Glace qui Parle."
+        },
+        {
+          "name": "La cave",
+          "from": "attitude",
+          "description": "Les signataires de concessions se font creuser une cave, pour montrer qu'ils n'y croient plus."
+        },
+        {
+          "name": "Qui a creusé ?",
+          "from": "preuve",
+          "description": "Après chaque crue, on cherche le trou qui l'a provoquée. Les signataires sont soupçonnés les premiers."
+        },
+        {
+          "name": "Le Premier Soleil",
+          "from": "contenu",
+          "description": "Fin de la longue nuit ; le Diseur récite les termes de la Trêve, mot pour mot."
+        }
+      ],
+      "taboos": [
+        "Creuser",
+        "Se vanter, de peur d'attirer l'attention d'en haut"
+      ],
+      "answers": {
+        "origin": "Les ancêtres sont arrivés et ont demandé la permission.",
+        "dead": "Sous les pierres, à la surface.",
+        "fault": "Percer ; changer un mot à ce qui a été dit.",
+        "repair": "Reboucher, et le dire au Dit.",
+        "keeper": "Le Diseur."
+      },
+      "gender_roles": "La ferme revient à l'enfant qui reste, fils ou fille.",
+      "art_architecture": "Maisons de tourbe et de bois flotté, sans cave, chauffées par le sol. Récits récités, sculpture sur os.",
+      "education": "Mémoire : chaque enfant apprend la loi et les récits par cœur.",
+      "voice": {
+        "proverbs": [
+          "Il a fait un peu froid. (d'un hiver meurtrier)",
+          "Ce qui est dit est dit.",
+          "La glace entend.",
+          "Un mot de trop pèse plus qu'un hiver."
+        ],
+        "metaphor_sources": "Glace, silence, mots exacts, hiver, feu sous la terre.",
+        "conversational_rituals": {
+          "greeting": "Un silence, puis un constat sur le temps, toujours minimisé.",
+          "deal_closing": "On répète les termes mot pour mot, chacun son tour.",
+          "disagreement": "« Ce n'est pas tout à fait ce qui a été dit. »"
+        },
+        "formality_gradient": "Plat : on tutoie tout le monde, le Diseur compris.",
+        "verbal_taboos": [
+          "L'emphase et la vantardise",
+          "Reformuler une parole d'autrui au lieu de la citer"
+        ]
+      }
+    }
+  ],
+  "older_beliefs_outside_the_due": {
+    "note": "Eyrins et Susurs ne relèvent pas du Dû. Leurs croyances sont plus anciennes et presque inconnues des humains, parce que personne ne prend la peine d'écouter des peuples méprisés. Elles ignorent toutes deux l'idée de dette.",
+    "beliefs": [
+      {
+        "people": "Eyrins",
+        "belief_name_fr": "Le Giron",
+        "belief_name_en": "The Fold",
+        "knowledge": "Ils sentent où est leur Aîné, le dragon vrai de leur aire.",
+        "believed_content": {
+          "type": "foi",
+          "text": "Rien n'est dû parce que rien n'est séparé : la nichée vit dans le giron de l'Aîné, qui la garde."
+        },
+        "attitudes": [
+          {
+            "group": "Nichées libres",
+            "type": "certitude"
+          },
+          {
+            "group": "Eyrins des mines",
+            "type": "foi",
+            "note": "Éprouvée : l'Aîné est loin et ne vient pas."
+          }
+        ],
+        "possible_proof": "La réaction de l'Aîné le jour où l'on creuse son aire.",
+        "usages": [
+          {
+            "name": "À portée d'odeur",
+            "from": "contenu",
+            "description": "Une nichée ne s'éloigne jamais hors de portée d'odeur de son Aîné."
+          },
+          {
+            "name": "Le faux filon",
+            "from": "attitude",
+            "description": "Enrôlés dans les mines, les prospecteurs indiquent de faux filons pour détourner les galeries de l'aire."
+          },
+          {
+            "name": "Le tour de l'Aîné",
+            "from": "preuve",
+            "description": "Chaque jour, un veilleur va sentir si l'Aîné est toujours là. Le silence d'une aire est ce qu'ils craignent le plus."
+          }
+        ],
+        "human_ignorance": "Les humains croient que les Eyrins « servent » les dragons par peur."
+      },
+      {
+        "people": "Susurs",
+        "belief_name_fr": "Le Chœur",
+        "belief_name_en": "The Choir",
+        "knowledge": "Les routes souterraines, apprises par le chant.",
+        "believed_content": {
+          "type": "certitude, en réalité préjugé",
+          "text": "Le monde est un chant commencé avant tout le monde. Chacun en tient une partie ; rien n'est dû, il suffit de continuer. Leur mémoire chantée est complète."
+        },
+        "attitudes": [
+          {
+            "group": "Colonies des gouffres",
+            "type": "certitude"
+          },
+          {
+            "group": "Susurs au service des humains",
+            "type": "opinion",
+            "note": "Certains soupçonnent des parties perdues."
+          }
+        ],
+        "possible_proof": "Une voix perdue, donc un souvenir manquant.",
+        "usages": [
+          {
+            "name": "La partie",
+            "from": "contenu",
+            "description": "Chaque enfant reçoit une partie du chant à la naissance."
+          },
+          {
+            "name": "La reprise",
+            "from": "contenu",
+            "description": "À chaque mort, un héritier reprend la partie le jour même. Tuer un Susur détruit donc un souvenir."
+          },
+          {
+            "name": "Pas d'écriture",
+            "from": "preuve",
+            "description": "Ils refusent l'écriture, ce qui empêche toute vérification du chant."
+          }
+        ],
+        "human_ignorance": "Les humains n'entendent qu'une partie du chant et le prennent pour du bruit."
+      }
+    ]
+  },
+  "forbidden_belief": {
+    "name_fr": "La Parenté",
+    "name_en": "The Kinship",
+    "relation_to_due": "Le Dû poussé à son terme : le créancier a toujours été le même, et l'on doit aux dragons parce qu'on est de leur sang.",
+    "knowledge": "Des inscriptions que nul ne lit couvrent certaines roches du Haut-Sel.",
+    "believed_content": {
+      "type": "foi",
+      "text": "Humains et dragons furent parents. La proposition porte sur le passé : elle n'annonce personne."
+    },
+    "attitudes": [
+      {
+        "group": "Adeptes",
+        "type": "foi",
+        "note": "Clandestine."
+      },
+      {
+        "group": "Lettrés",
+        "type": "opinion",
+        "note": "Hypothèse prudente."
+      },
+      {
+        "group": "Autorités",
+        "type": "préjugé",
+        "note": "Condamnée sans examen."
+      }
+    ],
+    "possible_proof": "Le déchiffrement des inscriptions ; Grail.",
+    "usages": [
+      {
+        "name": "Deux doigts au poignet",
+        "from": "contenu",
+        "description": "Signe de reconnaissance, posé sur le pouls : « même sang »."
+      },
+      {
+        "name": "Ne rien brûler",
+        "from": "contenu",
+        "description": "Un adepte refuse d'utiliser la pierre vive."
+      },
+      {
+        "name": "Les estampages",
+        "from": "preuve",
+        "description": "Leur activité principale est de relever les inscriptions pour les déchiffrer. Ils chercheront à examiner Grail avant de le vénérer."
+      }
+    ],
+    "repression": "Kessar la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
+    "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
+  },
+  "beliefs_about_grail": [
+    {
+      "who": "Kessar",
+      "believed": "Il est un gisement qui marche.",
+      "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
+    },
+    {
+      "who": "Les Couseurs (le Raccord)",
+      "believed": "Il est une déchirure de plus.",
+      "confirmed_or_refuted_by": "Qu'il tienne ou rompe sa parole."
+    },
+    {
+      "who": "Les Perchés",
+      "believed": "Il porte ce qui doit rester à la cime.",
+      "confirmed_or_refuted_by": "Ce que fait le Nimbe en sa présence."
+    },
+    {
+      "who": "Les Marégens",
+      "believed": "Il est une dette que quelqu'un devra payer.",
+      "confirmed_or_refuted_by": "Ce que la mer rend ou reprend sur son passage."
+    },
+    {
+      "who": "Les Givrins",
+      "believed": "Il peut rompre la Trêve.",
+      "confirmed_or_refuted_by": "Ce que fait la glace quand il approche."
+    },
+    {
+      "who": "Les Saliers",
+      "believed": "Il est la dette de l'Endormi qui revient.",
+      "confirmed_or_refuted_by": "Ce que deviennent les sources sur son passage."
+    },
+    {
+      "who": "Les Eyrins",
+      "believed": "Il sent comme un Aîné.",
+      "confirmed_or_refuted_by": "Ce qu'il fait de cette ressemblance."
+    },
+    {
+      "who": "Les adeptes de la Parenté",
+      "believed": "Il est leur preuve.",
+      "confirmed_or_refuted_by": "Que sa vérité corresponde ou non à leur doctrine."
+    }
+  ],
+  "cultural_frictions": [
+    "Kessar exporte la Mesure : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
+    "Les deux obédiences des Couseurs se disputent les paroisses des lacs.",
+    "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues."
+  ]
+}

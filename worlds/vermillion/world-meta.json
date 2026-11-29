@@ -1,0 +1,229 @@
+{
+  "worldId": "vermillion",
+  "worldName": "Vermillion",
+  "projectName": "Dragonkind",
+  "language": "fr",
+  "worldMode": "fictional",
+  "genre": "Fantasy d'action-aventure",
+  "tone": "Haute en couleur et rapide, avec des enjeux politiques réels : aucune faction n'est entièrement bonne ou mauvaise",
+  "scale": "Trois continents (Ostrane, Deux-Rives, Givrefeu), une mer de hauts-fonds (les Estrans), un océan unique (la Vermeille), trois archipels ; cinq puissances",
+  "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
+  "hasSupernatural": true,
+  "supernaturalType": "magic",
+  "supernaturalNotes": "Pouvoir draconique. Les dragons sont des créatures vivantes encore présentes. Les reliefs et grands phénomènes sont originels ; les dragons vrais sont la cause unique de quelques événements spectaculaires (pluie de lave, comètes de glace, secousses franches, orages secs, trombes en meute).",
+  "generationSpeed": "collaborative",
+  "creationDate": "2026-11-28",
+  "calendar": {
+    "yearLength": 360,
+    "structure": "Douze lunes de 30 jours. L'année s'ouvre à la grande marée de printemps. Tous les noms de lunes viennent de la lune, de la mer ou de la Vermeille.",
+    "months": [
+      {
+        "number": 1,
+        "name": "Vive-Eau",
+        "name_en": "Springtide",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Grande marée de printemps ; la Marche des Marégens."
+      },
+      {
+        "number": 2,
+        "name": "Frai",
+        "name_en": "Spawning",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Les poissons fraient ; semailles à terre."
+      },
+      {
+        "number": 3,
+        "name": "Mer-Belle",
+        "name_en": "Fairsea",
+        "days": 30,
+        "season": "printemps",
+        "notes": "Mer calme ; meilleure saison de navigation."
+      },
+      {
+        "number": 4,
+        "name": "Pleine-Mer",
+        "name_en": "Highwater",
+        "days": 30,
+        "season": "été",
+        "notes": "Solstice d'été, sommet de l'année."
+      },
+      {
+        "number": 5,
+        "name": "Lune-Rousse",
+        "name_en": "Russetmoon",
+        "days": 30,
+        "season": "été",
+        "notes": "Moissons. La mer commence à rougir dans les derniers jours."
+      },
+      {
+        "number": 6,
+        "name": "Carmin",
+        "name_en": "Carmine",
+        "days": 30,
+        "season": "été",
+        "notes": "Cœur de la saison rouge : pêche interdite, eau opaque."
+      },
+      {
+        "number": 7,
+        "name": "Mer-Rendue",
+        "name_en": "Yielding",
+        "days": 30,
+        "season": "automne",
+        "notes": "Grande marée d'automne : la mer se retire au plus loin. Fin de la saison rouge. Fête du Solde, où chacun règle ses dettes."
+      },
+      {
+        "number": 8,
+        "name": "Houle",
+        "name_en": "Swell",
+        "days": 30,
+        "season": "automne",
+        "notes": "Longues houles ; convois de grain."
+      },
+      {
+        "number": 9,
+        "name": "Embruns",
+        "name_en": "Spindrift",
+        "days": 30,
+        "season": "automne",
+        "notes": "Gros temps ; regel dans le nord."
+      },
+      {
+        "number": 10,
+        "name": "Lune-Longue",
+        "name_en": "Longmoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Solstice d'hiver ; longue nuit à Givrefeu."
+      },
+      {
+        "number": 11,
+        "name": "Lune-Pâle",
+        "name_en": "Palemoon",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."
+      },
+      {
+        "number": 12,
+        "name": "Eaux-Neuves",
+        "name_en": "Newwater",
+        "days": 30,
+        "season": "hiver",
+        "notes": "Fonte et débâcle ; crues."
+      }
+    ],
+    "weekLength": 15,
+    "weekNote": "On ne compte pas en semaines mais en quinzaines de marée : la vive-eau (jours 1 à 15) et la morte-eau (jours 16 à 30) de chaque lune.",
+    "red_season": "Des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, environ six semaines. Le sang-de-mer, un plancton rouge, teinte l'océan sur toutes les côtes. Poissons et coquillages deviennent toxiques, l'eau opaque cache les hauts-fonds, et tous les peuples y voient le temps où l'on règle ses comptes. Elle s'allonge depuis quelques années.",
+    "yearEpochs": {
+      "dominant": {
+        "name": "an de la Marée",
+        "name_en": "Year of the Tide",
+        "year0Event": "La Dernière Marée",
+        "currentYear": 1247,
+        "scholarly_name": "l'Échéance"
+      },
+      "alternative": [
+        {
+          "name": "an de la Compagnie",
+          "used_by": "Kessar",
+          "year0Event": "Fondation de la compagnie (1202)",
+          "currentYear": 45
+        },
+        {
+          "name": "an de l'Alliance",
+          "used_by": "l'Ambre",
+          "year0Event": "Union des villes marchandes (950)",
+          "currentYear": 297
+        }
+      ]
+    },
+    "currentDate": {
+      "year": 1247,
+      "month": "Lune-Rousse",
+      "day": 12
+    },
+    "start_note": "Le jeu commence le 12 de Lune-Rousse 1247, à la veille de la saison rouge."
+  },
+  "seed": {
+    "summary": "Grail, un jeune homme, cherche sa voie dans Vermillion. Il porte des pouvoirs draconiques dont il ignore l'origine et qui lui échappent par moments. Ce pouvoir refait surface dans un monde où cinq puissances, des seigneurs de guerre, des pirates et des maisons princières se disputent le continent ; chacune veut le capturer, l'éteindre ou s'en servir.",
+    "coreTension": "Le retour d'un pouvoir draconique porté par un humain, que chaque faction veut capturer, éteindre ou exploiter.",
+    "validatedHypotheses": [
+      "Plus Grail use de son pouvoir, plus il est repérable : ses adversaires s'adaptent, s'équipent et attirent des créatures draconiques.",
+      "Les princesses guerrières sont des cheffes de guerre et des héritières en compétition, jamais un décor ni une récompense.",
+      "Une puissance industrielle exploite une ressource d'origine draconique pour faire rouler le rail, ce qui lie l'économie au secret de Grail."
+    ],
+    "designPillars": [
+      "Action avant tout",
+      "Progression non linéaire : des tâches liées aux factions, abordables dans plusieurs ordres",
+      "Adversaires qui apprennent et s'organisent au rythme du héros",
+      "Équipement qui compense la montée des adversaires sans jamais la dépasser",
+      "Récit porté par les rencontres avec des personnages alliés, neutres et ennemis"
+    ],
+    "noGo": {
+      "reference": "The Legend of Zelda sur N64 (Ocarina of Time, Majora's Mask)",
+      "avoid": [
+        "Héros élu par une prophétie, muet, au destin écrit",
+        "Princesse à sauver et antagoniste unique incarnant le mal",
+        "Boucle donjon, objet-clé, boss dans un ordre imposé",
+        "Objet qui rend le héros dominant",
+        "Ennemis figés du début à la fin",
+        "Récit porté par des cinématiques et un compagnon-guide",
+        "Plaine centrale vide reliant des zones thématiques closes",
+        "Instrument de musique magique, voyage dans le temps, cycle de trois jours, pouvoir divin tripartite"
+      ]
+    },
+    "activities": [
+      "courir",
+      "sauter",
+      "grimper",
+      "chevaucher",
+      "naviguer",
+      "voler",
+      "prendre un train",
+      "déjouer des pièges",
+      "course sur glace",
+      "lutter contre un dragon",
+      "dévaler une avalanche",
+      "combat à l'épée",
+      "invoquer des dragons",
+      "pluie de lave",
+      "comètes de glace",
+      "séismes"
+    ]
+  },
+  "layersStatus": {
+    "validated": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "audit": "terminé",
+    "knowledgeMap": "généré",
+    "complete": true
+  },
+  "hardConstraints": [
+    "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
+    "Monde majoritairement humain ; les espèces pensantes non humaines sont des minorités méprisées.",
+    "Éviter les motifs des Zelda N64 (voir seed.noGo).",
+    "Le jeu peut sortir en plusieurs parties (Amont, Estran, Grand Large), chacune non linéaire à l'intérieur."
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "lexicon": "names.json",
+  "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)"
+}
