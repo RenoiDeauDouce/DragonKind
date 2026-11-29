@@ -129,9 +129,9 @@ Les lots 4 à 6 montrent que l'auteur explore les deux premières pistes.
 
 ## Points encore ouverts
 
-- **Les proportions** : élancées, comme les dessins d'origine ; chibi, comme les lots 5 et 6 ; ou trapues, comme les images 38 et 39, qui tiennent le milieu et que je recommande.
-- **La piste de production** : chibi 3D ou pixel art.
-- **La vue** : de côté, de trois quarts, isométrique, ou de dessus à huit directions.
+- ~~Les proportions~~ : **tranché le 2026-11-29, chibi** (voir art-direction-3d.md).
+- ~~La piste de production~~ : **tranchée le 2026-11-29, chibi 3D** (voir art-direction-3d.md).
+- **La vue** : de côté, de trois quarts, isométrique, ou de dessus à huit directions. Une des images d'intention est isométrique, mais en pixel art : l'ambiguïté est relevée dans art-direction-3d.md.
 - **Le combat** : en temps réel, comme le demandait le brief et comme le montre la planche « Spiral Cut », ou à l'arrêt, comme dans les images 33 à 35.
 - **La personnalisation** : le joueur compose-t-il l'apparence de Grail (image 31), ou son allure est-elle fixe ?
 - Les animaux debout : simples personnages secondaires, ou vrai peuple à part ?
