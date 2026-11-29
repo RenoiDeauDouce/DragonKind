@@ -23,10 +23,10 @@
           "dragon": "Téphra",
           "property": "Brûle très longtemps, très chaud, sans fumée. Combustible du rail, des forges et des fonderies.",
           "locations": [
-            "Haut-Sel, autour des Souffleurs (plus grandes terres mortes connues)",
-            "Givrefeu, sous la calotte (terres vives)",
-            "Le Sillage, Tête-Ardente (terres vives)",
-            "Cordillère du Couchant, Trône-Fumant (terres vives)"
+            "Haut-Sel, autour des Souffleurs (terres mortes de l'Endormi, en voie d'épuisement)",
+            "Givrefeu, sous la Grande Calotte : terres mortes d'un très ancien Téphra, le plus grand gisement intact du monde, mais enfoui sous la glace que tient un Sérac vivant",
+            "Le Sillage, Tête-Ardente (terres vives du Fanal)",
+            "Cordillère du Couchant, Trône-Fumant (terres vives de Vieille-Braise)"
           ]
         },
         {
@@ -34,7 +34,7 @@
           "dragon": "Sérac",
           "property": "Produit un froid durable. Conserve vivres, glace et remèdes ; permet le transport de denrées fraîches.",
           "locations": [
-            "Givrefeu, fjords du nord (terres vives)",
+            "Givrefeu, calotte et fjords du nord (terres vives des deux Séracs)",
             "Glaciers de la Cordillère du Levant (terres mortes, petites)"
           ]
         },
@@ -60,8 +60,8 @@
           "dragon": "Hadal",
           "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.",
           "locations": [
-            "Veines des Estrans (terres vives)",
-            "Fond de la mer Fendue (inaccessible sans pierre noire)"
+            "Veines des Estrans (terres vives de la Preneuse)",
+            "Fond de la mer Fendue (terres mortes, inaccessibles sans pierre noire)"
           ]
         }
       ],
@@ -224,7 +224,7 @@
     },
     {
       "zone": "Haut-Sel",
-      "production": "Laineux, tubercules d'altitude près de la Blanche-Morte. Déficitaire en grain."
+      "production": "Laineux, tubercules d'altitude près de la Blanche-Morte : assez pour les Vieux-Sel. Les villes minières dépendent du grain importé."
     },
     {
       "zone": "Estrans",
@@ -288,7 +288,7 @@
       "dependent_entity": "Haut-Sel",
       "resource_needed": "Grain",
       "supplier": "Sept Miroirs, par le Seuil, les Estrans et la Descente des Nuées",
-      "vulnerability": "Trois points de blocage successifs ; une saison de blocus affame le plateau."
+      "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus les affame."
     },
     {
       "dependent_entity": "Haut-Sel",
@@ -318,7 +318,7 @@
       "dependent_entity": "Givrefeu",
       "resource_needed": "Grain et bois",
       "supplier": "Sept Miroirs, nord de Deux-Rives",
-      "vulnerability": "Ports du nord fermés six mois ; stocks d'hiver vitaux. En échange, l'île détient les plus grandes terres vives du monde."
+      "vulnerability": "Ports du nord fermés six mois ; stocks d'hiver vitaux. En échange, l'île recouvre le plus grand gisement de pierre rouge intact du monde, sous la glace d'un Sérac vivant."
     },
     {
       "dependent_entity": "Tous",

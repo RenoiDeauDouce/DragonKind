@@ -210,7 +210,9 @@
       12,
       13
     ],
-    "inProgress": "audit de cohérence"
+    "audit": "terminé",
+    "knowledgeMap": "généré",
+    "complete": true
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
@@ -222,5 +224,6 @@
     "fr",
     "en"
   ],
-  "lexicon": "names.json"
+  "lexicon": "names.json",
+  "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)"
 }

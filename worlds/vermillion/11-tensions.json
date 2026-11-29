@@ -80,7 +80,7 @@
       "place": "Givrefeu (Suie-Havre, les Chaudières, la Grande Calotte)",
       "dragon": "Sérac de la calotte",
       "parties": [
-        {"entity_id": "kessar", "role": "aggressor", "motivation": "Ouvrir la plus grande terre vive du monde ; la concession est signée en bonne forme."},
+        {"entity_id": "kessar", "role": "aggressor", "motivation": "Atteindre le plus grand gisement de pierre rouge intact du monde, enfoui sous la glace d'un Sérac vivant ; la concession est signée en bonne forme."},
         {"entity_id": "fermes_franches", "group": "Le Dit", "role": "defender", "motivation": "La Trêve : nul ne perce la glace."},
         {"entity_id": "fermes_franches", "group": "Signataires", "role": "opportunist", "motivation": "Ils avaient besoin de grain pour l'hiver et ne croient plus à la Trêve."}
       ],

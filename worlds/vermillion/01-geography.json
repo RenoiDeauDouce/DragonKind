@@ -10,13 +10,43 @@
   },
   "dragon_rule": {
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
-    "natural_permanent": ["chaînes de montagnes", "volcans", "rift et séismes ordinaires", "calotte de glace", "marées géantes", "floraison rouge de l'océan", "moussons", "ouragans", "crues glaciaires"],
+    "natural_permanent": [
+      "chaînes de montagnes",
+      "volcans",
+      "rift et séismes ordinaires",
+      "calotte de glace",
+      "marées géantes",
+      "floraison rouge de l'océan",
+      "moussons",
+      "ouragans",
+      "crues glaciaires"
+    ],
     "draconic_only": [
-      {"event": "Pluie de lave", "dragon": "Téphra", "description": "Projection de roche fondue sur des dizaines de kilomètres, hors de toute éruption."},
-      {"event": "Comètes de glace", "dragon": "Sérac", "description": "Blocs de glace précipités depuis la haute altitude, en salves."},
-      {"event": "Secousses franches", "dragon": "Horst", "description": "Séismes brefs, peu profonds et très localisés, y compris sur un sol géologiquement stable."},
-      {"event": "Orages secs", "dragon": "Nimbe", "description": "Foudre sans pluie, en nappes, qui embrase la végétation et aveugle les montures volantes."},
-      {"event": "Trombes en meute", "dragon": "Hadal", "description": "Groupes de trombes marines qui se déplacent contre le vent."}
+      {
+        "event": "Pluie de lave",
+        "dragon": "Téphra",
+        "description": "Projection de roche fondue sur des dizaines de kilomètres, hors de toute éruption."
+      },
+      {
+        "event": "Comètes de glace",
+        "dragon": "Sérac",
+        "description": "Blocs de glace précipités depuis la haute altitude, en salves."
+      },
+      {
+        "event": "Secousses franches",
+        "dragon": "Horst",
+        "description": "Séismes brefs, peu profonds et très localisés, y compris sur un sol géologiquement stable."
+      },
+      {
+        "event": "Orages secs",
+        "dragon": "Nimbe",
+        "description": "Foudre sans pluie, en nappes, qui embrase la végétation et aveugle les montures volantes."
+      },
+      {
+        "event": "Trombes en meute",
+        "dragon": "Hadal",
+        "description": "Groupes de trombes marines qui se déplacent contre le vent."
+      }
     ],
     "on_dragon_death": "Les événements draconiques cessent sur le territoire du dragon tué. Le paysage et les phénomènes naturels restent."
   },
@@ -24,15 +54,27 @@
     {
       "name": "Ostrane",
       "area_description": "Continent de l'ouest, 3 400 km du nord au sud (5° à 38° N) sur 1 800 km de large. Côte ouest abrupte et désertique, intérieur perché, versant est humide.",
-      "climate_zones": ["désert côtier de brouillard (côte ouest, courant froid)", "haute montagne", "plateau froid et sec d'altitude (Haut-Sel)", "tropical humide à mousson (Mille Piliers)", "subtropical (nord)"],
+      "climate_zones": [
+        "désert côtier de brouillard (côte ouest, courant froid)",
+        "haute montagne",
+        "plateau froid et sec d'altitude (Haut-Sel)",
+        "tropical humide à mousson (Mille Piliers)",
+        "subtropical (nord)"
+      ],
       "mountain_ranges": [
         {
           "name": "Cordillère du Couchant",
           "description": "Chaîne volcanique de subduction longeant la côte ouest. Sommets de 5 000 à 6 400 m, dont le Trône-Fumant (6 400 m), actif. Versant ouest plongeant dans la mer en moins de 100 km.",
           "length": "3 000 km",
           "key_passes": [
-            {"name": "La Brèche aux Salines", "strategic_value": "3 900 m. Seul accès praticable entre les ports de la côte ouest et le Haut-Sel ; débouché du sel et des minerais vers l'océan."},
-            {"name": "Le Pas du Condamné", "strategic_value": "4 700 m. Raccourci mortel, sans eau, utilisé par les contrebandiers et les fugitifs."}
+            {
+              "name": "La Brèche aux Salines",
+              "strategic_value": "3 900 m. Seul accès praticable entre les ports de la côte ouest et le Haut-Sel ; débouché du sel et des minerais vers l'océan."
+            },
+            {
+              "name": "Le Pas du Condamné",
+              "strategic_value": "4 700 m. Raccourci mortel, sans eau, utilisé par les contrebandiers et les fugitifs."
+            }
           ],
           "resources": []
         },
@@ -41,8 +83,14 @@
           "description": "Chaîne plissée plus ancienne, 4 000 à 5 500 m, qui borde le Haut-Sel à l'est. Son versant est capte les alizés et alimente les fleuves des Mille Piliers. Glaciers tropicaux au-dessus de 5 000 m.",
           "length": "2 400 km",
           "key_passes": [
-            {"name": "La Descente des Nuées", "strategic_value": "4 100 m. Unique route carrossable du plateau vers les Mille Piliers : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer des Estrans."},
-            {"name": "La Porte Basse", "strategic_value": "2 600 m, au nord, là où les deux cordillères se rapprochent. Passage le plus facile, donc le plus fortifié."}
+            {
+              "name": "La Descente des Nuées",
+              "strategic_value": "4 100 m. Unique route carrossable du plateau vers les Mille Piliers : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer des Estrans."
+            },
+            {
+              "name": "La Porte Basse",
+              "strategic_value": "2 600 m, au nord, là où les deux cordillères se rapprochent. Passage le plus facile, donc le plus fortifié."
+            }
           ],
           "resources": []
         }
@@ -53,7 +101,10 @@
           "source": "Glaciers de la Cordillère du Levant",
           "mouth": "Delta sur la mer des Estrans",
           "length": "1 300 km",
-          "tributaries": ["la Vrille", "l'Écho"],
+          "tributaries": [
+            "la Vrille",
+            "l'Écho"
+          ],
           "settlements_on_river": [],
           "navigable": false,
           "economic_importance": "Disparaît sous terre sur 200 km dans le karst (la Nuit de la Sourde), puis ressurgit. Navigable seulement sur ses 350 derniers kilomètres. Son cours souterrain est une voie secrète pour qui connaît les siphons."
@@ -75,7 +126,14 @@
         "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
         "Mangroves du delta de la Sourde, à la limite des Estrans."
       ],
-      "natural_hazards": ["éruptions de la Cordillère du Couchant", "séismes de subduction et raz-de-marée sur la côte ouest", "glissements de terrain et crues éclair dans les Mille Piliers en saison des pluies", "effondrements de gouffres", "mal des hauteurs et froid nocturne sur le Haut-Sel", "inondation en pellicule des lacs salés en saison humide"],
+      "natural_hazards": [
+        "éruptions de la Cordillère du Couchant",
+        "séismes de subduction et raz-de-marée sur la côte ouest",
+        "glissements de terrain et crues éclair dans les Mille Piliers en saison des pluies",
+        "effondrements de gouffres",
+        "mal des hauteurs et froid nocturne sur le Haut-Sel",
+        "inondation en pellicule des lacs salés en saison humide"
+      ],
       "notable_features": [
         "Le Miroir-Blanc : en saison humide, quelques centimètres d'eau transforment le lac salé en miroir parfait ; l'horizon disparaît et les convois se perdent.",
         "Les Souffleurs : champ de 300 geysers au centre du Haut-Sel, source d'eau chaude et de vapeur.",
@@ -86,15 +144,26 @@
     {
       "name": "Deux-Rives",
       "area_description": "Continent de l'est, tempéré, 2 800 km du nord au sud (25° à 55° N) sur 1 500 km de large, fendu dans sa longueur par un rift. La moitié ouest est la Rive d'Ambre, la moitié est la Rive Haute.",
-      "climate_zones": ["tempéré océanique (Rive d'Ambre)", "tempéré continental (Rive Haute)", "subtropical à étés secs (sud, autour de la mer Fendue)", "subarctique (extrême nord)"],
+      "climate_zones": [
+        "tempéré océanique (Rive d'Ambre)",
+        "tempéré continental (Rive Haute)",
+        "subtropical à étés secs (sud, autour de la mer Fendue)",
+        "subarctique (extrême nord)"
+      ],
       "mountain_ranges": [
         {
           "name": "Les Lèvres",
           "description": "Double escarpement de faille qui borde le rift des deux côtés, haut de 800 à 2 200 m, avec des volcans isolés sur ses épaules. Ce ne sont pas des chaînes plissées mais les bords relevés de la déchirure.",
           "length": "2 300 km de chaque côté",
           "key_passes": [
-            {"name": "Les Marches de l'Ambre", "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."},
-            {"name": "Le Seuil", "strategic_value": "Isthme de 40 km entre le dernier lac et la mer Fendue. Tout ce qui passe des lacs à la mer y est transbordé. Point le plus disputé du continent."}
+            {
+              "name": "Les Marches de l'Ambre",
+              "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
+            },
+            {
+              "name": "Le Seuil",
+              "strategic_value": "Isthme de 40 km entre le dernier lac et la mer Fendue. Tout ce qui passe des lacs à la mer y est transbordé. Point le plus disputé du continent."
+            }
           ],
           "resources": []
         }
@@ -105,7 +174,9 @@
           "source": "Premier des Sept Miroirs, alimenté par les neiges du nord",
           "mouth": "Mer Fendue, par les rapides du Seuil",
           "length": "1 400 km, lacs compris",
-          "tributaries": ["torrents des Lèvres"],
+          "tributaries": [
+            "torrents des Lèvres"
+          ],
           "settlements_on_river": [],
           "navigable": true,
           "economic_importance": "Relie les sept lacs entre eux. Navigable de lac en lac sauf trois chutes, contournées par portage. Artère du grenier du monde."
@@ -115,7 +186,10 @@
           "source": "Collines de la Rive d'Ambre",
           "mouth": "Mer des Estrans, par un estuaire à mascaret",
           "length": "900 km",
-          "tributaries": ["la Miellée", "le Roux"],
+          "tributaries": [
+            "la Miellée",
+            "le Roux"
+          ],
           "settlements_on_river": [],
           "navigable": true,
           "economic_importance": "Navigable sur 600 km. Son estuaire est remonté deux fois par jour par un mascaret de 3 m, que les bateliers utilisent pour remonter le fleuve."
@@ -128,7 +202,13 @@
         "Mer Fendue : bras de mer de 900 km sur 60, entre deux falaises ; côtes à vignes et oliviers.",
         "Nord : taïga et tourbières."
       ],
-      "natural_hazards": ["séismes ordinaires du rift", "éruptions des volcans des Lèvres", "dégazages mortels de certains lacs profonds", "tempêtes d'hiver encaissées dans la mer Fendue", "mascaret de l'Ambre"],
+      "natural_hazards": [
+        "séismes ordinaires du rift",
+        "éruptions des volcans des Lèvres",
+        "dégazages mortels de certains lacs profonds",
+        "tempêtes d'hiver encaissées dans la mer Fendue",
+        "mascaret de l'Ambre"
+      ],
       "notable_features": [
         "Le Seuil : isthme de transbordement entre lacs et mer.",
         "Le Miroir-Mort : sixième lac, saturé de gaz ; ses rives basses sont inhabitées après la catastrophe qui a tué un village entier en une nuit.",
@@ -139,14 +219,20 @@
     {
       "name": "Givrefeu",
       "area_description": "Île-continent du nord, 1 500 km sur 900, entre 58° et 72° N, posée sur la dorsale de l'océan.",
-      "climate_zones": ["subpolaire océanique (côtes sud)", "polaire (calotte et nord)"],
+      "climate_zones": [
+        "subpolaire océanique (côtes sud)",
+        "polaire (calotte et nord)"
+      ],
       "mountain_ranges": [
         {
           "name": "La Grande Calotte",
           "description": "Calotte de glace de 600 000 km², épaisse de 2 000 m, culminant à 3 300 m. Elle recouvre une ligne de volcans actifs. Seuls quelques sommets percent la glace (les Veilleurs).",
           "length": "1 100 km",
           "key_passes": [
-            {"name": "La Traverse de Suie", "strategic_value": "Couloir libre de glace ouvert par la chaleur du sol, qui coupe l'île d'une côte à l'autre. Sable noir, fumerolles. Seule route terrestre entre le sud habité et les fjords du nord."}
+            {
+              "name": "La Traverse de Suie",
+              "strategic_value": "Couloir libre de glace ouvert par la chaleur du sol, qui coupe l'île d'une côte à l'autre. Sable noir, fumerolles. Seule route terrestre entre le sud habité et les fjords du nord."
+            }
           ],
           "resources": []
         }
@@ -170,7 +256,14 @@
         "Landes à mousse et champs de lave sur les côtes sud.",
         "Toundra au nord."
       ],
-      "natural_hazards": ["crues glaciaires soudaines quand un volcan s'éveille sous la glace", "éruptions sous-glaciaires et nuages de cendres", "avalanches de neige et de séracs", "crevasses", "nuit polaire de trois mois", "blizzards"],
+      "natural_hazards": [
+        "crues glaciaires soudaines quand un volcan s'éveille sous la glace",
+        "éruptions sous-glaciaires et nuages de cendres",
+        "avalanches de neige et de séracs",
+        "crevasses",
+        "nuit polaire de trois mois",
+        "blizzards"
+      ],
       "notable_features": [
         "Les Veilleurs : sommets volcaniques qui percent la calotte, repères des voyageurs.",
         "Les lacs cachés : poches d'eau de fonte sous la glace, qui se vident d'un coup.",
@@ -180,102 +273,376 @@
     }
   ],
   "oceans_and_seas": [
-    {"name": "La Vermeille", "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Givrefeu, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."},
-    {"name": "Mer des Estrans", "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Deux-Rives, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines)."},
-    {"name": "Mer Fendue", "description": "Bras de mer du rift de Deux-Rives, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."},
-    {"name": "Mer de Verre", "description": "Mer polaire au nord de Givrefeu, prise par la banquise huit mois par an."}
+    {
+      "name": "La Vermeille",
+      "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Givrefeu, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
+    },
+    {
+      "name": "Mer des Estrans",
+      "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Deux-Rives, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
+    },
+    {
+      "name": "Mer Fendue",
+      "description": "Bras de mer du rift de Deux-Rives, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."
+    },
+    {
+      "name": "Mer de Verre",
+      "description": "Mer polaire au nord de Givrefeu, prise par la banquise huit mois par an."
+    }
   ],
   "archipelagos": [
-    {"name": "Le Sillage", "description": "Chaîne de point chaud de soixante îles volcaniques alignées sur 2 600 km vers le sud-est et le large inexploré. La plus jeune, Tête-Ardente, est en éruption ; les plus anciennes sont des îles basses érodées. Climat tropical, sur la route des ouragans."},
-    {"name": "Les Dormantes", "description": "Environ 200 atolls coralliens au sud des Estrans. Lagons, passes étroites, aucune eau douce hors la pluie."},
-    {"name": "Les Esquilles", "description": "Chapelet d'écueils et d'îlots basaltiques au large de Givrefeu, noyés de brume, colonies d'oiseaux et de phoques."}
+    {
+      "name": "Le Sillage",
+      "description": "Chaîne de point chaud de soixante îles volcaniques alignées sur 2 600 km vers le sud-est et le large inexploré. La plus jeune, Tête-Ardente, est en éruption ; les plus anciennes sont des îles basses érodées. Climat tropical, sur la route des ouragans."
+    },
+    {
+      "name": "Les Dormantes",
+      "description": "Environ 200 atolls coralliens au sud des Estrans. Lagons, passes étroites, aucune eau douce hors la pluie."
+    },
+    {
+      "name": "Les Esquilles",
+      "description": "Chapelet d'écueils et d'îlots basaltiques au large de Givrefeu, noyés de brume, colonies d'oiseaux et de phoques."
+    }
   ],
   "strategic_chokepoints": [
-    {"name": "Le Seuil (Deux-Rives)", "value": "Isthme de 40 km entre les lacs et la mer Fendue ; tout le grain des Sept Miroirs y transite."},
-    {"name": "Les Dents", "value": "Passe de 18 km à l'entrée de la mer Fendue."},
-    {"name": "La Descente des Nuées (Ostrane)", "value": "Seule route carrossable entre le Haut-Sel et les Mille Piliers."},
-    {"name": "La Brèche aux Salines (Ostrane)", "value": "Seul accès du Haut-Sel à l'océan ouest."},
-    {"name": "Les Veines des Estrans", "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."},
-    {"name": "La Gorge", "value": "Ouverture sud de l'entonnoir des Estrans, 300 km entre Ostrane et Deux-Rives, où le flot entre et sort."},
-    {"name": "La Traverse de Suie (Givrefeu)", "value": "Seule route terrestre à travers l'île."}
+    {
+      "name": "Le Seuil (Deux-Rives)",
+      "value": "Isthme de 40 km entre les lacs et la mer Fendue ; tout le grain des Sept Miroirs y transite."
+    },
+    {
+      "name": "Les Dents",
+      "value": "Passe de 18 km à l'entrée de la mer Fendue."
+    },
+    {
+      "name": "La Descente des Nuées (Ostrane)",
+      "value": "Seule route carrossable entre le Haut-Sel et les Mille Piliers."
+    },
+    {
+      "name": "La Brèche aux Salines (Ostrane)",
+      "value": "Seul accès du Haut-Sel à l'océan ouest."
+    },
+    {
+      "name": "Les Veines des Estrans",
+      "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."
+    },
+    {
+      "name": "La Gorge",
+      "value": "Ouverture sud de l'entonnoir des Estrans, 300 km entre Ostrane et Deux-Rives, où le flot entre et sort."
+    },
+    {
+      "name": "La Traverse de Suie (Givrefeu)",
+      "value": "Seule route terrestre à travers l'île."
+    },
+    {
+      "name": "Le Haut-Fond du Nord",
+      "value": "Seul accès aux Estrans par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Givrefeu doivent transborder ou contourner Deux-Rives par le sud."
+    }
   ],
   "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur les Mille Piliers et le sud des Estrans. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Givrefeu. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
   "seasonal_patterns": [
     {
       "region": "Haut-Sel",
       "seasons": [
-        {"name": "Saison sèche", "months": "8 mois", "weather": "Ciel pur, soleil violent, nuits à -15 °C, vent de l'après-midi.", "travel_impact": "Sol dur et plat, déplacement rapide ; le rail et les convois roulent.", "agricultural_impact": "Élevage seulement ; cultures de tubercules irriguées près de la Blanche-Morte.", "naval_impact": "Sans objet."},
-        {"name": "Saison du miroir", "months": "4 mois", "weather": "Orages de l'après-midi ; les lacs salés se couvrent d'une pellicule d'eau.", "travel_impact": "Les traversées de lacs sont interrompues, les repères disparaissent, les convois font le tour.", "agricultural_impact": "Pâturages verts, récolte du sel suspendue.", "naval_impact": "Sans objet."}
+        {
+          "name": "Saison sèche",
+          "months": "8 mois",
+          "weather": "Ciel pur, soleil violent, nuits à -15 °C, vent de l'après-midi.",
+          "travel_impact": "Sol dur et plat, déplacement rapide ; le rail et les convois roulent.",
+          "agricultural_impact": "Élevage seulement ; cultures de tubercules irriguées près de la Blanche-Morte.",
+          "naval_impact": "Sans objet."
+        },
+        {
+          "name": "Saison du miroir",
+          "months": "4 mois",
+          "weather": "Orages de l'après-midi ; les lacs salés se couvrent d'une pellicule d'eau.",
+          "travel_impact": "Les traversées de lacs sont interrompues, les repères disparaissent, les convois font le tour.",
+          "agricultural_impact": "Pâturages verts, récolte du sel suspendue.",
+          "naval_impact": "Sans objet."
+        }
       ]
     },
     {
       "region": "Mille Piliers",
       "seasons": [
-        {"name": "Grandes pluies", "months": "5 mois", "weather": "Mousson, pluie quotidienne, brume permanente.", "travel_impact": "Gouffres inondés, ponts emportés, rivières souterraines impraticables ; on ne circule plus que par les hauteurs et par les airs.", "agricultural_impact": "Riz en terrasses sur les piliers, récoltes abondantes.", "naval_impact": "La Sourde en crue, delta dangereux."},
-        {"name": "Saison claire", "months": "7 mois", "weather": "Chaud, averses brèves.", "travel_impact": "Fonds de gouffres et grottes praticables.", "agricultural_impact": "Deuxième récolte, cueillette en forêt.", "naval_impact": "Navigation normale sur le bas de la Sourde."}
+        {
+          "name": "Grandes pluies",
+          "months": "5 mois",
+          "weather": "Mousson, pluie quotidienne, brume permanente.",
+          "travel_impact": "Gouffres inondés, ponts emportés, rivières souterraines impraticables ; on ne circule plus que par les hauteurs et par les airs.",
+          "agricultural_impact": "Riz en terrasses sur les piliers, récoltes abondantes.",
+          "naval_impact": "La Sourde en crue, delta dangereux."
+        },
+        {
+          "name": "Saison claire",
+          "months": "7 mois",
+          "weather": "Chaud, averses brèves.",
+          "travel_impact": "Fonds de gouffres et grottes praticables.",
+          "agricultural_impact": "Deuxième récolte, cueillette en forêt.",
+          "naval_impact": "Navigation normale sur le bas de la Sourde."
+        }
       ]
     },
     {
       "region": "Estrans",
       "seasons": [
-        {"name": "Mortes-eaux et vives-eaux", "months": "Cycle de 15 jours toute l'année", "weather": "Variable.", "travel_impact": "À vive-eau, les bancs découvrent plus loin et le flot revient plus vite qu'un cheval au galop.", "agricultural_impact": "Pêche à pied, élevage sur prés salés, récolte de sel.", "naval_impact": "Navires à fond plat qui s'échouent à chaque basse mer ; la navigation se cale sur la marée."},
-        {"name": "Grandes marées d'équinoxe", "months": "Deux fois l'an, une dizaine de jours", "weather": "Souvent tempétueux.", "travel_impact": "Des terres émergent qui ne se montrent qu'alors ; des chaussées apparaissent ; des cités sont coupées du monde ou soudain accessibles à pied.", "agricultural_impact": "Récoltes sur les bancs éphémères.", "naval_impact": "Période la plus dangereuse et la plus lucrative."},
-        {"name": "Saison rouge", "months": "Fin d'été, 6 semaines", "weather": "Mer teintée de rouge.", "travel_impact": "Sans effet à terre.", "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; disette de pêche.", "naval_impact": "Eau opaque : les hauts-fonds deviennent invisibles."}
+        {
+          "name": "Mortes-eaux et vives-eaux",
+          "months": "Cycle de 15 jours toute l'année",
+          "weather": "Variable.",
+          "travel_impact": "À vive-eau, les bancs découvrent plus loin et le flot revient plus vite qu'un cheval au galop.",
+          "agricultural_impact": "Pêche à pied, élevage sur prés salés, récolte de sel.",
+          "naval_impact": "Navires à fond plat qui s'échouent à chaque basse mer ; la navigation se cale sur la marée."
+        },
+        {
+          "name": "Grandes marées d'équinoxe",
+          "months": "Deux fois l'an, une dizaine de jours",
+          "weather": "Souvent tempétueux.",
+          "travel_impact": "Des terres émergent qui ne se montrent qu'alors ; des chaussées apparaissent ; des cités sont coupées du monde ou soudain accessibles à pied.",
+          "agricultural_impact": "Récoltes sur les bancs éphémères.",
+          "naval_impact": "Période la plus dangereuse et la plus lucrative."
+        },
+        {
+          "name": "Saison rouge",
+          "months": "Fin d'été, 6 semaines",
+          "weather": "Mer teintée de rouge.",
+          "travel_impact": "Sans effet à terre.",
+          "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; disette de pêche.",
+          "naval_impact": "Eau opaque : les hauts-fonds deviennent invisibles."
+        }
       ]
     },
     {
       "region": "Deux-Rives",
       "seasons": [
-        {"name": "Printemps", "months": "3 mois", "weather": "Doux, pluvieux à l'ouest.", "travel_impact": "Routes boueuses.", "agricultural_impact": "Semailles.", "naval_impact": "Lacs et mer Fendue navigables."},
-        {"name": "Été", "months": "3 mois", "weather": "Chaud, sec au sud.", "travel_impact": "Saison des campagnes militaires.", "agricultural_impact": "Moissons autour des lacs.", "naval_impact": "Meilleure saison."},
-        {"name": "Automne", "months": "3 mois", "weather": "Pluies, brouillards sur les lacs.", "travel_impact": "Convois de grain vers le Seuil.", "agricultural_impact": "Vendanges, labours.", "naval_impact": "Premières tempêtes."},
-        {"name": "Hiver", "months": "3 mois", "weather": "Neige sur la Rive Haute et le nord ; tempêtes encaissées dans la mer Fendue.", "travel_impact": "Rive Haute difficile.", "agricultural_impact": "Morte saison.", "naval_impact": "Mer Fendue dangereuse, les Dents presque infranchissables par gros temps."}
+        {
+          "name": "Printemps",
+          "months": "3 mois",
+          "weather": "Doux, pluvieux à l'ouest.",
+          "travel_impact": "Routes boueuses.",
+          "agricultural_impact": "Semailles.",
+          "naval_impact": "Lacs et mer Fendue navigables."
+        },
+        {
+          "name": "Été",
+          "months": "3 mois",
+          "weather": "Chaud, sec au sud.",
+          "travel_impact": "Saison des campagnes militaires.",
+          "agricultural_impact": "Moissons autour des lacs.",
+          "naval_impact": "Meilleure saison."
+        },
+        {
+          "name": "Automne",
+          "months": "3 mois",
+          "weather": "Pluies, brouillards sur les lacs.",
+          "travel_impact": "Convois de grain vers le Seuil.",
+          "agricultural_impact": "Vendanges, labours.",
+          "naval_impact": "Premières tempêtes."
+        },
+        {
+          "name": "Hiver",
+          "months": "3 mois",
+          "weather": "Neige sur la Rive Haute et le nord ; tempêtes encaissées dans la mer Fendue.",
+          "travel_impact": "Rive Haute difficile.",
+          "agricultural_impact": "Morte saison.",
+          "naval_impact": "Mer Fendue dangereuse, les Dents presque infranchissables par gros temps."
+        }
       ]
     },
     {
       "region": "Givrefeu",
       "seasons": [
-        {"name": "Longue nuit", "months": "3 mois", "weather": "Nuit polaire, blizzards, -30 °C dans l'intérieur.", "travel_impact": "Fjords gelés praticables en traîneau et en voilier à patins : c'est la saison où l'on circule le mieux entre les côtes.", "agricultural_impact": "Aucune, sauf dans les Chaudières.", "naval_impact": "Ports du nord fermés ; côte sud ouverte grâce au courant chaud."},
-        {"name": "Débâcle", "months": "2 mois", "weather": "Dégel, avalanches, crues.", "travel_impact": "Saison la plus dangereuse : glace de fjord traîtresse, pentes instables.", "agricultural_impact": "Mise à l'herbe.", "naval_impact": "Glaces dérivantes."},
-        {"name": "Jour sans fin", "months": "4 mois", "weather": "Frais, lumineux.", "travel_impact": "Traverse de Suie ouverte.", "agricultural_impact": "Fenaison, pêche, chasse.", "naval_impact": "Tous les ports ouverts."},
-        {"name": "Regel", "months": "3 mois", "weather": "Tempêtes d'automne.", "travel_impact": "Glace trop mince pour porter, trop épaisse pour naviguer.", "agricultural_impact": "Abattage, salaisons.", "naval_impact": "Dernières traversées."}
+        {
+          "name": "Longue nuit",
+          "months": "3 mois",
+          "weather": "Nuit polaire, blizzards, -30 °C dans l'intérieur.",
+          "travel_impact": "Fjords gelés praticables en traîneau et en voilier à patins : c'est la saison où l'on circule le mieux entre les côtes.",
+          "agricultural_impact": "Aucune, sauf dans les Chaudières.",
+          "naval_impact": "Ports du nord fermés ; côte sud ouverte grâce au courant chaud."
+        },
+        {
+          "name": "Débâcle",
+          "months": "2 mois",
+          "weather": "Dégel, avalanches, crues.",
+          "travel_impact": "Saison la plus dangereuse : glace de fjord traîtresse, pentes instables.",
+          "agricultural_impact": "Mise à l'herbe.",
+          "naval_impact": "Glaces dérivantes."
+        },
+        {
+          "name": "Jour sans fin",
+          "months": "4 mois",
+          "weather": "Frais, lumineux.",
+          "travel_impact": "Traverse de Suie ouverte.",
+          "agricultural_impact": "Fenaison, pêche, chasse.",
+          "naval_impact": "Tous les ports ouverts."
+        },
+        {
+          "name": "Regel",
+          "months": "3 mois",
+          "weather": "Tempêtes d'automne.",
+          "travel_impact": "Glace trop mince pour porter, trop épaisse pour naviguer.",
+          "agricultural_impact": "Abattage, salaisons.",
+          "naval_impact": "Dernières traversées."
+        }
       ]
     },
     {
       "region": "Le Sillage et les Dormantes",
       "seasons": [
-        {"name": "Alizés", "months": "8 mois", "weather": "Chaud, vent régulier.", "travel_impact": "Sans contrainte.", "agricultural_impact": "Cultures toute l'année sur les îles hautes.", "naval_impact": "Navigation idéale."},
-        {"name": "Saison des ouragans", "months": "4 mois, fin d'été et automne", "weather": "Deux à cinq ouragans par an.", "travel_impact": "Îles isolées.", "agricultural_impact": "Récoltes et villages détruits certaines années.", "naval_impact": "Les flottes restent au port ; qui sort prend la mer seul."}
+        {
+          "name": "Alizés",
+          "months": "8 mois",
+          "weather": "Chaud, vent régulier.",
+          "travel_impact": "Sans contrainte.",
+          "agricultural_impact": "Cultures toute l'année sur les îles hautes.",
+          "naval_impact": "Navigation idéale."
+        },
+        {
+          "name": "Saison des ouragans",
+          "months": "4 mois, fin d'été et automne",
+          "weather": "Deux à cinq ouragans par an.",
+          "travel_impact": "Îles isolées.",
+          "agricultural_impact": "Récoltes et villages détruits certaines années.",
+          "naval_impact": "Les flottes restent au port ; qui sort prend la mer seul."
+        }
       ]
     }
   ],
   "fauna": {
     "domesticated": [
-      {"species": "Laineux", "regions": ["Haut-Sel"], "uses": "Bât, laine, viande ; supporte l'altitude et le sel.", "cultural_importance": "Mesure de la richesse sur le plateau."},
-      {"species": "Cheval", "regions": ["Deux-Rives"], "uses": "Selle, trait, guerre.", "cultural_importance": "Marque de rang sur la Rive Haute."},
-      {"species": "Bœuf de trait", "regions": ["Sept Miroirs", "Rive d'Ambre"], "uses": "Labour, halage.", "cultural_importance": "Bête du paysan."},
-      {"species": "Chèvre des piliers", "regions": ["Mille Piliers"], "uses": "Lait, viande ; grimpe partout.", "cultural_importance": "Dot traditionnelle."},
-      {"species": "Chien de traîneau", "regions": ["Givrefeu"], "uses": "Traction, chasse, garde.", "cultural_importance": "Un attelage vaut une maison."},
-      {"species": "Cormoran de pêche", "regions": ["Estrans", "Dormantes"], "uses": "Pêche.", "cultural_importance": "Compagnon du pêcheur des bancs."},
-      {"species": "Vouivre dressée", "regions": ["Mille Piliers", "Haut-Sel", "ponctuellement ailleurs"], "uses": "Monture volante, messagerie, guerre.", "cultural_importance": "Rare, chère, difficile à élever en captivité ; le dressage sera précisé en couches 8 et 9."}
+      {
+        "species": "Laineux",
+        "regions": [
+          "Haut-Sel"
+        ],
+        "uses": "Bât, laine, viande ; supporte l'altitude et le sel.",
+        "cultural_importance": "Mesure de la richesse sur le plateau."
+      },
+      {
+        "species": "Cheval",
+        "regions": [
+          "Deux-Rives"
+        ],
+        "uses": "Selle, trait, guerre.",
+        "cultural_importance": "Marque de rang sur la Rive Haute."
+      },
+      {
+        "species": "Bœuf de trait",
+        "regions": [
+          "Sept Miroirs",
+          "Rive d'Ambre"
+        ],
+        "uses": "Labour, halage.",
+        "cultural_importance": "Bête du paysan."
+      },
+      {
+        "species": "Chèvre des piliers",
+        "regions": [
+          "Mille Piliers"
+        ],
+        "uses": "Lait, viande ; grimpe partout.",
+        "cultural_importance": "Dot traditionnelle."
+      },
+      {
+        "species": "Chien de traîneau",
+        "regions": [
+          "Givrefeu"
+        ],
+        "uses": "Traction, chasse, garde.",
+        "cultural_importance": "Un attelage vaut une maison."
+      },
+      {
+        "species": "Cormoran de pêche",
+        "regions": [
+          "Estrans",
+          "Dormantes"
+        ],
+        "uses": "Pêche.",
+        "cultural_importance": "Compagnon du pêcheur des bancs."
+      },
+      {
+        "species": "Vouivre dressée",
+        "regions": [
+          "Mille Piliers",
+          "Haut-Sel",
+          "ponctuellement ailleurs"
+        ],
+        "uses": "Monture volante, messagerie, guerre.",
+        "cultural_importance": "Rare, chère, difficile à élever en captivité ; le dressage sera précisé en couches 8 et 9."
+      }
     ],
     "apex_predators": [
-      {"species": "Ours des glaces", "biome": "Côtes et banquise de Givrefeu", "threat_level": "Élevé", "behavior": "Solitaire, chasse l'homme sans crainte."},
-      {"species": "Chat-brume", "biome": "Forêt de nuages et gouffres des Mille Piliers", "threat_level": "Élevé", "behavior": "Félin grimpeur, embuscade depuis les parois."},
-      {"species": "Requin-lame", "biome": "Mer Fendue et Veines des Estrans", "threat_level": "Élevé", "behavior": "Suit le flot dans les chenaux, attaque les échoués."},
-      {"species": "Loup des vents", "biome": "Rive Haute", "threat_level": "Moyen", "behavior": "Meutes ; redoutable en hiver."},
-      {"species": "Condor du sel", "biome": "Haut-Sel", "threat_level": "Faible pour l'homme valide", "behavior": "Charognard géant, suit les convois en difficulté."}
+      {
+        "species": "Ours des glaces",
+        "biome": "Côtes et banquise de Givrefeu",
+        "threat_level": "Élevé",
+        "behavior": "Solitaire, chasse l'homme sans crainte."
+      },
+      {
+        "species": "Chat-brume",
+        "biome": "Forêt de nuages et gouffres des Mille Piliers",
+        "threat_level": "Élevé",
+        "behavior": "Félin grimpeur, embuscade depuis les parois."
+      },
+      {
+        "species": "Requin-lame",
+        "biome": "Mer Fendue et Veines des Estrans",
+        "threat_level": "Élevé",
+        "behavior": "Suit le flot dans les chenaux, attaque les échoués."
+      },
+      {
+        "species": "Loup des vents",
+        "biome": "Rive Haute",
+        "threat_level": "Moyen",
+        "behavior": "Meutes ; redoutable en hiver."
+      },
+      {
+        "species": "Condor du sel",
+        "biome": "Haut-Sel",
+        "threat_level": "Faible pour l'homme valide",
+        "behavior": "Charognard géant, suit les convois en difficulté."
+      }
     ],
     "supernatural_creatures": [
-      {"species": "Vouivre", "territory": "Partout sauf la calotte ; meutes de 5 à 30 sur un domaine de 20 à 50 km.", "power_tier": "Rang 1", "ecology": "Taille d'un cheval, deux ailes, intelligence animale. Niche en falaise ou en pilier. Chasse le bétail, craint les drakes. Les sous-espèces suivent le milieu : vouivre de sel, de brume, de récif, de suie."},
-      {"species": "Drake", "territory": "Un individu ou un couple par domaine de 30 à 80 km.", "power_tier": "Rang 2", "ecology": "Gros prédateur, sans ailes ou planeur, de 6 à 12 m. Adapté à son milieu : drake de lave, de glace, de sable salé, de récif, de gouffre. Rusé, territorial, mémoire longue. Prédateur dominant de sa zone."},
-      {"species": "Dragon vrai", "territory": "Plus de 200 km de rayon ; quelques dizaines d'individus dans tout le monde connu.", "power_tier": "Rang 3", "ecology": "Intelligent, très longue vie. Cinq espèces, chacune liée à un milieu et dotée d'un caractère : Téphra (braise, rancunier), Nimbe (orage, orgueilleux), Hadal (abysse, possessif), Horst (faille, intransigeant), Sérac (givre, scrupuleux). Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Nombre exact, noms et territoires fixés en couches 9 et 13."}
+      {
+        "species": "Vouivre",
+        "territory": "Partout sauf la calotte ; meutes de 5 à 30 sur un domaine de 20 à 50 km.",
+        "power_tier": "Rang 1",
+        "ecology": "Taille d'un cheval, deux ailes, intelligence animale. Niche en falaise ou en pilier. Chasse le bétail, craint les drakes. Les sous-espèces suivent le milieu : vouivre de sel, de brume, de récif, de suie."
+      },
+      {
+        "species": "Drake",
+        "territory": "Un individu ou un couple par domaine de 30 à 80 km.",
+        "power_tier": "Rang 2",
+        "ecology": "Gros prédateur, sans ailes ou planeur, de 6 à 12 m. Adapté à son milieu : drake de lave, de glace, de sable salé, de récif, de gouffre. Rusé, territorial, mémoire longue. Prédateur dominant de sa zone."
+      },
+      {
+        "species": "Dragon vrai",
+        "territory": "Plus de 200 km de rayon. Sept individus vivants dans tout le monde connu (voir 09-technology.json et 12-npcs.json).",
+        "power_tier": "Rang 3",
+        "ecology": "Intelligent, très longue vie. Cinq espèces, chacune liée à un milieu et dotée d'un caractère : Téphra (braise, rancunier), Nimbe (orage, orgueilleux), Hadal (abysse, possessif), Horst (faille, intransigeant), Sérac (givre, scrupuleux). Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Vit plusieurs millénaires : les plus vieux ont connu l'Âge d'azur."
+      }
     ],
     "notable_fauna": [
-      {"species": "Sang-de-mer", "description": "Plancton rouge dont la floraison de fin d'été teinte l'océan et rend les coquillages toxiques.", "region": "La Vermeille"},
-      {"species": "Baleine grise des hauts-fonds", "description": "Vient mettre bas dans les Estrans ; s'échoue parfois à basse mer.", "region": "Estrans"},
-      {"species": "Crabe marcheur", "description": "Crabe géant des bancs, comestible, qui migre par milliers à marée basse.", "region": "Estrans"},
-      {"species": "Poisson aveugle de la Sourde", "description": "Indique aux guides les eaux respirables des galeries.", "region": "Mille Piliers"}
+      {
+        "species": "Sang-de-mer",
+        "description": "Plancton rouge dont la floraison de fin d'été teinte l'océan et rend les coquillages toxiques.",
+        "region": "La Vermeille"
+      },
+      {
+        "species": "Baleine grise des hauts-fonds",
+        "description": "Vient mettre bas dans les Estrans ; s'échoue parfois à basse mer.",
+        "region": "Estrans"
+      },
+      {
+        "species": "Crabe marcheur",
+        "description": "Crabe géant des bancs, comestible, qui migre par milliers à marée basse.",
+        "region": "Estrans"
+      },
+      {
+        "species": "Poisson aveugle de la Sourde",
+        "description": "Indique aux guides les eaux respirables des galeries.",
+        "region": "Mille Piliers"
+      }
     ]
   }
 }

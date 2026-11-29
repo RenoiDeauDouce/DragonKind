@@ -1,0 +1,87 @@
+{
+  "worldId": "vermillion",
+  "generatedAt": "2026-11-29",
+  "principle": "Ce fichier règle ce qu'un personnage sait selon son lieu, son métier et son milieu. Pour Dragonkind, il s'applique d'abord à Grail : un tailleur de vif de dix-neuf ans, élevé à Trois-Fours, qui n'a jamais quitté le Haut-Sel. Il sert aussi à écrire ce que chaque personnage rencontré peut lui apprendre.",
+  "grail_starting_knowledge": {
+    "lived": ["Trois-Fours", "Souffleterre", "les villes minières du Haut-Sel"],
+    "visited": ["Miroir", "Hauteporte"],
+    "heard_of": ["les Mille Piliers", "les Estrans", "l'Ambre", "les Trois Lames", "Givrefeu", "le Sillage"],
+    "unknown": ["l'intérieur des autres continents", "tout ce qui touche à la trame principale"],
+    "professional_depth": "Connaît les cinq pierres vives au toucher, leurs prix à Trois-Fours et leurs usages de ménage. Ne sait rien des gisements ni des réserves.",
+    "social_access": "Mineurs, cheminots, clients de la boutique : rumeurs du rail, colère contre les bons, histoires de galeries.",
+    "wrong_beliefs": ["Ses avant-bras portent des cicatrices de brûlure.", "Bess est sa tante.", "Les Eyrins sont nés des mues de dragon.", "Les réserves de pierre rouge dureront toujours.", "Les gens d'en bas sont mous."]
+  },
+  "geography": {
+    "local_terrain": {"precise": {"scope": "région vécue", "who": "tout habitant"}, "vague": {"scope": "régions voisines", "who": "voyageurs, marchands"}, "none": {"scope": "autres continents"}, "notes": "Un Salier connaît son plateau et ignore à quoi ressemble la mer."},
+    "sea_routes_and_veins": {"precise": {"scope": "chenaux personnellement pilotés", "who": "maîtres pilotes des Sondeurs"}, "vague": {"scope": "existence des Veines et des péages", "who": "marins, marchands"}, "none": {"scope": "tracé des Veines", "who": "tous les autres"}, "notes": "Les cartes des Veines sont des secrets de famille et se périment en quelques années."},
+    "underground_routes": {"precise": {"scope": "galeries de sa colonie", "who": "Susurs"}, "vague": {"scope": "existence de la Nuit de la Sourde", "who": "Perchés"}, "none": {"scope": "tout le reste", "who": "humains"}},
+    "dragon_territories": {"precise": {"scope": "aire de son Aîné", "who": "Eyrins de la nichée"}, "vague": {"scope": "« il y a un dragon par là »", "who": "habitants de la région, mineurs"}, "none": {"scope": "nombre total et emplacement des sept", "who": "presque tout le monde"}},
+    "strategic_chokepoints": {"precise": {"scope": "le sien", "who": "péagers, soldats, marchands qui y passent"}, "vague": {"scope": "le Seuil, la Gorge, les Dents, la Descente des Nuées", "who": "marchands, lettrés"}, "none": {"scope": "les autres", "who": "paysans, mineurs"}}
+  },
+  "resources": {
+    "quickstone_daily_use": {"precise": {"scope": "les cinq pierres et leurs usages de ménage", "who": "tout habitant"}, "vague": {"scope": "aucun"}, "none": {"scope": "aucun"}, "notes": "Savoir universel."},
+    "quickstone_origin": {"precise": {"scope": "la pierre vient d'un territoire de dragon", "who": "mineurs de fond, Eyrins, quelques ingénieurs"}, "vague": {"scope": "« elle vient de la terre »", "who": "tout le monde"}, "none": {"scope": "le mécanisme exact", "who": "tous sauf la trame principale"}, "wrong_knowledge": "La Mesure enseigne que la pierre vive est un minerai comme un autre."},
+    "reserves": {"precise": {"scope": "chiffre réel", "who": "Corvin Halde, Maud Kessar, deux ou trois ingénieurs"}, "vague": {"scope": "« le prix monte »", "who": "tout acheteur d'éclats"}, "none": {"scope": "l'échéance", "who": "tous les autres"}},
+    "commodity_prices": {"precise": {"scope": "marchés où l'on vend soi-même", "who": "marchands de la denrée, tailleurs de vif pour les éclats"}, "vague": {"scope": "« tout renchérit »", "who": "habitants du lieu"}, "none": {"scope": "prix des marchés jamais visités"}},
+    "dependencies": {"precise": {"scope": "sa propre chaîne", "who": "marchands, intendants"}, "vague": {"scope": "« le plateau mange le grain des lacs »", "who": "marchands, lettrés"}, "none": {"scope": "vue d'ensemble", "who": "personne ne l'a entière"}}
+  },
+  "peoples": {
+    "own_people": {"precise": {"scope": "son peuple, sa région", "who": "tout habitant"}, "vague": {"scope": "peuples voisins", "who": "marchands, soldats, marins"}, "none": {"scope": "peuples lointains"}},
+    "eyrins_and_susurs": {"precise": {"scope": "leurs propres croyances et usages", "who": "eux seuls"}, "vague": {"scope": "« ils sentent la pierre », « ils connaissent les grottes »", "who": "mineurs, Perchés"}, "none": {"scope": "le Giron, le Chœur, leur origine", "who": "tous les humains"}, "wrong_knowledge": "Les Eyrins seraient nés des mues de dragon et serviraient les dragons par peur. Les Susurs seraient des voleurs porteurs de malheur."},
+    "population": {"precise": {"scope": "personne"}, "vague": {"scope": "sa ville", "who": "bureaux de Kessar, notaires ambrins"}, "none": {"scope": "le reste"}}
+  },
+  "politics": {
+    "own_rulers": {"precise": {"scope": "sa puissance", "who": "tout habitant"}, "vague": {"scope": "puissances voisines", "who": "marchands, lettrés"}, "none": {"scope": "puissances lointaines"}},
+    "internal_politics": {"precise": {"scope": "son cercle", "who": "Parts, sénateurs des Bancs, capitaines de bannière, anciens de pilier, maîtres pilotes"}, "vague": {"scope": "« les Parts se disputent »", "who": "gens des villes"}, "none": {"scope": "politique intérieure étrangère"}},
+    "foreign_relations": {"precise": {"scope": "traités et dettes de sa puissance", "who": "dirigeants, juristes"}, "vague": {"scope": "guerres récentes, grandes rivalités", "who": "marchands, soldats"}, "none": {"scope": "accords secrets"}}
+  },
+  "government": {
+    "laws": {"precise": {"scope": "celles de son métier et de son lieu", "who": "juristes ambrins, Diseur, anciens, pilotes, capitaines"}, "vague": {"scope": "les lois signature : Loi du Souffle, Règle de l'Écrit, droit de défi, Loi des Trois Jours, droit d'échouage", "who": "tout habitant du lieu"}, "none": {"scope": "lois étrangères"}, "notes": "Un étranger se fait piéger par la loi locale : c'est un ressort de jeu, notamment la Règle de l'Écrit."},
+    "succession": {"precise": {"scope": "sa maison", "who": "cavaliers libres, Parts"}, "vague": {"scope": "« chez eux on se bat pour hériter »", "who": "voisins"}, "none": {"scope": "le reste"}}
+  },
+  "economy": {
+    "local_economy": {"precise": {"scope": "son métier, sa ville", "who": "gens du métier"}, "vague": {"scope": "sa ville en général", "who": "habitants"}, "none": {"scope": "économies étrangères"}},
+    "rail_scrip": {"precise": {"scope": "valeur réelle des bons hors du plateau", "who": "changeurs, marchands, mineurs qui ont tenté de partir"}, "vague": {"scope": "« les bons ne valent rien en bas »", "who": "mineurs"}, "none": {"scope": "aucun", "who": "étrangers au plateau"}},
+    "trade_routes": {"precise": {"scope": "routes parcourues", "who": "marchands, pilotes, convoyeurs"}, "vague": {"scope": "grandes routes de la région", "who": "gens des ports"}, "none": {"scope": "le reste"}},
+    "debt_of_amber": {"precise": {"scope": "montant et gages", "who": "Changeurs, Corvin Halde, Silas Orme"}, "vague": {"scope": "« l'Ambre doit beaucoup »", "who": "marchands ambrins"}, "none": {"scope": "le reste"}}
+  },
+  "military": {
+    "own_unit": {"precise": {"scope": "sa compagnie, sa bannière, son navire", "who": "soldats, marins"}, "vague": {"scope": "réputation de sa puissance", "who": "habitants"}, "none": {"scope": "forces étrangères"}},
+    "firearms": {"precise": {"scope": "taux de ratés, entretien", "who": "tireurs, armuriers de Trois-Fours"}, "vague": {"scope": "« ça éclate dans les mains »", "who": "soldats de partout"}, "none": {"scope": "fabrication", "who": "tous hors des arsenaux"}},
+    "recent_wars": {"precise": {"scope": "celles auxquelles on a pris part", "who": "vétérans, riverains"}, "vague": {"scope": "le Sabordage, le Coup de filet, la Marée des Cent Coques", "who": "grand public"}, "none": {"scope": "plans en cours"}}
+  },
+  "culture": {
+    "own_belief": {"precise": {"scope": "contenu et usages de sa croyance", "who": "tout habitant ; les teneurs de compte pour le détail"}, "vague": {"scope": "usages visibles des voisins", "who": "voyageurs"}, "none": {"scope": "croyances lointaines ; la racine commune du Dû", "who": "presque tous"}, "notes": "Personne ne voit que les cinq croyances sont des morceaux d'une seule. C'est une découverte de la trame."},
+    "the_kinship": {"precise": {"scope": "doctrine et signes de reconnaissance", "who": "adeptes"}, "vague": {"scope": "« une hérésie qui refuse la pierre »", "who": "Couseurs, bureaux de Kessar"}, "none": {"scope": "le reste"}},
+    "customs": {"precise": {"scope": "sa culture", "who": "tout habitant"}, "vague": {"scope": "cultures rencontrées", "who": "voyageurs"}, "none": {"scope": "le reste"}}
+  },
+  "technology_and_power": {
+    "own_craft": {"precise": {"scope": "son atelier", "who": "gens du métier"}, "vague": {"scope": "« le rail, c'est la pierre rouge »", "who": "tout le monde"}, "none": {"scope": "techniques étrangères"}},
+    "quickblood": {"precise": {"scope": "ce que le pouvoir fait, par expérience", "who": "Grail seul, et seulement pour les registres acquis"}, "vague": {"scope": "« il y a quelqu'un qui porte du feu »", "who": "bureau de Halde, compagnie de Rusk, puis quiconque a vu Grail s'en servir"}, "none": {"scope": "sa nature de gage", "who": "tous avant la trame"}, "notes": "Les Eyrins le perçoivent sans le comprendre."},
+    "interaction_rule": {"precise": {"scope": "même espèce amplifie, autre espèce étouffe", "who": "Grail après expérience ; Rusk, qui l'apprend rencontre après rencontre"}, "vague": {"scope": "aucun"}, "none": {"scope": "tous les autres"}}
+  },
+  "history": {
+    "living_memory": {"precise": {"scope": "événements vécus", "who": "témoins"}, "vague": {"scope": "l'Âge vermeil depuis 1202", "who": "grand public"}, "none": {"scope": "détails"}},
+    "older_history": {"precise": {"scope": "archives ambrines depuis 950 ; récitation givrine depuis 440", "who": "juristes, Diseur, Couseurs"}, "vague": {"scope": "Orvan le Décousu, Maelle la Couseuse, la Dernière Marée", "who": "tout le monde"}, "none": {"scope": "l'Âge d'azur", "who": "tous ; le Chœur des Susurs excepté"}, "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. Kessar présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."}
+  },
+  "tensions": {
+    "local": {"precise": {"scope": "le chapitre de sa région", "who": "habitants"}, "vague": {"scope": "chapitres voisins", "who": "marchands, soldats"}, "none": {"scope": "chapitres lointains ; causes cachées"}}
+  },
+  "npcs": {
+    "acquaintances": {"precise": {"scope": "personnes fréquentées", "who": "propre à chacun"}, "vague": {"scope": "figures connues de réputation : Corvin Halde, les trois héritières, Edda Marne, Isha Vell", "who": "grand public de leur région"}, "none": {"scope": "le reste"}}
+  },
+  "wrong_knowledge_by_culture": {
+    "Saliers": ["Les gens d'en bas sont mous à cause de l'air épais.", "Une source baisse parce que quelqu'un a pris sans compter.", "Les Poumons-courts repartiront quand la pierre manquera."],
+    "Kessar": ["Tout se compte.", "Un dragon est un gisement qui marche.", "Les réserves suffiront."],
+    "Perchés": ["Les gens des terres plates n'ont ni équilibre ni parole.", "Une tempête vient toujours d'une offrande manquée.", "Les Susurs portent malheur."],
+    "Marégens": ["Les continentaux sont lents d'esprit.", "L'astre pâle a repris la plaine.", "Nul ne peut cartographier les Veines sans être né sur un Roc."],
+    "Ambrins": ["Ce qui n'est pas écrit n'a pas eu lieu.", "Les Hauts-Riviens sont des brutes sans loi.", "La dette envers Kessar est une affaire de comptes."],
+    "Hauts-Riviens": ["Un écrit est une lâcheté.", "L'Ambre a volé le Seuil par traîtrise pure.", "Le rail ne passera jamais."],
+    "Lacustres": ["Les deux rives se valent et se battront toujours.", "Le Miroir-Mort est maudit."],
+    "Givrins": ["Tous les étrangers sont bavards et imprévoyants.", "La Trêve tient tant que le Dit ne vote pas le contraire."],
+    "Gens du Sillage": ["Tête-Ardente n'a de valeur que comme amer.", "Kessar ne viendra jamais si loin."],
+    "Eyrins": ["Les humains ne sentent rien du tout.", "L'Aîné viendra."],
+    "Susurs": ["Les humains sont sourds, c'est pour cela qu'ils crient.", "Le chant est complet."]
+  },
+  "hidden_from_all": "Tout le contenu de 13-secrets.json. Les cinq vérités du socle se découvrent par la trame principale ; les secrets facultatifs par leur chemin de découverte."
+}
