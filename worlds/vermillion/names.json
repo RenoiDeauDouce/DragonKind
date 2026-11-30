@@ -245,5 +245,51 @@
     "les lunes",
     "les cinq âges",
     "les événements"
+  ],
+  "cities": [
+    [
+      "Kessar-Haute",
+      "capitale de Kessar (anciennement Souffleterre)"
+    ],
+    [
+      "Setar-Pont",
+      "cité des neuf piliers (anciennement Pont-Mère)"
+    ],
+    [
+      "Miellane",
+      "capitale de la République"
+    ],
+    [
+      "Hautfer",
+      "siège de la maison Ferrande"
+    ],
+    [
+      "Hautroc",
+      "capitale d'Ildre"
+    ],
+    [
+      "Trois-Fours",
+      "ville natale de Grail"
+    ],
+    [
+      "Hauteporte",
+      "tête de la Descente des Nuées"
+    ],
+    [
+      "Corvelande",
+      "siège de la maison Corvaine"
+    ],
+    [
+      "Roc-aux-Dents",
+      "siège de la maison Estoc"
+    ],
+    [
+      "Suie-Havre",
+      "port de Volnar"
+    ],
+    [
+      "Port-Sans-Roi",
+      "port de La Bordée"
+    ]
   ]
 }

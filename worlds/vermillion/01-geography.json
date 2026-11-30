@@ -122,7 +122,7 @@
       ],
       "biomes": [
         "Kessar : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
-        "Setar : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
+        "Setar, la région : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
         "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
         "Mangroves du delta de la Sourde, à la limite d'Ildre."
       ],
@@ -182,7 +182,7 @@
           "economic_importance": "Relie les sept lacs entre eux. Navigable de lac en lac sauf trois chutes, contournées par portage. Artère du grenier du monde."
         },
         {
-          "name": "La République de Miellane",
+          "name": "L'Ambre",
           "source": "Collines de la Rive d'Ambre",
           "mouth": "Mer d'Ildre, par un estuaire à mascaret",
           "length": "900 km",
@@ -207,7 +207,7 @@
         "éruptions des volcans des Lèvres",
         "dégazages mortels de certains lacs profonds",
         "tempêtes d'hiver encaissées dans la mer Fendue",
-        "mascaret de la République de Miellane"
+        "mascaret de l'Ambre"
       ],
       "notable_features": [
         "Le Seuil : isthme de transbordement entre lacs et mer.",

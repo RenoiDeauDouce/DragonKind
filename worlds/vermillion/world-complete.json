@@ -486,6 +486,52 @@
       "les lunes",
       "les cinq âges",
       "les événements"
+    ],
+    "cities": [
+      [
+        "Kessar-Haute",
+        "capitale de Kessar (anciennement Souffleterre)"
+      ],
+      [
+        "Setar-Pont",
+        "cité des neuf piliers (anciennement Pont-Mère)"
+      ],
+      [
+        "Miellane",
+        "capitale de la République"
+      ],
+      [
+        "Hautfer",
+        "siège de la maison Ferrande"
+      ],
+      [
+        "Hautroc",
+        "capitale d'Ildre"
+      ],
+      [
+        "Trois-Fours",
+        "ville natale de Grail"
+      ],
+      [
+        "Hauteporte",
+        "tête de la Descente des Nuées"
+      ],
+      [
+        "Corvelande",
+        "siège de la maison Corvaine"
+      ],
+      [
+        "Roc-aux-Dents",
+        "siège de la maison Estoc"
+      ],
+      [
+        "Suie-Havre",
+        "port de Volnar"
+      ],
+      [
+        "Port-Sans-Roi",
+        "port de La Bordée"
+      ]
     ]
   },
   "01-geography": {
@@ -612,7 +658,7 @@
         ],
         "biomes": [
           "Kessar : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
-          "Setar : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
+          "Setar, la région : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
           "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
           "Mangroves du delta de la Sourde, à la limite d'Ildre."
         ],
@@ -672,7 +718,7 @@
             "economic_importance": "Relie les sept lacs entre eux. Navigable de lac en lac sauf trois chutes, contournées par portage. Artère du grenier du monde."
           },
           {
-            "name": "La République de Miellane",
+            "name": "L'Ambre",
             "source": "Collines de la Rive d'Ambre",
             "mouth": "Mer d'Ildre, par un estuaire à mascaret",
             "length": "900 km",
@@ -697,7 +743,7 @@
           "éruptions des volcans des Lèvres",
           "dégazages mortels de certains lacs profonds",
           "tempêtes d'hiver encaissées dans la mer Fendue",
-          "mascaret de la République de Miellane"
+          "mascaret de l'Ambre"
         ],
         "notable_features": [
           "Le Seuil : isthme de transbordement entre lacs et mer.",
@@ -1653,7 +1699,8 @@
           "members": [
             "velmanais (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
             "volnarais (rameau isolé depuis huit siècles)"
-          ]
+          ],
+          "note": "Nommée d'après Velmane, son foyer, comme les langues romanes le sont d'après Rome. Le volnarais en est un rameau isolé depuis huit siècles, ce que la parenté des deux noms laisse entendre."
         },
         {
           "name": "Branche marine",
@@ -2114,9 +2161,9 @@
         "rank": "Puissance défensive",
         "territory": "Setar et le delta de la Sourde.",
         "population": "5 millions",
-        "capital": "Aucune. Le Grand Nœud se tient chaque année à Setar, cité bâtie sur neuf piliers reliés.",
+        "capital": "Aucune. Le Grand Nœud se tient chaque année à Setar-Pont, cité bâtie sur neuf piliers reliés.",
         "major_cities": [
-          "Setar",
+          "Setar-Pont",
           "Cime-aux-Tambours",
           "Basse-Sourde (port du delta)"
         ],
