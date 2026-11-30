@@ -226,5 +226,6 @@
   ],
   "lexicon": "names.json",
   "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)",
-  "dragonQuests": "14-dragon-quests.json (proposé, à valider)"
+  "dragonQuests": "14-dragon-quests.json (proposé, à valider)",
+  "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes."
 }

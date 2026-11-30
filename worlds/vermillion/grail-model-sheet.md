@@ -124,15 +124,15 @@ Tirées des activités du brief d'origine. Le même jeu sert à tous les personn
 
 **Déplacement** : repos, repos long, marche, course, arrêt glissé, saut, chute, réception, roulade, nage, escalade verticale, passage de rebord, glissade sur glace, plané.
 
-**Combat** : garde, trois coups d'épée enchaînés, coup lourd, parade, esquive, touché, mort.
+**Combat au tour par tour** : garde en attente de tour, avancée et retour en position, attaque d'épée, attaque de capacité, usage d'objet, garde, coup reçu léger, coup reçu lourd, chute, victoire, fuite.
 
-**Étreinte** : saut d'accroche, prise tenue, montée, encaissement, chute désarçonnée.
+**Pouvoir** : cinq poses de registre, une par espèce, plus la pose de débordement, où le pouvoir part sans lui.
 
-**Pouvoir** : appel d'un registre, débordement, cinq poses d'invocation.
+**Étreinte** : saut d'accroche, prise tenue, montée, encaissement, offrande à la Preneuse, chute désarçonnée.
 
 **Divers** : ramasser, parler, s'asseoir, monter à cheval, tenir la barre.
 
-Environ quarante séquences au total. À l'échelle isométrique, huit images par seconde suffisent pour la plupart ; réserver les cadences élevées aux coups d'épée et à l'étreinte.
+Environ trente-cinq séquences au total, contre quarante dans la version en temps réel. Le tour par tour supprime les enchaînements, les esquives et les annulations, et ajoute les poses d'attente et de transition propres au combat posé. À l'échelle isométrique, huit images par seconde suffisent pour la plupart ; réserver les cadences élevées aux attaques et à l'étreinte.
 
 ## 9. Visage
 
@@ -164,6 +164,7 @@ En isométrie, le visage fait quarante pixels. Il porte donc par les sourcils et
 
 ## Reste à décider
 
+- Rencontres aléatoires ou adversaires visibles sur le terrain (voir combat-system.md).
+
 - Le traitement de la verticalité en isométrie : trois options rangées par coût dans `art-direction-3d.md`.
-- Le combat en temps réel ou à l'arrêt, qui change la liste d'animations.
 - Les portraits de dialogue : en 2D peints, ou en rendu du modèle.

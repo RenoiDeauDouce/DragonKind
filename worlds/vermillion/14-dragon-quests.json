@@ -7,10 +7,12 @@
     "the_grapple": {
       "name": "L'étreinte",
       "name_en": "The Grapple",
-      "description": "L'affrontement n'est pas un combat à mort : c'est une lutte au corps à corps avec une créature immense, que Grail doit tenir jusqu'à ce qu'elle le reconnaisse. Il s'accroche, grimpe, encaisse, et répond à l'épreuve que le caractère du dragon lui impose.",
-      "win_condition": "Tenir jusqu'au bout en respectant le caractère du dragon. La force seule ne suffit jamais : chaque dragon a une épreuve qui lui est propre.",
-      "lose_condition": "Être désarçonné trois fois, ou céder au débordement. L'échec renvoie au début de l'étreinte, sans mort ni écran de fin.",
-      "why_no_kill": "Un humain ne peut pas tuer seul un dragon vrai (contrainte du monde). Et le jeu ne veut pas d'un boss qu'on abat pour prendre son pouvoir."
+      "combat_mode": "Tour par tour, décidé le 2026-11-30. Type de rencontre à part, avec ses propres règles. Détail complet dans combat-system.md.",
+      "description": "Le dragon ne peut pas être vaincu aux points de vie. La barre à vider est une barre de prise : elle monte quand Grail respecte le caractère du dragon, elle retombe quand il l'enfreint.",
+      "win_condition": "Comprendre la règle du dragon et la tenir tour après tour. La force seule ne suffit jamais.",
+      "lose_condition": "Prise ramenée à zéro trois fois : Grail est désarçonné et le combat recommence. Aucune mort, aucun écran de fin.",
+      "why_no_kill": "Un humain ne peut pas tuer seul un dragon vrai (contrainte du monde). Et le jeu ne veut pas d'un adversaire qu'on abat pour prendre son pouvoir.",
+      "design_note": "En temps réel, ces épreuves auraient été des contraintes de doigté. Au tour par tour, ce sont des règles à comprendre, donc des énigmes : le joueur qui a écouté le Diseur réciter la Trêve gagne contre la Retenue."
     },
     "the_memory": "Au terme de l'étreinte, Grail perçoit un souvenir du dragon. Ce souvenir est propre à chaque dragon et ne change pas. La révélation de la trame principale, elle, dépend du nombre de dragons déjà affrontés (voir 13-secrets.json) : elle s'ajoute au souvenir.",
     "rewards": "Le registre de l'espèce s'il manque encore, sinon sa pleine maîtrise ; le droit d'appeler ce dragon. Chaque appel laisse ensuite le malus de dette de l'espèce (voir 09-technology.json).",
@@ -86,7 +88,8 @@
       "the_grapple": {
         "trial": "La rancune. Vieille-Braise ne frappe pas tout de suite : il attend, puis rend chaque coup reçu, plus tard et plus fort. Toute attaque portée contre lui revient.",
         "how_to_hold": "Ne pas rendre les coups. Tenir, encaisser la chaleur, et laisser le débordement retomber au lieu de le lâcher sur lui.",
-        "what_it_tests": "La retenue, chez un héros dont le pouvoir déborde."
+        "what_it_tests": "La retenue, chez un héros dont le pouvoir déborde.",
+        "turn_rule": "Tout dégât infligé revient doublé trois tours plus tard. La prise monte en gardant et en encaissant."
       },
       "memory": "La mort de l'Endormi, son aîné : des humains de la plaine, avec des outils, autour d'un dragon qui ne se défend pas parce que le pacte le lui interdit.",
       "reward": "Pleine maîtrise du registre Téphra (pluie de lave), puisque Grail le possède déjà. Droit d'appeler Vieille-Braise.",
@@ -176,7 +179,8 @@
       "the_grapple": {
         "trial": "La préséance. L'Aïeul ne supporte rien au-dessus de lui. Dès que Grail le domine, en hauteur ou en force, il le jette.",
         "how_to_hold": "Rester sous lui, toujours. Tenir sans jamais passer au-dessus de sa tête, et lui laisser le dernier mot : la dernière foudre est pour lui.",
-        "what_it_tests": "Savoir ne pas gagner."
+        "what_it_tests": "Savoir ne pas gagner.",
+        "turn_rule": "Un tour où Grail inflige plus de dégâts que le dragon annule toute la prise. Il faut rester en dessous."
       },
       "memory": "Des humains debout sur les sommets, bras ouverts, qui portaient la foudre sans en mourir : les Garants, quand ils répondaient pour la plaine.",
       "reward": "Registre Nimbe : planer sur les ascendances, foudre. Droit d'appeler l'Aïeul.",
@@ -264,7 +268,8 @@
       "the_grapple": {
         "trial": "La possession. La Preneuse ne frappe pas : elle prend. À chaque passe, elle arrache à Grail une chose qu'il porte et l'emporte au fond.",
         "how_to_hold": "Lâcher prise. Celui qui s'accroche à ce qu'elle prend est entraîné. Il faut lui abandonner volontairement un objet auquel on tient pour qu'elle desserre.",
-        "what_it_tests": "Accepter de perdre. L'objet abandonné est perdu pour de bon : c'est le seul prix définitif de tout le jeu."
+        "what_it_tests": "Accepter de perdre. L'objet abandonné est perdu pour de bon : c'est le seul prix définitif de tout le jeu.",
+        "turn_rule": "Elle prend un objet par tour. La prise ne monte que les tours où Grail lui en offre un de lui-même ; l'objet offert est perdu pour de bon."
       },
       "memory": "La mer tenue à distance pendant des siècles, comme on retient son souffle. Puis l'instant où l'Endormi meurt, et où elle cesse de retenir.",
       "reward": "Registre Hadal : plonger longtemps, pression et entraves. Droit d'appeler la Preneuse.",
@@ -353,7 +358,8 @@
       "the_grapple": {
         "trial": "Le tout ou rien. L'Entier ne connaît pas de demi-mesure : une prise relâchée un instant compte comme une prise rompue, et tout recommence.",
         "how_to_hold": "Tenir sans une seule interruption, du début à la fin. Si Grail a tenu sa promesse en entier pendant la quête, l'étreinte est plus courte ; s'il l'a tenue à moitié, l'Entier le traite en parjure et elle est plus dure.",
-        "what_it_tests": "La constance, et le lien entre ce qu'on dit et ce qu'on fait."
+        "what_it_tests": "La constance, et le lien entre ce qu'on dit et ce qu'on fait.",
+        "turn_rule": "Garde, objet ou attaque partielle remettent la prise à zéro. Chaque tour doit être un engagement complet."
       },
       "memory": "Une reine qui jure sur la lèvre du rift de ne jamais l'entailler. Puis, des siècles après, un roi à court d'argent qui laisse ouvrir une carrière au même endroit : le serment de Maelle, et la faute d'Orvan.",
       "reward": "Registre Horst : briser un obstacle, onde de choc. Droit d'appeler l'Entier.",
@@ -442,7 +448,8 @@
       "the_grapple": {
         "trial": "La lettre. La Retenue applique exactement ce qui a été dit. Pendant l'étreinte, elle exige de Grail qu'il redise les termes de la Trêve, mot pour mot.",
         "how_to_hold": "Tenir, et dire les mots exacts entendus au Dit. Un mot faux et elle serre. Si Halvar a récité la clause oubliée, Grail peut la dire aussi, et c'est elle qui ouvre une renégociation.",
-        "what_it_tests": "L'écoute. Le joueur qui a prêté attention à la récitation gagne ; les autres doivent retourner l'entendre."
+        "what_it_tests": "L'écoute. Le joueur qui a prêté attention à la récitation gagne ; les autres doivent retourner l'entendre.",
+        "turn_rule": "Le dragon annonce une suite de commandes au premier tour. La prise ne monte que si Grail la répète exactement."
       },
       "memory": "Un homme seul sur la glace, Tarn le Diseur, qui propose un marché à voix haute et le répète jusqu'à ce que chaque mot soit accepté.",
       "reward": "Registre Sérac (geler une surface d'eau, figer) s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler la Retenue.",
@@ -527,7 +534,8 @@
       "the_grapple": {
         "trial": "Le silence. Blanc-Silence exige qu'on ne dise rien et qu'on ne fasse rien de trop. Tout geste inutile est puni.",
         "how_to_hold": "Tenir avec le moins de mouvements possible. C'est l'étreinte la plus lente et la plus dépouillée du jeu.",
-        "what_it_tests": "L'économie de gestes, à l'opposé du reste du jeu."
+        "what_it_tests": "L'économie de gestes, à l'opposé du reste du jeu.",
+        "turn_rule": "Même règle que la Retenue, mais la suite est plus longue et n'est annoncée qu'une fois."
       },
       "memory": "Une femme, il y a très longtemps, qui s'agenouille devant lui et lui rend ce qu'elle portait. Elle repart sans écailles. C'est le seul souvenir de tout le jeu où un Garant rend son gage, et il montre comment.",
       "reward": "Registre Sérac s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler Blanc-Silence.",
@@ -610,7 +618,8 @@
       "the_grapple": {
         "trial": "La rancune, sans passé. Le Fanal est le plus jeune des sept. Il n'a pas connu l'Âge d'azur : il en veut aux humains pour une faute qu'il n'a pas vue.",
         "how_to_hold": "Tenir sans rendre les coups, comme pour Vieille-Braise, mais plus longtemps : le Fanal ne se lasse pas, il faut l'user.",
-        "what_it_tests": "La patience face à une colère héritée."
+        "what_it_tests": "La patience face à une colère héritée.",
+        "turn_rule": "Même règle que Vieille-Braise, mais le Fanal ne se lasse pas : la prise monte plus lentement."
       },
       "memory": "Rien de l'Âge d'azur. Seulement une naissance dans le feu, seul, avec déjà en lui une colère dont il ignore la cause. Les dragons aussi ont hérité d'une dette qu'ils n'ont pas contractée : le Fanal est le miroir de Grail.",
       "reward": "Pleine maîtrise du registre Téphra (pluie de lave) si Vieille-Braise ne l'a pas déjà donnée. Droit d'appeler le Fanal.",
