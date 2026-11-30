@@ -14,14 +14,26 @@
       "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
       "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
       "signature_laws": [
-        {"name": "Loi du Souffle", "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.", "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."},
-        {"name": "Règle des Mues", "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.", "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."},
-        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que le Comptoir n'a jamais osé abolir."}
+        {
+          "name": "Loi du Souffle",
+          "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.",
+          "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."
+        },
+        {
+          "name": "Règle des Mues",
+          "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.",
+          "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."
+        },
+        {
+          "name": "Charte de l'Eau",
+          "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.",
+          "reveals": "Seule limite que le Comptoir n'a jamais osé abolir."
+        }
       ]
     },
     {
       "entity_id": "triumvirat",
-      "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
+      "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
       "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
       "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
       "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
@@ -29,12 +41,21 @@
       "rights": "Tout homme ou femme libre peut contracter. Les Roseliens de la rive ouest paient l'impôt sans siéger.",
       "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
       "signature_laws": [
-        {"name": "Règle de l'Écrit", "text": "Nul n'est tenu par une parole, seulement par un écrit signé.", "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Volnar ont cédé des concessions."}
+        {
+          "name": "Règle de l'Écrit",
+          "text": "Nul n'est tenu par une parole, seulement par un écrit signé.",
+          "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Volnar ont cédé des concessions."
+        }
+      ],
+      "delegation_rules": [
+        "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
+        "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
+        "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
       ]
     },
     {
-      "entity_id": "trois_maisons",
-      "government_type": "Trois maisons seigneuriales souveraines, réunies au besoin à la Haute-Table, où la décision exige l'accord des trois.",
+      "entity_id": "triumvirat",
+      "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
       "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
       "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
       "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
@@ -42,8 +63,21 @@
       "rights": "Seuls les cavaliers libres portent les armes et plaident. Les Roseliens de la rive est sont protégés, non représentés.",
       "corruption": "Le mot n'a pas de sens : on donne et on reçoit selon le rang.",
       "signature_laws": [
-        {"name": "Droit de défi", "text": "Tout cavalier libre peut contester un jugement par les armes, en personne ou par champion.", "reveals": "Le droit appartient à qui sait se battre ou payer un champion."},
-        {"name": "Loi de l'Hôte", "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.", "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."}
+        {
+          "name": "Droit de défi",
+          "text": "Tout cavalier libre peut contester un jugement par les armes, en personne ou par champion.",
+          "reveals": "Le droit appartient à qui sait se battre ou payer un champion."
+        },
+        {
+          "name": "Loi de l'Hôte",
+          "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.",
+          "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."
+        }
+      ],
+      "delegation_rules": [
+        "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
+        "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
+        "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
       ]
     },
     {
@@ -56,7 +90,11 @@
       "rights": "Les Susurs sont interdits de séjour sur les sommets à la nuit tombée.",
       "corruption": "Les rentes du Comptoir versées à certains clans du Haut.",
       "signature_laws": [
-        {"name": "Loi des Trois Jours", "text": "Couper un pont sans l'avoir annoncé au tambour pendant trois jours est le seul crime puni de « descente ».", "reveals": "L'alliance est un ouvrage ; la trahison est un sabotage. La descente est l'exil au fond du gouffre, pays des morts."}
+        {
+          "name": "Loi des Trois Jours",
+          "text": "Couper un pont sans l'avoir annoncé au tambour pendant trois jours est le seul crime puni de « descente ».",
+          "reveals": "L'alliance est un ouvrage ; la trahison est un sabotage. La descente est l'exil au fond du gouffre, pays des morts."
+        }
       ]
     },
     {
@@ -69,17 +107,26 @@
       "rights": "Tout Hyldres né sur un Roc a voix aux assemblées de son rocher.",
       "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
       "signature_laws": [
-        {"name": "Droit d'échouage", "text": "Toute coque posée sur un banc à basse mer appartient au premier qui l'atteint à pied, sauf si l'équipage reste à bord.", "reveals": "Les équipages ne quittent jamais leur navire ; certains vivent de provoquer les échouages."}
+        {
+          "name": "Droit d'échouage",
+          "text": "Toute coque posée sur un banc à basse mer appartient au premier qui l'atteint à pied, sauf si l'équipage reste à bord.",
+          "reveals": "Les équipages ne quittent jamais leur navire ; certains vivent de provoquer les échouages."
+        }
       ]
     },
     {
       "entity_id": "parlement",
-      "government_type": "Assemblée libre, le Dit, réunie chaque été au Cap-des-Voix. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
+      "government_type": "Parlement de Cap-des-Voix : assemblée délibérante où tout Volne adulte peut parler. Siège tout l'été, décide à l'épuisement des orateurs plutôt qu'au vote formel. Aucun chef, aucun impôt.",
       "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
       "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
       "signature_laws": [
-        {"name": "Loi de la Glace qui Parle", "text": "Nul ne creuse sous la calotte sans le vote du Dit.", "reveals": "Les Volnes savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."}
-      ]
+        {
+          "name": "Loi de la Glace qui Parle",
+          "text": "Nul ne creuse sous la calotte sans le vote du Parlement.",
+          "reveals": "Les Volnes savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."
+        }
+      ],
+      "real_power": "Celui qui parle juste et longtemps. Le Diseur ne gouverne pas : il récite la loi de mémoire, et sa récitation tranche."
     },
     {
       "entity_id": "bordee",
@@ -87,8 +134,16 @@
       "succession": "Un équipage élit et dépose son capitaine.",
       "legal_system": "L'Accord du Sillage, une vingtaine d'articles.",
       "signature_laws": [
-        {"name": "Article premier", "text": "Pas de roi sur le Sillage.", "reveals": "Tout capitaine qui prend trop d'ascendant est abandonné par les autres."},
-        {"name": "Article de la Part", "text": "Chaque prise se partage à parts égales, le capitaine n'en recevant que deux.", "reveals": "Attire les déserteurs de toutes les flottes."}
+        {
+          "name": "Article premier",
+          "text": "Pas de roi sur le Sillage.",
+          "reveals": "Tout capitaine qui prend trop d'ascendant est abandonné par les autres."
+        },
+        {
+          "name": "Article de la Part",
+          "text": "Chaque prise se partage à parts égales, le capitaine n'en recevant que deux.",
+          "reveals": "Attire les déserteurs de toutes les flottes."
+        }
       ]
     }
   ]

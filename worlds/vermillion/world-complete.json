@@ -285,7 +285,7 @@
         "people": "les Velmes",
         "region": "Velmane, le continent de l'est",
         "capital": "Deux-Rives (république) ; Hautfer (maisons)",
-        "polity": "La République de Deux-Rives ; Les Trois Maisons",
+        "polity": "La République de Deux-Rives ; La délégation des Hautes-Vallées",
         "subgroups": "Haut-Riviens, Roseliens, Ambrins",
         "nickname": "les Deux-Faces",
         "branch": "velmee"
@@ -532,6 +532,95 @@
       [
         "Port-Sans-Roi",
         "port de La Bordée"
+      ]
+    ],
+    "polities": [
+      [
+        "Le Comptoir du Sel",
+        "the Salt Counter",
+        "Kessar ; oligarchie à monopole, née du sel, convertie à la pierre vive"
+      ],
+      [
+        "Le Grand Perchoir",
+        "the High Roost",
+        "Setar ; conseil des tours"
+      ],
+      [
+        "La République de Deux-Rives",
+        "the Republic of Deux-Rives",
+        "Velmane ; gouvernée par le Triumvirat, trois délégations"
+      ],
+      [
+        "Le Parlement",
+        "the Parliament",
+        "Volnar ; assemblée délibérante de Cap-des-Voix"
+      ],
+      [
+        "La Guilde des Courants",
+        "the Guild of Currents",
+        "les Hauts-Fonds ; pilotes et courtiers"
+      ],
+      [
+        "La Bordée",
+        "the Broadside",
+        "le Sillage ; assemblée de capitaines"
+      ]
+    ],
+    "peoples_and_species": [
+      [
+        "Kessariens",
+        "Kessarians",
+        "les Craies"
+      ],
+      [
+        "Setariens",
+        "Setarians",
+        "les Perchés"
+      ],
+      [
+        "Velmes",
+        "Velmes",
+        "les Deux-Faces"
+      ],
+      [
+        "Volnes",
+        "Volnes",
+        "les Grandes-Gueules"
+      ],
+      [
+        "Hyldres",
+        "Hyldres",
+        "les Pieds-Mouillés"
+      ],
+      [
+        "Haut-Riviens",
+        "Highriverfolk",
+        "délégation des Hautes-Vallées"
+      ],
+      [
+        "Roseliens",
+        "Reedfolk",
+        "délégation du Mormarais"
+      ],
+      [
+        "Ambrins",
+        "Amberfolk",
+        "délégation du Val d'Ambre"
+      ],
+      [
+        "gens du Sillage",
+        "Wakefolk",
+        ""
+      ],
+      [
+        "Eyrins",
+        "Eyrins",
+        ""
+      ],
+      [
+        "Susurs",
+        "Susurs",
+        ""
       ]
     ]
   },
@@ -1674,7 +1763,7 @@
         "diaspora": "Pilotes hyldres dans tous les ports du monde.",
         "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
         "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille.",
-        "outsider_nickname": "les Écumes : légers, mobiles, insaisissables",
+        "outsider_nickname": "les Pieds-Mouillés",
         "structure": "Branche la plus ancienne. Culture marine, ouverte et mobile."
       },
       {
@@ -1712,7 +1801,7 @@
         "name": "Volnes",
         "region": "Volnar",
         "population": "0,4 million",
-        "identity": "Fermes isolées dans les Chaudières, ports de pêche sur la côte sud. Poisson séché, mouton, pain de seigle importé. Maisons de tourbe et de bois flotté, chauffées par le sol. Récits appris par cœur, récités l'hiver. Litote permanente : « un peu de vent » désigne une tempête. Craignent le silence qui précède une crue.",
+        "identity": "Fermes isolées dans les Chaudières, ports de pêche sur la côte sud. Poisson séché, mouton, pain de seigle importé. Maisons de tourbe et de bois flotté, chauffées par le sol. Récits appris par cœur et récités l'hiver, qui durent des nuits entières. Litote permanente : « un peu de vent » désigne une tempête. Craignent le silence qui précède une crue.",
         "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
         "urbanization": "Très faible.",
         "literacy": "Faible à l'écrit, mémoire orale exceptionnelle.",
@@ -1846,7 +1935,7 @@
           "Hauteporte (tête de la Descente des Nuées)",
           "Port-Salin (Côte des Os)"
         ],
-        "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau kessariens pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
+        "origin": "Comptoir de sel gemme fondé il y a plus de deux siècles pour tenir le monopole du Plateau. Il y a quarante-cinq ans, Ilsa Kessar, ingénieure venue du Val d'Ambre, y fait tourner la première machine à pierre rouge ; le comptoir s'y convertit en vingt ans, rachète ou soumet les anciennes seigneuries, et se donne les attributs d'un État. Il porte encore le nom du commerce qu'il a délaissé : le sel ne fait plus qu'un dixième de ses recettes.",
         "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
         "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
         "internal_factions": [
@@ -1952,12 +2041,6 @@
               "would_shift_if": "Elle trouve une route qui évite Hyldre."
             },
             {
-              "toward": "trois_maisons",
-              "stance": "acheteur_mefiant",
-              "basis": "A besoin de leur fer",
-              "would_shift_if": "Une maison accepte le rail sur ses terres."
-            },
-            {
               "toward": "parlement",
               "stance": "predateur_patient",
               "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Vask vivant",
@@ -1981,14 +2064,15 @@
             }
           ]
         },
-        "short_name": "Le Comptoir"
+        "short_name": "Le Comptoir",
+        "name_note": "On dit « le Comptoir ». Le sel du nom est un vestige, et les vieux de Gouffre-Blanc le rappellent chaque fois qu'on parle de pierre vive."
       },
       {
         "entity_id": "triumvirat",
         "entity_name": "La République de Deux-Rives",
         "rank": "Seconde puissance, endettée",
-        "territory": "Rive d'Ambre, rive ouest des Sept Miroirs, côte ouest de la mer Fendue, le Seuil (depuis douze ans).",
-        "population": "7,5 millions, plus environ 4,5 millions de Roseliens sous sa protection",
+        "territory": "Tout Velmane : les Hautes-Vallées, le Mormarais et le Val d'Ambre, plus la côte de la mer Fendue et les Dents.",
+        "population": "21 millions",
         "capital": "Deux-Rives, cité bâtie sur les deux berges de l'Ambre",
         "major_cities": [
           "Chenaie (arsenaux)",
@@ -1996,38 +2080,38 @@
           "Marches-d'Ambre (port de lac)"
         ],
         "origin": "Alliance de villes marchandes unies il y a trois siècles contre les seigneurs de la rive d'en face.",
-        "what_holds_it_together": "Le commerce, le droit des contrats, la flotte.",
-        "what_threatens_it": "Sa dette envers le Comptoir, l'épuisement de ses chênaies, une armée de mercenaires.",
+        "what_holds_it_together": "Le fleuve, la langue commune, et le pacte fédéral : aucune des trois délégations ne peut vivre sans les deux autres. Les Hautes-Vallées ont le fer et les hommes, le Mormarais le grain, le Val d'Ambre l'argent et les navires.",
+        "what_threatens_it": "La rivalité des délégations, désormais interne. La succession ouverte chez les Haut-Riviens, la Voie Neuve que le Val d'Ambre veut et que les Hautes-Vallées refusent, et l'affaire du Seuil, qu'une délégation a pris à une autre par contrat.",
         "internal_factions": [
           {
-            "name": "Banc des Armateurs",
-            "description": "Veulent la mer libre et la fin des péages hyldres."
+            "name": "Hautes-Vallées",
+            "description": "Fer et cavalerie. Refusent le rail, qui rendrait leur cavalerie inutile et ruinerait le péage des Dents. Divisées entre trois maisons rivales."
           },
           {
-            "name": "Banc des Changeurs",
-            "description": "Liés au Comptoir ; défendent le rail et la dette."
+            "name": "Mormarais",
+            "description": "Nourrissent la fédération et pèsent le moins. Veulent la paix et des digues."
           },
           {
-            "name": "Banc des Laboureurs",
-            "description": "Représentent mal les Roseliens de la rive ouest ; réclament moins d'impôt sur le grain."
+            "name": "Val d'Ambre",
+            "description": "Argent, contrats, navires. Veulent la Voie Neuve et la fin de la dette envers le Comptoir."
           }
         ],
         "reactive_profile": {
           "strategic_priorities": [
             {
-              "priority": "garder_le_seuil",
+              "priority": "tenir_la_federation",
               "rank": 1,
-              "notes": "Sa meilleure source de revenus."
+              "notes": "Deux voix sur trois suffisent, donc chaque délégation vit dans la peur d'être la minoritaire."
             },
             {
               "priority": "desserrer_la_dette",
               "rank": 2,
-              "notes": "Sans rompre avec le Comptoir."
+              "notes": "Le Val d'Ambre la porte, les deux autres la subissent."
             },
             {
-              "priority": "trouver_du_bois",
+              "priority": "garder_le_seuil",
               "rank": 3,
-              "notes": "Setar ou nord de Velmane."
+              "notes": "Pris à Corvaine par un contrat ambrin : la plaie ouverte de la fédération."
             }
           ],
           "resource_constraints": {
@@ -2050,10 +2134,22 @@
           },
           "internal_pressures": [
             {
+              "pressure": "rivalite_des_delegations",
+              "severity": "high",
+              "description": "Le Val d'Ambre a l'argent, les Hautes-Vallées les armes, le Mormarais le nombre. Aucune n'a les trois.",
+              "breaking_point": "Si deux délégations votent systématiquement contre la troisième, celle-ci menace de se retirer du pacte."
+            },
+            {
+              "pressure": "succession_haut_rivienne",
+              "severity": "high",
+              "description": "Trois héritières du même âge se disputent la voix des Hautes-Vallées au Triumvirat.",
+              "breaking_point": "La mort du chef Corvaine ouvre la question : la délégation parle-t-elle d'une seule voix, ou de trois ?"
+            },
+            {
               "pressure": "dette",
               "severity": "high",
-              "description": "Les intérêts absorbent un quart des recettes.",
-              "breaking_point": "Si le Comptoir exige le Seuil en gage, le sénat se déchire."
+              "description": "Les intérêts absorbent un quart des recettes fédérales.",
+              "breaking_point": "Si le Comptoir exige le Seuil en gage, les trois délégations se déchirent."
             }
           ],
           "decision_tendencies": {
@@ -2070,12 +2166,6 @@
               "stance": "debiteur_inquiet",
               "basis": "Dette et rail",
               "would_shift_if": "Une autre source de crédit ou de pierre rouge apparaît."
-            },
-            {
-              "toward": "trois_maisons",
-              "stance": "rival_hereditaire",
-              "basis": "Lacs, Seuil",
-              "would_shift_if": "Une maison trahit les deux autres."
             },
             {
               "toward": "guilde_courants",
@@ -2096,119 +2186,49 @@
               "response": "Mobilisation générale, appel au Comptoir quel qu'en soit le prix."
             }
           ]
-        }
-      },
-      {
-        "entity_id": "trois_maisons",
-        "entity_name": "Les Trois Maisons",
-        "rank": "Puissance militaire divisée",
-        "territory": "Rive Haute, rive est des Sept Miroirs, côte est de la mer Fendue, les Dents.",
-        "population": "4,5 millions, plus environ 4,5 millions de Roseliens sous leur protection",
-        "capital": "Aucune. Les maisons se réunissent à la Haute-Table, fort neutre sur une butte de la lèvre est.",
-        "major_cities": [
-          "Hautfer (siège de Ferrande)",
-          "Corvelande (siège de Corvaine)",
-          "Roc-aux-Dents (siège d'Estoc)"
-        ],
-        "origin": "Anciens capitaines d'un royaume de Velmane disparu, restés maîtres de leurs terres.",
-        "houses": [
+        },
+        "governing_body": "Le Triumvirat : trois délégations, une par pays, qui siègent à Deux-Rives. Une décision fédérale exige deux voix sur trois.",
+        "delegations": [
           {
-            "name": "Ferrande",
-            "domain": "Nord, mines et forges",
-            "character": "Riche en fer, pauvre en tout le reste. Vend ses rails au Comptoir et s'en méfie.",
-            "heir": "Une fille, héritière désignée par l'Épreuve."
+            "name": "Délégation des Hautes-Vallées",
+            "people": "Haut-Riviens",
+            "held_by": "Les Trois Maisons : Ferrande, Corvaine, Estoc, qui siègent à tour de rôle et ne s'accordent sur rien",
+            "brings": "Fer, chevaux, 30 000 cavaliers, les 35 navires de course d'Estoc et le péage des Dents",
+            "houses": [
+              {
+                "name": "Ferrande",
+                "domain": "Nord, mines et forges",
+                "character": "Riche en fer, pauvre en tout le reste. Vend ses rails au Comptoir et s'en méfie.",
+                "heir": "Une fille, héritière désignée par l'Épreuve."
+              },
+              {
+                "name": "Corvaine",
+                "domain": "Centre, haras et rive est des lacs",
+                "character": "La plus nombreuse en cavaliers. A perdu le Seuil il y a douze ans et veut le reprendre.",
+                "heir": "Une fille, héritière désignée par l'Épreuve."
+              },
+              {
+                "name": "Estoc",
+                "domain": "Côte est de la mer Fendue, les Dents",
+                "character": "Tient la passe et rançonne les navires ; à demi pirate, alliée de circonstance du Sillage.",
+                "heir": "Une fille, héritière désignée par l'Épreuve."
+              }
+            ]
           },
           {
-            "name": "Corvaine",
-            "domain": "Centre, haras et rive est des lacs",
-            "character": "La plus nombreuse en cavaliers. A perdu le Seuil il y a douze ans et veut le reprendre.",
-            "heir": "Une fille, héritière désignée par l'Épreuve."
+            "name": "Délégation du Mormarais",
+            "people": "Roseliens",
+            "held_by": "Les communes de roselière, qui envoient un parlementaire par bassin",
+            "brings": "Le grain, la batellerie, le plus grand nombre d'habitants et le moins d'influence"
           },
           {
-            "name": "Estoc",
-            "domain": "Côte est de la mer Fendue, les Dents",
-            "character": "Tient la passe et rançonne les navires ; à demi pirate, alliée de circonstance du Sillage.",
-            "heir": "Une fille, héritière désignée par l'Épreuve."
+            "name": "Délégation du Val d'Ambre",
+            "people": "Ambrins",
+            "held_by": "Les Bancs : Armateurs, Changeurs, Laboureurs",
+            "brings": "L'argent, la flotte de haute mer, les juristes, et le Seuil depuis douze ans"
           }
         ],
-        "what_holds_it_together": "La haine de la République de Deux-Rives, le droit de défi, les mariages.",
-        "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec le Comptoir.",
-        "reactive_profile": {
-          "strategic_priorities": [
-            {
-              "priority": "reprendre_le_seuil",
-              "rank": 1,
-              "notes": "Surtout Corvaine."
-            },
-            {
-              "priority": "empecher_le_rail_sur_la_rive",
-              "rank": 2,
-              "notes": "Le rail rendrait la cavalerie inutile et la République de Deux-Rives invulnérable."
-            },
-            {
-              "priority": "prevaloir_sur_les_deux_autres_maisons",
-              "rank": 3,
-              "notes": "Chaque héritière veut la première place à la Haute-Table."
-            }
-          ],
-          "resource_constraints": {
-            "abundant": [
-              "fer",
-              "chevaux",
-              "combattants"
-            ],
-            "sufficient": [
-              "grain de la rive est"
-            ],
-            "scarce": [
-              "argent",
-              "navires"
-            ],
-            "desperate": []
-          },
-          "internal_pressures": [
-            {
-              "pressure": "rivalite_des_heritieres",
-              "severity": "high",
-              "description": "Trois héritières du même âge, aucune ne cédera.",
-              "breaking_point": "La mort d'un chef de maison ouvre une guerre de préséance."
-            }
-          ],
-          "decision_tendencies": {
-            "aggression": "high",
-            "diplomacy_preference": "low",
-            "risk_tolerance": "high",
-            "centralization": "low",
-            "pragmatism_vs_ideology": "honneur d'abord, sauf Estoc",
-            "notes": "Frappent vite, tiennent mal dans la durée faute d'argent."
-          },
-          "relationship_dispositions": [
-            {
-              "toward": "triumvirat",
-              "stance": "ennemi",
-              "basis": "Lacs, Seuil",
-              "would_shift_if": "Restitution du Seuil."
-            },
-            {
-              "toward": "comptoir",
-              "stance": "fournisseur_hostile",
-              "basis": "Vendent le fer, refusent le rail",
-              "would_shift_if": "Le Comptoir arme la République de Deux-Rives."
-            },
-            {
-              "toward": "bordee",
-              "stance": "complice",
-              "basis": "Estoc partage les prises",
-              "would_shift_if": "Les pirates s'en prennent aux convois de fer."
-            }
-          ],
-          "breaking_points": [
-            {
-              "condition": "Pose du rail au-delà du Seuil",
-              "response": "Les trois maisons font la paix entre elles et attaquent."
-            }
-          ]
-        }
+        "governing_note": "On dit « le Triumvirat » pour son conseil, « Deux-Rives » pour la ville et pour la république."
       },
       {
         "entity_id": "perchoir",
@@ -2482,7 +2502,7 @@
           "breaking_points": [
             {
               "condition": "Ouverture d'une mine en terre vive sous la calotte",
-              "response": "Levée en armes votée au Dit."
+              "response": "Levée en armes votée au Parlement."
             }
           ]
         },
@@ -2559,9 +2579,9 @@
               "would_shift_if": "Lettres de course généreuses."
             },
             {
-              "toward": "trois_maisons",
+              "toward": "triumvirat",
               "stance": "complice",
-              "basis": "Maison Estoc",
+              "basis": "(ancienne rivalité avec les Trois Maisons, désormais délégation du Triumvirat) Maison Estoc",
               "would_shift_if": "Trahison d'Estoc."
             }
           ],
@@ -2577,11 +2597,11 @@
     "contested_zones": [
       {
         "name": "Les Sept Miroirs",
-        "description": "Neuf millions de Roseliens. La frontière entre la République de Deux-Rives et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
+        "description": "Les lacs et leurs neuf millions d'habitants ne sont plus disputés entre deux puissances : ils sont partagés entre le Mormarais et les Hautes-Vallées à l'intérieur du Triumvirat, ce qui déplace la querelle du champ de bataille à la salle du conseil."
       },
       {
         "name": "Le Seuil",
-        "description": "Isthme acheté puis occupé par la République de Deux-Rives il y a douze ans, au détriment de Corvaine."
+        "description": "Isthme acheté puis occupé par le Val d'Ambre il y a douze ans, au détriment de Corvaine. Depuis la fédération, ce n'est plus une conquête mais un scandale interne : une délégation a pris un péage à une autre par contrat."
       },
       {
         "name": "La Descente des Nuées",
@@ -2646,7 +2666,7 @@
       },
       {
         "entity_id": "triumvirat",
-        "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
+        "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
         "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
         "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
         "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
@@ -2659,11 +2679,16 @@
             "text": "Nul n'est tenu par une parole, seulement par un écrit signé.",
             "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Volnar ont cédé des concessions."
           }
+        ],
+        "delegation_rules": [
+          "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
+          "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
+          "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
         ]
       },
       {
-        "entity_id": "trois_maisons",
-        "government_type": "Trois maisons seigneuriales souveraines, réunies au besoin à la Haute-Table, où la décision exige l'accord des trois.",
+        "entity_id": "triumvirat",
+        "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
         "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
         "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
         "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
@@ -2681,6 +2706,11 @@
             "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.",
             "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."
           }
+        ],
+        "delegation_rules": [
+          "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
+          "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
+          "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
         ]
       },
       {
@@ -2719,16 +2749,17 @@
       },
       {
         "entity_id": "parlement",
-        "government_type": "Assemblée libre, le Dit, réunie chaque été au Cap-des-Voix. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
+        "government_type": "Parlement de Cap-des-Voix : assemblée délibérante où tout Volne adulte peut parler. Siège tout l'été, décide à l'épuisement des orateurs plutôt qu'au vote formel. Aucun chef, aucun impôt.",
         "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
         "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
         "signature_laws": [
           {
             "name": "Loi de la Glace qui Parle",
-            "text": "Nul ne creuse sous la calotte sans le vote du Dit.",
+            "text": "Nul ne creuse sous la calotte sans le vote du Parlement.",
             "reveals": "Les Volnes savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."
           }
-        ]
+        ],
+        "real_power": "Celui qui parle juste et longtemps. Le Diseur ne gouverne pas : il récite la loi de mémoire, et sa récitation tranche."
       },
       {
         "entity_id": "bordee",
@@ -2786,7 +2817,7 @@
       {
         "name": "Troc et comptes de mémoire",
         "issuer": "Aucun",
-        "acceptance": "Volnar ; les dettes sont récitées au Dit."
+        "acceptance": "Volnar ; les dettes sont récitées au Parlement."
       }
     ],
     "labor_anchors": [
@@ -2948,7 +2979,7 @@
         ]
       },
       {
-        "entity": "trois_maisons",
+        "entity": "triumvirat",
         "exports": [
           "fer et armes",
           "chevaux",
@@ -3050,7 +3081,7 @@
         "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
       },
       {
-        "entity": "trois_maisons",
+        "entity": "triumvirat",
         "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
       },
       {
@@ -3115,7 +3146,7 @@
       ],
       "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
       "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
-      "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+      "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. La délégation des Hautes-Vallées les méprisent, Setar les interdit sur les ponts.",
       "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
       "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
     },
@@ -3152,7 +3183,7 @@
         "weaknesses": "Loyauté achetée ; chênaies épuisées ; solde en retard dès que le crédit se resserre."
       },
       {
-        "entity": "trois_maisons",
+        "entity": "triumvirat",
         "standing": "30 000 cavaliers (Corvaine 14 000, Ferrande 9 000, Estoc 7 000) ; 80 000 levées possibles",
         "composition": "Cavalerie lourde et légère, lanciers, archers montés ; 150 vouivres.",
         "recruitment": "Service dû par les cavaliers libres ; levées paysannes.",
@@ -3303,7 +3334,7 @@
             "Setariens": "L'enfant est porté au mât du sommet.",
             "Hyldres": "Né « sous telle marée », qui devient son second nom.",
             "Velmes": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
-            "Volnes": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+            "Volnes": "Nommé au Parlement suivant ; le Diseur l'ajoute à la récitation."
           }
         },
         {
@@ -3325,7 +3356,7 @@
             "Setariens": "Un pont est tendu entre les deux clans.",
             "Hyldres": "Deux coques amarrées bord à bord pendant une marée.",
             "Velmes": "Contrat ou serment, pain rompu à deux.",
-            "Volnes": "Annonce au Dit, devant tous."
+            "Volnes": "Annonce au Parlement, devant tous."
           }
         },
         {
@@ -3881,6 +3912,11 @@
             "name": "Le Premier Soleil",
             "from": "contenu",
             "description": "Fin de la longue nuit ; le Diseur récite les termes de la Trêve, mot pour mot."
+          },
+          {
+            "name": "Le tour de parole",
+            "from": "attitude",
+            "description": "Au Parlement, nul ne peut être interrompu tant qu'il ne se répète pas. Couper la parole à qui ne s'est pas répété est la seule insulte publique qui se juge."
           }
         ],
         "taboos": [
@@ -3891,8 +3927,8 @@
           "origin": "Les ancêtres sont arrivés et ont demandé la permission.",
           "dead": "Sous les pierres, à la surface.",
           "fault": "Percer ; changer un mot à ce qui a été dit.",
-          "repair": "Reboucher, et le dire au Dit.",
-          "keeper": "Le Diseur."
+          "repair": "Reboucher, et le dire au Parlement.",
+          "keeper": "Le Diseur, plus haute charge d'un peuple de la parole : il ne gouverne pas, il récite, et sa récitation fait loi."
         },
         "gender_roles": "La ferme revient à l'enfant qui reste, fils ou fille.",
         "art_architecture": "Maisons de tourbe et de bois flotté, sans cave, chauffées par le sol. Récits récités, sculpture sur os.",
@@ -3902,7 +3938,8 @@
             "Il a fait un peu froid. (d'un hiver meurtrier)",
             "Ce qui est dit est dit.",
             "La glace entend.",
-            "Un mot de trop pèse plus qu'un hiver."
+            "Un mot de trop pèse plus qu'un hiver.",
+            "On ne m'a pas encore interrompu."
           ],
           "metaphor_sources": "Glace, silence, mots exacts, hiver, feu sous la terre.",
           "conversational_rituals": {
@@ -3910,12 +3947,13 @@
             "deal_closing": "On répète les termes mot pour mot, chacun son tour.",
             "disagreement": "« Ce n'est pas tout à fait ce qui a été dit. »"
           },
-          "formality_gradient": "Plat : on tutoie tout le monde, le Diseur compris.",
+          "formality_gradient": "Plat : on tutoie tout le monde, le Diseur compris. En revanche, la longueur d'un discours marque le rang de celui qui l'écoute.",
           "verbal_taboos": [
             "L'emphase et la vantardise",
             "Reformuler une parole d'autrui au lieu de la citer"
           ]
-        }
+        },
+        "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste."
       }
     ],
     "older_beliefs_outside_the_due": {
@@ -4640,7 +4678,7 @@
         "key_events": [
           {
             "year": 1202,
-            "event": "Ilsa le Comptoir, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."
+            "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge pour le compte du Comptoir du Sel, vieux monopole salinier du Plateau."
           },
           {
             "year": 1207,
@@ -4704,7 +4742,7 @@
       {
         "name": "Ilsa le Comptoir",
         "era": "Âge vermeil",
-        "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.",
+        "role": "Ingénieure, ingénieure du Comptoir du Sel, qui le convertit du sel à la pierre vive. Morte en 1232.",
         "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
       }
     ],
@@ -4933,7 +4971,7 @@
           "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnes prennent les armes pour la première fois depuis huit siècles."
         },
         "stages": {
-          "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
+          "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Parlement.",
           "Tenir le cap": "Il escorte ou sabote le convoi des foreuses.",
           "Essuyer le grain": "Sous la glace, le Vask ; la crue menace.",
           "Toucher terre": "La Trêve tient, est rompue, ou est renégociée pour la première fois depuis huit siècles."
@@ -5023,22 +5061,22 @@
         "type": "succession",
         "severity": "rising",
         "place": "Rive Haute (Corvelande, Hautfer, Roc-aux-Dents, la Haute-Table)",
-        "dragon": "Aucun directement ; l'issue décide si les Trois Maisons agissent ensemble dans Mer Croisée.",
+        "dragon": "Aucun directement. L'issue décide qui parle pour les Hautes-Vallées dans Mer Croisée.",
         "parties": [
           {
-            "entity_id": "trois_maisons",
+            "entity_id": "triumvirat",
             "group": "Maison Corvaine",
             "role": "aggressor",
-            "motivation": "Reprendre le Seuil ; son chef est mourant."
+            "motivation": "Reprendre le Seuil, pris à elle par une autre délégation ; son chef est mourant."
           },
           {
-            "entity_id": "trois_maisons",
+            "entity_id": "triumvirat",
             "group": "Maison Ferrande",
             "role": "defender",
-            "motivation": "Garder ses ventes de fer et la paix qui les permet."
+            "motivation": "Garder ses ventes de fer et la paix fédérale qui les permet."
           },
           {
-            "entity_id": "trois_maisons",
+            "entity_id": "triumvirat",
             "group": "Maison Estoc",
             "role": "opportunist",
             "motivation": "Sauver le péage des Dents, que la Voie Neuve ruinerait."
@@ -5049,11 +5087,11 @@
           "trois héritières du même âge",
           "Le Coup de filet de 1235"
         ],
-        "current_state": "Le chef Corvaine décline ; les trois héritières recrutent chacune de leur côté.",
+        "current_state": "Le chef Corvaine décline. À sa mort, il faudra décider laquelle des trois héritières portera la voix des Hautes-Vallées au Triumvirat : une seule voix sur trois, mais c'est elle qui décidera de la Voie Neuve.",
         "ticking_clock": {
-          "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
+          "description": "La mort du chef Corvaine ouvre la question de qui parle pour les Hautes-Vallées.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et le Comptoir n'ont plus d'adversaire sur la rive."
+          "outcome_if_unresolved": "Les trois maisons siègent en se contredisant ; la délégation perd sa voix au Triumvirat, et le Val d'Ambre gouverne seul avec le Mormarais."
         },
         "stages": {
           "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -5068,7 +5106,7 @@
           {
             "path": "Les trois jurent ensemble",
             "likelihood": "selon le joueur",
-            "consequences": "Les Trois Maisons unies pour Mer Croisée."
+            "consequences": "La délégation des Hautes-Vallées unies pour Mer Croisée."
           },
           {
             "path": "Une seule l'emporte",
@@ -5082,30 +5120,38 @@
         "name": "Mer Croisée",
         "name_en": "Cross Sea",
         "former_name": "La Voie Neuve",
-        "type": "military",
+        "type": "diplomatic",
         "severity": "rising",
         "place": "Velmane (Miellane, le Seuil, les Lèvres)",
         "dragon": "Immel du rift",
         "parties": [
           {
             "entity_id": "triumvirat",
+            "group": "Délégation du Val d'Ambre",
             "role": "aggressor",
-            "motivation": "Le rail jusqu'au Seuil allège sa dette."
+            "motivation": "Le rail jusqu'au Seuil allège la dette fédérale."
+          },
+          {
+            "entity_id": "triumvirat",
+            "group": "Délégation des Hautes-Vallées",
+            "role": "defender",
+            "motivation": "Le rail rend leur cavalerie inutile et ruine le péage des Dents, qui paie leur délégation."
+          },
+          {
+            "entity_id": "triumvirat",
+            "group": "Délégation du Mormarais",
+            "role": "mediator",
+            "motivation": "Elle détient la voix qui fera la majorité, et elle le sait."
           },
           {
             "entity_id": "comptoir",
-            "role": "aggressor",
-            "motivation": "Mettre le grain des lacs à portée de ses trains."
-          },
-          {
-            "entity_id": "trois_maisons",
-            "role": "defender",
-            "motivation": "Le rail rend la cavalerie inutile et ruine le péage des Dents."
+            "role": "opportunist",
+            "motivation": "Mettre le grain des lacs à portée de ses trains, et diviser la fédération au passage."
           },
           {
             "entity_id": "bordee",
             "role": "opportunist",
-            "motivation": "Alliée d'Estoc ; tout ce qui affaiblit le Comptoir la sert."
+            "motivation": "Tout ce qui affaiblit le Comptoir la sert."
           }
         ],
         "root_causes": [
@@ -5113,11 +5159,11 @@
           "serment rompu de l'an 930",
           "le tracé entaille la lèvre du rift"
         ],
-        "current_state": "Le chantier de la Voie Neuve avance ; les charges de pierre grise font trembler la lèvre.",
+        "current_state": "Le chantier avance, les charges de pierre grise font trembler la lèvre, et le Triumvirat n'a pas encore voté. Tout dépend du Mormarais.",
         "ticking_clock": {
           "description": "L'arrivée du rail au Seuil.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Le rail touche le Seuil ; les Trois Maisons attaquent si elles sont unies, sinon la rive Haute est étranglée."
+          "outcome_if_unresolved": "Le vote a lieu sans les Hautes-Vallées, qui menacent de quitter le pacte. La fédération se brise de l'intérieur, et le Comptoir n'a eu qu'à attendre."
         },
         "stages": {
           "Larguer": "Grail prend le train de chantier ou suit les cavaliers qui l'épient.",
@@ -5763,7 +5809,7 @@
         "chapter": "Lames de Fond",
         "appearance": "Bras de forgeronne, tablier de cuir sur sa cotte, cheveux noués sous un bandeau brûlé.",
         "location": "Hautfer",
-        "faction": "trois_maisons",
+        "faction": "triumvirat",
         "personality": {
           "strengths": [
             "posée",
@@ -5829,7 +5875,7 @@
         "chapter": "Lames de Fond, Mer Croisée",
         "appearance": "Cavalière sèche, cicatrice à l'arcade, monte sans selle par bravade.",
         "location": "Corvelande",
-        "faction": "trois_maisons",
+        "faction": "triumvirat",
         "personality": {
           "strengths": [
             "courage",
@@ -5900,7 +5946,7 @@
         "chapter": "Lames de Fond, le Brûlot",
         "appearance": "Sourire rapide, bottes de mer, sabre court de bord, bijoux de prise.",
         "location": "Roc-aux-Dents",
-        "faction": "trois_maisons",
+        "faction": "triumvirat",
         "personality": {
           "strengths": [
             "charme",
@@ -6343,7 +6389,7 @@
         "reactive_profile": {
           "priorities": [
             "la lettre de la Trêve",
-            "l'unité du Dit"
+            "l'unité du Parlement"
           ],
           "tendencies": "Attend le vote.",
           "breaking_point": "Sommé en public de tout réciter, il récite tout."
@@ -6411,7 +6457,7 @@
             "son nom"
           ],
           "tendencies": "Endure.",
-          "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Dit."
+          "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Parlement."
         }
       },
       {
@@ -6793,7 +6839,7 @@
         {
           "chapter": "Eaux Captives",
           "secret": "La Trêve contient une clause que le Diseur ne récite plus : elle tombe si un Volnes vend la glace. Elle est donc déjà rompue, et la Retenue attend le premier forage. On a de plus lu à Signe un autre texte que celui qu'elle a signé.",
-          "discovery_path": "Sommer Halvar de tout réciter devant le Dit ; faire lire le contrat à quelqu'un qui sait.",
+          "discovery_path": "Sommer Halvar de tout réciter devant le Parlement ; faire lire le contrat à quelqu'un qui sait.",
           "lore_gained": "Le texte exact de la Trêve ; le caractère scrupuleux des Vasks."
         },
         {
@@ -7256,13 +7302,13 @@
         ],
         "stages": {
           "Larguer": {
-            "summary": "Grail débarque et assiste à une séance du Dit, où Signe est accusée d'avoir vendu la glace.",
+            "summary": "Grail débarque et assiste à une séance du Parlement, où Signe est accusée d'avoir vendu la glace.",
             "objectives": [
               "Écouter le Diseur réciter la Trêve",
               "Parler à Signe"
             ],
             "play": [
-              "Course sur glace : gagner la traversée du fjord en voilier à patins pour obtenir la parole au Dit"
+              "Course sur glace : gagner la traversée du fjord en voilier à patins pour obtenir la parole au Parlement"
             ]
           },
           "Tenir le cap": {
@@ -7291,13 +7337,13 @@
           "Toucher terre": {
             "summary": "La crue est contenue, détournée ou subie.",
             "objectives": [
-              "Porter au Dit ce que la Retenue a accepté"
+              "Porter au Parlement ce que la Retenue a accepté"
             ]
           }
         },
         "the_grapple": {
           "trial": "La lettre. La Retenue applique exactement ce qui a été dit. Pendant l'étreinte, elle exige de Grail qu'il redise les termes de la Trêve, mot pour mot.",
-          "how_to_hold": "Tenir, et dire les mots exacts entendus au Dit. Un mot faux et elle serre. Si Halvar a récité la clause oubliée, Grail peut la dire aussi, et c'est elle qui ouvre une renégociation.",
+          "how_to_hold": "Tenir, et dire les mots exacts entendus au Parlement. Un mot faux et elle serre. Si Halvar a récité la clause oubliée, Grail peut la dire aussi, et c'est elle qui ouvre une renégociation.",
           "what_it_tests": "L'écoute. Le joueur qui a prêté attention à la récitation gagne ; les autres doivent retourner l'entendre.",
           "turn_rule": "Le dragon annonce une suite de commandes au premier tour. La prise ne monte que si Grail la répète exactement."
         },
@@ -7570,7 +7616,7 @@
         "Setar",
         "Hyldre",
         "la République de Deux-Rives",
-        "les Trois Maisons",
+        "la délégation des Hautes-Vallées",
         "Volnar",
         "le Sillage"
       ],

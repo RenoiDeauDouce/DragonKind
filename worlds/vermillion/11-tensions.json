@@ -194,7 +194,7 @@
         "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnes prennent les armes pour la première fois depuis huit siècles."
       },
       "stages": {
-        "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
+        "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Parlement.",
         "Tenir le cap": "Il escorte ou sabote le convoi des foreuses.",
         "Essuyer le grain": "Sous la glace, le Vask ; la crue menace.",
         "Toucher terre": "La Trêve tient, est rompue, ou est renégociée pour la première fois depuis huit siècles."
@@ -284,22 +284,22 @@
       "type": "succession",
       "severity": "rising",
       "place": "Rive Haute (Corvelande, Hautfer, Roc-aux-Dents, la Haute-Table)",
-      "dragon": "Aucun directement ; l'issue décide si les Trois Maisons agissent ensemble dans Mer Croisée.",
+      "dragon": "Aucun directement. L'issue décide qui parle pour les Hautes-Vallées dans Mer Croisée.",
       "parties": [
         {
-          "entity_id": "trois_maisons",
+          "entity_id": "triumvirat",
           "group": "Maison Corvaine",
           "role": "aggressor",
-          "motivation": "Reprendre le Seuil ; son chef est mourant."
+          "motivation": "Reprendre le Seuil, pris à elle par une autre délégation ; son chef est mourant."
         },
         {
-          "entity_id": "trois_maisons",
+          "entity_id": "triumvirat",
           "group": "Maison Ferrande",
           "role": "defender",
-          "motivation": "Garder ses ventes de fer et la paix qui les permet."
+          "motivation": "Garder ses ventes de fer et la paix fédérale qui les permet."
         },
         {
-          "entity_id": "trois_maisons",
+          "entity_id": "triumvirat",
           "group": "Maison Estoc",
           "role": "opportunist",
           "motivation": "Sauver le péage des Dents, que la Voie Neuve ruinerait."
@@ -310,11 +310,11 @@
         "trois héritières du même âge",
         "Le Coup de filet de 1235"
       ],
-      "current_state": "Le chef Corvaine décline ; les trois héritières recrutent chacune de leur côté.",
+      "current_state": "Le chef Corvaine décline. À sa mort, il faudra décider laquelle des trois héritières portera la voix des Hautes-Vallées au Triumvirat : une seule voix sur trois, mais c'est elle qui décidera de la Voie Neuve.",
       "ticking_clock": {
-        "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
+        "description": "La mort du chef Corvaine ouvre la question de qui parle pour les Hautes-Vallées.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et le Comptoir n'ont plus d'adversaire sur la rive."
+        "outcome_if_unresolved": "Les trois maisons siègent en se contredisant ; la délégation perd sa voix au Triumvirat, et le Val d'Ambre gouverne seul avec le Mormarais."
       },
       "stages": {
         "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -329,7 +329,7 @@
         {
           "path": "Les trois jurent ensemble",
           "likelihood": "selon le joueur",
-          "consequences": "Les Trois Maisons unies pour Mer Croisée."
+          "consequences": "La délégation des Hautes-Vallées unies pour Mer Croisée."
         },
         {
           "path": "Une seule l'emporte",
@@ -343,30 +343,38 @@
       "name": "Mer Croisée",
       "name_en": "Cross Sea",
       "former_name": "La Voie Neuve",
-      "type": "military",
+      "type": "diplomatic",
       "severity": "rising",
       "place": "Velmane (Miellane, le Seuil, les Lèvres)",
       "dragon": "Immel du rift",
       "parties": [
         {
           "entity_id": "triumvirat",
+          "group": "Délégation du Val d'Ambre",
           "role": "aggressor",
-          "motivation": "Le rail jusqu'au Seuil allège sa dette."
+          "motivation": "Le rail jusqu'au Seuil allège la dette fédérale."
+        },
+        {
+          "entity_id": "triumvirat",
+          "group": "Délégation des Hautes-Vallées",
+          "role": "defender",
+          "motivation": "Le rail rend leur cavalerie inutile et ruine le péage des Dents, qui paie leur délégation."
+        },
+        {
+          "entity_id": "triumvirat",
+          "group": "Délégation du Mormarais",
+          "role": "mediator",
+          "motivation": "Elle détient la voix qui fera la majorité, et elle le sait."
         },
         {
           "entity_id": "comptoir",
-          "role": "aggressor",
-          "motivation": "Mettre le grain des lacs à portée de ses trains."
-        },
-        {
-          "entity_id": "trois_maisons",
-          "role": "defender",
-          "motivation": "Le rail rend la cavalerie inutile et ruine le péage des Dents."
+          "role": "opportunist",
+          "motivation": "Mettre le grain des lacs à portée de ses trains, et diviser la fédération au passage."
         },
         {
           "entity_id": "bordee",
           "role": "opportunist",
-          "motivation": "Alliée d'Estoc ; tout ce qui affaiblit le Comptoir la sert."
+          "motivation": "Tout ce qui affaiblit le Comptoir la sert."
         }
       ],
       "root_causes": [
@@ -374,11 +382,11 @@
         "serment rompu de l'an 930",
         "le tracé entaille la lèvre du rift"
       ],
-      "current_state": "Le chantier de la Voie Neuve avance ; les charges de pierre grise font trembler la lèvre.",
+      "current_state": "Le chantier avance, les charges de pierre grise font trembler la lèvre, et le Triumvirat n'a pas encore voté. Tout dépend du Mormarais.",
       "ticking_clock": {
         "description": "L'arrivée du rail au Seuil.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Le rail touche le Seuil ; les Trois Maisons attaquent si elles sont unies, sinon la rive Haute est étranglée."
+        "outcome_if_unresolved": "Le vote a lieu sans les Hautes-Vallées, qui menacent de quitter le pacte. La fédération se brise de l'intérieur, et le Comptoir n'a eu qu'à attendre."
       },
       "stages": {
         "Larguer": "Grail prend le train de chantier ou suit les cavaliers qui l'épient.",

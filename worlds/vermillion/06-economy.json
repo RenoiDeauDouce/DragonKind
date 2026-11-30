@@ -34,7 +34,7 @@
     {
       "name": "Troc et comptes de mémoire",
       "issuer": "Aucun",
-      "acceptance": "Volnar ; les dettes sont récitées au Dit."
+      "acceptance": "Volnar ; les dettes sont récitées au Parlement."
     }
   ],
   "labor_anchors": [
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "entity": "trois_maisons",
+      "entity": "triumvirat",
       "exports": [
         "fer et armes",
         "chevaux",
@@ -298,7 +298,7 @@
       "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
     },
     {
-      "entity": "trois_maisons",
+      "entity": "triumvirat",
       "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
     },
     {

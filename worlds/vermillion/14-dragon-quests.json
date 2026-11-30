@@ -406,13 +406,13 @@
       ],
       "stages": {
         "Larguer": {
-          "summary": "Grail débarque et assiste à une séance du Dit, où Signe est accusée d'avoir vendu la glace.",
+          "summary": "Grail débarque et assiste à une séance du Parlement, où Signe est accusée d'avoir vendu la glace.",
           "objectives": [
             "Écouter le Diseur réciter la Trêve",
             "Parler à Signe"
           ],
           "play": [
-            "Course sur glace : gagner la traversée du fjord en voilier à patins pour obtenir la parole au Dit"
+            "Course sur glace : gagner la traversée du fjord en voilier à patins pour obtenir la parole au Parlement"
           ]
         },
         "Tenir le cap": {
@@ -441,13 +441,13 @@
         "Toucher terre": {
           "summary": "La crue est contenue, détournée ou subie.",
           "objectives": [
-            "Porter au Dit ce que la Retenue a accepté"
+            "Porter au Parlement ce que la Retenue a accepté"
           ]
         }
       },
       "the_grapple": {
         "trial": "La lettre. La Retenue applique exactement ce qui a été dit. Pendant l'étreinte, elle exige de Grail qu'il redise les termes de la Trêve, mot pour mot.",
-        "how_to_hold": "Tenir, et dire les mots exacts entendus au Dit. Un mot faux et elle serre. Si Halvar a récité la clause oubliée, Grail peut la dire aussi, et c'est elle qui ouvre une renégociation.",
+        "how_to_hold": "Tenir, et dire les mots exacts entendus au Parlement. Un mot faux et elle serre. Si Halvar a récité la clause oubliée, Grail peut la dire aussi, et c'est elle qui ouvre une renégociation.",
         "what_it_tests": "L'écoute. Le joueur qui a prêté attention à la récitation gagne ; les autres doivent retourner l'entendre.",
         "turn_rule": "Le dragon annonce une suite de commandes au premier tour. La prise ne monte que si Grail la répète exactement."
       },

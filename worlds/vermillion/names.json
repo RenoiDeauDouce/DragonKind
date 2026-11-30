@@ -44,7 +44,7 @@
       "people": "les Velmes",
       "region": "Velmane, le continent de l'est",
       "capital": "Deux-Rives (république) ; Hautfer (maisons)",
-      "polity": "La République de Deux-Rives ; Les Trois Maisons",
+      "polity": "La République de Deux-Rives ; La délégation des Hautes-Vallées",
       "subgroups": "Haut-Riviens, Roseliens, Ambrins",
       "nickname": "les Deux-Faces",
       "branch": "velmee"
@@ -291,6 +291,95 @@
     [
       "Port-Sans-Roi",
       "port de La Bordée"
+    ]
+  ],
+  "polities": [
+    [
+      "Le Comptoir du Sel",
+      "the Salt Counter",
+      "Kessar ; oligarchie à monopole, née du sel, convertie à la pierre vive"
+    ],
+    [
+      "Le Grand Perchoir",
+      "the High Roost",
+      "Setar ; conseil des tours"
+    ],
+    [
+      "La République de Deux-Rives",
+      "the Republic of Deux-Rives",
+      "Velmane ; gouvernée par le Triumvirat, trois délégations"
+    ],
+    [
+      "Le Parlement",
+      "the Parliament",
+      "Volnar ; assemblée délibérante de Cap-des-Voix"
+    ],
+    [
+      "La Guilde des Courants",
+      "the Guild of Currents",
+      "les Hauts-Fonds ; pilotes et courtiers"
+    ],
+    [
+      "La Bordée",
+      "the Broadside",
+      "le Sillage ; assemblée de capitaines"
+    ]
+  ],
+  "peoples_and_species": [
+    [
+      "Kessariens",
+      "Kessarians",
+      "les Craies"
+    ],
+    [
+      "Setariens",
+      "Setarians",
+      "les Perchés"
+    ],
+    [
+      "Velmes",
+      "Velmes",
+      "les Deux-Faces"
+    ],
+    [
+      "Volnes",
+      "Volnes",
+      "les Grandes-Gueules"
+    ],
+    [
+      "Hyldres",
+      "Hyldres",
+      "les Pieds-Mouillés"
+    ],
+    [
+      "Haut-Riviens",
+      "Highriverfolk",
+      "délégation des Hautes-Vallées"
+    ],
+    [
+      "Roseliens",
+      "Reedfolk",
+      "délégation du Mormarais"
+    ],
+    [
+      "Ambrins",
+      "Amberfolk",
+      "délégation du Val d'Ambre"
+    ],
+    [
+      "gens du Sillage",
+      "Wakefolk",
+      ""
+    ],
+    [
+      "Eyrins",
+      "Eyrins",
+      ""
+    ],
+    [
+      "Susurs",
+      "Susurs",
+      ""
     ]
   ]
 }

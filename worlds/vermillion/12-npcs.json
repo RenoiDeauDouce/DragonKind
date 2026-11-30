@@ -585,7 +585,7 @@
       "chapter": "Lames de Fond",
       "appearance": "Bras de forgeronne, tablier de cuir sur sa cotte, cheveux noués sous un bandeau brûlé.",
       "location": "Hautfer",
-      "faction": "trois_maisons",
+      "faction": "triumvirat",
       "personality": {
         "strengths": [
           "posée",
@@ -651,7 +651,7 @@
       "chapter": "Lames de Fond, Mer Croisée",
       "appearance": "Cavalière sèche, cicatrice à l'arcade, monte sans selle par bravade.",
       "location": "Corvelande",
-      "faction": "trois_maisons",
+      "faction": "triumvirat",
       "personality": {
         "strengths": [
           "courage",
@@ -722,7 +722,7 @@
       "chapter": "Lames de Fond, le Brûlot",
       "appearance": "Sourire rapide, bottes de mer, sabre court de bord, bijoux de prise.",
       "location": "Roc-aux-Dents",
-      "faction": "trois_maisons",
+      "faction": "triumvirat",
       "personality": {
         "strengths": [
           "charme",
@@ -1165,7 +1165,7 @@
       "reactive_profile": {
         "priorities": [
           "la lettre de la Trêve",
-          "l'unité du Dit"
+          "l'unité du Parlement"
         ],
         "tendencies": "Attend le vote.",
         "breaking_point": "Sommé en public de tout réciter, il récite tout."
@@ -1233,7 +1233,7 @@
           "son nom"
         ],
         "tendencies": "Endure.",
-        "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Dit."
+        "breaking_point": "Si on prouve qu'elle a été trompée, elle témoigne devant le Parlement."
       }
     },
     {

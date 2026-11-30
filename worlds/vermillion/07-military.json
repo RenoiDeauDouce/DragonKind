@@ -11,7 +11,7 @@
     "types": ["Arme d'épaule à un coup, lente à recharger", "Pistolet d'arçon à un coup", "Quelques pièces montées sur trains armés et navires"],
     "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
     "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
-    "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+    "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. La délégation des Hautes-Vallées les méprisent, Setar les interdit sur les ponts.",
     "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
     "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
   },
@@ -39,7 +39,7 @@
       "weaknesses": "Loyauté achetée ; chênaies épuisées ; solde en retard dès que le crédit se resserre."
     },
     {
-      "entity": "trois_maisons",
+      "entity": "triumvirat",
       "standing": "30 000 cavaliers (Corvaine 14 000, Ferrande 9 000, Estoc 7 000) ; 80 000 levées possibles",
       "composition": "Cavalerie lourde et légère, lanciers, archers montés ; 150 vouivres.",
       "recruitment": "Service dû par les cavaliers libres ; levées paysannes.",

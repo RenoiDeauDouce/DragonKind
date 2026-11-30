@@ -43,7 +43,7 @@
           "Setariens": "L'enfant est porté au mât du sommet.",
           "Hyldres": "Né « sous telle marée », qui devient son second nom.",
           "Velmes": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
-          "Volnes": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+          "Volnes": "Nommé au Parlement suivant ; le Diseur l'ajoute à la récitation."
         }
       },
       {
@@ -65,7 +65,7 @@
           "Setariens": "Un pont est tendu entre les deux clans.",
           "Hyldres": "Deux coques amarrées bord à bord pendant une marée.",
           "Velmes": "Contrat ou serment, pain rompu à deux.",
-          "Volnes": "Annonce au Dit, devant tous."
+          "Volnes": "Annonce au Parlement, devant tous."
         }
       },
       {
@@ -621,6 +621,11 @@
           "name": "Le Premier Soleil",
           "from": "contenu",
           "description": "Fin de la longue nuit ; le Diseur récite les termes de la Trêve, mot pour mot."
+        },
+        {
+          "name": "Le tour de parole",
+          "from": "attitude",
+          "description": "Au Parlement, nul ne peut être interrompu tant qu'il ne se répète pas. Couper la parole à qui ne s'est pas répété est la seule insulte publique qui se juge."
         }
       ],
       "taboos": [
@@ -631,8 +636,8 @@
         "origin": "Les ancêtres sont arrivés et ont demandé la permission.",
         "dead": "Sous les pierres, à la surface.",
         "fault": "Percer ; changer un mot à ce qui a été dit.",
-        "repair": "Reboucher, et le dire au Dit.",
-        "keeper": "Le Diseur."
+        "repair": "Reboucher, et le dire au Parlement.",
+        "keeper": "Le Diseur, plus haute charge d'un peuple de la parole : il ne gouverne pas, il récite, et sa récitation fait loi."
       },
       "gender_roles": "La ferme revient à l'enfant qui reste, fils ou fille.",
       "art_architecture": "Maisons de tourbe et de bois flotté, sans cave, chauffées par le sol. Récits récités, sculpture sur os.",
@@ -642,7 +647,8 @@
           "Il a fait un peu froid. (d'un hiver meurtrier)",
           "Ce qui est dit est dit.",
           "La glace entend.",
-          "Un mot de trop pèse plus qu'un hiver."
+          "Un mot de trop pèse plus qu'un hiver.",
+          "On ne m'a pas encore interrompu."
         ],
         "metaphor_sources": "Glace, silence, mots exacts, hiver, feu sous la terre.",
         "conversational_rituals": {
@@ -650,12 +656,13 @@
           "deal_closing": "On répète les termes mot pour mot, chacun son tour.",
           "disagreement": "« Ce n'est pas tout à fait ce qui a été dit. »"
         },
-        "formality_gradient": "Plat : on tutoie tout le monde, le Diseur compris.",
+        "formality_gradient": "Plat : on tutoie tout le monde, le Diseur compris. En revanche, la longueur d'un discours marque le rang de celui qui l'écoute.",
         "verbal_taboos": [
           "L'emphase et la vantardise",
           "Reformuler une parole d'autrui au lieu de la citer"
         ]
-      }
+      },
+      "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste."
     }
   ],
   "older_beliefs_outside_the_due": {
