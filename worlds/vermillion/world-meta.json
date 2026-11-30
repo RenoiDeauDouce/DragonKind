@@ -210,7 +210,8 @@
       12,
       13
     ],
-    "audit": "terminé",
+    "dragonQuests": "validées",
+    "audit": "terminé, trois passes",
     "knowledgeMap": "généré",
     "complete": true
   },
@@ -227,5 +228,13 @@
   "lexicon": "names.json",
   "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)",
   "dragonQuests": "14-dragon-quests.json (proposé, à valider)",
-  "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes."
+  "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes.",
+  "productionDecisions": {
+    "camera": "Isométrique orthographique à 30 degrés, rotation par quarts de tour, inspirée de Breath of Fire IV. Indicateur de rotation permanent.",
+    "models": "Chibi 3D, trois têtes, formes lisses, détail peint. Budgets dans art-direction-3d.md.",
+    "combat": "Tour par tour sur le terrain, adversaires visibles, points d'éclat communs à l'équipe.",
+    "tone": "Allégé le 2026-11-29 : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
+    "animalFolk": "Présents sans explication et sans nom collectif, à la manière de Final Fantasy IX.",
+    "episodicSplit": "Trois parties possibles : Amont, Estran, Grand Large."
+  }
 }

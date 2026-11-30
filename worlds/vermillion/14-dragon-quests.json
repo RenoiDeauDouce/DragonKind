@@ -1,7 +1,7 @@
 {
   "title": "Les sept quêtes de dragon",
-  "status": "proposed",
-  "status_note": "Rédigées d'un seul jet à la demande de l'auteur, à partir des couches validées. À relire et à valider quête par quête.",
+  "status": "validated",
+  "status_note": "Validées par l'auteur le 2026-11-30. L'étreinte a été refondue pour le combat au tour par tour (voir combat-system.md).",
   "common_rules": {
     "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant. Chacune suit les quatre étapes d'un chapitre : Larguer, Tenir le cap, Essuyer le grain, Toucher terre. On rencontre le dragon, puis on l'affronte. On ne le tue jamais.",
     "the_grapple": {

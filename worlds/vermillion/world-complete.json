@@ -211,7 +211,8 @@
         12,
         13
       ],
-      "audit": "terminé",
+      "dragonQuests": "validées",
+      "audit": "terminé, trois passes",
       "knowledgeMap": "généré",
       "complete": true
     },
@@ -228,7 +229,15 @@
     "lexicon": "names.json",
     "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)",
     "dragonQuests": "14-dragon-quests.json (proposé, à valider)",
-    "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes."
+    "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes.",
+    "productionDecisions": {
+      "camera": "Isométrique orthographique à 30 degrés, rotation par quarts de tour, inspirée de Breath of Fire IV. Indicateur de rotation permanent.",
+      "models": "Chibi 3D, trois têtes, formes lisses, détail peint. Budgets dans art-direction-3d.md.",
+      "combat": "Tour par tour sur le terrain, adversaires visibles, points d'éclat communs à l'équipe.",
+      "tone": "Allégé le 2026-11-29 : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
+      "animalFolk": "Présents sans explication et sans nom collectif, à la manière de Final Fantasy IX.",
+      "episodicSplit": "Trois parties possibles : Amont, Estran, Grand Large."
+    }
   },
   "names": {
     "title": "Lexique bilingue de Vermillion",
@@ -7562,8 +7571,8 @@
   },
   "14-dragon-quests": {
     "title": "Les sept quêtes de dragon",
-    "status": "proposed",
-    "status_note": "Rédigées d'un seul jet à la demande de l'auteur, à partir des couches validées. À relire et à valider quête par quête.",
+    "status": "validated",
+    "status_note": "Validées par l'auteur le 2026-11-30. L'étreinte a été refondue pour le combat au tour par tour (voir combat-system.md).",
     "common_rules": {
       "principle": "Sept quêtes écrites à l'avance, une par dragon vrai vivant. Chacune suit les quatre étapes d'un chapitre : Larguer, Tenir le cap, Essuyer le grain, Toucher terre. On rencontre le dragon, puis on l'affronte. On ne le tue jamais.",
       "the_grapple": {
@@ -8986,8 +8995,7 @@
       ],
       "still_open": [
         "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
-        "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux.",
-        "Les sept quêtes de dragon sont rédigées (14-dragon-quests.json) mais pas encore validées par l'auteur."
+        "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux."
       ]
     },
     "tone_pass": {
@@ -9070,6 +9078,21 @@
           "date": "2026-11-30",
           "decision": "Caméra inspirée de Breath of Fire IV.",
           "cascade": "Annule l'incohérence que j'avais signalée sur les Mille Piliers : la rotation par quarts de tour résout l'occultation. La couche 1 reste inchangée. Deux risques de conception sont consignés dans art-direction-3d.md : imprécision des quarts de tour en espace serré, et désorientation en ville."
+        },
+        {
+          "date": "2026-11-30",
+          "decision": "Combat à l'arrêt, au tour par tour, sur le terrain.",
+          "cascade": "Refonte de l'étreinte dans 14-dragon-quests.json, révision de la liste d'animations dans grail-model-sheet.md, nouveau fichier combat-system.md. Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action passe dans l'exploration et les énigmes."
+        },
+        {
+          "date": "2026-11-30",
+          "decision": "Adversaires visibles sur le terrain, et points d'éclat communs à l'équipe.",
+          "cascade": "combat-system.md seulement."
+        },
+        {
+          "date": "2026-11-30",
+          "decision": "Les sept quêtes de dragon sont validées.",
+          "cascade": "Aucune : elles étaient déjà cohérentes avec les couches 11, 12 et 13, et leur étreinte a été mise à jour avant validation."
         }
       ]
     }

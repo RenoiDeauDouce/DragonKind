@@ -85,7 +85,8 @@ Un indicateur de rotation de caméra reste affiché en permanence, en exploratio
 
 **Les animations de Grail**, révisées : au lieu de trois coups enchaînés et d'esquives, il faut une attaque, une attaque de capacité, cinq poses de registre, une garde, un coup reçu, une victoire, une chute, et les cinq poses d'étreinte. Le détail est dans `grail-model-sheet.md`.
 
-## Reste à décider
+## Deux règles tranchées le 2026-11-30
 
-- Rencontres aléatoires ou adversaires visibles sur le terrain. Les adversaires visibles servent mieux la trace, puisque le joueur voit la pression monter.
-- Les points d'éclat sont-ils communs à l'équipe ou propres à chacun. Je recommande communs, pour que l'équipement de l'équipe soit une décision unique.
+**Adversaires visibles sur le terrain**, et non rencontres aléatoires. Ils patrouillent, on peut les contourner, les surprendre dans le dos pour ouvrir le combat avec un tour d'avance, ou se faire surprendre. C'est ce qui rend la trace lisible : quand Grail a usé de ses registres, le joueur voit littéralement les patrouilles se multiplier et changer d'équipement sur la carte. La pression devient visible au lieu d'être un chiffre caché.
+
+**Points d'éclat communs à l'équipe.** Équiper les éclats est donc une seule décision, prise pour le groupe, et non cinq décisions séparées. Cela allège l'interface, rend les échanges de combattants plus intéressants, puisque la réserve ne change pas, et donne du poids à l'achat chez le tailleur de vif.
