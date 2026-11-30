@@ -45,25 +45,25 @@
       "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
     },
     {
-      "region": "Hyldre",
+      "region": "les Hauts-Fonds",
       "currency": "écu",
       "daily_common_wage": "5 sous",
       "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
     },
     {
-      "region": "Rive d'Ambre",
+      "region": "Val d'Ambre",
       "currency": "écu",
       "daily_common_wage": "4 sous",
       "purchasing_power_notes": "Référence. Un repas simple : un demi-sou. Une nuit d'auberge : 1 sou. Une épée ordinaire : 3 écus. Un cheval de selle : 15 écus."
     },
     {
-      "region": "Sept Miroirs",
+      "region": "Mormarais",
       "currency": "écu",
       "daily_common_wage": "3 sous",
       "purchasing_power_notes": "Nourriture très bon marché."
     },
     {
-      "region": "Rive Haute",
+      "region": "Hautes-Vallées",
       "currency": "écu, redevances en nature",
       "daily_common_wage": "2 sous, nourri et logé",
       "purchasing_power_notes": "Peu de numéraire en circulation."
@@ -202,28 +202,16 @@
     {
       "entity": "triumvirat",
       "exports": [
-        "grain de la rive ouest",
-        "navires et fret",
-        "vin et huile"
+        "grain du Mormarais",
+        "navires et fret du Val d'Ambre",
+        "fer et chevaux des Hautes-Vallées"
       ],
       "imports": [
         "pierre rouge",
-        "métaux",
+        "métaux et argent",
         "bois de marine"
-      ]
-    },
-    {
-      "entity": "triumvirat",
-      "exports": [
-        "fer et armes",
-        "chevaux",
-        "grain de la rive est"
       ],
-      "imports": [
-        "argent",
-        "sel",
-        "étoffes"
-      ]
+      "note": "Une fédération exporte ce que chaque délégation produit, et importe ce qu'aucune n'a."
     },
     {
       "entity": "perchoir",
@@ -315,20 +303,16 @@
       "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
     },
     {
-      "entity": "triumvirat",
-      "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
-    },
-    {
-      "entity": "triumvirat",
-      "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
-    },
-    {
       "entity": "perchoir",
       "method": "Droit de pont et de câble, perçu par chaque clan."
     },
     {
       "entity": "guilde_courants",
       "method": "Péage au tonnage et pilotage obligatoire."
+    },
+    {
+      "entity": "triumvirat",
+      "method": "Aucun impôt fédéral. Chaque délégation verse une part annuelle votée au Triumvirat, et chacune la verse dans sa propre monnaie de pouvoir."
     }
   ],
   "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Eyrins et Susurs hors de l'échelle.",
@@ -343,8 +327,8 @@
   ],
   "crises_in_progress": [
     {
-      "name": "Dette ambrine",
-      "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; le Comptoir peut exiger des gages."
+      "name": "La dette fédérale",
+      "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie."
     },
     {
       "name": "Hausse de la pierre rouge",
@@ -357,6 +341,10 @@
     {
       "name": "La Voie Neuve",
       "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée du Comptoir."
+    },
+    {
+      "name": "Les péages intérieurs",
+      "description": "Les Dents, tenues par Estoc, taxent les navires ambrins. La Voie Neuve les contournerait par la terre : c'est la vraie raison pour laquelle Estoc combat le rail, et personne ne le dit en séance."
     }
   ],
   "vulnerabilities": [
@@ -366,5 +354,29 @@
     "Guilde des Courants : pêche en déclin, secret unique",
     "Setar : fer et sel importés",
     "Volnar : grain d'hiver"
-  ]
+  ],
+  "federal_finance": {
+    "name": "La part",
+    "name_en": "the share",
+    "principle": "Le Triumvirat ne lève pas d'impôt. Il vote chaque année la part que doit chaque délégation, et chacune s'acquitte dans ce qu'elle possède.",
+    "shares": [
+      {
+        "delegation": "Val d'Ambre",
+        "pays_in": "Écus. Douanes, droit de timbre sur les contrats, part des armateurs.",
+        "grievance": "Verse les trois quarts du numéraire et n'a qu'une voix sur trois."
+      },
+      {
+        "delegation": "Mormarais",
+        "pays_in": "Grain, batellerie, entretien des digues.",
+        "grievance": "Nourrit la fédération et ne pèse qu'au moment des votes serrés."
+      },
+      {
+        "delegation": "Hautes-Vallées",
+        "pays_in": "Hommes et chevaux. Fer livré aux arsenaux.",
+        "grievance": "Paie en vies et trouve que cela vaut plus que de l'argent."
+      }
+    ],
+    "the_flaw": "La dette fédérale est libellée en écus. Seul le Val d'Ambre peut la servir, donc seul le Val d'Ambre négocie avec le Comptoir, au nom des trois. Les deux autres délégations découvrent les termes après signature.",
+    "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances."
+  }
 }

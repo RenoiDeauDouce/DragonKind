@@ -2870,25 +2870,25 @@
         "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
       },
       {
-        "region": "Hyldre",
+        "region": "les Hauts-Fonds",
         "currency": "écu",
         "daily_common_wage": "5 sous",
         "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
       },
       {
-        "region": "Rive d'Ambre",
+        "region": "Val d'Ambre",
         "currency": "écu",
         "daily_common_wage": "4 sous",
         "purchasing_power_notes": "Référence. Un repas simple : un demi-sou. Une nuit d'auberge : 1 sou. Une épée ordinaire : 3 écus. Un cheval de selle : 15 écus."
       },
       {
-        "region": "Sept Miroirs",
+        "region": "Mormarais",
         "currency": "écu",
         "daily_common_wage": "3 sous",
         "purchasing_power_notes": "Nourriture très bon marché."
       },
       {
-        "region": "Rive Haute",
+        "region": "Hautes-Vallées",
         "currency": "écu, redevances en nature",
         "daily_common_wage": "2 sous, nourri et logé",
         "purchasing_power_notes": "Peu de numéraire en circulation."
@@ -3027,28 +3027,16 @@
       {
         "entity": "triumvirat",
         "exports": [
-          "grain de la rive ouest",
-          "navires et fret",
-          "vin et huile"
+          "grain du Mormarais",
+          "navires et fret du Val d'Ambre",
+          "fer et chevaux des Hautes-Vallées"
         ],
         "imports": [
           "pierre rouge",
-          "métaux",
+          "métaux et argent",
           "bois de marine"
-        ]
-      },
-      {
-        "entity": "triumvirat",
-        "exports": [
-          "fer et armes",
-          "chevaux",
-          "grain de la rive est"
         ],
-        "imports": [
-          "argent",
-          "sel",
-          "étoffes"
-        ]
+        "note": "Une fédération exporte ce que chaque délégation produit, et importe ce qu'aucune n'a."
       },
       {
         "entity": "perchoir",
@@ -3140,20 +3128,16 @@
         "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
       },
       {
-        "entity": "triumvirat",
-        "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
-      },
-      {
-        "entity": "triumvirat",
-        "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
-      },
-      {
         "entity": "perchoir",
         "method": "Droit de pont et de câble, perçu par chaque clan."
       },
       {
         "entity": "guilde_courants",
         "method": "Péage au tonnage et pilotage obligatoire."
+      },
+      {
+        "entity": "triumvirat",
+        "method": "Aucun impôt fédéral. Chaque délégation verse une part annuelle votée au Triumvirat, et chacune la verse dans sa propre monnaie de pouvoir."
       }
     ],
     "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Eyrins et Susurs hors de l'échelle.",
@@ -3168,8 +3152,8 @@
     ],
     "crises_in_progress": [
       {
-        "name": "Dette ambrine",
-        "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; le Comptoir peut exiger des gages."
+        "name": "La dette fédérale",
+        "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie."
       },
       {
         "name": "Hausse de la pierre rouge",
@@ -3182,6 +3166,10 @@
       {
         "name": "La Voie Neuve",
         "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée du Comptoir."
+      },
+      {
+        "name": "Les péages intérieurs",
+        "description": "Les Dents, tenues par Estoc, taxent les navires ambrins. La Voie Neuve les contournerait par la terre : c'est la vraie raison pour laquelle Estoc combat le rail, et personne ne le dit en séance."
       }
     ],
     "vulnerabilities": [
@@ -3191,14 +3179,38 @@
       "Guilde des Courants : pêche en déclin, secret unique",
       "Setar : fer et sel importés",
       "Volnar : grain d'hiver"
-    ]
+    ],
+    "federal_finance": {
+      "name": "La part",
+      "name_en": "the share",
+      "principle": "Le Triumvirat ne lève pas d'impôt. Il vote chaque année la part que doit chaque délégation, et chacune s'acquitte dans ce qu'elle possède.",
+      "shares": [
+        {
+          "delegation": "Val d'Ambre",
+          "pays_in": "Écus. Douanes, droit de timbre sur les contrats, part des armateurs.",
+          "grievance": "Verse les trois quarts du numéraire et n'a qu'une voix sur trois."
+        },
+        {
+          "delegation": "Mormarais",
+          "pays_in": "Grain, batellerie, entretien des digues.",
+          "grievance": "Nourrit la fédération et ne pèse qu'au moment des votes serrés."
+        },
+        {
+          "delegation": "Hautes-Vallées",
+          "pays_in": "Hommes et chevaux. Fer livré aux arsenaux.",
+          "grievance": "Paie en vies et trouve que cela vaut plus que de l'argent."
+        }
+      ],
+      "the_flaw": "La dette fédérale est libellée en écus. Seul le Val d'Ambre peut la servir, donc seul le Val d'Ambre négocie avec le Comptoir, au nom des trois. Les deux autres délégations découvrent les termes après signature.",
+      "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances."
+    }
   },
   "07-military": {
     "layer": 7,
     "title": "Forces armées et guerre",
     "status": "validated",
     "scale": "Échelle d'escarmouche : raids, embuscades, coups de main, navires isolés, sièges de postes. Les grandes batailles rangées restent hors champ. La violence est surtout privée : capitaines de concession, maisons, pirates.",
-    "militarization_level": "Modéré. Aucune guerre générale en cours ; trois conflits larvés.",
+    "militarization_level": "Modéré, et paralysé. La plus grande force du monde connu est celle d'une fédération incapable de la mettre en marche sans un vote qu'une seule maison peut geler.",
     "firearms": {
       "status": "Présentes, récentes et instables.",
       "age": "Une quinzaine d'années.",
@@ -3233,34 +3245,24 @@
       },
       {
         "entity": "triumvirat",
-        "standing": "45 000 mercenaires en compagnies soldées ; 60 000 miliciens de ville mobilisables",
-        "composition": "Piquiers, arbalétriers, quelques centaines de tireurs, cavalerie légère louée.",
-        "recruitment": "Contrats à la saison.",
-        "doctrine": "Défense des villes et du Seuil, maîtrise de la mer.",
-        "navy": "120 navires de haute mer, la meilleure flotte du monde ; arsenaux de Chenaie.",
+        "standing": "Aucune armée fédérale. Trois forces de délégation : 45 000 mercenaires soldés par le Val d'Ambre, 30 000 cavaliers des Hautes-Vallées (Corvaine 14 000, Ferrande 9 000, Estoc 7 000), et les milices de roselière du Mormarais, environ 20 000 hommes mal armés mais chez eux.",
+        "the_central_flaw": "Le Val d'Ambre finance une armée qu'il ne commande pas ; les Hautes-Vallées commandent une armée qu'elles ne peuvent pas payer. Aucune des deux ne peut faire la guerre seule, et les faire marcher ensemble exige deux voix sur trois.",
+        "federal_command": "Il n'existe qu'en campagne. Le Triumvirat vote la guerre à deux voix sur trois, puis nomme un Connétable pour cette campagne seulement. L'usage veut qu'il ne soit jamais de la délégation qui a proposé la guerre, ce qui donne à chaque campagne un chef que son propre camp surveille.",
+        "frozen_voice": "Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée. La fédération peut alors voter la guerre à deux voix sur deux, et se trouve en guerre avec une armée qui n'a pas voté pour.",
+        "composition": "Piquiers et arbalétriers soldés, quelques centaines de tireurs, cavalerie lourde et légère, archers montés, 150 vouivres, milices de bateliers.",
+        "recruitment": "Contrats à la saison pour les mercenaires. Service dû par les cavaliers libres. Levée de bassin au Mormarais.",
+        "doctrine": "Le Val d'Ambre défend les villes et la mer ; les Hautes-Vallées chargent et razzient ; le Mormarais inonde ses propres marais et attend. Trois doctrines qui ne se coordonnent pas.",
+        "navy": "120 navires de haute mer du Val d'Ambre, arsenaux de Chenaie. 35 navires de course de la maison Estoc, qui n'obéissent qu'à elle.",
         "fortifications": [
-          "murailles de Miellane",
+          "murailles de Deux-Rives",
           "forts de Seuil-Neuf",
-          "Marches-d'Ambre"
-        ],
-        "funding": "Douanes et emprunt.",
-        "weaknesses": "Loyauté achetée ; chênaies épuisées ; solde en retard dès que le crédit se resserre."
-      },
-      {
-        "entity": "triumvirat",
-        "standing": "30 000 cavaliers (Corvaine 14 000, Ferrande 9 000, Estoc 7 000) ; 80 000 levées possibles",
-        "composition": "Cavalerie lourde et légère, lanciers, archers montés ; 150 vouivres.",
-        "recruitment": "Service dû par les cavaliers libres ; levées paysannes.",
-        "doctrine": "Charge, raid, défi entre champions.",
-        "navy": "35 navires de course de la maison Estoc.",
-        "fortifications": [
           "Hautfer",
           "Corvelande",
           "Roc-aux-Dents",
           "la Haute-Table"
         ],
-        "funding": "Redevances en nature ; fer vendu ; péage et prises d'Estoc.",
-        "weaknesses": "Pas d'argent pour une guerre longue ; trois commandements rivaux."
+        "funding": "Chaque délégation paie les siens. La part fédérale ne couvre que les campagnes votées.",
+        "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés."
       },
       {
         "entity": "perchoir",
@@ -3318,7 +3320,7 @@
         "name": "Le Coup de filet",
         "years_ago": 12,
         "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.",
-        "outcome": "Occupation de l'isthme en une saison.",
+        "outcome": "Occupation de l'isthme en une saison. Depuis la fédération, ce n'est plus une conquête étrangère mais une prise d'une délégation sur une autre, que le pacte n'a jamais tranchée.",
         "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."
       },
       {
@@ -3350,8 +3352,19 @@
         "name": "Rançon",
         "text": "On rançonne les gens de rang ; les autres sont relâchés désarmés ou enrôlés.",
         "status": "Usage général."
+      },
+      {
+        "name": "Péage sur l'allié",
+        "text": "Le pacte fédéral n'abolit pas les péages intérieurs.",
+        "status": "Clause oubliée à la rédaction, devenue la première ressource de la maison Estoc. La Voie Neuve la contournerait par la terre."
       }
-    ]
+    ],
+    "privateering": {
+      "name": "La course d'Estoc",
+      "status": "Les 35 navires d'Estoc courent sous des lettres de marque que le Triumvirat n'a jamais annulées, délivrées du temps où les deux rives étaient ennemies.",
+      "the_scandal": "Ils prennent officiellement les pirates du Sillage. Tout le monde sait qu'ils prennent aussi des cargaisons ambrines, qu'ils déclarent échouées en invoquant le droit d'échouage des Hyldres. C'est juridiquement défendable, et chaque séance du Triumvirat s'ouvre sur une plainte des armateurs.",
+      "why_it_holds": "Annuler les lettres exigerait deux voix sur trois. Le Mormarais s'y refuse : tant qu'Estoc rançonne le Val d'Ambre, le Val d'Ambre a besoin du Mormarais."
+    }
   },
   "08-culture": {
     "layer": 8,

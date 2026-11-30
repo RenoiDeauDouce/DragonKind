@@ -3,12 +3,16 @@
   "title": "Forces armées et guerre",
   "status": "validated",
   "scale": "Échelle d'escarmouche : raids, embuscades, coups de main, navires isolés, sièges de postes. Les grandes batailles rangées restent hors champ. La violence est surtout privée : capitaines de concession, maisons, pirates.",
-  "militarization_level": "Modéré. Aucune guerre générale en cours ; trois conflits larvés.",
+  "militarization_level": "Modéré, et paralysé. La plus grande force du monde connu est celle d'une fédération incapable de la mettre en marche sans un vote qu'une seule maison peut geler.",
   "firearms": {
     "status": "Présentes, récentes et instables.",
     "age": "Une quinzaine d'années.",
     "principle": "Une charge de pierre grise sert de propulseur. La pierre grise réagit au choc de façon irrégulière : ratés, longs feux, éclatement du canon.",
-    "types": ["Arme d'épaule à un coup, lente à recharger", "Pistolet d'arçon à un coup", "Quelques pièces montées sur trains armés et navires"],
+    "types": [
+      "Arme d'épaule à un coup, lente à recharger",
+      "Pistolet d'arçon à un coup",
+      "Quelques pièces montées sur trains armés et navires"
+    ],
     "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
     "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
     "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. La délégation des Hautes-Vallées les méprisent, Setar les interdit sur les ponts.",
@@ -23,31 +27,35 @@
       "recruitment": "Salariat ; contrats de sept ans.",
       "doctrine": "Mobilité par le rail sur le plateau, postes fortifiés aux débouchés, action par capitaines interposés outre-mer.",
       "navy": "Presque aucune : navires loués à la République de Deux-Rives.",
-      "fortifications": ["Hauteporte", "fort de la Brèche aux Salines", "la Porte Basse", "postes de concession sur Volnar"],
+      "fortifications": [
+        "Hauteporte",
+        "fort de la Brèche aux Salines",
+        "la Porte Basse",
+        "postes de concession sur Volnar"
+      ],
       "funding": "Recettes de la pierre rouge et des métaux.",
       "weaknesses": "Faible sur mer ; soldats d'altitude peu efficaces en bas, et inversement ; dépendance au grain."
     },
     {
       "entity": "triumvirat",
-      "standing": "45 000 mercenaires en compagnies soldées ; 60 000 miliciens de ville mobilisables",
-      "composition": "Piquiers, arbalétriers, quelques centaines de tireurs, cavalerie légère louée.",
-      "recruitment": "Contrats à la saison.",
-      "doctrine": "Défense des villes et du Seuil, maîtrise de la mer.",
-      "navy": "120 navires de haute mer, la meilleure flotte du monde ; arsenaux de Chenaie.",
-      "fortifications": ["murailles de Miellane", "forts de Seuil-Neuf", "Marches-d'Ambre"],
-      "funding": "Douanes et emprunt.",
-      "weaknesses": "Loyauté achetée ; chênaies épuisées ; solde en retard dès que le crédit se resserre."
-    },
-    {
-      "entity": "triumvirat",
-      "standing": "30 000 cavaliers (Corvaine 14 000, Ferrande 9 000, Estoc 7 000) ; 80 000 levées possibles",
-      "composition": "Cavalerie lourde et légère, lanciers, archers montés ; 150 vouivres.",
-      "recruitment": "Service dû par les cavaliers libres ; levées paysannes.",
-      "doctrine": "Charge, raid, défi entre champions.",
-      "navy": "35 navires de course de la maison Estoc.",
-      "fortifications": ["Hautfer", "Corvelande", "Roc-aux-Dents", "la Haute-Table"],
-      "funding": "Redevances en nature ; fer vendu ; péage et prises d'Estoc.",
-      "weaknesses": "Pas d'argent pour une guerre longue ; trois commandements rivaux."
+      "standing": "Aucune armée fédérale. Trois forces de délégation : 45 000 mercenaires soldés par le Val d'Ambre, 30 000 cavaliers des Hautes-Vallées (Corvaine 14 000, Ferrande 9 000, Estoc 7 000), et les milices de roselière du Mormarais, environ 20 000 hommes mal armés mais chez eux.",
+      "the_central_flaw": "Le Val d'Ambre finance une armée qu'il ne commande pas ; les Hautes-Vallées commandent une armée qu'elles ne peuvent pas payer. Aucune des deux ne peut faire la guerre seule, et les faire marcher ensemble exige deux voix sur trois.",
+      "federal_command": "Il n'existe qu'en campagne. Le Triumvirat vote la guerre à deux voix sur trois, puis nomme un Connétable pour cette campagne seulement. L'usage veut qu'il ne soit jamais de la délégation qui a proposé la guerre, ce qui donne à chaque campagne un chef que son propre camp surveille.",
+      "frozen_voice": "Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée. La fédération peut alors voter la guerre à deux voix sur deux, et se trouve en guerre avec une armée qui n'a pas voté pour.",
+      "composition": "Piquiers et arbalétriers soldés, quelques centaines de tireurs, cavalerie lourde et légère, archers montés, 150 vouivres, milices de bateliers.",
+      "recruitment": "Contrats à la saison pour les mercenaires. Service dû par les cavaliers libres. Levée de bassin au Mormarais.",
+      "doctrine": "Le Val d'Ambre défend les villes et la mer ; les Hautes-Vallées chargent et razzient ; le Mormarais inonde ses propres marais et attend. Trois doctrines qui ne se coordonnent pas.",
+      "navy": "120 navires de haute mer du Val d'Ambre, arsenaux de Chenaie. 35 navires de course de la maison Estoc, qui n'obéissent qu'à elle.",
+      "fortifications": [
+        "murailles de Deux-Rives",
+        "forts de Seuil-Neuf",
+        "Hautfer",
+        "Corvelande",
+        "Roc-aux-Dents",
+        "la Haute-Table"
+      ],
+      "funding": "Chaque délégation paie les siens. La part fédérale ne couvre que les campagnes votées.",
+      "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés."
     },
     {
       "entity": "perchoir",
@@ -56,7 +64,10 @@
       "recruitment": "Tout adulte du clan.",
       "doctrine": "Défense en hauteur, coupure des ponts, embuscade dans les gouffres.",
       "navy": "Pirogues et jonques du delta.",
-      "fortifications": ["chaque pilier est une forteresse", "Setar"],
+      "fortifications": [
+        "chaque pilier est une forteresse",
+        "Setar"
+      ],
       "funding": "Aucune : chacun s'équipe.",
       "weaknesses": "Incapable d'offensive commune ; manque de fer."
     },
@@ -67,7 +78,10 @@
       "recruitment": "Service des Rocs.",
       "doctrine": "Retirer ses pilotes et laisser la marée faire le reste.",
       "navy": "300 bateaux à fond plat, sans valeur en haute mer, imbattables sur les bancs.",
-      "fortifications": ["Haut-Récif", "Gorge-Gardée"],
+      "fortifications": [
+        "Haut-Récif",
+        "Gorge-Gardée"
+      ],
       "funding": "Péages.",
       "weaknesses": "Petite, sans bois, sans profondeur stratégique."
     },
@@ -88,15 +102,60 @@
   ],
   "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, le Comptoir 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
   "recent_wars": [
-    {"name": "Le Sabordage", "years_ago": 25, "cause": "Le Comptoir veut une route sûre vers la mer d'Hyldre.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
-    {"name": "Le Coup de filet", "years_ago": 12, "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
-    {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "Le Comptoir veut briser le sel marin et les péages des Guilde des Courants.", "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.", "resentment": "Le Comptoir cherche depuis à voler les cartes des Veines."}
+    {
+      "name": "Le Sabordage",
+      "years_ago": 25,
+      "cause": "Le Comptoir veut une route sûre vers la mer d'Hyldre.",
+      "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.",
+      "resentment": "Les clans du Haut veulent la reprendre."
+    },
+    {
+      "name": "Le Coup de filet",
+      "years_ago": 12,
+      "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.",
+      "outcome": "Occupation de l'isthme en une saison. Depuis la fédération, ce n'est plus une conquête étrangère mais une prise d'une délégation sur une autre, que le pacte n'a jamais tranchée.",
+      "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."
+    },
+    {
+      "name": "La Marée des Cent Coques",
+      "years_ago": 7,
+      "cause": "Le Comptoir veut briser le sel marin et les péages des Guilde des Courants.",
+      "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.",
+      "resentment": "Le Comptoir cherche depuis à voler les cartes des Veines."
+    }
   ],
   "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (le Comptoir). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
-  "mercenaries": ["Compagnies soldées de la République de Deux-Rives", "Capitaines de concession du Comptoir", "Champions à gages de la Rive Haute"],
+  "mercenaries": [
+    "Compagnies soldées de la République de Deux-Rives",
+    "Capitaines de concession du Comptoir",
+    "Champions à gages de la Rive Haute"
+  ],
   "conventions": [
-    {"name": "L'interdit de Lever le Fond", "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.", "status": "Seule règle de guerre admise par tous. Destinée à être violée."},
-    {"name": "Loi de l'Hôte", "text": "Trois jours de sûreté à qui a partagé une table.", "status": "Rive Haute ; respectée par imitation ailleurs."},
-    {"name": "Rançon", "text": "On rançonne les gens de rang ; les autres sont relâchés désarmés ou enrôlés.", "status": "Usage général."}
-  ]
+    {
+      "name": "L'interdit de Lever le Fond",
+      "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.",
+      "status": "Seule règle de guerre admise par tous. Destinée à être violée."
+    },
+    {
+      "name": "Loi de l'Hôte",
+      "text": "Trois jours de sûreté à qui a partagé une table.",
+      "status": "Rive Haute ; respectée par imitation ailleurs."
+    },
+    {
+      "name": "Rançon",
+      "text": "On rançonne les gens de rang ; les autres sont relâchés désarmés ou enrôlés.",
+      "status": "Usage général."
+    },
+    {
+      "name": "Péage sur l'allié",
+      "text": "Le pacte fédéral n'abolit pas les péages intérieurs.",
+      "status": "Clause oubliée à la rédaction, devenue la première ressource de la maison Estoc. La Voie Neuve la contournerait par la terre."
+    }
+  ],
+  "privateering": {
+    "name": "La course d'Estoc",
+    "status": "Les 35 navires d'Estoc courent sous des lettres de marque que le Triumvirat n'a jamais annulées, délivrées du temps où les deux rives étaient ennemies.",
+    "the_scandal": "Ils prennent officiellement les pirates du Sillage. Tout le monde sait qu'ils prennent aussi des cargaisons ambrines, qu'ils déclarent échouées en invoquant le droit d'échouage des Hyldres. C'est juridiquement défendable, et chaque séance du Triumvirat s'ouvre sur une plainte des armateurs.",
+    "why_it_holds": "Annuler les lettres exigerait deux voix sur trois. Le Mormarais s'y refuse : tant qu'Estoc rançonne le Val d'Ambre, le Val d'Ambre a besoin du Mormarais."
+  }
 }
