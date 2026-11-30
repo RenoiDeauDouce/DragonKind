@@ -43,19 +43,19 @@
       "dragon": "Kuln du Trône-Fumant",
       "parties": [
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "group": "Les Douze Parts",
           "role": "defender",
           "motivation": "Gagner du temps pour ouvrir d'autres terres vives avant que le chiffre soit connu ; elles croient ainsi sauver l'emploi de tous."
         },
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "group": "Ingénieurs et Fraternités du rail",
           "role": "aggressor",
           "motivation": "Les mineurs ont le droit de savoir que leur gagne-pain s'épuise."
         },
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "group": "Maîtres de l'Eau",
           "role": "opportunist",
           "motivation": "Reprendre la main sur le plateau si la compagnie vacille."
@@ -63,10 +63,10 @@
       ],
       "root_causes": [
         "épuisement des terres mortes",
-        "dogme de la doctrine de la Compagnie",
+        "dogme de la doctrine du Comptoir",
         "dépendance de tout le monde à la pierre rouge"
       ],
-      "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que la Compagnie veut ouvrir.",
+      "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que le Comptoir veut ouvrir.",
       "ticking_clock": {
         "description": "Le Jour du Bilan, à Mer-Rendue : le chiffre des réserves sera affiché, ou étouffé.",
         "timeline": "étapes",
@@ -79,19 +79,19 @@
         "Toucher terre": "Le Bilan est lu : la vérité éclate, ou le mensonge tient un an de plus."
       },
       "beliefs_at_stake": [
-        "La Compagnie : « il est un gisement qui marche »",
+        "Le Comptoir : « il est un gisement qui marche »",
         "Kessariens : « il est la dette de l'Endormi qui revient »"
       ],
       "possible_resolutions": [
         {
           "path": "Le chiffre est affiché",
           "likelihood": "selon le joueur",
-          "consequences": "La Compagnie affaiblie, mineurs alliés, les Parts ennemies déclarées."
+          "consequences": "Le Comptoir affaiblie, mineurs alliés, les Parts ennemies déclarées."
         },
         {
           "path": "Le chiffre reste caché",
           "likelihood": "selon le joueur",
-          "consequences": "La Compagnie reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
+          "consequences": "Le Comptoir reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
         }
       ]
     },
@@ -111,12 +111,12 @@
           "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
         },
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "role": "aggressor",
           "motivation": "Le grain du plateau passe par la Gorge ; il lui faut ce passage ou les cartes des Veines."
         },
         {
-          "entity_id": "miellane",
+          "entity_id": "triumvirat",
           "role": "opportunist",
           "motivation": "Obtenir une baisse des péages en échange de bois."
         }
@@ -130,7 +130,7 @@
       "ticking_clock": {
         "description": "Les vaches maigres de la saison rouge : poisson séché, prix doublés, humeur exécrable.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, la Compagnie tente de forcer le passage une seconde fois."
+        "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, le Comptoir tente de forcer le passage une seconde fois."
       },
       "stages": {
         "Larguer": "Grail arrive à Hyldre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
@@ -145,7 +145,7 @@
         {
           "path": "La Gorge reste ouverte contre du bois et du grain",
           "likelihood": "selon le joueur",
-          "consequences": "Guilde des Courants alliés, la Compagnie apaisée."
+          "consequences": "Guilde des Courants alliés, le Comptoir apaisée."
         },
         {
           "path": "Les cartes des Veines sont volées",
@@ -165,18 +165,18 @@
       "dragon": "Vask de la calotte",
       "parties": [
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "role": "aggressor",
           "motivation": "Atteindre le plus grand gisement de pierre rouge intact du monde, enfoui sous la glace d'un Vask vivant ; la concession est signée en bonne forme."
         },
         {
-          "entity_id": "dit_volnar",
+          "entity_id": "parlement",
           "group": "Le Dit",
           "role": "defender",
           "motivation": "La Trêve : nul ne perce la glace."
         },
         {
-          "entity_id": "dit_volnar",
+          "entity_id": "parlement",
           "group": "Signataires",
           "role": "opportunist",
           "motivation": "Ils avaient besoin de grain pour l'hiver et ne croient plus à la Trêve."
@@ -185,7 +185,7 @@
       "root_causes": [
         "Règle de l'Écrit appliquée à un peuple de l'oral",
         "grain d'hiver",
-        "pression de la Compagnie sur les terres vives"
+        "pression du Comptoir sur les terres vives"
       ],
       "current_state": "Les foreuses sont en route ; le Dit n'a jamais donné son accord.",
       "ticking_clock": {
@@ -206,7 +206,7 @@
         {
           "path": "Le forage est empêché",
           "likelihood": "selon le joueur",
-          "consequences": "Dit de Volnar alliées ; la Compagnie perd sa meilleure issue."
+          "consequences": "Dit de Volnar alliées ; le Comptoir perd sa meilleure issue."
         },
         {
           "path": "Le forage a lieu",
@@ -226,19 +226,19 @@
       "dragon": "Tesk de Setar",
       "parties": [
         {
-          "entity_id": "setar",
+          "entity_id": "perchoir",
           "group": "Clans du Haut",
           "role": "aggressor",
           "motivation": "La tour de signaux de Hauteporte dépasse le mât d'offrande ; il faut couper les ponts vers l'ouest."
         },
         {
-          "entity_id": "setar",
+          "entity_id": "perchoir",
           "group": "Clans du Delta",
           "role": "mediator",
           "motivation": "Ils vivent du commerce et craignent la ruine."
         },
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "role": "defender",
           "motivation": "La tour règle la circulation de la Descente ; l'abattre, c'est céder à une superstition."
         }
@@ -246,7 +246,7 @@
       "root_causes": [
         "Le Sabordage de 1222",
         "la préséance due à la cime",
-        "clans achetés par la Compagnie"
+        "clans achetés par le Comptoir"
       ],
       "current_state": "Les tempêtes redoublent ; les tambours annoncent déjà des coupures.",
       "ticking_clock": {
@@ -267,12 +267,12 @@
         {
           "path": "La tour est abaissée",
           "likelihood": "selon le joueur",
-          "consequences": "Setar alliée ; la Compagnie humiliée."
+          "consequences": "Setar alliée ; le Comptoir humiliée."
         },
         {
           "path": "Les ponts sont coupés",
           "likelihood": "selon le joueur",
-          "consequences": "Les galeries du plateau ferment faute de vivres ; la Compagnie occupe la Descente jusqu'au delta."
+          "consequences": "Les galeries du plateau ferment faute de vivres ; le Comptoir occupe la Descente jusqu'au delta."
         }
       ]
     },
@@ -314,7 +314,7 @@
       "ticking_clock": {
         "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et la Compagnie n'ont plus d'adversaire sur la rive."
+        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et le Comptoir n'ont plus d'adversaire sur la rive."
       },
       "stages": {
         "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -334,7 +334,7 @@
         {
           "path": "Une seule l'emporte",
           "likelihood": "selon le joueur",
-          "consequences": "Deux maisons humiliées, tentées de traiter avec la Compagnie."
+          "consequences": "Deux maisons humiliées, tentées de traiter avec le Comptoir."
         }
       ]
     },
@@ -349,12 +349,12 @@
       "dragon": "Immel du rift",
       "parties": [
         {
-          "entity_id": "miellane",
+          "entity_id": "triumvirat",
           "role": "aggressor",
           "motivation": "Le rail jusqu'au Seuil allège sa dette."
         },
         {
-          "entity_id": "compagnie",
+          "entity_id": "comptoir",
           "role": "aggressor",
           "motivation": "Mettre le grain des lacs à portée de ses trains."
         },
@@ -366,7 +366,7 @@
         {
           "entity_id": "bordee",
           "role": "opportunist",
-          "motivation": "Alliée d'Estoc ; tout ce qui affaiblit la Compagnie la sert."
+          "motivation": "Alliée d'Estoc ; tout ce qui affaiblit le Comptoir la sert."
         }
       ],
       "root_causes": [
@@ -388,7 +388,7 @@
       },
       "beliefs_at_stake": [
         "Les Couseurs : « il est une déchirure de plus »",
-        "La Compagnie : « il est un gisement qui marche »"
+        "Le Comptoir : « il est un gisement qui marche »"
       ],
       "possible_resolutions": [
         {
@@ -410,7 +410,7 @@
       "name": "Le Chalut",
       "name_en": "The Trawl",
       "former_name": "La Chasse",
-      "description": "Dès que Grail use du sang-vif, la Compagnie le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
+      "description": "Dès que Grail use du sang-vif, le Comptoir le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
       "escalation": [
         "Gardes ordinaires",
         "Eyrins pisteurs",
@@ -424,7 +424,7 @@
       "name": "Le Brûlot",
       "name_en": "The Fireship",
       "former_name": "Tête-Ardente",
-      "description": "La Compagnie prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Kuln.",
+      "description": "Le Comptoir prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Kuln.",
       "dragon": "Kuln de Tête-Ardente"
     }
   ],

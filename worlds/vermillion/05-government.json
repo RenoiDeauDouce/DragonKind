@@ -2,30 +2,30 @@
   "layer": 5,
   "title": "Gouvernement et lois",
   "status": "validated",
-  "dominant_philosophies": "Le contrat (la Compagnie, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+  "dominant_philosophies": "Le contrat (le Comptoir, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
   "entities": [
     {
-      "entity_id": "compagnie",
+      "entity_id": "comptoir",
       "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
       "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
       "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
       "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
       "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
-      "rights": "La terre appartient à la Compagnie ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+      "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
       "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
       "signature_laws": [
         {"name": "Loi du Souffle", "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.", "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."},
         {"name": "Règle des Mues", "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.", "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."},
-        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que la Compagnie n'a jamais osé abolir."}
+        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que le Comptoir n'a jamais osé abolir."}
       ]
     },
     {
-      "entity_id": "miellane",
+      "entity_id": "triumvirat",
       "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
       "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
       "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
       "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
-      "real_power": "Le Banc des Changeurs, par la dette, et à travers lui la Compagnie.",
+      "real_power": "Le Banc des Changeurs, par la dette, et à travers lui le Comptoir.",
       "rights": "Tout homme ou femme libre peut contracter. Les Roseliens de la rive ouest paient l'impôt sans siéger.",
       "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
       "signature_laws": [
@@ -47,14 +47,14 @@
       ]
     },
     {
-      "entity_id": "setar",
+      "entity_id": "perchoir",
       "government_type": "Le Grand Perchoir : confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
       "succession": "Par choix des anciens du clan.",
       "legal_system": "Coutume. Les litiges entre clans se règlent par arbitrage d'un troisième pilier.",
       "bureaucracy": "Aucune ; comptes tenus en cordelettes à nœuds.",
       "real_power": "Les clans qui tiennent les ponts les plus fréquentés et les tambours de signalisation.",
       "rights": "Les Susurs sont interdits de séjour sur les sommets à la nuit tombée.",
-      "corruption": "Les rentes de la Compagnie versées à certains clans du Haut.",
+      "corruption": "Les rentes du Comptoir versées à certains clans du Haut.",
       "signature_laws": [
         {"name": "Loi des Trois Jours", "text": "Couper un pont sans l'avoir annoncé au tambour pendant trois jours est le seul crime puni de « descente ».", "reveals": "L'alliance est un ouvrage ; la trahison est un sabotage. La descente est l'exil au fond du gouffre, pays des morts."}
       ]
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "entity_id": "dit_volnar",
+      "entity_id": "parlement",
       "government_type": "Assemblée libre, le Dit, réunie chaque été au Cap-des-Voix. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
       "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
       "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",

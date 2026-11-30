@@ -157,7 +157,7 @@
           "protéger l'aire du Trône-Fumant"
         ],
         "tendencies": "Obéit en apparence, sabote en détail.",
-        "breaking_point": "Si la Compagnie creuse l'aire de son Aîné, il passe du côté de Grail."
+        "breaking_point": "Si le Comptoir creuse l'aire de son Aîné, il passe du côté de Grail."
       }
     },
     {
@@ -228,12 +228,12 @@
     {
       "npc_id": "corvin_halde",
       "name": "Corvin Halde",
-      "title": "Directeur général de la Compagnie",
+      "title": "Directeur général du Comptoir",
       "age": 58,
       "chapter": "Basses Eaux",
       "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
       "location": "Gouffre-Blanc",
-      "faction": "compagnie",
+      "faction": "comptoir",
       "personality": {
         "strengths": [
           "calme",
@@ -285,7 +285,7 @@
         ],
         "emotional_default": "dry",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "la doctrine de la Compagnie : salue par un chiffre, conclut par « c'est noté »."
+        "cultural_voice_notes": "la doctrine du Comptoir : salue par un chiffre, conclut par « c'est noté »."
       },
       "reactive_profile": {
         "priorities": [
@@ -299,13 +299,13 @@
     },
     {
       "npc_id": "maud_kessar",
-      "name": "Maud la Compagnie",
+      "name": "Maud le Comptoir",
       "title": "Ingénieure, détentrice d'une Part",
       "age": 34,
       "chapter": "Basses Eaux",
       "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
       "location": "Gouffre-Blanc",
-      "faction": "compagnie",
+      "faction": "comptoir",
       "personality": {
         "strengths": [
           "rigoureuse",
@@ -357,7 +357,7 @@
         ],
         "emotional_default": "earnest",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "la doctrine de la Compagnie, prise au sérieux."
+        "cultural_voice_notes": "la doctrine du Comptoir, prise au sérieux."
       },
       "reactive_profile": {
         "priorities": [
@@ -376,7 +376,7 @@
       "chapter": "Le Chalut",
       "appearance": "Trapu, souffle court d'ancien mineur, manteau de cuir cousu de poches d'éclats de cinq couleurs.",
       "location": "Itinérant",
-      "faction": "compagnie",
+      "faction": "comptoir",
       "personality": {
         "strengths": [
           "méthodique",
@@ -502,7 +502,7 @@
           "les Vieux-Sel"
         ],
         "tendencies": "Refuse, attend, fait payer.",
-        "breaking_point": "Une source morte la jette contre la Compagnie ouvertement."
+        "breaking_point": "Une source morte la jette contre le Comptoir ouvertement."
       }
     },
     {
@@ -513,7 +513,7 @@
       "chapter": "Mer Croisée, Eaux Captives",
       "appearance": "Élégant, sourire égal, étui à plumes en argent.",
       "location": "Miellane, en déplacement",
-      "faction": "miellane",
+      "faction": "triumvirat",
       "personality": {
         "strengths": [
           "brillant",
@@ -552,9 +552,9 @@
           "notes": "Lui a fait signer la concession."
         }
       ],
-      "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil à la Compagnie.",
+      "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil au Comptoir.",
       "secrets": [
-        "Travaille pour la Compagnie contre la République de Deux-Rives (voir 13)."
+        "Travaille pour le Comptoir contre la République de Deux-Rives (voir 13)."
       ],
       "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
       "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
@@ -762,7 +762,7 @@
       ],
       "current_agenda": "Faire échouer la Voie Neuve par la mer.",
       "secrets": [
-        "Négocie avec la Compagnie (voir 13)."
+        "Négocie avec le Comptoir (voir 13)."
       ],
       "treatment_of_subordinates": "Familière, généreuse en prises, oublieuse des noms.",
       "memorable_trait": "« Pile, je t'aide. Face, je t'aide quand même, mais tu me devras. »",
@@ -793,7 +793,7 @@
       "chapter": "Grand Frais",
       "appearance": "Minuscule, voix énorme, baguettes de tambour à la ceinture.",
       "location": "Cime-aux-Tambours",
-      "faction": "setar",
+      "faction": "perchoir",
       "personality": {
         "strengths": [
           "autorité",
@@ -858,7 +858,7 @@
       "chapter": "Grand Frais",
       "appearance": "Vêtu de soie ambrine, pieds nus de batelier.",
       "location": "Basse-Sourde",
-      "faction": "setar",
+      "faction": "perchoir",
       "personality": {
         "strengths": [
           "conciliant",
@@ -892,7 +892,7 @@
       ],
       "current_agenda": "Faire échouer le vote de coupure.",
       "secrets": [
-        "Touche une rente de la Compagnie (voir 13)."
+        "Touche une rente du Comptoir (voir 13)."
       ],
       "treatment_of_subordinates": "Familier, mauvais payeur.",
       "memorable_trait": "« Un pont coupé ne rapporte à personne. »",
@@ -912,7 +912,7 @@
           "sa peau"
         ],
         "tendencies": "Négocie avec tous.",
-        "breaking_point": "Démasqué au Grand Nœud, il fuit vers la Compagnie."
+        "breaking_point": "Démasqué au Grand Nœud, il fuit vers le Comptoir."
       }
     },
     {
@@ -1119,7 +1119,7 @@
       "chapter": "Eaux Captives",
       "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
       "location": "Cap-des-Voix",
-      "faction": "dit_volnar",
+      "faction": "parlement",
       "personality": {
         "strengths": [
           "mémoire sans faute",
@@ -1179,7 +1179,7 @@
       "chapter": "Eaux Captives",
       "appearance": "Mains gercées, manteau rapiécé, trois enfants dans ses jambes.",
       "location": "Une ferme de la côte sud",
-      "faction": "dit_volnar",
+      "faction": "parlement",
       "personality": {
         "strengths": [
           "dure à la peine",
@@ -1276,7 +1276,7 @@
           "notes": "Cousine."
         }
       ],
-      "current_agenda": "Rassembler la flotte contre l'expédition de la Compagnie.",
+      "current_agenda": "Rassembler la flotte contre l'expédition du Comptoir.",
       "secrets": [
         "Ancienne officière de la République de Deux-Rives (voir 13)."
       ],
@@ -1380,6 +1380,6 @@
     "name": "L'Endormi",
     "name_en": "The Sleeper-Below",
     "territory": "Les Souffleurs",
-    "note": "Mort. Ses terres mortes sont le gisement de la Compagnie."
+    "note": "Mort. Ses terres mortes sont le gisement du Comptoir."
   }
 }

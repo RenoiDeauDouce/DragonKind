@@ -215,7 +215,7 @@
       },
       "gender_roles": "Le droit d'eau se transmet par les femmes ; les troupeaux par les hommes.",
       "art_architecture": "Maisons de blocs de sel et de brique crue, basses, à cour fermée. Tissages de laine à motifs comptés.",
-      "education": "Comptes et mesures appris tôt ; écoles du rail chez la Compagnie.",
+      "education": "Comptes et mesures appris tôt ; écoles du rail chez le Comptoir.",
       "voice": {
         "proverbs": [
           "L'eau se souvient de qui l'a bue.",
@@ -237,9 +237,9 @@
       }
     },
     {
-      "name": "La Compagnie",
-      "belief_name": "la doctrine de la Compagnie",
-      "relation_to_due": "Négation de ce qu'on doit : rien n'est dû, tout s'achète. C'est ce qui rend la Compagnie scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
+      "name": "Le Comptoir",
+      "belief_name": "la doctrine du Comptoir",
+      "relation_to_due": "Négation de ce qu'on doit : rien n'est dû, tout s'achète. C'est ce qui rend le Comptoir scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
       "knowledge": "Tonnages extraits, horaires, salaires.",
       "believed_content": {
         "type": "dogme",
@@ -501,7 +501,7 @@
           "note": "Juridique."
         },
         {
-          "group": "Hauts-Riviens",
+          "group": "Haut-Riviens",
           "type": "foi",
           "note": "Foi jurée."
         },
@@ -561,11 +561,11 @@
           "Moitié tenue, toute rompue.",
           "Le lac nourrit les deux rives et n'en épouse aucune. (lacs)"
         ],
-        "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
+        "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Haut-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
         "conversational_rituals": {
-          "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
+          "greeting": "Ambrins : on annonce son métier. Haut-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
           "deal_closing": "Signature (Ambre) ; main sur la lame (Rive Haute) ; poignée et encoche (lacs).",
-          "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Hauts-Riviens : « Dis-le devant témoins. »"
+          "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Haut-Riviens : « Dis-le devant témoins. »"
         },
         "formality_gradient": "Fort sur la Rive Haute (rang et maison), moyen sur la Rive d'Ambre (fonction), faible autour des lacs.",
         "verbal_taboos": [
@@ -787,12 +787,12 @@
         "description": "Leur activité principale est de relever les inscriptions pour les déchiffrer. Ils chercheront à examiner Grail avant de le vénérer."
       }
     ],
-    "repression": "La Compagnie la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
+    "repression": "Le Comptoir la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
     "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
   },
   "beliefs_about_grail": [
     {
-      "who": "La Compagnie",
+      "who": "Le Comptoir",
       "believed": "Il est un gisement qui marche.",
       "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
     },
@@ -833,7 +833,7 @@
     }
   ],
   "cultural_frictions": [
-    "La Compagnie exporte la doctrine de la Compagnie : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
+    "Le Comptoir exporte la doctrine du Comptoir : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
     "Les deux obédiences des Couseurs se disputent les paroisses des lacs.",
     "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues."
   ]

@@ -127,8 +127,8 @@
       },
       "alternative": [
         {
-          "name": "an de la Compagnie",
-          "used_by": "La Compagnie",
+          "name": "an du Comptoir",
+          "used_by": "Le Comptoir",
           "year0Event": "Fondation de la compagnie (1202)",
           "currentYear": 45
         },

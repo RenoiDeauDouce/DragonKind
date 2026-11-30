@@ -128,8 +128,8 @@
         },
         "alternative": [
           {
-            "name": "an de la Compagnie",
-            "used_by": "La Compagnie",
+            "name": "an du Comptoir",
+            "used_by": "Le Comptoir",
             "year0Event": "Fondation de la compagnie (1202)",
             "currentYear": 45
           },
@@ -267,7 +267,7 @@
         "people": "les Kessariens",
         "region": "le Plateau Ostranien",
         "capital": "Gouffre-Blanc",
-        "polity": "La Compagnie de Kessar",
+        "polity": "Le Comptoir du Sel",
         "older_institution": "Le Comptoir du Sel",
         "nickname": "les Craies",
         "branch": "ostranienne"
@@ -288,15 +288,15 @@
         "polity": "La République de Deux-Rives ; Les Trois Maisons",
         "subgroups": "Haut-Riviens, Roseliens, Ambrins",
         "nickname": "les Deux-Faces",
-        "branch": "velmanaise"
+        "branch": "velmee"
       },
       {
         "people": "les Volnes",
         "region": "Volnar, l'île du nord",
         "capital": "Cap-des-Voix",
-        "polity": "Le Dit de Volnar",
+        "polity": "Le Parlement",
         "nickname": "les Grandes-Gueules",
-        "branch": "velmanaise, rameau isolé depuis huit siècles"
+        "branch": "velmee, rameau isolé depuis huit siècles"
       },
       {
         "people": "les Hyldres",
@@ -622,7 +622,7 @@
             "key_passes": [
               {
                 "name": "La Descente des Nuées",
-                "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer de Hyldre."
+                "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer d'Hyldre."
               },
               {
                 "name": "La Porte Basse",
@@ -636,7 +636,7 @@
           {
             "name": "La Sourde",
             "source": "Glaciers de la Cordillère du Levant",
-            "mouth": "Delta sur la mer de Hyldre",
+            "mouth": "Delta sur la mer d'Hyldre",
             "length": "1 300 km",
             "tributaries": [
               "la Vrille",
@@ -676,6 +676,18 @@
           "Les Souffleurs : champ de 300 geysers au centre de Kessar, source d'eau chaude et de vapeur.",
           "La Nuit de la Sourde : 200 km de cours souterrain, avec des salles assez vastes pour abriter une ville.",
           "Les Courants-Montants : ascendances puissantes et régulières le long de la Cordillère du Levant, route naturelle des montures volantes."
+        ],
+        "regions": [
+          {
+            "name": "Kessar",
+            "nickname": "le Plateau",
+            "description": "Haut plateau de sel, aride et minier."
+          },
+          {
+            "name": "Setar",
+            "nickname": "les Tours",
+            "description": "Pitons karstiques, gouffres et ponts suspendus."
+          }
         ]
       },
       {
@@ -721,7 +733,7 @@
           {
             "name": "L'Ambre",
             "source": "Collines de la Rive d'Ambre",
-            "mouth": "Mer de Hyldre, par un estuaire à mascaret",
+            "mouth": "Mer d'Hyldre, par un estuaire à mascaret",
             "length": "900 km",
             "tributaries": [
               "la Miellée",
@@ -751,6 +763,20 @@
           "Le Miroir-Mort : sixième lac, saturé de gaz ; ses rives basses sont inhabitées après la catastrophe qui a tué un village entier en une nuit.",
           "Les Sources-Mères : centaines de sources chaudes le long du rift.",
           "Le continent s'écarte de quelques centimètres par an : les bornes anciennes des deux rives ne s'alignent plus."
+        ],
+        "regions": [
+          {
+            "name": "les Hautes-Vallées",
+            "description": "Vallées d'amont, pays des Haut-Riviens : fer, chevaux, maisons guerrières."
+          },
+          {
+            "name": "Mormarais",
+            "description": "Marais et roselières du cours moyen, pays des Roseliens : rizières, pêche, batellerie."
+          },
+          {
+            "name": "le Val d'Ambre",
+            "description": "Basse vallée de l'Ambre, pays des Ambrins : villes marchandes, chantiers navals, notaires."
+          }
         ]
       },
       {
@@ -806,6 +832,16 @@
           "Les lacs cachés : poches d'eau de fonte sous la glace, qui se vident d'un coup.",
           "Les fjords gelés : routes d'hiver pour traîneaux et voiliers à patins.",
           "Les Chaudières : vallées géothermiques restées vertes au milieu de la glace, seules terres cultivables de l'île."
+        ],
+        "regions": [
+          {
+            "name": "les Marches Froides",
+            "description": "Vallées chauffées par le sol sous la Grande Calotte, pays des fermes."
+          },
+          {
+            "name": "les Caps Noirs",
+            "description": "Côtes de sable et de lave noire, fjords, ports et pêcheries."
+          }
         ]
       }
     ],
@@ -815,7 +851,7 @@
         "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Volnar, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
       },
       {
-        "name": "Mer de Hyldre",
+        "name": "Mer d'Hyldre",
         "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Velmane, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
       },
       {
@@ -1181,6 +1217,10 @@
           "region": "Setar"
         }
       ]
+    },
+    "maritime_region": {
+      "name": "les Hauts-Fonds",
+      "description": "Zone maritime des bancs découvrants, entre Ostrane et Velmane. Domaine des Hyldres. Comprend la mer d'Hyldre, ses Veines et ses archipels."
     }
   },
   "02-resources": {
@@ -1353,7 +1393,7 @@
             "extraction_method": "ramassage autour des fumerolles"
           }
         ],
-        "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : La Compagnie en consomme de plus en plus.",
+        "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : Le Comptoir en consomme de plus en plus.",
         "dependencies": [],
         "supply_chain": "Local."
       },
@@ -1599,7 +1639,8 @@
         ],
         "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
         "literacy": "Moyenne ; forte dans les compagnies du rail.",
-        "outsider_nickname": "les Craies, à cause de la poussière blanche du Gouffre-Blanc qui couvre leurs vêtements"
+        "outsider_nickname": "les Craies",
+        "structure": "Peuple minier et marchand des hautes terres arides."
       },
       {
         "name": "Setariens",
@@ -1615,7 +1656,8 @@
         ],
         "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
         "literacy": "Faible ; cordelettes à nœuds pour les comptes.",
-        "outsider_nickname": "les Perchés, un brin moqueur dans la bouche des gens des plaines et des mers"
+        "outsider_nickname": "les Perchés",
+        "structure": "Peuple agile des pitons rocheux et des ponts suspendus."
       },
       {
         "name": "Hyldres",
@@ -1632,7 +1674,8 @@
         "diaspora": "Pilotes hyldres dans tous les ports du monde.",
         "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
         "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille.",
-        "outsider_nickname": "les Écumes : légers, mobiles, insaisissables"
+        "outsider_nickname": "les Écumes : légers, mobiles, insaisissables",
+        "structure": "Branche la plus ancienne. Culture marine, ouverte et mobile."
       },
       {
         "name": "Velmes",
@@ -1653,7 +1696,7 @@
             "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."
           },
           {
-            "name": "Hauts-Riviens",
+            "name": "Haut-Riviens",
             "region": "Rive Haute",
             "population": "4,5 millions avec la côte est de la mer Fendue",
             "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
@@ -1662,7 +1705,8 @@
         "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Roseliens lourds et sans ambition.",
         "urbanization": "Forte sur la Rive d'Ambre, moyenne autour des lacs, faible sur la Rive Haute.",
         "literacy": "Forte chez les Ambrins, moyenne ailleurs.",
-        "outsider_nickname": "les Deux-Faces, parce qu'une rive ne pense jamais comme l'autre"
+        "outsider_nickname": "les Deux-Faces",
+        "structure": "Fédération fluviale et diplomate de trois pays : Haut-Riviens des Hautes-Vallées, Roseliens du Mormarais, Ambrins du Val d'Ambre."
       },
       {
         "name": "Volnes",
@@ -1672,7 +1716,8 @@
         "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
         "urbanization": "Très faible.",
         "literacy": "Faible à l'écrit, mémoire orale exceptionnelle.",
-        "outsider_nickname": "les Grandes-Gueules, surnom des marins étrangers que leurs débats interminables exaspèrent"
+        "outsider_nickname": "les Grandes-Gueules",
+        "structure": "Cousins austères et orateurs du Nord, séparés des Velmes depuis huit siècles."
       },
       {
         "name": "gens du Sillage",
@@ -1786,11 +1831,11 @@
     "layer": 4,
     "title": "Entités politiques",
     "status": "validated",
-    "balance_of_power": "Une puissance clairement en tête : la la Compagnie. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
+    "balance_of_power": "Une puissance clairement en tête : la le Comptoir. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
     "major_powers": [
       {
-        "entity_id": "compagnie",
-        "entity_name": "La Compagnie de Kessar",
+        "entity_id": "comptoir",
+        "entity_name": "Le Comptoir du Sel",
         "rank": "Hégémon",
         "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
         "population": "2,5 millions sur le plateau, 0,5 million sur la Côte des Os",
@@ -1889,13 +1934,13 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "miellane",
+              "toward": "triumvirat",
               "stance": "creancier_dominant",
               "basis": "Dette, rail, origine commune des capitaux",
               "would_shift_if": "La République de Deux-Rives répudie sa dette ou ferme le Seuil."
             },
             {
-              "toward": "setar",
+              "toward": "perchoir",
               "stance": "hostile_contenu",
               "basis": "Prise du haut de la Descente il y a vingt-cinq ans",
               "would_shift_if": "Les clans s'unissent pour couper la route."
@@ -1913,10 +1958,10 @@
               "would_shift_if": "Une maison accepte le rail sur ses terres."
             },
             {
-              "toward": "dit_volnar",
+              "toward": "parlement",
               "stance": "predateur_patient",
               "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Vask vivant",
-              "would_shift_if": "Le Dit de Volnar trouvent un protecteur."
+              "would_shift_if": "Le Parlement trouvent un protecteur."
             },
             {
               "toward": "bordee",
@@ -1936,10 +1981,10 @@
             }
           ]
         },
-        "short_name": "la Compagnie"
+        "short_name": "Le Comptoir"
       },
       {
-        "entity_id": "miellane",
+        "entity_id": "triumvirat",
         "entity_name": "La République de Deux-Rives",
         "rank": "Seconde puissance, endettée",
         "territory": "Rive d'Ambre, rive ouest des Sept Miroirs, côte ouest de la mer Fendue, le Seuil (depuis douze ans).",
@@ -1952,7 +1997,7 @@
         ],
         "origin": "Alliance de villes marchandes unies il y a trois siècles contre les seigneurs de la rive d'en face.",
         "what_holds_it_together": "Le commerce, le droit des contrats, la flotte.",
-        "what_threatens_it": "Sa dette envers la Compagnie, l'épuisement de ses chênaies, une armée de mercenaires.",
+        "what_threatens_it": "Sa dette envers le Comptoir, l'épuisement de ses chênaies, une armée de mercenaires.",
         "internal_factions": [
           {
             "name": "Banc des Armateurs",
@@ -1960,7 +2005,7 @@
           },
           {
             "name": "Banc des Changeurs",
-            "description": "Liés à la Compagnie ; défendent le rail et la dette."
+            "description": "Liés au Comptoir ; défendent le rail et la dette."
           },
           {
             "name": "Banc des Laboureurs",
@@ -1977,7 +2022,7 @@
             {
               "priority": "desserrer_la_dette",
               "rank": 2,
-              "notes": "Sans rompre avec la Compagnie."
+              "notes": "Sans rompre avec le Comptoir."
             },
             {
               "priority": "trouver_du_bois",
@@ -2000,7 +2045,7 @@
               "pierre rouge"
             ],
             "desperate": [
-              "crédit si la Compagnie le coupe"
+              "crédit si le Comptoir le coupe"
             ]
           },
           "internal_pressures": [
@@ -2008,7 +2053,7 @@
               "pressure": "dette",
               "severity": "high",
               "description": "Les intérêts absorbent un quart des recettes.",
-              "breaking_point": "Si la Compagnie exige le Seuil en gage, le sénat se déchire."
+              "breaking_point": "Si le Comptoir exige le Seuil en gage, le sénat se déchire."
             }
           ],
           "decision_tendencies": {
@@ -2021,7 +2066,7 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "debiteur_inquiet",
               "basis": "Dette et rail",
               "would_shift_if": "Une autre source de crédit ou de pierre rouge apparaît."
@@ -2039,16 +2084,16 @@
               "would_shift_if": "Les péages baissent."
             },
             {
-              "toward": "dit_volnar",
+              "toward": "parlement",
               "stance": "exploitant",
               "basis": "Baleiniers sur la côte sud",
-              "would_shift_if": "La Compagnie y prend tout."
+              "would_shift_if": "Le Comptoir y prend tout."
             }
           ],
           "breaking_points": [
             {
               "condition": "Perte du Seuil",
-              "response": "Mobilisation générale, appel à la Compagnie quel qu'en soit le prix."
+              "response": "Mobilisation générale, appel au Comptoir quel qu'en soit le prix."
             }
           ]
         }
@@ -2070,7 +2115,7 @@
           {
             "name": "Ferrande",
             "domain": "Nord, mines et forges",
-            "character": "Riche en fer, pauvre en tout le reste. Vend ses rails à la Compagnie et s'en méfie.",
+            "character": "Riche en fer, pauvre en tout le reste. Vend ses rails au Comptoir et s'en méfie.",
             "heir": "Une fille, héritière désignée par l'Épreuve."
           },
           {
@@ -2087,7 +2132,7 @@
           }
         ],
         "what_holds_it_together": "La haine de la République de Deux-Rives, le droit de défi, les mariages.",
-        "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec la Compagnie.",
+        "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec le Comptoir.",
         "reactive_profile": {
           "strategic_priorities": [
             {
@@ -2139,16 +2184,16 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "miellane",
+              "toward": "triumvirat",
               "stance": "ennemi",
               "basis": "Lacs, Seuil",
               "would_shift_if": "Restitution du Seuil."
             },
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "fournisseur_hostile",
               "basis": "Vendent le fer, refusent le rail",
-              "would_shift_if": "La Compagnie arme la République de Deux-Rives."
+              "would_shift_if": "Le Comptoir arme la République de Deux-Rives."
             },
             {
               "toward": "bordee",
@@ -2166,7 +2211,7 @@
         }
       },
       {
-        "entity_id": "setar",
+        "entity_id": "perchoir",
         "entity_name": "Le Grand Perchoir",
         "rank": "Puissance défensive",
         "territory": "Setar et le delta de la Sourde.",
@@ -2179,7 +2224,7 @@
         ],
         "origin": "Réseau d'alliances entre clans, tissé pont après pont depuis des siècles, sans acte de fondation.",
         "what_holds_it_together": "Les ponts : chaque alliance est un ouvrage qu'il faut entretenir à deux.",
-        "what_threatens_it": "L'argent de la Compagnie, qui achète des clans un par un ; le mépris des Susurs, dont dépend sa messagerie.",
+        "what_threatens_it": "L'argent du Comptoir, qui achète des clans un par un ; le mépris des Susurs, dont dépend sa messagerie.",
         "internal_factions": [
           {
             "name": "Clans du Haut",
@@ -2205,7 +2250,7 @@
             {
               "priority": "vendre_le_bois_cher",
               "rank": 3,
-              "notes": "La Compagnie, Guilde des Courants et Ambre en ont tous besoin."
+              "notes": "Le Comptoir, Guilde des Courants et Ambre en ont tous besoin."
             }
           ],
           "resource_constraints": {
@@ -2229,7 +2274,7 @@
             {
               "pressure": "clans_achetes",
               "severity": "medium",
-              "description": "Plusieurs clans du Haut touchent une rente de la Compagnie.",
+              "description": "Plusieurs clans du Haut touchent une rente du Comptoir.",
               "breaking_point": "Si l'un d'eux laisse passer des troupes, les ponts sont coupés par dizaines."
             }
           ],
@@ -2243,7 +2288,7 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "hostile",
               "basis": "Descente des Nuées",
               "would_shift_if": "Restitution ou partage du péage."
@@ -2277,7 +2322,7 @@
         ],
         "origin": "Corporation de pilotes devenue gouvernement, faute de tout autre pouvoir sur une terre qui disparaît deux fois par jour.",
         "what_holds_it_together": "Le secret des Veines et le monopole du pilotage.",
-        "what_threatens_it": "La saison rouge qui s'allonge, le manque de bois, le projet de la Compagnie de se passer d'elle.",
+        "what_threatens_it": "La saison rouge qui s'allonge, le manque de bois, le projet du Comptoir de se passer d'elle.",
         "reactive_profile": {
           "strategic_priorities": [
             {
@@ -2331,13 +2376,13 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "fournisseur_menace",
               "basis": "Passage du grain",
-              "would_shift_if": "La Compagnie cherche à cartographier les Veines."
+              "would_shift_if": "Le Comptoir cherche à cartographier les Veines."
             },
             {
-              "toward": "miellane",
+              "toward": "triumvirat",
               "stance": "plaideur_adverse",
               "basis": "Péages",
               "would_shift_if": "La République de Deux-Rives garantit le bois."
@@ -2361,13 +2406,13 @@
     ],
     "free_lands": [
       {
-        "entity_id": "dit_volnar",
-        "entity_name": "Le Dit de Volnar",
+        "entity_id": "parlement",
+        "entity_name": "Le Parlement",
         "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
         "territory": "Côtes sud et est de Volnar, les Chaudières.",
         "population": "0,4 million",
         "seat": "Cap-des-Voix, où le Dit se réunit chaque été. Port principal : Suie-Havre.",
-        "threat": "Depuis cinq ans, concessions de la Compagnie et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
+        "threat": "Depuis cinq ans, concessions du Comptoir et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
         "reactive_profile": {
           "strategic_priorities": [
             {
@@ -2422,13 +2467,13 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "mefiance_croissante",
               "basis": "Concessions",
               "would_shift_if": "Une mine provoque une catastrophe."
             },
             {
-              "toward": "miellane",
+              "toward": "triumvirat",
               "stance": "client_force",
               "basis": "Achètent son grain",
               "would_shift_if": "Un autre fournisseur."
@@ -2440,7 +2485,13 @@
               "response": "Levée en armes votée au Dit."
             }
           ]
-        }
+        },
+        "capital": "Cap-des-Voix, bourg de la côte sud où siège le Parlement : une halle de bois flotté au-dessus du port, et rien d'autre.",
+        "major_cities": [
+          "Cap-des-Voix",
+          "Suie-Havre (port)",
+          "les Chaudières (fermes des Marches Froides)"
+        ]
       },
       {
         "entity_id": "bordee",
@@ -2449,7 +2500,7 @@
         "territory": "Les soixante îles du Sillage.",
         "population": "0,8 million avec les Dormantes non tenues par la Guilde des Courants",
         "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
-        "threat": "La Compagnie veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
+        "threat": "Le Comptoir veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
         "reactive_profile": {
           "strategic_priorities": [
             {
@@ -2460,7 +2511,7 @@
             {
               "priority": "vivre_des_prises",
               "rank": 2,
-              "notes": "Convois de la Compagnie d'abord."
+              "notes": "Convois du Comptoir d'abord."
             },
             {
               "priority": "garder_tete_ardente",
@@ -2488,7 +2539,7 @@
             {
               "pressure": "capitaines_a_vendre",
               "severity": "medium",
-              "description": "La Compagnie offre des lettres de course.",
+              "description": "Le Comptoir offre des lettres de course.",
               "breaking_point": "Si un tiers des capitaines accepte, la Bordée éclate."
             }
           ],
@@ -2502,7 +2553,7 @@
           },
           "relationship_dispositions": [
             {
-              "toward": "compagnie",
+              "toward": "comptoir",
               "stance": "proie_et_ennemi",
               "basis": "Convois, Tête-Ardente",
               "would_shift_if": "Lettres de course généreuses."
@@ -2516,7 +2567,7 @@
           ],
           "breaking_points": [
             {
-              "condition": "Débarquement de la Compagnie à Tête-Ardente",
+              "condition": "Débarquement du Comptoir à Tête-Ardente",
               "response": "Rassemblement de toute la flotte, alliance avec quiconque s'y oppose."
             }
           ]
@@ -2534,17 +2585,17 @@
       },
       {
         "name": "La Descente des Nuées",
-        "description": "Le haut tenu par la Compagnie depuis vingt-cinq ans, le bas par les clans setariens."
+        "description": "Le haut tenu par le Comptoir depuis vingt-cinq ans, le bas par les clans setariens."
       }
     ],
     "recent_territorial_changes": [
       {
         "years_ago": 25,
-        "event": "La Compagnie prend le haut de la Descente des Nuées aux clans setariens."
+        "event": "Le Comptoir prend le haut de la Descente des Nuées aux clans setariens."
       },
       {
         "years_ago": 20,
-        "event": "La Compagnie achève la soumission des seigneuries de Kessar."
+        "event": "Le Comptoir achève la soumission des seigneuries de Kessar."
       },
       {
         "years_ago": 12,
@@ -2552,11 +2603,11 @@
       },
       {
         "years_ago": 5,
-        "event": "Premières concessions de la Compagnie et stations ambrines sur la côte sud de Volnar."
+        "event": "Premières concessions du Comptoir et stations ambrines sur la côte sud de Volnar."
       },
       {
         "years_ago": 2,
-        "event": "La Compagnie obtient de la République de Deux-Rives la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
+        "event": "Le Comptoir obtient de la République de Deux-Rives la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
       }
     ]
   },
@@ -2564,16 +2615,16 @@
     "layer": 5,
     "title": "Gouvernement et lois",
     "status": "validated",
-    "dominant_philosophies": "Le contrat (la Compagnie, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+    "dominant_philosophies": "Le contrat (le Comptoir, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
     "entities": [
       {
-        "entity_id": "compagnie",
+        "entity_id": "comptoir",
         "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
         "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
         "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
         "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
         "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
-        "rights": "La terre appartient à la Compagnie ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+        "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
         "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
         "signature_laws": [
           {
@@ -2589,17 +2640,17 @@
           {
             "name": "Charte de l'Eau",
             "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.",
-            "reveals": "Seule limite que la Compagnie n'a jamais osé abolir."
+            "reveals": "Seule limite que le Comptoir n'a jamais osé abolir."
           }
         ]
       },
       {
-        "entity_id": "miellane",
+        "entity_id": "triumvirat",
         "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
         "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
         "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
         "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
-        "real_power": "Le Banc des Changeurs, par la dette, et à travers lui la Compagnie.",
+        "real_power": "Le Banc des Changeurs, par la dette, et à travers lui le Comptoir.",
         "rights": "Tout homme ou femme libre peut contracter. Les Roseliens de la rive ouest paient l'impôt sans siéger.",
         "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
         "signature_laws": [
@@ -2633,14 +2684,14 @@
         ]
       },
       {
-        "entity_id": "setar",
+        "entity_id": "perchoir",
         "government_type": "Le Grand Perchoir : confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
         "succession": "Par choix des anciens du clan.",
         "legal_system": "Coutume. Les litiges entre clans se règlent par arbitrage d'un troisième pilier.",
         "bureaucracy": "Aucune ; comptes tenus en cordelettes à nœuds.",
         "real_power": "Les clans qui tiennent les ponts les plus fréquentés et les tambours de signalisation.",
         "rights": "Les Susurs sont interdits de séjour sur les sommets à la nuit tombée.",
-        "corruption": "Les rentes de la Compagnie versées à certains clans du Haut.",
+        "corruption": "Les rentes du Comptoir versées à certains clans du Haut.",
         "signature_laws": [
           {
             "name": "Loi des Trois Jours",
@@ -2667,7 +2718,7 @@
         ]
       },
       {
-        "entity_id": "dit_volnar",
+        "entity_id": "parlement",
         "government_type": "Assemblée libre, le Dit, réunie chaque été au Cap-des-Voix. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
         "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
         "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
@@ -2711,14 +2762,14 @@
         "material": "Argent, extrait presque entièrement de Kessar",
         "subdivision": "1 écu = 20 sous",
         "acceptance": "Partout dans le monde connu ; monnaie de référence.",
-        "notes": "La Compagnie tient la source du métal de la monnaie d'autrui.",
+        "notes": "Le Comptoir tient la source du métal de la monnaie d'autrui.",
         "game_role": "Seule monnaie jouable."
       },
       {
         "name": "Bon du rail",
-        "issuer": "La Compagnie",
+        "issuer": "Le Comptoir",
         "material": "Papier imprimé",
-        "acceptance": "Valeur pleine dans les magasins de la Compagnie seulement ; décote de 30 à 50 % ailleurs.",
+        "acceptance": "Valeur pleine dans les magasins du Comptoir seulement ; décote de 30 à 50 % ailleurs.",
         "notes": "Les salaires du plateau sont payés en bons. Contrefaçon active.",
         "game_role": "Élément de récit seulement : explique la dépendance et la colère des mineurs. Ce n'est pas une monnaie jouable ; l'écu est la seule monnaie des systèmes de jeu."
       },
@@ -2809,7 +2860,7 @@
           "Seuil (Ambre)",
           "Dents (Estoc)",
           "Gorge et Veines (Guilde des Courants)",
-          "Descente (clans en bas, la Compagnie en haut)"
+          "Descente (clans en bas, le Comptoir en haut)"
         ],
         "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
       },
@@ -2841,7 +2892,7 @@
         "tolls": [
           "Seuil"
         ],
-        "stakes": "Les Maisons vendent à la Compagnie le fer de son rail."
+        "stakes": "Les Maisons vendent au Comptoir le fer de son rail."
       },
       {
         "name": "Route du bois",
@@ -2871,7 +2922,7 @@
     ],
     "exports_imports": [
       {
-        "entity": "compagnie",
+        "entity": "comptoir",
         "exports": [
           "pierre rouge",
           "métaux et argent",
@@ -2884,7 +2935,7 @@
         ]
       },
       {
-        "entity": "miellane",
+        "entity": "triumvirat",
         "exports": [
           "grain de la rive ouest",
           "navires et fret",
@@ -2910,7 +2961,7 @@
         ]
       },
       {
-        "entity": "setar",
+        "entity": "perchoir",
         "exports": [
           "bois",
           "épices et thé",
@@ -2936,7 +2987,7 @@
         ]
       },
       {
-        "entity": "dit_volnar",
+        "entity": "parlement",
         "exports": [
           "huile de baleine",
           "soufre et obsidienne",
@@ -2965,11 +3016,11 @@
     "organizations": [
       {
         "name": "Les Douze Parts",
-        "power": "Capital de la Compagnie."
+        "power": "Capital du Comptoir."
       },
       {
         "name": "Banc des Changeurs",
-        "power": "Banque et crédit de la République de Deux-Rives ; relais de la Compagnie."
+        "power": "Banque et crédit de la République de Deux-Rives ; relais du Comptoir."
       },
       {
         "name": "Familles de pilotes",
@@ -2988,14 +3039,14 @@
         "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
       }
     ],
-    "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. La Compagnie prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+    "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
     "taxation": [
       {
-        "entity": "compagnie",
+        "entity": "comptoir",
         "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
       },
       {
-        "entity": "miellane",
+        "entity": "triumvirat",
         "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
       },
       {
@@ -3003,7 +3054,7 @@
         "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
       },
       {
-        "entity": "setar",
+        "entity": "perchoir",
         "method": "Droit de pont et de câble, perçu par chaque clan."
       },
       {
@@ -3023,7 +3074,7 @@
     "crises_in_progress": [
       {
         "name": "Dette ambrine",
-        "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; la Compagnie peut exiger des gages."
+        "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; le Comptoir peut exiger des gages."
       },
       {
         "name": "Hausse de la pierre rouge",
@@ -3035,11 +3086,11 @@
       },
       {
         "name": "La Voie Neuve",
-        "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de la Compagnie."
+        "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée du Comptoir."
       }
     ],
     "vulnerabilities": [
-      "La Compagnie : mono-ressource à durée limitée, grain importé",
+      "Le Comptoir : mono-ressource à durée limitée, grain importé",
       "Ambre : dette, bois",
       "Trois Maisons : numéraire",
       "Guilde des Courants : pêche en déclin, secret unique",
@@ -3063,14 +3114,14 @@
         "Quelques pièces montées sur trains armés et navires"
       ],
       "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
-      "makers": "Arsenaux de la Compagnie à Trois-Fours ; quelques armuriers ambrins sous licence.",
-      "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+      "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
+      "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
       "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
       "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
     },
     "forces": [
       {
-        "entity": "compagnie",
+        "entity": "comptoir",
         "standing": "28 000 gardes du rail, 12 000 hommes des capitaines de concession",
         "composition": "Infanterie salariée (piques, arbalètes, 1 500 tireurs), équipages de trains armés, peu de cavalerie, 200 vouivres dressées achetées aux Setariens.",
         "recruitment": "Salariat ; contrats de sept ans.",
@@ -3086,7 +3137,7 @@
         "weaknesses": "Faible sur mer ; soldats d'altitude peu efficaces en bas, et inversement ; dépendance au grain."
       },
       {
-        "entity": "miellane",
+        "entity": "triumvirat",
         "standing": "45 000 mercenaires en compagnies soldées ; 60 000 miliciens de ville mobilisables",
         "composition": "Piquiers, arbalétriers, quelques centaines de tireurs, cavalerie légère louée.",
         "recruitment": "Contrats à la saison.",
@@ -3117,7 +3168,7 @@
         "weaknesses": "Pas d'argent pour une guerre longue ; trois commandements rivaux."
       },
       {
-        "entity": "setar",
+        "entity": "perchoir",
         "standing": "Aucune armée permanente ; environ 100 000 combattants de clan en défense",
         "composition": "Archers, frondeurs, grimpeurs, coupeurs de ponts ; 600 vouivres montées, la première force aérienne du monde.",
         "recruitment": "Tout adulte du clan.",
@@ -3145,7 +3196,7 @@
         "weaknesses": "Petite, sans bois, sans profondeur stratégique."
       },
       {
-        "entity": "dit_volnar",
+        "entity": "parlement",
         "standing": "Aucune armée ; environ 15 000 fermiers armés",
         "composition": "Skieurs, attelages de chiens, voiliers à patins sur les fjords gelés.",
         "doctrine": "Guerre d'hiver : laisser venir, couper les ravitaillements, frapper sur la glace.",
@@ -3159,12 +3210,12 @@
         "weaknesses": "Aucune discipline commune au-delà d'une saison."
       }
     ],
-    "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, la Compagnie 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
+    "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, le Comptoir 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
     "recent_wars": [
       {
         "name": "Le Sabordage",
         "years_ago": 25,
-        "cause": "La Compagnie veut une route sûre vers la mer de Hyldre.",
+        "cause": "Le Comptoir veut une route sûre vers la mer d'Hyldre.",
         "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.",
         "resentment": "Les clans du Haut veulent la reprendre."
       },
@@ -3178,15 +3229,15 @@
       {
         "name": "La Marée des Cent Coques",
         "years_ago": 7,
-        "cause": "La Compagnie veut briser le sel marin et les péages des Guilde des Courants.",
-        "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.",
-        "resentment": "La Compagnie cherche depuis à voler les cartes des Veines."
+        "cause": "Le Comptoir veut briser le sel marin et les péages des Guilde des Courants.",
+        "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.",
+        "resentment": "Le Comptoir cherche depuis à voler les cartes des Veines."
       }
     ],
-    "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (la Compagnie). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
+    "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (le Comptoir). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
     "mercenaries": [
       "Compagnies soldées de la République de Deux-Rives",
-      "Capitaines de concession de la Compagnie",
+      "Capitaines de concession du Comptoir",
       "Champions à gages de la Rive Haute"
     ],
     "conventions": [
@@ -3424,7 +3475,7 @@
         },
         "gender_roles": "Le droit d'eau se transmet par les femmes ; les troupeaux par les hommes.",
         "art_architecture": "Maisons de blocs de sel et de brique crue, basses, à cour fermée. Tissages de laine à motifs comptés.",
-        "education": "Comptes et mesures appris tôt ; écoles du rail chez la Compagnie.",
+        "education": "Comptes et mesures appris tôt ; écoles du rail chez le Comptoir.",
         "voice": {
           "proverbs": [
             "L'eau se souvient de qui l'a bue.",
@@ -3446,9 +3497,9 @@
         }
       },
       {
-        "name": "La Compagnie",
-        "belief_name": "la doctrine de la Compagnie",
-        "relation_to_due": "Négation de ce qu'on doit : rien n'est dû, tout s'achète. C'est ce qui rend la Compagnie scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
+        "name": "Le Comptoir",
+        "belief_name": "la doctrine du Comptoir",
+        "relation_to_due": "Négation de ce qu'on doit : rien n'est dû, tout s'achète. C'est ce qui rend le Comptoir scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
         "knowledge": "Tonnages extraits, horaires, salaires.",
         "believed_content": {
           "type": "dogme",
@@ -3710,7 +3761,7 @@
             "note": "Juridique."
           },
           {
-            "group": "Hauts-Riviens",
+            "group": "Haut-Riviens",
             "type": "foi",
             "note": "Foi jurée."
           },
@@ -3770,11 +3821,11 @@
             "Moitié tenue, toute rompue.",
             "Le lac nourrit les deux rives et n'en épouse aucune. (lacs)"
           ],
-          "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
+          "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Haut-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
           "conversational_rituals": {
-            "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
+            "greeting": "Ambrins : on annonce son métier. Haut-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
             "deal_closing": "Signature (Ambre) ; main sur la lame (Rive Haute) ; poignée et encoche (lacs).",
-            "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Hauts-Riviens : « Dis-le devant témoins. »"
+            "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Haut-Riviens : « Dis-le devant témoins. »"
           },
           "formality_gradient": "Fort sur la Rive Haute (rang et maison), moyen sur la Rive d'Ambre (fonction), faible autour des lacs.",
           "verbal_taboos": [
@@ -3996,12 +4047,12 @@
           "description": "Leur activité principale est de relever les inscriptions pour les déchiffrer. Ils chercheront à examiner Grail avant de le vénérer."
         }
       ],
-      "repression": "La Compagnie la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
+      "repression": "Le Comptoir la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
       "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
     },
     "beliefs_about_grail": [
       {
-        "who": "La Compagnie",
+        "who": "Le Comptoir",
         "believed": "Il est un gisement qui marche.",
         "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
       },
@@ -4042,7 +4093,7 @@
       }
     ],
     "cultural_frictions": [
-      "La Compagnie exporte la doctrine de la Compagnie : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
+      "Le Comptoir exporte la doctrine du Comptoir : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
       "Les deux obédiences des Couseurs se disputent les paroisses des lacs.",
       "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues."
     ]
@@ -4121,7 +4172,7 @@
           "combat_use": "Entraver, alourdir"
         }
       ],
-      "in_daily_life": "La pierre vive est partout, en petites quantités : chaque foyer a ses éclats, achetés chez un tailleur de vif. Un éclat rouge de ménage coûte environ 1 sou et dure une semaine. Ce qui est rare et qui s'épuise, ce sont les grandes quantités : le rail en brûle des wagons entiers. La hausse des prix touche donc tout le monde, et pas seulement la Compagnie.",
+      "in_daily_life": "La pierre vive est partout, en petites quantités : chaque foyer a ses éclats, achetés chez un tailleur de vif. Un éclat rouge de ménage coûte environ 1 sou et dure une semaine. Ce qui est rare et qui s'épuise, ce sont les grandes quantités : le rail en brûle des wagons entiers. La hausse des prix touche donc tout le monde, et pas seulement le Comptoir.",
       "in_game": "Matière des énigmes et du combat. Objets à charges limitées, que l'on recharge avec des éclats trouvés ou achetés. L'équipement permet de tenir tête aux adversaires, jamais de les dominer.",
       "interaction_rule": {
         "principle": "La pierre vive et le sang-vif viennent de la même source et réagissent l'un à l'autre.",
@@ -4302,7 +4353,7 @@
           "name": "L'Endormi",
           "kind": "Kuln",
           "territory": "Les Souffleurs, Kessar",
-          "note": "Ses terres mortes sont le grand gisement de pierre rouge de la Compagnie."
+          "note": "Ses terres mortes sont le grand gisement de pierre rouge du Comptoir."
         }
       ],
       "speech": "Ils comprennent les humains mais ne parlent pas. Les Eyrins lisent leurs humeurs ; Grail perçoit leur intention comme une sensation.",
@@ -4351,14 +4402,14 @@
           "field": "Hydrographes et pilotes"
         }
       ],
-      "regional_gaps": "La Compagnie a une génération d'avance en mécanique. La Rive Haute forge mieux que quiconque mais refuse le rail. Setar et Volnar importent presque tout leur métal."
+      "regional_gaps": "Le Comptoir a une génération d'avance en mécanique. La Rive Haute forge mieux que quiconque mais refuse le rail. Setar et Volnar importent presque tout leur métal."
     },
     "ripple_effects": {
       "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de Lever le Fond.",
       "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'tailleur de vif est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
-      "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. La Compagnie est née de cette équation.",
+      "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Le Comptoir est née de cette équation.",
       "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et payés le tiers d'un humain. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
-      "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la doctrine de la Compagnie.",
+      "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la doctrine du Comptoir.",
       "hard_constraints": [
         "Un humain ne peut pas tuer seul un dragon vrai",
         "Aucun pouvoir ne traverse les distances : il faut voyager",
@@ -4485,8 +4536,8 @@
         },
         "alternative": [
           {
-            "name": "an de la Compagnie",
-            "used_by": "La Compagnie",
+            "name": "an du Comptoir",
+            "used_by": "Le Comptoir",
             "year0Event": "Fondation de la compagnie (1202)",
             "currentYear": 45
           },
@@ -4585,11 +4636,11 @@
         "name": "L'Âge vermeil",
         "name_en": "The Vermeil Age",
         "range": "1202 à aujourd'hui",
-        "definition": "La première machine à pierre rouge, le rail, la Compagnie.",
+        "definition": "La première machine à pierre rouge, le rail, le Comptoir.",
         "key_events": [
           {
             "year": 1202,
-            "event": "Ilsa la Compagnie, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."
+            "event": "Ilsa le Comptoir, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."
           },
           {
             "year": 1207,
@@ -4597,7 +4648,7 @@
           },
           {
             "year": 1222,
-            "event": "Le Sabordage : La Compagnie prend le haut de la Descente des Nuées."
+            "event": "Le Sabordage : Le Comptoir prend le haut de la Descente des Nuées."
           },
           {
             "year": 1227,
@@ -4605,7 +4656,7 @@
           },
           {
             "year": 1232,
-            "event": "Premières armes à feu. Mort d'Ilsa la Compagnie."
+            "event": "Premières armes à feu. Mort d'Ilsa le Comptoir."
           },
           {
             "year": 1235,
@@ -4651,17 +4702,17 @@
         "memory": "Son nom est une insulte ; le rite annuel du Décousu vient de lui. Chaque rive affirme qu'il a trahi l'autre."
       },
       {
-        "name": "Ilsa la Compagnie",
+        "name": "Ilsa le Comptoir",
         "era": "Âge vermeil",
         "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.",
-        "memory": "La Compagnie la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
+        "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
       }
     ],
     "cause_effect_chains": [
       "Dernière Marée → dispersion → cinq peuples et cinq morceaux de ce qu'on doit.",
       "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnes → refus actuel des concessions.",
       "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
-      "Machine d'Ilsa la Compagnie → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
+      "Machine d'Ilsa le Comptoir → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
     ],
     "present_consequences": [
       {
@@ -4673,8 +4724,8 @@
         "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnes ont fui il y a huit siècles."
       },
       {
-        "past": "Ilsa la Compagnie",
-        "present": "La Compagnie porte le nom d'une morte dont on trahit peut-être l'intention."
+        "past": "Ilsa le Comptoir",
+        "present": "Le Comptoir porte le nom d'une morte dont on trahit peut-être l'intention."
       }
     ],
     "open_mysteries": [
@@ -4731,19 +4782,19 @@
         "dragon": "Kuln du Trône-Fumant",
         "parties": [
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "group": "Les Douze Parts",
             "role": "defender",
             "motivation": "Gagner du temps pour ouvrir d'autres terres vives avant que le chiffre soit connu ; elles croient ainsi sauver l'emploi de tous."
           },
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "group": "Ingénieurs et Fraternités du rail",
             "role": "aggressor",
             "motivation": "Les mineurs ont le droit de savoir que leur gagne-pain s'épuise."
           },
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "group": "Maîtres de l'Eau",
             "role": "opportunist",
             "motivation": "Reprendre la main sur le plateau si la compagnie vacille."
@@ -4751,10 +4802,10 @@
         ],
         "root_causes": [
           "épuisement des terres mortes",
-          "dogme de la doctrine de la Compagnie",
+          "dogme de la doctrine du Comptoir",
           "dépendance de tout le monde à la pierre rouge"
         ],
-        "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que la Compagnie veut ouvrir.",
+        "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que le Comptoir veut ouvrir.",
         "ticking_clock": {
           "description": "Le Jour du Bilan, à Mer-Rendue : le chiffre des réserves sera affiché, ou étouffé.",
           "timeline": "étapes",
@@ -4767,19 +4818,19 @@
           "Toucher terre": "Le Bilan est lu : la vérité éclate, ou le mensonge tient un an de plus."
         },
         "beliefs_at_stake": [
-          "La Compagnie : « il est un gisement qui marche »",
+          "Le Comptoir : « il est un gisement qui marche »",
           "Kessariens : « il est la dette de l'Endormi qui revient »"
         ],
         "possible_resolutions": [
           {
             "path": "Le chiffre est affiché",
             "likelihood": "selon le joueur",
-            "consequences": "La Compagnie affaiblie, mineurs alliés, les Parts ennemies déclarées."
+            "consequences": "Le Comptoir affaiblie, mineurs alliés, les Parts ennemies déclarées."
           },
           {
             "path": "Le chiffre reste caché",
             "likelihood": "selon le joueur",
-            "consequences": "La Compagnie reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
+            "consequences": "Le Comptoir reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
           }
         ]
       },
@@ -4799,12 +4850,12 @@
             "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
           },
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "role": "aggressor",
             "motivation": "Le grain du plateau passe par la Gorge ; il lui faut ce passage ou les cartes des Veines."
           },
           {
-            "entity_id": "miellane",
+            "entity_id": "triumvirat",
             "role": "opportunist",
             "motivation": "Obtenir une baisse des péages en échange de bois."
           }
@@ -4818,7 +4869,7 @@
         "ticking_clock": {
           "description": "Les vaches maigres de la saison rouge : poisson séché, prix doublés, humeur exécrable.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, la Compagnie tente de forcer le passage une seconde fois."
+          "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, le Comptoir tente de forcer le passage une seconde fois."
         },
         "stages": {
           "Larguer": "Grail arrive à Hyldre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
@@ -4833,7 +4884,7 @@
           {
             "path": "La Gorge reste ouverte contre du bois et du grain",
             "likelihood": "selon le joueur",
-            "consequences": "Guilde des Courants alliés, la Compagnie apaisée."
+            "consequences": "Guilde des Courants alliés, le Comptoir apaisée."
           },
           {
             "path": "Les cartes des Veines sont volées",
@@ -4853,18 +4904,18 @@
         "dragon": "Vask de la calotte",
         "parties": [
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "role": "aggressor",
             "motivation": "Atteindre le plus grand gisement de pierre rouge intact du monde, enfoui sous la glace d'un Vask vivant ; la concession est signée en bonne forme."
           },
           {
-            "entity_id": "dit_volnar",
+            "entity_id": "parlement",
             "group": "Le Dit",
             "role": "defender",
             "motivation": "La Trêve : nul ne perce la glace."
           },
           {
-            "entity_id": "dit_volnar",
+            "entity_id": "parlement",
             "group": "Signataires",
             "role": "opportunist",
             "motivation": "Ils avaient besoin de grain pour l'hiver et ne croient plus à la Trêve."
@@ -4873,7 +4924,7 @@
         "root_causes": [
           "Règle de l'Écrit appliquée à un peuple de l'oral",
           "grain d'hiver",
-          "pression de la Compagnie sur les terres vives"
+          "pression du Comptoir sur les terres vives"
         ],
         "current_state": "Les foreuses sont en route ; le Dit n'a jamais donné son accord.",
         "ticking_clock": {
@@ -4894,7 +4945,7 @@
           {
             "path": "Le forage est empêché",
             "likelihood": "selon le joueur",
-            "consequences": "Dit de Volnar alliées ; la Compagnie perd sa meilleure issue."
+            "consequences": "Dit de Volnar alliées ; le Comptoir perd sa meilleure issue."
           },
           {
             "path": "Le forage a lieu",
@@ -4914,19 +4965,19 @@
         "dragon": "Tesk de Setar",
         "parties": [
           {
-            "entity_id": "setar",
+            "entity_id": "perchoir",
             "group": "Clans du Haut",
             "role": "aggressor",
             "motivation": "La tour de signaux de Hauteporte dépasse le mât d'offrande ; il faut couper les ponts vers l'ouest."
           },
           {
-            "entity_id": "setar",
+            "entity_id": "perchoir",
             "group": "Clans du Delta",
             "role": "mediator",
             "motivation": "Ils vivent du commerce et craignent la ruine."
           },
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "role": "defender",
             "motivation": "La tour règle la circulation de la Descente ; l'abattre, c'est céder à une superstition."
           }
@@ -4934,7 +4985,7 @@
         "root_causes": [
           "Le Sabordage de 1222",
           "la préséance due à la cime",
-          "clans achetés par la Compagnie"
+          "clans achetés par le Comptoir"
         ],
         "current_state": "Les tempêtes redoublent ; les tambours annoncent déjà des coupures.",
         "ticking_clock": {
@@ -4955,12 +5006,12 @@
           {
             "path": "La tour est abaissée",
             "likelihood": "selon le joueur",
-            "consequences": "Setar alliée ; la Compagnie humiliée."
+            "consequences": "Setar alliée ; le Comptoir humiliée."
           },
           {
             "path": "Les ponts sont coupés",
             "likelihood": "selon le joueur",
-            "consequences": "Les galeries du plateau ferment faute de vivres ; la Compagnie occupe la Descente jusqu'au delta."
+            "consequences": "Les galeries du plateau ferment faute de vivres ; le Comptoir occupe la Descente jusqu'au delta."
           }
         ]
       },
@@ -5002,7 +5053,7 @@
         "ticking_clock": {
           "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et la Compagnie n'ont plus d'adversaire sur la rive."
+          "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et le Comptoir n'ont plus d'adversaire sur la rive."
         },
         "stages": {
           "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -5022,7 +5073,7 @@
           {
             "path": "Une seule l'emporte",
             "likelihood": "selon le joueur",
-            "consequences": "Deux maisons humiliées, tentées de traiter avec la Compagnie."
+            "consequences": "Deux maisons humiliées, tentées de traiter avec le Comptoir."
           }
         ]
       },
@@ -5037,12 +5088,12 @@
         "dragon": "Immel du rift",
         "parties": [
           {
-            "entity_id": "miellane",
+            "entity_id": "triumvirat",
             "role": "aggressor",
             "motivation": "Le rail jusqu'au Seuil allège sa dette."
           },
           {
-            "entity_id": "compagnie",
+            "entity_id": "comptoir",
             "role": "aggressor",
             "motivation": "Mettre le grain des lacs à portée de ses trains."
           },
@@ -5054,7 +5105,7 @@
           {
             "entity_id": "bordee",
             "role": "opportunist",
-            "motivation": "Alliée d'Estoc ; tout ce qui affaiblit la Compagnie la sert."
+            "motivation": "Alliée d'Estoc ; tout ce qui affaiblit le Comptoir la sert."
           }
         ],
         "root_causes": [
@@ -5076,7 +5127,7 @@
         },
         "beliefs_at_stake": [
           "Les Couseurs : « il est une déchirure de plus »",
-          "La Compagnie : « il est un gisement qui marche »"
+          "Le Comptoir : « il est un gisement qui marche »"
         ],
         "possible_resolutions": [
           {
@@ -5098,7 +5149,7 @@
         "name": "Le Chalut",
         "name_en": "The Trawl",
         "former_name": "La Chasse",
-        "description": "Dès que Grail use du sang-vif, la Compagnie le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
+        "description": "Dès que Grail use du sang-vif, le Comptoir le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
         "escalation": [
           "Gardes ordinaires",
           "Eyrins pisteurs",
@@ -5112,7 +5163,7 @@
         "name": "Le Brûlot",
         "name_en": "The Fireship",
         "former_name": "Tête-Ardente",
-        "description": "La Compagnie prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Kuln.",
+        "description": "Le Comptoir prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Kuln.",
         "dragon": "Kuln de Tête-Ardente"
       }
     ],
@@ -5284,7 +5335,7 @@
             "protéger l'aire du Trône-Fumant"
           ],
           "tendencies": "Obéit en apparence, sabote en détail.",
-          "breaking_point": "Si la Compagnie creuse l'aire de son Aîné, il passe du côté de Grail."
+          "breaking_point": "Si le Comptoir creuse l'aire de son Aîné, il passe du côté de Grail."
         }
       },
       {
@@ -5355,12 +5406,12 @@
       {
         "npc_id": "corvin_halde",
         "name": "Corvin Halde",
-        "title": "Directeur général de la Compagnie",
+        "title": "Directeur général du Comptoir",
         "age": 58,
         "chapter": "Basses Eaux",
         "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
         "location": "Gouffre-Blanc",
-        "faction": "compagnie",
+        "faction": "comptoir",
         "personality": {
           "strengths": [
             "calme",
@@ -5412,7 +5463,7 @@
           ],
           "emotional_default": "dry",
           "speech_rhythm": "measured",
-          "cultural_voice_notes": "la doctrine de la Compagnie : salue par un chiffre, conclut par « c'est noté »."
+          "cultural_voice_notes": "la doctrine du Comptoir : salue par un chiffre, conclut par « c'est noté »."
         },
         "reactive_profile": {
           "priorities": [
@@ -5426,13 +5477,13 @@
       },
       {
         "npc_id": "maud_kessar",
-        "name": "Maud la Compagnie",
+        "name": "Maud le Comptoir",
         "title": "Ingénieure, détentrice d'une Part",
         "age": 34,
         "chapter": "Basses Eaux",
         "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
         "location": "Gouffre-Blanc",
-        "faction": "compagnie",
+        "faction": "comptoir",
         "personality": {
           "strengths": [
             "rigoureuse",
@@ -5484,7 +5535,7 @@
           ],
           "emotional_default": "earnest",
           "speech_rhythm": "clipped",
-          "cultural_voice_notes": "la doctrine de la Compagnie, prise au sérieux."
+          "cultural_voice_notes": "la doctrine du Comptoir, prise au sérieux."
         },
         "reactive_profile": {
           "priorities": [
@@ -5503,7 +5554,7 @@
         "chapter": "Le Chalut",
         "appearance": "Trapu, souffle court d'ancien mineur, manteau de cuir cousu de poches d'éclats de cinq couleurs.",
         "location": "Itinérant",
-        "faction": "compagnie",
+        "faction": "comptoir",
         "personality": {
           "strengths": [
             "méthodique",
@@ -5629,7 +5680,7 @@
             "les Vieux-Sel"
           ],
           "tendencies": "Refuse, attend, fait payer.",
-          "breaking_point": "Une source morte la jette contre la Compagnie ouvertement."
+          "breaking_point": "Une source morte la jette contre le Comptoir ouvertement."
         }
       },
       {
@@ -5640,7 +5691,7 @@
         "chapter": "Mer Croisée, Eaux Captives",
         "appearance": "Élégant, sourire égal, étui à plumes en argent.",
         "location": "Miellane, en déplacement",
-        "faction": "miellane",
+        "faction": "triumvirat",
         "personality": {
           "strengths": [
             "brillant",
@@ -5679,9 +5730,9 @@
             "notes": "Lui a fait signer la concession."
           }
         ],
-        "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil à la Compagnie.",
+        "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil au Comptoir.",
         "secrets": [
-          "Travaille pour la Compagnie contre la République de Deux-Rives (voir 13)."
+          "Travaille pour le Comptoir contre la République de Deux-Rives (voir 13)."
         ],
         "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
         "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
@@ -5889,7 +5940,7 @@
         ],
         "current_agenda": "Faire échouer la Voie Neuve par la mer.",
         "secrets": [
-          "Négocie avec la Compagnie (voir 13)."
+          "Négocie avec le Comptoir (voir 13)."
         ],
         "treatment_of_subordinates": "Familière, généreuse en prises, oublieuse des noms.",
         "memorable_trait": "« Pile, je t'aide. Face, je t'aide quand même, mais tu me devras. »",
@@ -5920,7 +5971,7 @@
         "chapter": "Grand Frais",
         "appearance": "Minuscule, voix énorme, baguettes de tambour à la ceinture.",
         "location": "Cime-aux-Tambours",
-        "faction": "setar",
+        "faction": "perchoir",
         "personality": {
           "strengths": [
             "autorité",
@@ -5985,7 +6036,7 @@
         "chapter": "Grand Frais",
         "appearance": "Vêtu de soie ambrine, pieds nus de batelier.",
         "location": "Basse-Sourde",
-        "faction": "setar",
+        "faction": "perchoir",
         "personality": {
           "strengths": [
             "conciliant",
@@ -6019,7 +6070,7 @@
         ],
         "current_agenda": "Faire échouer le vote de coupure.",
         "secrets": [
-          "Touche une rente de la Compagnie (voir 13)."
+          "Touche une rente du Comptoir (voir 13)."
         ],
         "treatment_of_subordinates": "Familier, mauvais payeur.",
         "memorable_trait": "« Un pont coupé ne rapporte à personne. »",
@@ -6039,7 +6090,7 @@
             "sa peau"
           ],
           "tendencies": "Négocie avec tous.",
-          "breaking_point": "Démasqué au Grand Nœud, il fuit vers la Compagnie."
+          "breaking_point": "Démasqué au Grand Nœud, il fuit vers le Comptoir."
         }
       },
       {
@@ -6246,7 +6297,7 @@
         "chapter": "Eaux Captives",
         "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
         "location": "Cap-des-Voix",
-        "faction": "dit_volnar",
+        "faction": "parlement",
         "personality": {
           "strengths": [
             "mémoire sans faute",
@@ -6306,7 +6357,7 @@
         "chapter": "Eaux Captives",
         "appearance": "Mains gercées, manteau rapiécé, trois enfants dans ses jambes.",
         "location": "Une ferme de la côte sud",
-        "faction": "dit_volnar",
+        "faction": "parlement",
         "personality": {
           "strengths": [
             "dure à la peine",
@@ -6403,7 +6454,7 @@
             "notes": "Cousine."
           }
         ],
-        "current_agenda": "Rassembler la flotte contre l'expédition de la Compagnie.",
+        "current_agenda": "Rassembler la flotte contre l'expédition du Comptoir.",
         "secrets": [
           "Ancienne officière de la République de Deux-Rives (voir 13)."
         ],
@@ -6507,7 +6558,7 @@
       "name": "L'Endormi",
       "name_en": "The Sleeper-Below",
       "territory": "Les Souffleurs",
-      "note": "Mort. Ses terres mortes sont le gisement de la Compagnie."
+      "note": "Mort. Ses terres mortes sont le gisement du Comptoir."
     }
   },
   "13-secrets": {
@@ -6534,7 +6585,7 @@
       },
       {
         "id": "origine_grail",
-        "truth": "L'origine de Grail est un accident. En 1228, la Galerie Neuf a percé le cœur de l'Endormi, une masse de pierre unique, puis s'est effondrée. Un nourrisson, enfant d'une mineuse morte ce jour-là, était le seul être vivant sur place : le gage du dragon mort est passé en lui, faute d'autre porteur. Personne ne l'a choisi. Bess, qui était là, l'a emporté. La Compagnie a étouffé l'affaire et cherche depuis l'enfant disparu : c'est l'origine du Chalut."
+        "truth": "L'origine de Grail est un accident. En 1228, la Galerie Neuf a percé le cœur de l'Endormi, une masse de pierre unique, puis s'est effondrée. Un nourrisson, enfant d'une mineuse morte ce jour-là, était le seul être vivant sur place : le gage du dragon mort est passé en lui, faute d'autre porteur. Personne ne l'a choisi. Bess, qui était là, l'a emporté. Le Comptoir a étouffé l'affaire et cherche depuis l'enfant disparu : c'est l'origine du Chalut."
       }
     ],
     "belief_status": [
@@ -6543,7 +6594,7 @@
         "status": "Vrai en partie : la dette envers l'Endormi existe ; elle ne porte pas sur l'eau mais sur sa mort."
       },
       {
-        "belief": "la doctrine de la Compagnie (la Compagnie)",
+        "belief": "la doctrine du Comptoir (le Comptoir)",
         "status": "Fausse : les réserves ne suffiront pas, et un dragon n'est pas un gisement."
       },
       {
@@ -6717,7 +6768,7 @@
       "by_chapter": [
         {
           "chapter": "Basses Eaux",
-          "secret": "Le dernier carnet d'Ilsa la Compagnie demandait d'arrêter le rail aux terres mortes : elle avait compris que la pierre vient des dragons. Corvin Halde l'a fait disparaître. Les réserves fondent plus vite depuis que le cœur de l'Endormi a été extrait.",
+          "secret": "Le dernier carnet d'Ilsa le Comptoir demandait d'arrêter le rail aux terres mortes : elle avait compris que la pierre vient des dragons. Corvin Halde l'a fait disparaître. Les réserves fondent plus vite depuis que le cœur de l'Endormi a été extrait.",
           "discovery_path": "Maud le cherche ; Bess, ancienne des ateliers d'Ilsa, sait où il est.",
           "lore_gained": "Les intentions d'Ilsa ; le lien entre pierre vive et dragon vivant."
         },
@@ -6729,7 +6780,7 @@
         },
         {
           "chapter": "Sang-de-Mer",
-          "secret": "Les scories de pierre vive, jetées à la mer par la Compagnie à Port-Salin, nourrissent le sang-de-mer. Plus de rail, plus de saison rouge. La Preneuse supporte mal cette eau.",
+          "secret": "Les scories de pierre vive, jetées à la mer par le Comptoir à Port-Salin, nourrissent le sang-de-mer. Plus de rail, plus de saison rouge. La Preneuse supporte mal cette eau.",
           "discovery_path": "Les relevés d'Edda Marne montrent d'où part le rouge.",
           "lore_gained": "La cause de l'allongement de la saison rouge."
         },
@@ -6747,25 +6798,25 @@
         },
         {
           "chapter": "Grand Frais",
-          "secret": "En 1222, Tavi a coupé un pont sans les trois jours de tambour, et des gens sont tombés. Sa dureté vient de là. Oren touche une rente de la Compagnie.",
+          "secret": "En 1222, Tavi a coupé un pont sans les trois jours de tambour, et des gens sont tombés. Sa dureté vient de là. Oren touche une rente du Comptoir.",
           "discovery_path": "Siss le sait par le chant ; les cordelettes de comptes d'Oren.",
           "lore_gained": "Ce que fut réellement le Sabordage."
         },
         {
           "chapter": "Lames de Fond",
-          "secret": "Mahaut Estoc négocie avec la Compagnie une compensation pour le péage perdu. Les rails de la Voie Neuve sortent des forges d'Ysolde.",
+          "secret": "Mahaut Estoc négocie avec le Comptoir une compensation pour le péage perdu. Les rails de la Voie Neuve sortent des forges d'Ysolde.",
           "discovery_path": "Isha Vell s'en doute ; les poinçons de Ferrande sur les rails.",
           "lore_gained": "Les trois maisons dépendent déjà de leur ennemi."
         },
         {
           "chapter": "Mer Croisée",
-          "secret": "Le contrat du Coup de filet prévoit que le Seuil revient à Corvaine si la République de Deux-Rives le met en gage auprès d'un tiers. Silas Orme prépare ce gage pour la Compagnie ; Brune ne sait pas lire. En 930, le roi Orvan avait laissé entailler la lèvre du rift : la « parole rompue » était une promesse faite à l'Entier, et la Voie Neuve répète sa faute.",
+          "secret": "Le contrat du Coup de filet prévoit que le Seuil revient à Corvaine si la République de Deux-Rives le met en gage auprès d'un tiers. Silas Orme prépare ce gage pour le Comptoir ; Brune ne sait pas lire. En 930, le roi Orvan avait laissé entailler la lèvre du rift : la « parole rompue » était une promesse faite à l'Entier, et la Voie Neuve répète sa faute.",
           "discovery_path": "Anselme Dorn sait lire un contrat ; les chroniques des Couseurs, lues contre leur sens.",
           "lore_gained": "La vraie histoire d'Orvan le Décousu."
         },
         {
           "chapter": "Le Brûlot",
-          "secret": "Isha Vell est une ancienne officière de la flotte ambrine ; elle connaît le plan de chasse que la Compagnie finance.",
+          "secret": "Isha Vell est une ancienne officière de la flotte ambrine ; elle connaît le plan de chasse que le Comptoir finance.",
           "discovery_path": "Son manteau retourné porte encore les galons.",
           "lore_gained": "Comment naît un capitaine de la Bordée."
         },
@@ -6790,10 +6841,10 @@
       "Les écailles de Grail"
     ],
     "double_agents": [
-      "Silas Orme (la Compagnie contre la République de Deux-Rives)",
-      "Oren du Delta (rente de la Compagnie)",
+      "Silas Orme (le Comptoir contre la République de Deux-Rives)",
+      "Oren du Delta (rente du Comptoir)",
       "Coll Varech (vend les Veines)",
-      "Mahaut Estoc (négocie avec la Compagnie)",
+      "Mahaut Estoc (négocie avec le Comptoir)",
       "Rikk (sabote le Chalut)"
     ]
   },
@@ -6829,7 +6880,7 @@
         "part": "Amont",
         "title": "Le Convoi du Trône",
         "title_en": "The Throne Run",
-        "hook": "La Compagnie envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
+        "hook": "Le Comptoir envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
         "locations": [
           "Gare de triage de Trois-Fours",
           "Le train d'expédition, sur la ligne de la Brèche aux Salines",
@@ -6839,7 +6890,7 @@
         "cast": [
           "Rikk",
           "Ansel Rusk",
-          "Maud la Compagnie",
+          "Maud le Comptoir",
           "Yma Tarsal"
         ],
         "stages": {
@@ -6895,7 +6946,7 @@
         "outcomes": [
           {
             "choice": "Rikk libéré, forage arrêté",
-            "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». La Compagnie perd sa première terre vive."
+            "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». Le Comptoir perd sa première terre vive."
           },
           {
             "choice": "Forage arrêté, Rikk laissé à Rusk",
@@ -6903,11 +6954,11 @@
           },
           {
             "choice": "Grail a aidé le convoi",
-            "consequences": "La Compagnie le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
+            "consequences": "Le Comptoir le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
           }
         ],
         "beliefs_touched": [
-          "La Compagnie : « il est un gisement qui marche »",
+          "Le Comptoir : « il est un gisement qui marche »",
           "Eyrins : « il sent comme un Aîné »"
         ],
         "optional_secret": "Dans le wagon de Rusk, le fragment de carte des Veines acheté à Coll Varech.",
@@ -6986,11 +7037,11 @@
         "outcomes": [
           {
             "choice": "La tour est abaissée sous le mât",
-            "consequences": "Les tempêtes cessent. Setar s'ouvre à Grail ; la Compagnie y voit une humiliation."
+            "consequences": "Les tempêtes cessent. Setar s'ouvre à Grail ; le Comptoir y voit une humiliation."
           },
           {
             "choice": "Les ponts sont coupés",
-            "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. La Compagnie marche sur le delta."
+            "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. Le Comptoir marche sur le delta."
           },
           {
             "choice": "La tour reste, l'Aïeul a été tenu",
@@ -7075,7 +7126,7 @@
         "outcomes": [
           {
             "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-            "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+            "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
           },
           {
             "choice": "Grail remonte un objet de la ville",
@@ -7191,7 +7242,7 @@
         "part": "Grand Large",
         "title": "Au mot près",
         "title_en": "To the Letter",
-        "hook": "Les foreuses de la Compagnie arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
+        "hook": "Les foreuses du Comptoir arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
         "locations": [
           "Suie-Havre et Cap-des-Voix",
           "Le fjord gelé",
@@ -7255,7 +7306,7 @@
         "outcomes": [
           {
             "choice": "Le forage est empêché",
-            "consequences": "La Trêve tient. Le Dit de Volnar s'ouvrent à Grail ; la Compagnie perd son meilleur gisement."
+            "consequences": "La Trêve tient. Le Parlement s'ouvrent à Grail ; le Comptoir perd son meilleur gisement."
           },
           {
             "choice": "La Trêve est renégociée",
@@ -7361,7 +7412,7 @@
         "part": "Grand Large",
         "title": "Le Brûlot",
         "title_en": "The Fireship",
-        "hook": "La flotte de chasse que la Compagnie finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
+        "hook": "La flotte de chasse que le Comptoir finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
         "locations": [
           "Port-Sans-Roi",
           "Le pont des navires, pendant la bataille",
@@ -7393,7 +7444,7 @@
             "play": [
               "Énigme de pierre rouge : charger un brûlot sans qu'il s'emballe avant l'heure"
             ],
-            "point_of_no_return": "La flotte de la Compagnie est en vue."
+            "point_of_no_return": "La flotte du Comptoir est en vue."
           },
           "Essuyer le grain": {
             "summary": "La bataille. Abordages, feu, et Tête-Ardente qui gronde derrière.",
@@ -7429,15 +7480,15 @@
           },
           {
             "choice": "Grail a Levé le Fond",
-            "consequences": "La flotte de la Compagnie est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
+            "consequences": "La flotte du Comptoir est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
           },
           {
-            "choice": "La flotte de la Compagnie l'emporte",
+            "choice": "La flotte du Comptoir l'emporte",
             "consequences": "Les foreurs débarquent à Tête-Ardente ; la Bordée éclate."
           }
         ],
         "beliefs_touched": [
-          "La Compagnie : « il est un gisement qui marche »"
+          "Le Comptoir : « il est un gisement qui marche »"
         ],
         "optional_secret": "Isha Vell connaît le plan de chasse : elle servait dans cette flotte.",
         "no_key_check": "Aucun registre n'est requis pour rejoindre l'île."
@@ -7637,12 +7688,12 @@
           "scope": "le mécanisme exact",
           "who": "tous sauf la trame principale"
         },
-        "wrong_knowledge": "la doctrine de la Compagnie enseigne que la pierre vive est un minerai comme un autre."
+        "wrong_knowledge": "la doctrine du Comptoir enseigne que la pierre vive est un minerai comme un autre."
       },
       "reserves": {
         "precise": {
           "scope": "chiffre réel",
-          "who": "Corvin Halde, Maud la Compagnie, deux ou trois ingénieurs"
+          "who": "Corvin Halde, Maud le Comptoir, deux ou trois ingénieurs"
         },
         "vague": {
           "scope": "« le prix monte »",
@@ -7716,7 +7767,7 @@
         },
         "vague": {
           "scope": "sa ville",
-          "who": "bureaux de la Compagnie, notaires ambrins"
+          "who": "bureaux du Comptoir, notaires ambrins"
         },
         "none": {
           "scope": "le reste"
@@ -7927,7 +7978,7 @@
         },
         "vague": {
           "scope": "« une hérésie qui refuse la pierre »",
-          "who": "Couseurs, bureaux de la Compagnie"
+          "who": "Couseurs, bureaux du Comptoir"
         },
         "none": {
           "scope": "le reste"
@@ -8016,7 +8067,7 @@
           "scope": "l'Âge d'azur",
           "who": "tous ; le chant des Susurs excepté"
         },
-        "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. La Compagnie présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
+        "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. Le Comptoir présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
       }
     },
     "tensions": {
@@ -8055,7 +8106,7 @@
         "Une source baisse parce que quelqu'un a pris sans compter.",
         "Les Poumons-courts repartiront quand la pierre manquera."
       ],
-      "La Compagnie": [
+      "Le Comptoir": [
         "Tout se compte.",
         "Un dragon est un gisement qui marche.",
         "Les réserves suffiront."
@@ -8072,10 +8123,10 @@
       ],
       "Ambrins": [
         "Ce qui n'est pas écrit n'a pas eu lieu.",
-        "Les Hauts-Riviens sont des brutes sans loi.",
-        "La dette envers la Compagnie est une affaire de comptes."
+        "Les Haut-Riviens sont des brutes sans loi.",
+        "La dette envers le Comptoir est une affaire de comptes."
       ],
-      "Hauts-Riviens": [
+      "Haut-Riviens": [
         "Un écrit est une lâcheté.",
         "La République de Deux-Rives a volé le Seuil par traîtrise pure.",
         "Le rail ne passera jamais."
@@ -8090,7 +8141,7 @@
       ],
       "Gens du Sillage": [
         "Tête-Ardente n'a de valeur que comme amer.",
-        "La Compagnie ne viendra jamais si loin."
+        "Le Comptoir ne viendra jamais si loin."
       ],
       "Eyrins": [
         "Les humains ne sentent rien du tout.",
@@ -8108,7 +8159,7 @@
     "date": "2026-11-29",
     "status": "Aucun point critique ouvert.",
     "checks_passed": [
-      "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
+      "Armées et population : toutes les forces permanentes restent sous 2 % de la population (le Comptoir 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
       "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
       "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
       "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Deux-Rives, vouivres des Setariens.",
@@ -8130,7 +8181,7 @@
       },
       {
         "severity": "critique",
-        "issue": "La Compagnie a besoin de pierre rouge, mais les dragons vivants de Volnar sont des Vasks, qui produisent de la pierre blanche.",
+        "issue": "Le Comptoir a besoin de pierre rouge, mais les dragons vivants de Volnar sont des Vasks, qui produisent de la pierre blanche.",
         "layers": [
           2,
           4,
@@ -8219,7 +8270,7 @@
         "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
         "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
         "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
-        "Formulation des visées de la Compagnie sur Volnar alignée sur le gisement rouge sous la glace."
+        "Formulation des visées du Comptoir sur Volnar alignée sur le gisement rouge sous la glace."
       ],
       "still_open": [
         "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",

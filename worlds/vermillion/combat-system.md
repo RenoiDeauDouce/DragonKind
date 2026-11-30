@@ -47,7 +47,7 @@ Ils étaient conçus pour du temps réel et se traduisent mieux encore ici.
 
 **le débordement.** Une jauge monte à chaque usage d'un registre et à chaque coup reçu. Pleine, elle agit seule au tour suivant : registre tiré au sort, cible tirée au sort, alliés compris. Elle redescend si Grail passe un tour sans pouvoir. C'est un compte à rebours que le joueur gère, et non un accident.
 
-**La trace.** Chaque registre employé augmente la fréquence des rencontres et le niveau d'équipement des chasseurs de la Compagnie dans la région. Un joueur qui traverse un chapitre à l'épée croise des gardes ordinaires ; un joueur qui use du pouvoir croise des compagnies équipées contre lui. C'est la progression des adversaires au rythme du héros, rendue lisible.
+**La trace.** Chaque registre employé augmente la fréquence des rencontres et le niveau d'équipement des chasseurs du Comptoir dans la région. Un joueur qui traverse un chapitre à l'épée croise des gardes ordinaires ; un joueur qui use du pouvoir croise des compagnies équipées contre lui. C'est la progression des adversaires au rythme du héros, rendue lisible.
 
 **La dette.** Après avoir appelé un dragon, Grail porte le malus de l'espèce pendant un nombre fixe de combats, à l'image du caractère du dragon. Les cinq malus définis en couche 9 se lisent directement comme des règles de tour.
 

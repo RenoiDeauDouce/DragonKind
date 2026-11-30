@@ -10,14 +10,14 @@
     "principle": "Une charge de pierre grise sert de propulseur. La pierre grise réagit au choc de façon irrégulière : ratés, longs feux, éclatement du canon.",
     "types": ["Arme d'épaule à un coup, lente à recharger", "Pistolet d'arçon à un coup", "Quelques pièces montées sur trains armés et navires"],
     "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
-    "makers": "Arsenaux de la Compagnie à Trois-Fours ; quelques armuriers ambrins sous licence.",
-    "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+    "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
+    "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
     "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
     "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
   },
   "forces": [
     {
-      "entity": "compagnie",
+      "entity": "comptoir",
       "standing": "28 000 gardes du rail, 12 000 hommes des capitaines de concession",
       "composition": "Infanterie salariée (piques, arbalètes, 1 500 tireurs), équipages de trains armés, peu de cavalerie, 200 vouivres dressées achetées aux Setariens.",
       "recruitment": "Salariat ; contrats de sept ans.",
@@ -28,7 +28,7 @@
       "weaknesses": "Faible sur mer ; soldats d'altitude peu efficaces en bas, et inversement ; dépendance au grain."
     },
     {
-      "entity": "miellane",
+      "entity": "triumvirat",
       "standing": "45 000 mercenaires en compagnies soldées ; 60 000 miliciens de ville mobilisables",
       "composition": "Piquiers, arbalétriers, quelques centaines de tireurs, cavalerie légère louée.",
       "recruitment": "Contrats à la saison.",
@@ -50,7 +50,7 @@
       "weaknesses": "Pas d'argent pour une guerre longue ; trois commandements rivaux."
     },
     {
-      "entity": "setar",
+      "entity": "perchoir",
       "standing": "Aucune armée permanente ; environ 100 000 combattants de clan en défense",
       "composition": "Archers, frondeurs, grimpeurs, coupeurs de ponts ; 600 vouivres montées, la première force aérienne du monde.",
       "recruitment": "Tout adulte du clan.",
@@ -72,7 +72,7 @@
       "weaknesses": "Petite, sans bois, sans profondeur stratégique."
     },
     {
-      "entity": "dit_volnar",
+      "entity": "parlement",
       "standing": "Aucune armée ; environ 15 000 fermiers armés",
       "composition": "Skieurs, attelages de chiens, voiliers à patins sur les fjords gelés.",
       "doctrine": "Guerre d'hiver : laisser venir, couper les ravitaillements, frapper sur la glace.",
@@ -86,14 +86,14 @@
       "weaknesses": "Aucune discipline commune au-delà d'une saison."
     }
   ],
-  "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, la Compagnie 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
+  "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, le Comptoir 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
   "recent_wars": [
-    {"name": "Le Sabordage", "years_ago": 25, "cause": "La Compagnie veut une route sûre vers la mer de Hyldre.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
+    {"name": "Le Sabordage", "years_ago": 25, "cause": "Le Comptoir veut une route sûre vers la mer d'Hyldre.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
     {"name": "Le Coup de filet", "years_ago": 12, "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
-    {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "La Compagnie veut briser le sel marin et les péages des Guilde des Courants.", "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.", "resentment": "La Compagnie cherche depuis à voler les cartes des Veines."}
+    {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "Le Comptoir veut briser le sel marin et les péages des Guilde des Courants.", "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.", "resentment": "Le Comptoir cherche depuis à voler les cartes des Veines."}
   ],
-  "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (la Compagnie). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
-  "mercenaries": ["Compagnies soldées de la République de Deux-Rives", "Capitaines de concession de la Compagnie", "Champions à gages de la Rive Haute"],
+  "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (le Comptoir). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
+  "mercenaries": ["Compagnies soldées de la République de Deux-Rives", "Capitaines de concession du Comptoir", "Champions à gages de la Rive Haute"],
   "conventions": [
     {"name": "L'interdit de Lever le Fond", "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.", "status": "Seule règle de guerre admise par tous. Destinée à être violée."},
     {"name": "Loi de l'Hôte", "text": "Trois jours de sûreté à qui a partagé une table.", "status": "Rive Haute ; respectée par imitation ailleurs."},

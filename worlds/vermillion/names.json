@@ -26,7 +26,7 @@
       "people": "les Kessariens",
       "region": "le Plateau Ostranien",
       "capital": "Gouffre-Blanc",
-      "polity": "La Compagnie de Kessar",
+      "polity": "Le Comptoir du Sel",
       "older_institution": "Le Comptoir du Sel",
       "nickname": "les Craies",
       "branch": "ostranienne"
@@ -47,15 +47,15 @@
       "polity": "La République de Deux-Rives ; Les Trois Maisons",
       "subgroups": "Haut-Riviens, Roseliens, Ambrins",
       "nickname": "les Deux-Faces",
-      "branch": "velmanaise"
+      "branch": "velmee"
     },
     {
       "people": "les Volnes",
       "region": "Volnar, l'île du nord",
       "capital": "Cap-des-Voix",
-      "polity": "Le Dit de Volnar",
+      "polity": "Le Parlement",
       "nickname": "les Grandes-Gueules",
-      "branch": "velmanaise, rameau isolé depuis huit siècles"
+      "branch": "velmee, rameau isolé depuis huit siècles"
     },
     {
       "people": "les Hyldres",

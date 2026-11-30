@@ -10,14 +10,14 @@
       "material": "Argent, extrait presque entièrement de Kessar",
       "subdivision": "1 écu = 20 sous",
       "acceptance": "Partout dans le monde connu ; monnaie de référence.",
-      "notes": "La Compagnie tient la source du métal de la monnaie d'autrui.",
+      "notes": "Le Comptoir tient la source du métal de la monnaie d'autrui.",
       "game_role": "Seule monnaie jouable."
     },
     {
       "name": "Bon du rail",
-      "issuer": "La Compagnie",
+      "issuer": "Le Comptoir",
       "material": "Papier imprimé",
-      "acceptance": "Valeur pleine dans les magasins de la Compagnie seulement ; décote de 30 à 50 % ailleurs.",
+      "acceptance": "Valeur pleine dans les magasins du Comptoir seulement ; décote de 30 à 50 % ailleurs.",
       "notes": "Les salaires du plateau sont payés en bons. Contrefaçon active.",
       "game_role": "Élément de récit seulement : explique la dépendance et la colère des mineurs. Ce n'est pas une monnaie jouable ; l'écu est la seule monnaie des systèmes de jeu."
     },
@@ -108,7 +108,7 @@
         "Seuil (Ambre)",
         "Dents (Estoc)",
         "Gorge et Veines (Guilde des Courants)",
-        "Descente (clans en bas, la Compagnie en haut)"
+        "Descente (clans en bas, le Comptoir en haut)"
       ],
       "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
     },
@@ -140,7 +140,7 @@
       "tolls": [
         "Seuil"
       ],
-      "stakes": "Les Maisons vendent à la Compagnie le fer de son rail."
+      "stakes": "Les Maisons vendent au Comptoir le fer de son rail."
     },
     {
       "name": "Route du bois",
@@ -170,7 +170,7 @@
   ],
   "exports_imports": [
     {
-      "entity": "compagnie",
+      "entity": "comptoir",
       "exports": [
         "pierre rouge",
         "métaux et argent",
@@ -183,7 +183,7 @@
       ]
     },
     {
-      "entity": "miellane",
+      "entity": "triumvirat",
       "exports": [
         "grain de la rive ouest",
         "navires et fret",
@@ -209,7 +209,7 @@
       ]
     },
     {
-      "entity": "setar",
+      "entity": "perchoir",
       "exports": [
         "bois",
         "épices et thé",
@@ -235,7 +235,7 @@
       ]
     },
     {
-      "entity": "dit_volnar",
+      "entity": "parlement",
       "exports": [
         "huile de baleine",
         "soufre et obsidienne",
@@ -264,11 +264,11 @@
   "organizations": [
     {
       "name": "Les Douze Parts",
-      "power": "Capital de la Compagnie."
+      "power": "Capital du Comptoir."
     },
     {
       "name": "Banc des Changeurs",
-      "power": "Banque et crédit de la République de Deux-Rives ; relais de la Compagnie."
+      "power": "Banque et crédit de la République de Deux-Rives ; relais du Comptoir."
     },
     {
       "name": "Familles de pilotes",
@@ -287,14 +287,14 @@
       "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
     }
   ],
-  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. La Compagnie prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
   "taxation": [
     {
-      "entity": "compagnie",
+      "entity": "comptoir",
       "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
     },
     {
-      "entity": "miellane",
+      "entity": "triumvirat",
       "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
     },
     {
@@ -302,7 +302,7 @@
       "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
     },
     {
-      "entity": "setar",
+      "entity": "perchoir",
       "method": "Droit de pont et de câble, perçu par chaque clan."
     },
     {
@@ -322,7 +322,7 @@
   "crises_in_progress": [
     {
       "name": "Dette ambrine",
-      "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; la Compagnie peut exiger des gages."
+      "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; le Comptoir peut exiger des gages."
     },
     {
       "name": "Hausse de la pierre rouge",
@@ -334,11 +334,11 @@
     },
     {
       "name": "La Voie Neuve",
-      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de la Compagnie."
+      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée du Comptoir."
     }
   ],
   "vulnerabilities": [
-    "La Compagnie : mono-ressource à durée limitée, grain importé",
+    "Le Comptoir : mono-ressource à durée limitée, grain importé",
     "Ambre : dette, bois",
     "Trois Maisons : numéraire",
     "Guilde des Courants : pêche en déclin, secret unique",

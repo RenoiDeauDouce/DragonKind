@@ -134,12 +134,12 @@
         "scope": "le mécanisme exact",
         "who": "tous sauf la trame principale"
       },
-      "wrong_knowledge": "la doctrine de la Compagnie enseigne que la pierre vive est un minerai comme un autre."
+      "wrong_knowledge": "la doctrine du Comptoir enseigne que la pierre vive est un minerai comme un autre."
     },
     "reserves": {
       "precise": {
         "scope": "chiffre réel",
-        "who": "Corvin Halde, Maud la Compagnie, deux ou trois ingénieurs"
+        "who": "Corvin Halde, Maud le Comptoir, deux ou trois ingénieurs"
       },
       "vague": {
         "scope": "« le prix monte »",
@@ -213,7 +213,7 @@
       },
       "vague": {
         "scope": "sa ville",
-        "who": "bureaux de la Compagnie, notaires ambrins"
+        "who": "bureaux du Comptoir, notaires ambrins"
       },
       "none": {
         "scope": "le reste"
@@ -424,7 +424,7 @@
       },
       "vague": {
         "scope": "« une hérésie qui refuse la pierre »",
-        "who": "Couseurs, bureaux de la Compagnie"
+        "who": "Couseurs, bureaux du Comptoir"
       },
       "none": {
         "scope": "le reste"
@@ -513,7 +513,7 @@
         "scope": "l'Âge d'azur",
         "who": "tous ; le chant des Susurs excepté"
       },
-      "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. La Compagnie présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
+      "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. Le Comptoir présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
     }
   },
   "tensions": {
@@ -552,7 +552,7 @@
       "Une source baisse parce que quelqu'un a pris sans compter.",
       "Les Poumons-courts repartiront quand la pierre manquera."
     ],
-    "La Compagnie": [
+    "Le Comptoir": [
       "Tout se compte.",
       "Un dragon est un gisement qui marche.",
       "Les réserves suffiront."
@@ -569,10 +569,10 @@
     ],
     "Ambrins": [
       "Ce qui n'est pas écrit n'a pas eu lieu.",
-      "Les Hauts-Riviens sont des brutes sans loi.",
-      "La dette envers la Compagnie est une affaire de comptes."
+      "Les Haut-Riviens sont des brutes sans loi.",
+      "La dette envers le Comptoir est une affaire de comptes."
     ],
-    "Hauts-Riviens": [
+    "Haut-Riviens": [
       "Un écrit est une lâcheté.",
       "La République de Deux-Rives a volé le Seuil par traîtrise pure.",
       "Le rail ne passera jamais."
@@ -587,7 +587,7 @@
     ],
     "Gens du Sillage": [
       "Tête-Ardente n'a de valeur que comme amer.",
-      "La Compagnie ne viendra jamais si loin."
+      "Le Comptoir ne viendra jamais si loin."
     ],
     "Eyrins": [
       "Les humains ne sentent rien du tout.",

@@ -85,7 +85,7 @@
           "key_passes": [
             {
               "name": "La Descente des Nuées",
-              "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer de Hyldre."
+              "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer d'Hyldre."
             },
             {
               "name": "La Porte Basse",
@@ -99,7 +99,7 @@
         {
           "name": "La Sourde",
           "source": "Glaciers de la Cordillère du Levant",
-          "mouth": "Delta sur la mer de Hyldre",
+          "mouth": "Delta sur la mer d'Hyldre",
           "length": "1 300 km",
           "tributaries": [
             "la Vrille",
@@ -139,6 +139,18 @@
         "Les Souffleurs : champ de 300 geysers au centre de Kessar, source d'eau chaude et de vapeur.",
         "La Nuit de la Sourde : 200 km de cours souterrain, avec des salles assez vastes pour abriter une ville.",
         "Les Courants-Montants : ascendances puissantes et régulières le long de la Cordillère du Levant, route naturelle des montures volantes."
+      ],
+      "regions": [
+        {
+          "name": "Kessar",
+          "nickname": "le Plateau",
+          "description": "Haut plateau de sel, aride et minier."
+        },
+        {
+          "name": "Setar",
+          "nickname": "les Tours",
+          "description": "Pitons karstiques, gouffres et ponts suspendus."
+        }
       ]
     },
     {
@@ -184,7 +196,7 @@
         {
           "name": "L'Ambre",
           "source": "Collines de la Rive d'Ambre",
-          "mouth": "Mer de Hyldre, par un estuaire à mascaret",
+          "mouth": "Mer d'Hyldre, par un estuaire à mascaret",
           "length": "900 km",
           "tributaries": [
             "la Miellée",
@@ -214,6 +226,20 @@
         "Le Miroir-Mort : sixième lac, saturé de gaz ; ses rives basses sont inhabitées après la catastrophe qui a tué un village entier en une nuit.",
         "Les Sources-Mères : centaines de sources chaudes le long du rift.",
         "Le continent s'écarte de quelques centimètres par an : les bornes anciennes des deux rives ne s'alignent plus."
+      ],
+      "regions": [
+        {
+          "name": "les Hautes-Vallées",
+          "description": "Vallées d'amont, pays des Haut-Riviens : fer, chevaux, maisons guerrières."
+        },
+        {
+          "name": "Mormarais",
+          "description": "Marais et roselières du cours moyen, pays des Roseliens : rizières, pêche, batellerie."
+        },
+        {
+          "name": "le Val d'Ambre",
+          "description": "Basse vallée de l'Ambre, pays des Ambrins : villes marchandes, chantiers navals, notaires."
+        }
       ]
     },
     {
@@ -269,6 +295,16 @@
         "Les lacs cachés : poches d'eau de fonte sous la glace, qui se vident d'un coup.",
         "Les fjords gelés : routes d'hiver pour traîneaux et voiliers à patins.",
         "Les Chaudières : vallées géothermiques restées vertes au milieu de la glace, seules terres cultivables de l'île."
+      ],
+      "regions": [
+        {
+          "name": "les Marches Froides",
+          "description": "Vallées chauffées par le sol sous la Grande Calotte, pays des fermes."
+        },
+        {
+          "name": "les Caps Noirs",
+          "description": "Côtes de sable et de lave noire, fjords, ports et pêcheries."
+        }
       ]
     }
   ],
@@ -278,7 +314,7 @@
       "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Volnar, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
     },
     {
-      "name": "Mer de Hyldre",
+      "name": "Mer d'Hyldre",
       "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Velmane, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
     },
     {
@@ -644,5 +680,9 @@
         "region": "Setar"
       }
     ]
+  },
+  "maritime_region": {
+    "name": "les Hauts-Fonds",
+    "description": "Zone maritime des bancs découvrants, entre Ostrane et Velmane. Domaine des Hyldres. Comprend la mer d'Hyldre, ses Veines et ses archipels."
   }
 }

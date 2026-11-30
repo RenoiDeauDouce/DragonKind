@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "status": "Aucun point critique ouvert.",
   "checks_passed": [
-    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
+    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (le Comptoir 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
     "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
     "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
     "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Deux-Rives, vouivres des Setariens.",
@@ -25,7 +25,7 @@
     },
     {
       "severity": "critique",
-      "issue": "La Compagnie a besoin de pierre rouge, mais les dragons vivants de Volnar sont des Vasks, qui produisent de la pierre blanche.",
+      "issue": "Le Comptoir a besoin de pierre rouge, mais les dragons vivants de Volnar sont des Vasks, qui produisent de la pierre blanche.",
       "layers": [
         2,
         4,
@@ -114,7 +114,7 @@
       "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
       "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
       "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
-      "Formulation des visées de la Compagnie sur Volnar alignée sur le gisement rouge sous la glace."
+      "Formulation des visées du Comptoir sur Volnar alignée sur le gisement rouge sous la glace."
     ],
     "still_open": [
       "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",

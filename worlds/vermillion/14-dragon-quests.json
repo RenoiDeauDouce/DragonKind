@@ -30,7 +30,7 @@
       "part": "Amont",
       "title": "Le Convoi du Trône",
       "title_en": "The Throne Run",
-      "hook": "La Compagnie envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
+      "hook": "Le Comptoir envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
       "locations": [
         "Gare de triage de Trois-Fours",
         "Le train d'expédition, sur la ligne de la Brèche aux Salines",
@@ -40,7 +40,7 @@
       "cast": [
         "Rikk",
         "Ansel Rusk",
-        "Maud la Compagnie",
+        "Maud le Comptoir",
         "Yma Tarsal"
       ],
       "stages": {
@@ -96,7 +96,7 @@
       "outcomes": [
         {
           "choice": "Rikk libéré, forage arrêté",
-          "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». La Compagnie perd sa première terre vive."
+          "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». Le Comptoir perd sa première terre vive."
         },
         {
           "choice": "Forage arrêté, Rikk laissé à Rusk",
@@ -104,11 +104,11 @@
         },
         {
           "choice": "Grail a aidé le convoi",
-          "consequences": "La Compagnie le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
+          "consequences": "Le Comptoir le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
         }
       ],
       "beliefs_touched": [
-        "La Compagnie : « il est un gisement qui marche »",
+        "Le Comptoir : « il est un gisement qui marche »",
         "Eyrins : « il sent comme un Aîné »"
       ],
       "optional_secret": "Dans le wagon de Rusk, le fragment de carte des Veines acheté à Coll Varech.",
@@ -187,11 +187,11 @@
       "outcomes": [
         {
           "choice": "La tour est abaissée sous le mât",
-          "consequences": "Les tempêtes cessent. Setar s'ouvre à Grail ; la Compagnie y voit une humiliation."
+          "consequences": "Les tempêtes cessent. Setar s'ouvre à Grail ; le Comptoir y voit une humiliation."
         },
         {
           "choice": "Les ponts sont coupés",
-          "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. La Compagnie marche sur le delta."
+          "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. Le Comptoir marche sur le delta."
         },
         {
           "choice": "La tour reste, l'Aïeul a été tenu",
@@ -276,7 +276,7 @@
       "outcomes": [
         {
           "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-          "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+          "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
         },
         {
           "choice": "Grail remonte un objet de la ville",
@@ -392,7 +392,7 @@
       "part": "Grand Large",
       "title": "Au mot près",
       "title_en": "To the Letter",
-      "hook": "Les foreuses de la Compagnie arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
+      "hook": "Les foreuses du Comptoir arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
       "locations": [
         "Suie-Havre et Cap-des-Voix",
         "Le fjord gelé",
@@ -456,7 +456,7 @@
       "outcomes": [
         {
           "choice": "Le forage est empêché",
-          "consequences": "La Trêve tient. Le Dit de Volnar s'ouvrent à Grail ; la Compagnie perd son meilleur gisement."
+          "consequences": "La Trêve tient. Le Parlement s'ouvrent à Grail ; le Comptoir perd son meilleur gisement."
         },
         {
           "choice": "La Trêve est renégociée",
@@ -562,7 +562,7 @@
       "part": "Grand Large",
       "title": "Le Brûlot",
       "title_en": "The Fireship",
-      "hook": "La flotte de chasse que la Compagnie finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
+      "hook": "La flotte de chasse que le Comptoir finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
       "locations": [
         "Port-Sans-Roi",
         "Le pont des navires, pendant la bataille",
@@ -594,7 +594,7 @@
           "play": [
             "Énigme de pierre rouge : charger un brûlot sans qu'il s'emballe avant l'heure"
           ],
-          "point_of_no_return": "La flotte de la Compagnie est en vue."
+          "point_of_no_return": "La flotte du Comptoir est en vue."
         },
         "Essuyer le grain": {
           "summary": "La bataille. Abordages, feu, et Tête-Ardente qui gronde derrière.",
@@ -630,15 +630,15 @@
         },
         {
           "choice": "Grail a Levé le Fond",
-          "consequences": "La flotte de la Compagnie est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
+          "consequences": "La flotte du Comptoir est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
         },
         {
-          "choice": "La flotte de la Compagnie l'emporte",
+          "choice": "La flotte du Comptoir l'emporte",
           "consequences": "Les foreurs débarquent à Tête-Ardente ; la Bordée éclate."
         }
       ],
       "beliefs_touched": [
-        "La Compagnie : « il est un gisement qui marche »"
+        "Le Comptoir : « il est un gisement qui marche »"
       ],
       "optional_secret": "Isha Vell connaît le plan de chasse : elle servait dans cette flotte.",
       "no_key_check": "Aucun registre n'est requis pour rejoindre l'île."

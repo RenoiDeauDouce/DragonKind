@@ -67,7 +67,8 @@
       ],
       "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
       "literacy": "Moyenne ; forte dans les compagnies du rail.",
-      "outsider_nickname": "les Craies, à cause de la poussière blanche du Gouffre-Blanc qui couvre leurs vêtements"
+      "outsider_nickname": "les Craies",
+      "structure": "Peuple minier et marchand des hautes terres arides."
     },
     {
       "name": "Setariens",
@@ -83,7 +84,8 @@
       ],
       "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
       "literacy": "Faible ; cordelettes à nœuds pour les comptes.",
-      "outsider_nickname": "les Perchés, un brin moqueur dans la bouche des gens des plaines et des mers"
+      "outsider_nickname": "les Perchés",
+      "structure": "Peuple agile des pitons rocheux et des ponts suspendus."
     },
     {
       "name": "Hyldres",
@@ -100,7 +102,8 @@
       "diaspora": "Pilotes hyldres dans tous les ports du monde.",
       "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
       "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille.",
-      "outsider_nickname": "les Écumes : légers, mobiles, insaisissables"
+      "outsider_nickname": "les Écumes : légers, mobiles, insaisissables",
+      "structure": "Branche la plus ancienne. Culture marine, ouverte et mobile."
     },
     {
       "name": "Velmes",
@@ -121,7 +124,7 @@
           "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."
         },
         {
-          "name": "Hauts-Riviens",
+          "name": "Haut-Riviens",
           "region": "Rive Haute",
           "population": "4,5 millions avec la côte est de la mer Fendue",
           "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
@@ -130,7 +133,8 @@
       "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Roseliens lourds et sans ambition.",
       "urbanization": "Forte sur la Rive d'Ambre, moyenne autour des lacs, faible sur la Rive Haute.",
       "literacy": "Forte chez les Ambrins, moyenne ailleurs.",
-      "outsider_nickname": "les Deux-Faces, parce qu'une rive ne pense jamais comme l'autre"
+      "outsider_nickname": "les Deux-Faces",
+      "structure": "Fédération fluviale et diplomate de trois pays : Haut-Riviens des Hautes-Vallées, Roseliens du Mormarais, Ambrins du Val d'Ambre."
     },
     {
       "name": "Volnes",
@@ -140,7 +144,8 @@
       "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
       "urbanization": "Très faible.",
       "literacy": "Faible à l'écrit, mémoire orale exceptionnelle.",
-      "outsider_nickname": "les Grandes-Gueules, surnom des marins étrangers que leurs débats interminables exaspèrent"
+      "outsider_nickname": "les Grandes-Gueules",
+      "structure": "Cousins austères et orateurs du Nord, séparés des Velmes depuis huit siècles."
     },
     {
       "name": "gens du Sillage",
