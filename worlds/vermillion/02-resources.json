@@ -60,7 +60,7 @@
           "dragon": "Alve",
           "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.",
           "locations": [
-            "Veines d'Ildre (terres vives de la Preneuse)",
+            "Veines de Hyldre (terres vives de la Preneuse)",
             "Fond de la mer Fendue (terres mortes, inaccessibles sans pierre noire)"
           ]
         }
@@ -73,7 +73,7 @@
     {
       "resource": "Perles des Dormantes",
       "strategic_value": "Monnaie de prestige ; plongée en apnée dans les lagons.",
-      "supply_chain": "Atolls, puis comptoirs d'Ildre."
+      "supply_chain": "Atolls, puis comptoirs de Hyldre."
     },
     {
       "resource": "Bois rares de Setar",
@@ -107,7 +107,7 @@
       "resource": "Sel marin",
       "locations": [
         {
-          "region": "Ildre, marais salants des bancs hauts",
+          "region": "Hyldre, marais salants des bancs hauts",
           "controller": "",
           "abundance": "forte, saisonnière",
           "extraction_method": "évaporation ; dépend du soleil et de la marée"
@@ -201,7 +201,7 @@
       "zone": "Sept Miroirs (Velmane)",
       "production": "Blé, orge, légumes ; rendements très élevés sur cendre volcanique. Grenier du monde, excédentaire.",
       "exports_to": [
-        "Ildre",
+        "Hyldre",
         "Kessar",
         "Volnar"
       ]
@@ -227,7 +227,7 @@
       "production": "Laineux, tubercules d'altitude près de la Blanche-Morte : assez pour les Vieux-Sel. Les villes minières dépendent du grain importé."
     },
     {
-      "zone": "Ildre",
+      "zone": "Hyldre",
       "production": "Pêche, coquillages, crabe marcheur, agneau de pré salé, algues. Déficitaire en grain."
     },
     {
@@ -257,7 +257,7 @@
     },
     {
       "resource": "Aucun bois",
-      "region": "Kessar, Ildre, Volnar",
+      "region": "Kessar, Hyldre, Volnar",
       "status": "Dépendance totale à l'importation ; bois flotté à Volnar."
     }
   ],
@@ -267,7 +267,7 @@
       "status": "Rare. La Blanche-Morte, quelques sources chaudes, neige des cordillères. Qui tient l'eau tient le plateau."
     },
     {
-      "region": "Ildre",
+      "region": "Hyldre",
       "status": "Rare. Citernes de pluie sur les Rocs, sources sous-marines connues des seuls pilotes."
     },
     {
@@ -287,7 +287,7 @@
     {
       "dependent_entity": "Kessar",
       "resource_needed": "Grain",
-      "supplier": "Sept Miroirs, par le Seuil, Ildre et la Descente des Nuées",
+      "supplier": "Sept Miroirs, par le Seuil, Hyldre et la Descente des Nuées",
       "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus met les villes minières au pain sec et au chômage : les galeries ferment, les salaires cessent, et tout le plateau s'arrête avant que personne n'y meure."
     },
     {
@@ -303,7 +303,7 @@
       "vulnerability": "Sa métallurgie plafonne au charbon de bois ; aucun rail possible sans pierre rouge."
     },
     {
-      "dependent_entity": "Ildre",
+      "dependent_entity": "Hyldre",
       "resource_needed": "Bois de marine, pierre, grain",
       "supplier": "Rive d'Ambre, Setar, Sept Miroirs",
       "vulnerability": "Une flotte se renouvelle tous les vingt ans ; les chênaies d'Ambre s'épuisent."
@@ -311,7 +311,7 @@
     {
       "dependent_entity": "Setar",
       "resource_needed": "Fer et sel",
-      "supplier": "Rive Haute, Kessar ou Ildre",
+      "supplier": "Rive Haute, Kessar ou Hyldre",
       "vulnerability": "Outils et conserves dépendent de la mer ou de la Descente des Nuées."
     },
     {
@@ -323,8 +323,8 @@
     {
       "dependent_entity": "Tous",
       "resource_needed": "Sel",
-      "supplier": "Kessar ou Ildre",
-      "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Ildre fait flamber le prix du sel gemme."
+      "supplier": "Kessar ou Hyldre",
+      "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Hyldre fait flamber le prix du sel gemme."
     }
   ],
   "depletion_risks": [
@@ -336,10 +336,10 @@
     {
       "resource": "Chêne de marine de la Rive d'Ambre",
       "horizon": "Deux à trois décennies",
-      "consequence": "Tension sur les flottes d'Ildre ; report sur les bois de Setar."
+      "consequence": "Tension sur les flottes de Hyldre ; report sur les bois de Setar."
     },
     {
-      "resource": "Pêche d'Ildre",
+      "resource": "Pêche de Hyldre",
       "horizon": "En cours",
       "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; les fins d'été sont de plus en plus maigres. Cause réelle en 13-secrets.json."
     }

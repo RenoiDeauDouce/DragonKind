@@ -3,10 +3,10 @@
   "date": "2026-11-29",
   "status": "Aucun point critique ouvert.",
   "checks_passed": [
-    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Pilotes d'Ildre 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
+    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
     "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
     "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
-    "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Miellane, vouivres des Setariens.",
+    "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Deux-Rives, vouivres des Setariens.",
     "Routes : le grain, la pierre rouge, le fer et le bois suivent des voies praticables décrites en couche 1.",
     "Chronologie : toutes les dates relatives des couches 3 à 7 concordent avec les années de la couche 10 (1202, 1207, 1222, 1227, 1232, 1235, 1240, 1242, 1245).",
     "Âges des personnages : Grail né en 1228, l'année de la Galerie Neuf ; Maud a connu Ilsa ; Tavi avait 45 ans au Sabordage ; les héritières ont passé l'Épreuve à 18 ans.",
@@ -36,7 +36,7 @@
     },
     {
       "severity": "important",
-      "issue": "La route du nord entrait dans Ildre par un côté que la couche 1 ne décrivait pas.",
+      "issue": "La route du nord entrait dans Hyldre par un côté que la couche 1 ne décrivait pas.",
       "layers": [
         1,
         6
@@ -109,7 +109,7 @@
     "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
     "fixed": [
       "Durée de la soumission de Kessar : vingt-cinq ans et non vingt.",
-      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Ildrois sont ceux qui sont restés.",
+      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Hyldres sont ceux qui sont restés.",
       "Langues : trois branches d'un même parler ancien, et non trois familles.",
       "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
       "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
@@ -138,7 +138,7 @@
       },
       {
         "layer": 5,
-        "was": "Peine volnaraise : la mise hors la loi",
+        "was": "Peine volnee : la mise hors la loi",
         "now": "Le retrait du Dit : le Diseur cesse de vous nommer, donc vos droits et vos dettes ne sont plus dits. On ne vous chasse pas, on vous oublie à voix haute."
       },
       {

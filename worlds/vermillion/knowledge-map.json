@@ -5,7 +5,7 @@
   "grail_starting_knowledge": {
     "lived": [
       "Trois-Fours",
-      "Kessar-Haute",
+      "Gouffre-Blanc",
       "les villes minières de Kessar"
     ],
     "visited": [
@@ -14,8 +14,8 @@
     ],
     "heard_of": [
       "Setar",
-      "Ildre",
-      "la République de Miellane",
+      "Hyldre",
+      "la République de Deux-Rives",
       "les Trois Maisons",
       "Volnar",
       "le Sillage"
@@ -52,7 +52,7 @@
     "sea_routes_and_veins": {
       "precise": {
         "scope": "chenaux personnellement pilotés",
-        "who": "maîtres pilotes des Pilotes d'Ildre"
+        "who": "maîtres pilotes des Guilde des Courants"
       },
       "vague": {
         "scope": "existence des Veines et des péages",
@@ -351,7 +351,7 @@
         "who": "Changeurs, Corvin Halde, Silas Orme"
       },
       "vague": {
-        "scope": "« la République de Miellane doit beaucoup »",
+        "scope": "« la République de Deux-Rives doit beaucoup »",
         "who": "marchands ambrins"
       },
       "none": {
@@ -502,7 +502,7 @@
     },
     "older_history": {
       "precise": {
-        "scope": "archives ambrines depuis 950 ; récitation volnaraise depuis 440",
+        "scope": "archives ambrines depuis 950 ; récitation volnee depuis 440",
         "who": "juristes, Diseur, Couseurs"
       },
       "vague": {
@@ -562,7 +562,7 @@
       "Une tempête vient toujours d'une offrande manquée.",
       "Les Susurs portent malheur."
     ],
-    "Ildrois": [
+    "Hyldres": [
       "Les continentaux sont lents d'esprit.",
       "L'astre pâle a repris la plaine.",
       "Nul ne peut cartographier les Veines sans être né sur un Roc."
@@ -574,14 +574,14 @@
     ],
     "Hauts-Riviens": [
       "Un écrit est une lâcheté.",
-      "La République de Miellane a volé le Seuil par traîtrise pure.",
+      "La République de Deux-Rives a volé le Seuil par traîtrise pure.",
       "Le rail ne passera jamais."
     ],
-    "Lacustres": [
+    "Roseliens": [
       "Les deux rives se valent et se battront toujours.",
       "Le Miroir-Mort est maudit."
     ],
-    "Volnarais": [
+    "Volnes": [
       "Tous les étrangers sont bavards et imprévoyants.",
       "La Trêve tient tant que le Dit ne vote pas le contraire."
     ],

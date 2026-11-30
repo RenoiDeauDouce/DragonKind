@@ -39,7 +39,7 @@
       "former_name": "Le Livre fermé",
       "type": "economic",
       "severity": "critical",
-      "place": "Kessar (Kessar-Haute, Trois-Fours, Trône-Fumant)",
+      "place": "Kessar (Gouffre-Blanc, Trois-Fours, Trône-Fumant)",
       "dragon": "Kuln du Trône-Fumant",
       "parties": [
         {
@@ -102,11 +102,11 @@
       "former_name": "La Longue Rouge",
       "type": "environmental",
       "severity": "rising",
-      "place": "Ildre (Hautroc, Gorge-Gardée, les Veines)",
+      "place": "Hyldre (Haut-Récif, Gorge-Gardée, les Veines)",
       "dragon": "Alve des Veines",
       "parties": [
         {
-          "entity_id": "pilotes_ildre",
+          "entity_id": "guilde_courants",
           "role": "defender",
           "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
         },
@@ -133,24 +133,24 @@
         "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, la Compagnie tente de forcer le passage une seconde fois."
       },
       "stages": {
-        "Larguer": "Grail arrive à Ildre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
+        "Larguer": "Grail arrive à Hyldre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
         "Tenir le cap": "Il sert de messager, de voleur de cartes ou de pilote d'occasion.",
         "Essuyer le grain": "Dans les Veines, il trouve le Alve et comprend ce qui retient la mer rouge.",
         "Toucher terre": "La Gorge reste ouverte, ferme, ou change de mains."
       },
       "beliefs_at_stake": [
-        "Ildrois : « il est une dette que quelqu'un devra payer »"
+        "Hyldres : « il est une dette que quelqu'un devra payer »"
       ],
       "possible_resolutions": [
         {
           "path": "La Gorge reste ouverte contre du bois et du grain",
           "likelihood": "selon le joueur",
-          "consequences": "Pilotes d'Ildre alliés, la Compagnie apaisée."
+          "consequences": "Guilde des Courants alliés, la Compagnie apaisée."
         },
         {
           "path": "Les cartes des Veines sont volées",
           "likelihood": "selon le joueur",
-          "consequences": "Les Pilotes d'Ildre retirent leurs pilotes ; la mer devient impraticable."
+          "consequences": "La Guilde des Courants retirent leurs pilotes ; la mer devient impraticable."
         }
       ]
     },
@@ -191,7 +191,7 @@
       "ticking_clock": {
         "description": "L'arrivée des foreuses sous la calotte.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnarais prennent les armes pour la première fois depuis huit siècles."
+        "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnes prennent les armes pour la première fois depuis huit siècles."
       },
       "stages": {
         "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
@@ -200,7 +200,7 @@
         "Toucher terre": "La Trêve tient, est rompue, ou est renégociée pour la première fois depuis huit siècles."
       },
       "beliefs_at_stake": [
-        "Volnarais : « il peut rompre la Trêve »"
+        "Volnes : « il peut rompre la Trêve »"
       ],
       "possible_resolutions": [
         {
@@ -314,7 +314,7 @@
       "ticking_clock": {
         "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Miellane et la Compagnie n'ont plus d'adversaire sur la rive."
+        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et la Compagnie n'ont plus d'adversaire sur la rive."
       },
       "stages": {
         "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -394,7 +394,7 @@
         {
           "path": "La voie est détournée de la lèvre",
           "likelihood": "selon le joueur",
-          "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage."
+          "consequences": "Compromis : la République de Deux-Rives garde son rail, Estoc son péage."
         },
         {
           "path": "La voie est achevée telle quelle",

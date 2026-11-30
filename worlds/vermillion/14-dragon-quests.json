@@ -215,7 +215,7 @@
       "title_en": "What the Sea Keeps",
       "hook": "La mer rougit plus tôt que jamais et les Rocs ont faim. Edda Marne a relevé d'où part le rouge, et quelque chose remue dans les Veines.",
       "locations": [
-        "Hautroc",
+        "Haut-Récif",
         "Les bancs à basse mer, entre deux marées",
         "Une ville engloutie de la plaine, au fond d'une Veine"
       ],
@@ -226,9 +226,9 @@
       ],
       "stages": {
         "Larguer": {
-          "summary": "Grail arrive à Ildre pendant la Marche et suit les pèlerins à pied sur le sable.",
+          "summary": "Grail arrive à Hyldre pendant la Marche et suit les pèlerins à pied sur le sable.",
           "objectives": [
-            "Rejoindre Hautroc",
+            "Rejoindre Haut-Récif",
             "Rencontrer Edda Marne"
           ],
           "play": [
@@ -276,7 +276,7 @@
       "outcomes": [
         {
           "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-          "consequences": "Les Pilotes d'Ildre savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+          "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
         },
         {
           "choice": "Grail remonte un objet de la ville",
@@ -288,7 +288,7 @@
         }
       ],
       "beliefs_touched": [
-        "Ildrois : « il est une dette que quelqu'un devra payer »"
+        "Hyldres : « il est une dette que quelqu'un devra payer »"
       ],
       "optional_secret": "Les relevés d'Edda : la saison rouge suit les scories de pierre vive jetées à la mer.",
       "no_key_check": "La cloche de plongée et la pierre noire suffisent à descendre ; le registre Alve n'est acquis qu'après."
@@ -366,7 +366,7 @@
       "outcomes": [
         {
           "choice": "La voie est détournée de la lèvre",
-          "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage, l'Entier se rendort."
+          "consequences": "Compromis : la République de Deux-Rives garde son rail, Estoc son péage, l'Entier se rendort."
         },
         {
           "choice": "La voie est achevée telle quelle",
@@ -374,7 +374,7 @@
         },
         {
           "choice": "Le contrat est lu en public",
-          "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que la République de Miellane le met en gage. Silas Orme est pris à son propre texte."
+          "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que la République de Deux-Rives le met en gage. Silas Orme est pris à son propre texte."
         }
       ],
       "beliefs_touched": [
@@ -394,7 +394,7 @@
       "title_en": "To the Letter",
       "hook": "Les foreuses de la Compagnie arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
       "locations": [
-        "Suie-Havre et le Champ du Dit",
+        "Suie-Havre et Cap-des-Voix",
         "Le fjord gelé",
         "Le chantier de forage, au pied de la calotte",
         "Les grottes de glace bleue, sous la calotte"
@@ -416,7 +416,7 @@
           ]
         },
         "Tenir le cap": {
-          "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Volnarais vend la glace.",
+          "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Volnes vend la glace.",
           "objectives": [
             "Décider du sort du convoi",
             "Faire lire le contrat de Signe à quelqu'un qui sait"
@@ -464,11 +464,11 @@
         },
         {
           "choice": "Le forage a lieu",
-          "consequences": "La Lâchée emporte une vallée ; les Volnarais prennent les armes."
+          "consequences": "La Lâchée emporte une vallée ; les Volnes prennent les armes."
         }
       ],
       "beliefs_touched": [
-        "Volnarais : « il peut rompre la Trêve »"
+        "Volnes : « il peut rompre la Trêve »"
       ],
       "optional_secret": "On a lu à Signe un autre texte que celui qu'elle a signé.",
       "no_key_check": "Les grottes s'atteignent à la corde et au piolet ; le registre Vask n'est acquis qu'après."
@@ -482,7 +482,7 @@
       "part": "Grand Large",
       "title": "Mer de Verre",
       "title_en": "Glass Sea",
-      "hook": "Aucun personnage ne confie cette quête. Un récit volnarais parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
+      "hook": "Aucun personnage ne confie cette quête. Un récit volne parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
       "locations": [
         "La Traverse de Suie",
         "Le baleinier pris dans la banquise",

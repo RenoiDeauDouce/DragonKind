@@ -53,7 +53,7 @@
       "name": "Kessariens",
       "region": "Kessar (Ostrane)",
       "population": "2,5 millions, dont environ 0,8 million de Poumons-courts",
-      "identity": "Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
+      "identity": "Peuple pragmatique et marchand des hautes terres arides du Plateau Ostranien, forgé par la mine et par le contrôle des routes de terre. Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
       "misbeliefs": "Tiennent les gens d'en bas pour mous, à cause de l'air épais.",
       "subgroups": [
         {
@@ -66,7 +66,8 @@
         }
       ],
       "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
-      "literacy": "Moyenne ; forte dans les compagnies du rail."
+      "literacy": "Moyenne ; forte dans les compagnies du rail.",
+      "outsider_nickname": "les Craies, à cause de la poussière blanche du Gouffre-Blanc qui couvre leurs vêtements"
     },
     {
       "name": "Setariens",
@@ -81,35 +82,37 @@
         }
       ],
       "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
-      "literacy": "Faible ; cordelettes à nœuds pour les comptes."
+      "literacy": "Faible ; cordelettes à nœuds pour les comptes.",
+      "outsider_nickname": "les Perchés, un brin moqueur dans la bouche des gens des plaines et des mers"
     },
     {
-      "name": "Ildrois",
-      "region": "Ildre",
+      "name": "Hyldres",
+      "region": "Hyldre",
       "population": "1,8 million",
       "identity": "Comptent le temps en marées, non en jours. Seuls à être restés sur les lieux de l'ancienne plaine. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
       "misbeliefs": "Plaignent les continentaux, « prisonniers du sol », et les croient lents d'esprit.",
       "subgroups": [
         {
           "name": "Dormantins",
-          "description": "Ildrois des atolls, plongeurs de perles."
+          "description": "Hyldres des atolls, plongeurs de perles."
         }
       ],
-      "diaspora": "Pilotes ildroiss dans tous les ports du monde.",
+      "diaspora": "Pilotes hyldres dans tous les ports du monde.",
       "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
-      "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille."
+      "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille.",
+      "outsider_nickname": "les Écumes : légers, mobiles, insaisissables"
     },
     {
-      "name": "Velmanais",
+      "name": "Velmes",
       "region": "Velmane",
       "population": "21 millions",
       "identity": "Le peuple le plus nombreux, une seule langue, trois visages régionaux.",
       "subgroups": [
         {
-          "name": "Lacustres",
+          "name": "Roseliens",
           "region": "Sept Miroirs",
           "population": "9 millions",
-          "description": "Paysannerie dense et prospère, attachée à son lac plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
+          "description": "Paysannerie dense et prospère des roselières et des rives de lac, attachée à son eau plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
         },
         {
           "name": "Ambrins",
@@ -124,18 +127,20 @@
           "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
         }
       ],
-      "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Lacustres lourds et sans ambition.",
+      "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Roseliens lourds et sans ambition.",
       "urbanization": "Forte sur la Rive d'Ambre, moyenne autour des lacs, faible sur la Rive Haute.",
-      "literacy": "Forte chez les Ambrins, moyenne ailleurs."
+      "literacy": "Forte chez les Ambrins, moyenne ailleurs.",
+      "outsider_nickname": "les Deux-Faces, parce qu'une rive ne pense jamais comme l'autre"
     },
     {
-      "name": "Volnarais",
+      "name": "Volnes",
       "region": "Volnar",
       "population": "0,4 million",
       "identity": "Fermes isolées dans les Chaudières, ports de pêche sur la côte sud. Poisson séché, mouton, pain de seigle importé. Maisons de tourbe et de bois flotté, chauffées par le sol. Récits appris par cœur, récités l'hiver. Litote permanente : « un peu de vent » désigne une tempête. Craignent le silence qui précède une crue.",
       "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
       "urbanization": "Très faible.",
-      "literacy": "Faible à l'écrit, mémoire orale exceptionnelle."
+      "literacy": "Faible à l'écrit, mémoire orale exceptionnelle.",
+      "outsider_nickname": "les Grandes-Gueules, surnom des marins étrangers que leurs débats interminables exaspèrent"
     },
     {
       "name": "gens du Sillage",
@@ -149,7 +154,7 @@
     {
       "name": "Ports de la Côte des Os",
       "population": "0,5 million",
-      "description": "Comptoirs mêlés de Kessariens, de Ildrois et d'Ambrins."
+      "description": "Comptoirs mêlés de Kessariens, de Hyldres et d'Ambrins."
     }
   ],
   "languages": {
@@ -164,17 +169,17 @@
         "note": "Cousins éloignés, non intercompréhensibles."
       },
       {
-        "name": "Branche velmanaise",
+        "name": "Branche velmee",
         "members": [
-          "velmanais (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
-          "volnarais (rameau isolé depuis huit siècles)"
+          "velme (parlers roselien, ambrin, haut-rivien, intercompréhensibles)",
+          "volne (rameau isolé depuis huit siècles)"
         ],
-        "note": "Nommée d'après Velmane, son foyer, comme les langues romanes le sont d'après Rome. Le volnarais en est un rameau isolé depuis huit siècles, ce que la parenté des deux noms laisse entendre."
+        "note": "Nommée d'après Velmane, son foyer, comme les langues romanes le sont d'après Rome. Le volne en est un rameau isolé depuis huit siècles, ce que la parenté des deux noms laisse entendre."
       },
       {
         "name": "Branche marine",
         "members": [
-          "ildrois",
+          "hyldre",
           "dormantin",
           "créole du Sillage"
         ],
@@ -185,13 +190,13 @@
       "eyrin",
       "susur"
     ],
-    "lingua_franca": "Le parler-de-flot, sabir ildrois compris dans tous les ports.",
+    "lingua_franca": "Le parler-de-flot, sabir hyldre compris dans tous les ports.",
     "dead_languages": [
       "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions de Kessar. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
     ],
     "scripts": [
-      "Alphabet velmanais (le plus répandu)",
-      "Signes de pilote ildroiss",
+      "Alphabet velme (le plus répandu)",
+      "Signes de pilote hyldres",
       "Cordelettes à nœuds des Setariens",
       "Entailles de sel des Kessariens"
     ]
@@ -200,17 +205,17 @@
     {
       "name": "La Dernière Marée",
       "when": "An 0, il y a 1 247 ans",
-      "description": "La plaine basse d'Ildre est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Ildrois, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
+      "description": "La plaine basse de Hyldre est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Hyldres, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
     },
     {
       "name": "Prendre le Large",
       "when": "Il y a environ huit siècles",
-      "description": "En 440, des Velmanais du nord refusent les mines du Royaume Entier, quittent Velmane pour Volnar et deviennent les Volnarais (voir 10-history.json)."
+      "description": "En 440, des Velmes du nord refusent les mines du Royaume Entier, quittent Velmane pour Volnar et deviennent les Volnes (voir 10-history.json)."
     },
     {
       "name": "La Montaison",
       "when": "Depuis quarante ans",
-      "description": "Le rail et la pierre rouge attirent sur Kessar des centaines de milliers de gens d'en bas, surtout des Velmanais pauvres et des Setariens du delta. Bouleversement démographique majeur du présent."
+      "description": "Le rail et la pierre rouge attirent sur Kessar des centaines de milliers de gens d'en bas, surtout des Velmes pauvres et des Setariens du delta. Bouleversement démographique majeur du présent."
     }
   ],
   "frictions": [

@@ -232,7 +232,7 @@
       "age": 58,
       "chapter": "Basses Eaux",
       "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
-      "location": "Kessar-Haute",
+      "location": "Gouffre-Blanc",
       "faction": "compagnie",
       "personality": {
         "strengths": [
@@ -304,7 +304,7 @@
       "age": 34,
       "chapter": "Basses Eaux",
       "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
-      "location": "Kessar-Haute",
+      "location": "Gouffre-Blanc",
       "faction": "compagnie",
       "personality": {
         "strengths": [
@@ -554,7 +554,7 @@
       ],
       "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil à la Compagnie.",
       "secrets": [
-        "Travaille pour la Compagnie contre la République de Miellane (voir 13)."
+        "Travaille pour la Compagnie contre la République de Deux-Rives (voir 13)."
       ],
       "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
       "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
@@ -632,7 +632,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Haute-Velmanaise : annonce sa maison d'abord."
+        "cultural_voice_notes": "Haute-Velmese : annonce sa maison d'abord."
       },
       "reactive_profile": {
         "priorities": [
@@ -703,7 +703,7 @@
         ],
         "emotional_default": "earnest",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "Haute-Velmanaise : « dis-le devant témoins »."
+        "cultural_voice_notes": "Haute-Velmese : « dis-le devant témoins »."
       },
       "reactive_profile": {
         "priorities": [
@@ -769,7 +769,7 @@
       "voice": {
         "vocabulary_level": "mixed",
         "verbal_habits": [
-          "parler-de-flot mêlé au velmanais",
+          "parler-de-flot mêlé au velme",
           "taquine"
         ],
         "emotional_default": "cheerful",
@@ -988,8 +988,8 @@
       "age": 55,
       "chapter": "Sang-de-Mer",
       "appearance": "Large, peau salée, plomb de sonde tatoué au poignet.",
-      "location": "Hautroc",
-      "faction": "pilotes_ildre",
+      "location": "Haut-Récif",
+      "faction": "guilde_courants",
       "personality": {
         "strengths": [
           "sang-froid",
@@ -1035,7 +1035,7 @@
         ],
         "emotional_default": "dry",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Ildroisne : « bon flot »."
+        "cultural_voice_notes": "Hyldresne : « bon flot »."
       },
       "reactive_profile": {
         "priorities": [
@@ -1100,7 +1100,7 @@
         ],
         "emotional_default": "cheerful",
         "speech_rhythm": "rambling",
-        "cultural_voice_notes": "Ildrois des bancs."
+        "cultural_voice_notes": "Hyldres des bancs."
       },
       "reactive_profile": {
         "priorities": [
@@ -1118,7 +1118,7 @@
       "age": 72,
       "chapter": "Eaux Captives",
       "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
-      "location": "Le Champ du Dit",
+      "location": "Cap-des-Voix",
       "faction": "dit_volnar",
       "personality": {
         "strengths": [
@@ -1160,7 +1160,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Volnarais : aucun mot de trop."
+        "cultural_voice_notes": "Volnes : aucun mot de trop."
       },
       "reactive_profile": {
         "priorities": [
@@ -1225,7 +1225,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "Volnaraise."
+        "cultural_voice_notes": "Volnese."
       },
       "reactive_profile": {
         "priorities": [
@@ -1278,7 +1278,7 @@
       ],
       "current_agenda": "Rassembler la flotte contre l'expédition de la Compagnie.",
       "secrets": [
-        "Ancienne officière de la République de Miellane (voir 13)."
+        "Ancienne officière de la République de Deux-Rives (voir 13)."
       ],
       "treatment_of_subordinates": "Une voix parmi les autres.",
       "memorable_trait": "« Pas de roi. Pas de reine non plus, merci. »",
@@ -1368,7 +1368,7 @@
       "kind": "Alve",
       "name": "La Preneuse",
       "name_en": "The Taker",
-      "territory": "Veines d'Ildre",
+      "territory": "Veines de Hyldre",
       "character": "Possessif",
       "chapter": "Sang-de-Mer",
       "note": ""

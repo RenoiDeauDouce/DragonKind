@@ -7,7 +7,7 @@
     "worldMode": "fictional",
     "genre": "Fantasy d'action-aventure",
     "tone": "Haute en couleur, rapide et volontiers drôle, avec des enjeux réels : aucune faction n'est entièrement bonne ou mauvaise. Registre allégé le 2026-11-29 pour s'accorder aux références visuelles : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
-    "scale": "Trois continents (Ostrane, Velmane, Volnar), une mer de hauts-fonds (Ildre), un océan unique (la Vermeille), trois archipels ; cinq puissances",
+    "scale": "Trois continents (Ostrane, Velmane, Volnar), une mer de hauts-fonds (Hyldre), un océan unique (la Vermeille), trois archipels ; cinq puissances",
     "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
     "hasSupernatural": true,
     "supernaturalType": "magic",
@@ -24,7 +24,7 @@
           "name_en": "Springtide",
           "days": 30,
           "season": "printemps",
-          "notes": "Grande marée de printemps ; la Marche des Ildrois."
+          "notes": "Grande marée de printemps ; la Marche des Hyldres."
         },
         {
           "number": 2,
@@ -135,7 +135,7 @@
           },
           {
             "name": "an de l'Alliance",
-            "used_by": "la République de Miellane",
+            "used_by": "la République de Deux-Rives",
             "year0Event": "Union des villes marchandes (950)",
             "currentYear": 297
           }
@@ -241,10 +241,10 @@
   },
   "names": {
     "title": "Lexique de Vermillion",
-    "status": "refonte du 2026-11-30",
+    "status": "refonte du 2026-11-30, noms arrêtés par l'auteur",
     "language": "fr / en",
     "engine": {
-      "principle": "Moteur de dérivation : une racine opaque par région, d'où découlent le peuple, l'adjectif, la capitale et l'entité politique. Aucun nom n'est inventé seul.",
+      "principle": "Moteur de dérivation inversé, arrêté par l'auteur : les PEUPLES portent les noms opaques, les RÉGIONS restent descriptives, les CAPITALES sont des composés évocateurs, les ENTITÉS POLITIQUES des noms d'institution. Aucun nom n'est inventé seul.",
       "rule_by_category": [
         "Lieux : racine opaque de deux syllabes, ou toponyme descriptif pour les villes secondaires.",
         "Peuples : dérivés mécaniquement de la racine régionale.",
@@ -258,59 +258,52 @@
       ],
       "branches": {
         "ostranienne": "Kessar, Setar. Consonnes dures k, s, t ; voyelles brèves.",
-        "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnarais il y a huit siècles.",
-        "marine": "Ildre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
+        "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
+        "marine": "Hyldre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
       }
     },
     "roots": [
       {
-        "root": "Kessar",
-        "region": "Le plateau de sel",
         "people": "les Kessariens",
-        "adj": "kessarien",
-        "capital": "Kessar-Haute",
+        "region": "le Plateau Ostranien",
+        "capital": "Gouffre-Blanc",
         "polity": "La Compagnie de Kessar",
-        "outsider_nickname": "le Haut-Sel",
+        "older_institution": "Le Comptoir du Sel",
+        "nickname": "les Craies",
         "branch": "ostranienne"
       },
       {
-        "root": "Setar",
-        "region": "Les tours de pierre",
         "people": "les Setariens",
-        "adj": "setarien",
-        "capital": "Setar",
-        "polity": "Setar",
-        "outsider_nickname": "les Mille Piliers ; les Perchés",
+        "region": "les Tours Ostraniennes",
+        "capital": "Sept-Aiguilles",
+        "polity": "Le Grand Perchoir",
+        "assembly": "le Grand Nœud",
+        "nickname": "les Perchés",
         "branch": "ostranienne"
       },
       {
-        "root": "Velmane",
-        "region": "Le continent de l'est",
-        "people": "les Velmanais",
-        "adj": "velmanais",
-        "capital": "Miellane (république) ; Hautfer (maisons)",
-        "polity": "La République de Miellane ; Les Trois Maisons",
-        "outsider_nickname": "Deux-Rives",
-        "branch": "rivaine"
+        "people": "les Velmes",
+        "region": "Velmane, le continent de l'est",
+        "capital": "Deux-Rives (république) ; Hautfer (maisons)",
+        "polity": "La République de Deux-Rives ; Les Trois Maisons",
+        "subgroups": "Haut-Riviens, Roseliens, Ambrins",
+        "nickname": "les Deux-Faces",
+        "branch": "velmanaise"
       },
       {
-        "root": "Volnar",
-        "region": "L'île du nord",
-        "people": "les Volnarais",
-        "adj": "volnarais",
-        "capital": "aucune ; assemblée au Champ du Dit",
+        "people": "les Volnes",
+        "region": "Volnar, l'île du nord",
+        "capital": "Cap-des-Voix",
         "polity": "Le Dit de Volnar",
-        "outsider_nickname": "Givrefeu",
-        "branch": "rivaine"
+        "nickname": "les Grandes-Gueules",
+        "branch": "velmanaise, rameau isolé depuis huit siècles"
       },
       {
-        "root": "Ildre",
-        "region": "Les hauts-fonds",
-        "people": "les Ildrois",
-        "adj": "ildrois",
-        "capital": "Hautroc",
-        "polity": "Les Pilotes d'Ildre",
-        "outsider_nickname": "les Estrans",
+        "people": "les Hyldres",
+        "region": "Hyldre, les hauts-fonds",
+        "capital": "Haut-Récif",
+        "polity": "La Guilde des Courants",
+        "nickname": "les Écumes",
         "branch": "marine"
       }
     ],
@@ -353,7 +346,7 @@
         "Alve",
         "abyss",
         "abysse",
-        "Ildre",
+        "Hyldre",
         "Possessif"
       ]
     ],
@@ -403,7 +396,7 @@
       "count": 4,
       "kept": [
         [
-          "l'Église de Miellane",
+          "l'Église de Deux-Rives",
           "the Church of Miellane",
           "Nommée d'après son siège, comme l'Église de Rome"
         ],
@@ -478,7 +471,7 @@
       "Hauteporte",
       "Chenaie",
       "Seuil-Neuf",
-      "Hautroc",
+      "Haut-Récif",
       "Port-Sans-Roi",
       "Suie-Havre",
       "le Sillage",
@@ -489,24 +482,28 @@
     ],
     "cities": [
       [
-        "Kessar-Haute",
-        "capitale de Kessar (anciennement Souffleterre)"
+        "Gouffre-Blanc",
+        "capitale kessarienne, bâtie autour du cratère de sel"
       ],
       [
-        "Setar-Pont",
-        "cité des neuf piliers (anciennement Pont-Mère)"
+        "Sept-Aiguilles",
+        "cité setarienne des sept aiguilles reliées"
       ],
       [
-        "Miellane",
-        "capitale de la République"
+        "Deux-Rives",
+        "capitale de la République, sur les deux berges de l'Ambre"
       ],
       [
         "Hautfer",
         "siège de la maison Ferrande"
       ],
       [
-        "Hautroc",
-        "capitale d'Ildre"
+        "Haut-Récif",
+        "capitale hyldre"
+      ],
+      [
+        "Cap-des-Voix",
+        "lieu d'assemblée des Volnes"
       ],
       [
         "Trois-Fours",
@@ -525,6 +522,10 @@
         "siège de la maison Estoc"
       ],
       [
+        "Miellane",
+        "port de la Rive d'Ambre"
+      ],
+      [
         "Suie-Havre",
         "port de Volnar"
       ],
@@ -539,10 +540,10 @@
     "title": "Monde physique",
     "status": "validated",
     "world_overview": {
-      "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Ildre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
+      "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Hyldre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
       "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
-      "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir d'Ildre.",
-      "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Ildre sont un plateau continental ennoyé."
+      "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir de Hyldre.",
+      "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre sont un plateau continental ennoyé."
     },
     "dragon_rule": {
       "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -621,7 +622,7 @@
             "key_passes": [
               {
                 "name": "La Descente des Nuées",
-                "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer d'Ildre."
+                "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer de Hyldre."
               },
               {
                 "name": "La Porte Basse",
@@ -635,7 +636,7 @@
           {
             "name": "La Sourde",
             "source": "Glaciers de la Cordillère du Levant",
-            "mouth": "Delta sur la mer d'Ildre",
+            "mouth": "Delta sur la mer de Hyldre",
             "length": "1 300 km",
             "tributaries": [
               "la Vrille",
@@ -660,7 +661,7 @@
           "Kessar : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
           "Setar, la région : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
           "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
-          "Mangroves du delta de la Sourde, à la limite d'Ildre."
+          "Mangroves du delta de la Sourde, à la limite de Hyldre."
         ],
         "natural_hazards": [
           "éruptions de la Cordillère du Couchant",
@@ -693,7 +694,7 @@
             "length": "2 300 km de chaque côté",
             "key_passes": [
               {
-                "name": "Les Marches de la République de Miellane",
+                "name": "Les Marches de la République de Deux-Rives",
                 "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
               },
               {
@@ -720,7 +721,7 @@
           {
             "name": "L'Ambre",
             "source": "Collines de la Rive d'Ambre",
-            "mouth": "Mer d'Ildre, par un estuaire à mascaret",
+            "mouth": "Mer de Hyldre, par un estuaire à mascaret",
             "length": "900 km",
             "tributaries": [
               "la Miellée",
@@ -814,7 +815,7 @@
         "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Volnar, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
       },
       {
-        "name": "Mer d'Ildre",
+        "name": "Mer de Hyldre",
         "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Velmane, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
       },
       {
@@ -833,7 +834,7 @@
       },
       {
         "name": "Les Dormantes",
-        "description": "Environ 200 atolls coralliens au sud d'Ildre. Lagons, passes étroites, aucune eau douce hors la pluie."
+        "description": "Environ 200 atolls coralliens au sud de Hyldre. Lagons, passes étroites, aucune eau douce hors la pluie."
       },
       {
         "name": "Les Esquilles",
@@ -858,12 +859,12 @@
         "value": "Seul accès de Kessar à l'océan ouest."
       },
       {
-        "name": "Les Veines d'Ildre",
+        "name": "Les Veines de Hyldre",
         "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."
       },
       {
         "name": "La Gorge",
-        "value": "Ouverture sud de l'entonnoir d'Ildre, 300 km entre Ostrane et Velmane, où le flot entre et sort."
+        "value": "Ouverture sud de l'entonnoir de Hyldre, 300 km entre Ostrane et Velmane, où le flot entre et sort."
       },
       {
         "name": "La Traverse de Suie (Volnar)",
@@ -871,10 +872,10 @@
       },
       {
         "name": "Le Haut-Fond du Nord",
-        "value": "Seul accès à Ildre par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Volnar doivent transborder ou contourner Velmane par le sud."
+        "value": "Seul accès à Hyldre par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Volnar doivent transborder ou contourner Velmane par le sud."
       }
     ],
-    "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur Setar et le sud d'Ildre. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Volnar. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
+    "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur Setar et le sud de Hyldre. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Volnar. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
     "seasonal_patterns": [
       {
         "region": "Kessar",
@@ -919,7 +920,7 @@
         ]
       },
       {
-        "region": "Ildre",
+        "region": "Hyldre",
         "seasons": [
           {
             "name": "Mortes-eaux et vives-eaux",
@@ -1089,7 +1090,7 @@
         {
           "species": "Cormoran de pêche",
           "regions": [
-            "Ildre",
+            "Hyldre",
             "Dormantes"
           ],
           "uses": "Pêche.",
@@ -1121,7 +1122,7 @@
         },
         {
           "species": "Requin-lame",
-          "biome": "Mer Fendue et Veines d'Ildre",
+          "biome": "Mer Fendue et Veines de Hyldre",
           "threat_level": "Élevé",
           "behavior": "Suit le flot dans les chenaux, attaque les échoués."
         },
@@ -1166,13 +1167,13 @@
         },
         {
           "species": "Baleine grise des hauts-fonds",
-          "description": "Vient mettre bas dans Ildre ; s'échoue parfois à basse mer.",
-          "region": "Ildre"
+          "description": "Vient mettre bas dans Hyldre ; s'échoue parfois à basse mer.",
+          "region": "Hyldre"
         },
         {
           "species": "Crabe marcheur",
           "description": "Crabe géant des bancs, comestible, qui migre par milliers à marée basse.",
-          "region": "Ildre"
+          "region": "Hyldre"
         },
         {
           "species": "Poisson aveugle de la Sourde",
@@ -1244,7 +1245,7 @@
             "dragon": "Alve",
             "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.",
             "locations": [
-              "Veines d'Ildre (terres vives de la Preneuse)",
+              "Veines de Hyldre (terres vives de la Preneuse)",
               "Fond de la mer Fendue (terres mortes, inaccessibles sans pierre noire)"
             ]
           }
@@ -1257,7 +1258,7 @@
       {
         "resource": "Perles des Dormantes",
         "strategic_value": "Monnaie de prestige ; plongée en apnée dans les lagons.",
-        "supply_chain": "Atolls, puis comptoirs d'Ildre."
+        "supply_chain": "Atolls, puis comptoirs de Hyldre."
       },
       {
         "resource": "Bois rares de Setar",
@@ -1291,7 +1292,7 @@
         "resource": "Sel marin",
         "locations": [
           {
-            "region": "Ildre, marais salants des bancs hauts",
+            "region": "Hyldre, marais salants des bancs hauts",
             "controller": "",
             "abundance": "forte, saisonnière",
             "extraction_method": "évaporation ; dépend du soleil et de la marée"
@@ -1385,7 +1386,7 @@
         "zone": "Sept Miroirs (Velmane)",
         "production": "Blé, orge, légumes ; rendements très élevés sur cendre volcanique. Grenier du monde, excédentaire.",
         "exports_to": [
-          "Ildre",
+          "Hyldre",
           "Kessar",
           "Volnar"
         ]
@@ -1411,7 +1412,7 @@
         "production": "Laineux, tubercules d'altitude près de la Blanche-Morte : assez pour les Vieux-Sel. Les villes minières dépendent du grain importé."
       },
       {
-        "zone": "Ildre",
+        "zone": "Hyldre",
         "production": "Pêche, coquillages, crabe marcheur, agneau de pré salé, algues. Déficitaire en grain."
       },
       {
@@ -1441,7 +1442,7 @@
       },
       {
         "resource": "Aucun bois",
-        "region": "Kessar, Ildre, Volnar",
+        "region": "Kessar, Hyldre, Volnar",
         "status": "Dépendance totale à l'importation ; bois flotté à Volnar."
       }
     ],
@@ -1451,7 +1452,7 @@
         "status": "Rare. La Blanche-Morte, quelques sources chaudes, neige des cordillères. Qui tient l'eau tient le plateau."
       },
       {
-        "region": "Ildre",
+        "region": "Hyldre",
         "status": "Rare. Citernes de pluie sur les Rocs, sources sous-marines connues des seuls pilotes."
       },
       {
@@ -1471,7 +1472,7 @@
       {
         "dependent_entity": "Kessar",
         "resource_needed": "Grain",
-        "supplier": "Sept Miroirs, par le Seuil, Ildre et la Descente des Nuées",
+        "supplier": "Sept Miroirs, par le Seuil, Hyldre et la Descente des Nuées",
         "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus met les villes minières au pain sec et au chômage : les galeries ferment, les salaires cessent, et tout le plateau s'arrête avant que personne n'y meure."
       },
       {
@@ -1487,7 +1488,7 @@
         "vulnerability": "Sa métallurgie plafonne au charbon de bois ; aucun rail possible sans pierre rouge."
       },
       {
-        "dependent_entity": "Ildre",
+        "dependent_entity": "Hyldre",
         "resource_needed": "Bois de marine, pierre, grain",
         "supplier": "Rive d'Ambre, Setar, Sept Miroirs",
         "vulnerability": "Une flotte se renouvelle tous les vingt ans ; les chênaies d'Ambre s'épuisent."
@@ -1495,7 +1496,7 @@
       {
         "dependent_entity": "Setar",
         "resource_needed": "Fer et sel",
-        "supplier": "Rive Haute, Kessar ou Ildre",
+        "supplier": "Rive Haute, Kessar ou Hyldre",
         "vulnerability": "Outils et conserves dépendent de la mer ou de la Descente des Nuées."
       },
       {
@@ -1507,8 +1508,8 @@
       {
         "dependent_entity": "Tous",
         "resource_needed": "Sel",
-        "supplier": "Kessar ou Ildre",
-        "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Ildre fait flamber le prix du sel gemme."
+        "supplier": "Kessar ou Hyldre",
+        "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Hyldre fait flamber le prix du sel gemme."
       }
     ],
     "depletion_risks": [
@@ -1520,10 +1521,10 @@
       {
         "resource": "Chêne de marine de la Rive d'Ambre",
         "horizon": "Deux à trois décennies",
-        "consequence": "Tension sur les flottes d'Ildre ; report sur les bois de Setar."
+        "consequence": "Tension sur les flottes de Hyldre ; report sur les bois de Setar."
       },
       {
-        "resource": "Pêche d'Ildre",
+        "resource": "Pêche de Hyldre",
         "horizon": "En cours",
         "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; les fins d'été sont de plus en plus maigres. Cause réelle en 13-secrets.json."
       }
@@ -1584,7 +1585,7 @@
         "name": "Kessariens",
         "region": "Kessar (Ostrane)",
         "population": "2,5 millions, dont environ 0,8 million de Poumons-courts",
-        "identity": "Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
+        "identity": "Peuple pragmatique et marchand des hautes terres arides du Plateau Ostranien, forgé par la mine et par le contrôle des routes de terre. Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
         "misbeliefs": "Tiennent les gens d'en bas pour mous, à cause de l'air épais.",
         "subgroups": [
           {
@@ -1597,7 +1598,8 @@
           }
         ],
         "urbanization": "Forte chez les Poumons-courts, faible chez les Vieux-Sel.",
-        "literacy": "Moyenne ; forte dans les compagnies du rail."
+        "literacy": "Moyenne ; forte dans les compagnies du rail.",
+        "outsider_nickname": "les Craies, à cause de la poussière blanche du Gouffre-Blanc qui couvre leurs vêtements"
       },
       {
         "name": "Setariens",
@@ -1612,35 +1614,37 @@
           }
         ],
         "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
-        "literacy": "Faible ; cordelettes à nœuds pour les comptes."
+        "literacy": "Faible ; cordelettes à nœuds pour les comptes.",
+        "outsider_nickname": "les Perchés, un brin moqueur dans la bouche des gens des plaines et des mers"
       },
       {
-        "name": "Ildrois",
-        "region": "Ildre",
+        "name": "Hyldres",
+        "region": "Hyldre",
         "population": "1,8 million",
         "identity": "Comptent le temps en marées, non en jours. Seuls à être restés sur les lieux de l'ancienne plaine. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
         "misbeliefs": "Plaignent les continentaux, « prisonniers du sol », et les croient lents d'esprit.",
         "subgroups": [
           {
             "name": "Dormantins",
-            "description": "Ildrois des atolls, plongeurs de perles."
+            "description": "Hyldres des atolls, plongeurs de perles."
           }
         ],
-        "diaspora": "Pilotes ildroiss dans tous les ports du monde.",
+        "diaspora": "Pilotes hyldres dans tous les ports du monde.",
         "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
-        "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille."
+        "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille.",
+        "outsider_nickname": "les Écumes : légers, mobiles, insaisissables"
       },
       {
-        "name": "Velmanais",
+        "name": "Velmes",
         "region": "Velmane",
         "population": "21 millions",
         "identity": "Le peuple le plus nombreux, une seule langue, trois visages régionaux.",
         "subgroups": [
           {
-            "name": "Lacustres",
+            "name": "Roseliens",
             "region": "Sept Miroirs",
             "population": "9 millions",
-            "description": "Paysannerie dense et prospère, attachée à son lac plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
+            "description": "Paysannerie dense et prospère des roselières et des rives de lac, attachée à son eau plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
           },
           {
             "name": "Ambrins",
@@ -1655,18 +1659,20 @@
             "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
           }
         ],
-        "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Lacustres lourds et sans ambition.",
+        "misbeliefs": "Chaque rive croit l'autre fourbe ; les deux croient les Roseliens lourds et sans ambition.",
         "urbanization": "Forte sur la Rive d'Ambre, moyenne autour des lacs, faible sur la Rive Haute.",
-        "literacy": "Forte chez les Ambrins, moyenne ailleurs."
+        "literacy": "Forte chez les Ambrins, moyenne ailleurs.",
+        "outsider_nickname": "les Deux-Faces, parce qu'une rive ne pense jamais comme l'autre"
       },
       {
-        "name": "Volnarais",
+        "name": "Volnes",
         "region": "Volnar",
         "population": "0,4 million",
         "identity": "Fermes isolées dans les Chaudières, ports de pêche sur la côte sud. Poisson séché, mouton, pain de seigle importé. Maisons de tourbe et de bois flotté, chauffées par le sol. Récits appris par cœur, récités l'hiver. Litote permanente : « un peu de vent » désigne une tempête. Craignent le silence qui précède une crue.",
         "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
         "urbanization": "Très faible.",
-        "literacy": "Faible à l'écrit, mémoire orale exceptionnelle."
+        "literacy": "Faible à l'écrit, mémoire orale exceptionnelle.",
+        "outsider_nickname": "les Grandes-Gueules, surnom des marins étrangers que leurs débats interminables exaspèrent"
       },
       {
         "name": "gens du Sillage",
@@ -1680,7 +1686,7 @@
       {
         "name": "Ports de la Côte des Os",
         "population": "0,5 million",
-        "description": "Comptoirs mêlés de Kessariens, de Ildrois et d'Ambrins."
+        "description": "Comptoirs mêlés de Kessariens, de Hyldres et d'Ambrins."
       }
     ],
     "languages": {
@@ -1695,17 +1701,17 @@
           "note": "Cousins éloignés, non intercompréhensibles."
         },
         {
-          "name": "Branche velmanaise",
+          "name": "Branche velmee",
           "members": [
-            "velmanais (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
-            "volnarais (rameau isolé depuis huit siècles)"
+            "velme (parlers roselien, ambrin, haut-rivien, intercompréhensibles)",
+            "volne (rameau isolé depuis huit siècles)"
           ],
-          "note": "Nommée d'après Velmane, son foyer, comme les langues romanes le sont d'après Rome. Le volnarais en est un rameau isolé depuis huit siècles, ce que la parenté des deux noms laisse entendre."
+          "note": "Nommée d'après Velmane, son foyer, comme les langues romanes le sont d'après Rome. Le volne en est un rameau isolé depuis huit siècles, ce que la parenté des deux noms laisse entendre."
         },
         {
           "name": "Branche marine",
           "members": [
-            "ildrois",
+            "hyldre",
             "dormantin",
             "créole du Sillage"
           ],
@@ -1716,13 +1722,13 @@
         "eyrin",
         "susur"
       ],
-      "lingua_franca": "Le parler-de-flot, sabir ildrois compris dans tous les ports.",
+      "lingua_franca": "Le parler-de-flot, sabir hyldre compris dans tous les ports.",
       "dead_languages": [
         "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions de Kessar. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
       ],
       "scripts": [
-        "Alphabet velmanais (le plus répandu)",
-        "Signes de pilote ildroiss",
+        "Alphabet velme (le plus répandu)",
+        "Signes de pilote hyldres",
         "Cordelettes à nœuds des Setariens",
         "Entailles de sel des Kessariens"
       ]
@@ -1731,17 +1737,17 @@
       {
         "name": "La Dernière Marée",
         "when": "An 0, il y a 1 247 ans",
-        "description": "La plaine basse d'Ildre est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Ildrois, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
+        "description": "La plaine basse de Hyldre est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Hyldres, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
       },
       {
         "name": "Prendre le Large",
         "when": "Il y a environ huit siècles",
-        "description": "En 440, des Velmanais du nord refusent les mines du Royaume Entier, quittent Velmane pour Volnar et deviennent les Volnarais (voir 10-history.json)."
+        "description": "En 440, des Velmes du nord refusent les mines du Royaume Entier, quittent Velmane pour Volnar et deviennent les Volnes (voir 10-history.json)."
       },
       {
         "name": "La Montaison",
         "when": "Depuis quarante ans",
-        "description": "Le rail et la pierre rouge attirent sur Kessar des centaines de milliers de gens d'en bas, surtout des Velmanais pauvres et des Setariens du delta. Bouleversement démographique majeur du présent."
+        "description": "Le rail et la pierre rouge attirent sur Kessar des centaines de milliers de gens d'en bas, surtout des Velmes pauvres et des Setariens du delta. Bouleversement démographique majeur du présent."
       }
     ],
     "frictions": [
@@ -1788,7 +1794,7 @@
         "rank": "Hégémon",
         "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
         "population": "2,5 millions sur le plateau, 0,5 million sur la Côte des Os",
-        "capital": "Kessar-Haute, ville du rail et des fonderies, bâtie près des Souffleurs",
+        "capital": "Gouffre-Blanc, cité fortifiée bâtie autour d'un immense cratère d'extraction de sel gemme à ciel ouvert, vestige d'anciennes mers évaporées",
         "major_cities": [
           "Miroir (sel)",
           "Trois-Fours (fonderies)",
@@ -1796,7 +1802,7 @@
           "Port-Salin (Côte des Os)"
         ],
         "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau kessariens pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
-        "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Miellane.",
+        "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
         "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
         "internal_factions": [
           {
@@ -1814,6 +1820,10 @@
           {
             "name": "Les Fraternités du rail",
             "description": "Organisations de mineurs et de cheminots Poumons-courts, tolérées, surveillées."
+          },
+          {
+            "name": "Le Comptoir du Sel",
+            "description": "Oligarchie marchande du sel, ancienne maîtresse du plateau. Elle administrait Gouffre-Blanc, le raffinage et l'exportation bien avant qu'Ilsa Kessar ne fonde sa compagnie. Absorbée en 1227, elle garde le monopole du sel, siège à deux des Douze Parts, et considère la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elle a raison, et c'est bien le problème."
           }
         ],
         "reactive_profile": {
@@ -1826,7 +1836,7 @@
             {
               "priority": "tenir_les_routes_du_grain",
               "rank": 2,
-              "notes": "Descente des Nuées, Ildre, Seuil."
+              "notes": "Descente des Nuées, Hyldre, Seuil."
             },
             {
               "priority": "etendre_le_rail_hors_du_plateau",
@@ -1882,7 +1892,7 @@
               "toward": "miellane",
               "stance": "creancier_dominant",
               "basis": "Dette, rail, origine commune des capitaux",
-              "would_shift_if": "La République de Miellane répudie sa dette ou ferme le Seuil."
+              "would_shift_if": "La République de Deux-Rives répudie sa dette ou ferme le Seuil."
             },
             {
               "toward": "setar",
@@ -1891,10 +1901,10 @@
               "would_shift_if": "Les clans s'unissent pour couper la route."
             },
             {
-              "toward": "pilotes_ildre",
+              "toward": "guilde_courants",
               "stance": "client_exaspere",
               "basis": "Paie le passage du grain",
-              "would_shift_if": "Elle trouve une route qui évite Ildre."
+              "would_shift_if": "Elle trouve une route qui évite Hyldre."
             },
             {
               "toward": "trois_maisons",
@@ -1930,11 +1940,11 @@
       },
       {
         "entity_id": "miellane",
-        "entity_name": "La République de Miellane",
+        "entity_name": "La République de Deux-Rives",
         "rank": "Seconde puissance, endettée",
         "territory": "Rive d'Ambre, rive ouest des Sept Miroirs, côte ouest de la mer Fendue, le Seuil (depuis douze ans).",
-        "population": "7,5 millions, plus environ 4,5 millions de Lacustres sous sa protection",
-        "capital": "Miellane, sur l'estuaire de la République de Miellane",
+        "population": "7,5 millions, plus environ 4,5 millions de Roseliens sous sa protection",
+        "capital": "Deux-Rives, cité bâtie sur les deux berges de l'Ambre",
         "major_cities": [
           "Chenaie (arsenaux)",
           "Seuil-Neuf (transbordement)",
@@ -1946,7 +1956,7 @@
         "internal_factions": [
           {
             "name": "Banc des Armateurs",
-            "description": "Veulent la mer libre et la fin des péages ildroiss."
+            "description": "Veulent la mer libre et la fin des péages hyldres."
           },
           {
             "name": "Banc des Changeurs",
@@ -1954,7 +1964,7 @@
           },
           {
             "name": "Banc des Laboureurs",
-            "description": "Représentent mal les Lacustres de la rive ouest ; réclament moins d'impôt sur le grain."
+            "description": "Représentent mal les Roseliens de la rive ouest ; réclament moins d'impôt sur le grain."
           }
         ],
         "reactive_profile": {
@@ -2023,7 +2033,7 @@
               "would_shift_if": "Une maison trahit les deux autres."
             },
             {
-              "toward": "pilotes_ildre",
+              "toward": "guilde_courants",
               "stance": "plaideur",
               "basis": "Péages",
               "would_shift_if": "Les péages baissent."
@@ -2048,7 +2058,7 @@
         "entity_name": "Les Trois Maisons",
         "rank": "Puissance militaire divisée",
         "territory": "Rive Haute, rive est des Sept Miroirs, côte est de la mer Fendue, les Dents.",
-        "population": "4,5 millions, plus environ 4,5 millions de Lacustres sous leur protection",
+        "population": "4,5 millions, plus environ 4,5 millions de Roseliens sous leur protection",
         "capital": "Aucune. Les maisons se réunissent à la Haute-Table, fort neutre sur une butte de la lèvre est.",
         "major_cities": [
           "Hautfer (siège de Ferrande)",
@@ -2076,7 +2086,7 @@
             "heir": "Une fille, héritière désignée par l'Épreuve."
           }
         ],
-        "what_holds_it_together": "La haine de la République de Miellane, le droit de défi, les mariages.",
+        "what_holds_it_together": "La haine de la République de Deux-Rives, le droit de défi, les mariages.",
         "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec la Compagnie.",
         "reactive_profile": {
           "strategic_priorities": [
@@ -2088,7 +2098,7 @@
             {
               "priority": "empecher_le_rail_sur_la_rive",
               "rank": 2,
-              "notes": "Le rail rendrait la cavalerie inutile et la République de Miellane invulnérable."
+              "notes": "Le rail rendrait la cavalerie inutile et la République de Deux-Rives invulnérable."
             },
             {
               "priority": "prevaloir_sur_les_deux_autres_maisons",
@@ -2138,7 +2148,7 @@
               "toward": "compagnie",
               "stance": "fournisseur_hostile",
               "basis": "Vendent le fer, refusent le rail",
-              "would_shift_if": "La Compagnie arme la République de Miellane."
+              "would_shift_if": "La Compagnie arme la République de Deux-Rives."
             },
             {
               "toward": "bordee",
@@ -2157,13 +2167,13 @@
       },
       {
         "entity_id": "setar",
-        "entity_name": "Setar",
+        "entity_name": "Le Grand Perchoir",
         "rank": "Puissance défensive",
         "territory": "Setar et le delta de la Sourde.",
         "population": "5 millions",
-        "capital": "Aucune. Le Grand Nœud se tient chaque année à Setar-Pont, cité bâtie sur neuf piliers reliés.",
+        "capital": "Aucune. Le Grand Nœud, son assemblée annuelle, se tient à Sept-Aiguilles, cité bâtie sur sept aiguilles reliées.",
         "major_cities": [
-          "Setar-Pont",
+          "Sept-Aiguilles",
           "Cime-aux-Tambours",
           "Basse-Sourde (port du delta)"
         ],
@@ -2195,7 +2205,7 @@
             {
               "priority": "vendre_le_bois_cher",
               "rank": 3,
-              "notes": "La Compagnie, Pilotes d'Ildre et Ambre en ont tous besoin."
+              "notes": "La Compagnie, Guilde des Courants et Ambre en ont tous besoin."
             }
           ],
           "resource_constraints": {
@@ -2239,7 +2249,7 @@
               "would_shift_if": "Restitution ou partage du péage."
             },
             {
-              "toward": "pilotes_ildre",
+              "toward": "guilde_courants",
               "stance": "partenaire",
               "basis": "Bois contre sel et transport",
               "would_shift_if": "Hausse des péages du delta."
@@ -2254,12 +2264,12 @@
         }
       },
       {
-        "entity_id": "pilotes_ildre",
-        "entity_name": "Les Pilotes d'Ildre",
+        "entity_id": "guilde_courants",
+        "entity_name": "La Guilde des Courants",
         "rank": "Petite puissance de passage",
-        "territory": "Ildre et leurs Rocs, la Gorge, les Dormantes.",
+        "territory": "Hyldre et leurs Rocs, la Gorge, les Dormantes.",
         "population": "1,8 million",
-        "capital": "Hautroc, le plus grand rocher toujours émergé",
+        "capital": "Haut-Récif, le plus grand rocher toujours émergé",
         "major_cities": [
           "Gorge-Gardée (entrée sud)",
           "Veine-Close",
@@ -2273,7 +2283,7 @@
             {
               "priority": "garder_le_secret_des_veines",
               "rank": 1,
-              "notes": "Sans lui, les Pilotes d'Ildre ne sont rien."
+              "notes": "Sans lui, la Guilde des Courants ne sont rien."
             },
             {
               "priority": "nourrir_les_fermes",
@@ -2308,7 +2318,7 @@
               "pressure": "soudure_de_saison_rouge",
               "severity": "medium",
               "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
-              "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Pilotes d'Ildre perdent leurs équipages."
+              "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perdent leurs équipages."
             }
           ],
           "decision_tendencies": {
@@ -2330,13 +2340,13 @@
               "toward": "miellane",
               "stance": "plaideur_adverse",
               "basis": "Péages",
-              "would_shift_if": "La République de Miellane garantit le bois."
+              "would_shift_if": "La République de Deux-Rives garantit le bois."
             },
             {
               "toward": "bordee",
               "stance": "cousins_embarrassants",
-              "basis": "Beaucoup de gens du Sillage sont d'anciens Ildrois",
-              "would_shift_if": "Les pirates frappent dans Ildre."
+              "basis": "Beaucoup de gens du Sillage sont d'anciens Hyldres",
+              "would_shift_if": "Les pirates frappent dans Hyldre."
             }
           ],
           "breaking_points": [
@@ -2345,7 +2355,8 @@
               "response": "Retrait de tous les pilotes, fermeture de la Gorge."
             }
           ]
-        }
+        },
+        "note_on_scope": "Ils maîtrisent autant les courants marins que les flux commerciaux et les nouvelles qui circulent entre les continents : c'est par eux que le monde apprend ce qui s'y passe."
       }
     ],
     "free_lands": [
@@ -2355,7 +2366,7 @@
         "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
         "territory": "Côtes sud et est de Volnar, les Chaudières.",
         "population": "0,4 million",
-        "seat": "Le Champ du Dit, plaine d'assemblée dans la plus grande des Chaudières. Port principal : Suie-Havre.",
+        "seat": "Cap-des-Voix, où le Dit se réunit chaque été. Port principal : Suie-Havre.",
         "threat": "Depuis cinq ans, concessions de la Compagnie et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
         "reactive_profile": {
           "strategic_priorities": [
@@ -2398,7 +2409,7 @@
               "pressure": "fermiers_qui_vendent",
               "severity": "high",
               "description": "Chaque concession signée divise l'assemblée.",
-              "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Volnarais chassent les étrangers par les armes."
+              "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Volnes chassent les étrangers par les armes."
             }
           ],
           "decision_tendencies": {
@@ -2436,7 +2447,7 @@
         "entity_name": "La Bordée",
         "status": "Terre libre de capitaines pirates et de leurs îles, menacée. Acteur à part entière.",
         "territory": "Les soixante îles du Sillage.",
-        "population": "0,8 million avec les Dormantes non tenues par les Pilotes d'Ildre",
+        "population": "0,8 million avec les Dormantes non tenues par la Guilde des Courants",
         "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
         "threat": "La Compagnie veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
         "reactive_profile": {
@@ -2515,11 +2526,11 @@
     "contested_zones": [
       {
         "name": "Les Sept Miroirs",
-        "description": "Neuf millions de Lacustres. La frontière entre la République de Miellane et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
+        "description": "Neuf millions de Roseliens. La frontière entre la République de Deux-Rives et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
       },
       {
         "name": "Le Seuil",
-        "description": "Isthme acheté puis occupé par la République de Miellane il y a douze ans, au détriment de Corvaine."
+        "description": "Isthme acheté puis occupé par la République de Deux-Rives il y a douze ans, au détriment de Corvaine."
       },
       {
         "name": "La Descente des Nuées",
@@ -2537,7 +2548,7 @@
       },
       {
         "years_ago": 12,
-        "event": "La République de Miellane achète puis occupe le Seuil."
+        "event": "La République de Deux-Rives achète puis occupe le Seuil."
       },
       {
         "years_ago": 5,
@@ -2545,7 +2556,7 @@
       },
       {
         "years_ago": 2,
-        "event": "La Compagnie obtient de la République de Miellane la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
+        "event": "La Compagnie obtient de la République de Deux-Rives la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
       }
     ]
   },
@@ -2553,7 +2564,7 @@
     "layer": 5,
     "title": "Gouvernement et lois",
     "status": "validated",
-    "dominant_philosophies": "Le contrat (la Compagnie, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Pilotes d'Ildre, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+    "dominant_philosophies": "Le contrat (la Compagnie, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
     "entities": [
       {
         "entity_id": "compagnie",
@@ -2589,7 +2600,7 @@
         "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
         "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
         "real_power": "Le Banc des Changeurs, par la dette, et à travers lui la Compagnie.",
-        "rights": "Tout homme ou femme libre peut contracter. Les Lacustres de la rive ouest paient l'impôt sans siéger.",
+        "rights": "Tout homme ou femme libre peut contracter. Les Roseliens de la rive ouest paient l'impôt sans siéger.",
         "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
         "signature_laws": [
           {
@@ -2606,7 +2617,7 @@
         "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
         "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
         "real_power": "Les chefs de maison et leurs capitaines de bannière ; les héritières commandent déjà leurs propres troupes.",
-        "rights": "Seuls les cavaliers libres portent les armes et plaident. Les Lacustres de la rive est sont protégés, non représentés.",
+        "rights": "Seuls les cavaliers libres portent les armes et plaident. Les Roseliens de la rive est sont protégés, non représentés.",
         "corruption": "Le mot n'a pas de sens : on donne et on reçoit selon le rang.",
         "signature_laws": [
           {
@@ -2623,7 +2634,7 @@
       },
       {
         "entity_id": "setar",
-        "government_type": "Confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
+        "government_type": "Le Grand Perchoir : confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
         "succession": "Par choix des anciens du clan.",
         "legal_system": "Coutume. Les litiges entre clans se règlent par arbitrage d'un troisième pilier.",
         "bureaucracy": "Aucune ; comptes tenus en cordelettes à nœuds.",
@@ -2639,13 +2650,13 @@
         ]
       },
       {
-        "entity_id": "pilotes_ildre",
+        "entity_id": "guilde_courants",
         "government_type": "Conseil de maîtres pilotes, une quarantaine, présidé à tour de rôle par marée de vive-eau.",
         "succession": "Par épreuve : mener un navire à travers les Veines, de nuit, sans carte.",
         "legal_system": "Droit de la mer coutumier, jugé par trois pilotes.",
         "bureaucracy": "Bureaux de péage à la Gorge et aux principales Veines.",
         "real_power": "Les familles qui détiennent les cartes des Veines.",
-        "rights": "Tout Ildrois né sur un Roc a voix aux assemblées de son rocher.",
+        "rights": "Tout Hyldres né sur un Roc a voix aux assemblées de son rocher.",
         "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
         "signature_laws": [
           {
@@ -2657,14 +2668,14 @@
       },
       {
         "entity_id": "dit_volnar",
-        "government_type": "Assemblée libre, le Dit, réunie chaque été au Champ du Dit. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
+        "government_type": "Assemblée libre, le Dit, réunie chaque été au Cap-des-Voix. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
         "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
         "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
         "signature_laws": [
           {
             "name": "Loi de la Glace qui Parle",
             "text": "Nul ne creuse sous la calotte sans le vote du Dit.",
-            "reveals": "Les Volnarais savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."
+            "reveals": "Les Volnes savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."
           }
         ]
       },
@@ -2696,7 +2707,7 @@
     "currencies": [
       {
         "name": "Écu",
-        "issuer": "la République de Miellane",
+        "issuer": "la République de Deux-Rives",
         "material": "Argent, extrait presque entièrement de Kessar",
         "subdivision": "1 écu = 20 sous",
         "acceptance": "Partout dans le monde connu ; monnaie de référence.",
@@ -2714,7 +2725,7 @@
       {
         "name": "Perle",
         "issuer": "Aucun ; pêchée aux Dormantes",
-        "acceptance": "Grosse monnaie à Ildre et au Sillage ; une perle ronde vaut 5 à 40 écus."
+        "acceptance": "Grosse monnaie à Hyldre et au Sillage ; une perle ronde vaut 5 à 40 écus."
       },
       {
         "name": "Brique de sel",
@@ -2735,7 +2746,7 @@
         "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
       },
       {
-        "region": "Ildre",
+        "region": "Hyldre",
         "currency": "écu",
         "daily_common_wage": "5 sous",
         "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
@@ -2786,26 +2797,26 @@
           "mer Fendue",
           "les Dents",
           "la Gorge",
-          "Veines d'Ildre",
+          "Veines de Hyldre",
           "Basse-Sourde",
           "basse Sourde",
           "pied de la Descente des Nuées",
           "Hauteporte",
-          "rail jusqu'à Kessar-Haute"
+          "rail jusqu'à Gouffre-Blanc"
         ],
         "goods": "Grain, farine, bière",
         "tolls": [
           "Seuil (Ambre)",
           "Dents (Estoc)",
-          "Gorge et Veines (Pilotes d'Ildre)",
+          "Gorge et Veines (Guilde des Courants)",
           "Descente (clans en bas, la Compagnie en haut)"
         ],
-        "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Miellane et le fleuve jusqu'à Miellane."
+        "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
       },
       {
         "name": "Route rouge",
         "path": [
-          "Kessar-Haute",
+          "Gouffre-Blanc",
           "Brèche aux Salines",
           "Port-Salin",
           "océan par le sud d'Ostrane",
@@ -2814,7 +2825,7 @@
         ],
         "goods": "Pierre rouge, cuivre, étain, argent, sel gemme",
         "tolls": [
-          "Gorge (Pilotes d'Ildre)"
+          "Gorge (Guilde des Courants)"
         ],
         "stakes": "Proie favorite de la la Bordée."
       },
@@ -2838,7 +2849,7 @@
           "gouffres de Setar",
           "câbles et flottage",
           "Basse-Sourde",
-          "chantiers d'Ildre et de Chenaie"
+          "chantiers de Hyldre et de Chenaie"
         ],
         "goods": "Bois durs, ébène-fer",
         "tolls": [
@@ -2850,7 +2861,7 @@
         "name": "Route du nord",
         "path": [
           "Suie-Havre",
-          "côte nord de Velmane ou nord d'Ildre à marée haute",
+          "côte nord de Velmane ou nord de Hyldre à marée haute",
           "Miellane"
         ],
         "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
@@ -2912,7 +2923,7 @@
         ]
       },
       {
-        "entity": "pilotes_ildre",
+        "entity": "guilde_courants",
         "exports": [
           "pilotage et péages",
           "sel marin",
@@ -2958,7 +2969,7 @@
       },
       {
         "name": "Banc des Changeurs",
-        "power": "Banque et crédit de la République de Miellane ; relais de la Compagnie."
+        "power": "Banque et crédit de la République de Deux-Rives ; relais de la Compagnie."
       },
       {
         "name": "Familles de pilotes",
@@ -2985,7 +2996,7 @@
       },
       {
         "entity": "miellane",
-        "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Lacustres."
+        "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
       },
       {
         "entity": "trois_maisons",
@@ -2996,7 +3007,7 @@
         "method": "Droit de pont et de câble, perçu par chaque clan."
       },
       {
-        "entity": "pilotes_ildre",
+        "entity": "guilde_courants",
         "method": "Péage au tonnage et pilotage obligatoire."
       }
     ],
@@ -3012,7 +3023,7 @@
     "crises_in_progress": [
       {
         "name": "Dette ambrine",
-        "description": "Les intérêts absorbent un quart des recettes de la République de Miellane ; la Compagnie peut exiger des gages."
+        "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; la Compagnie peut exiger des gages."
       },
       {
         "name": "Hausse de la pierre rouge",
@@ -3031,7 +3042,7 @@
       "La Compagnie : mono-ressource à durée limitée, grain importé",
       "Ambre : dette, bois",
       "Trois Maisons : numéraire",
-      "Pilotes d'Ildre : pêche en déclin, secret unique",
+      "Guilde des Courants : pêche en déclin, secret unique",
       "Setar : fer et sel importés",
       "Volnar : grain d'hiver"
     ]
@@ -3053,7 +3064,7 @@
       ],
       "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
       "makers": "Arsenaux de la Compagnie à Trois-Fours ; quelques armuriers ambrins sous licence.",
-      "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Miellane, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+      "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
       "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
       "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
     },
@@ -3064,7 +3075,7 @@
         "composition": "Infanterie salariée (piques, arbalètes, 1 500 tireurs), équipages de trains armés, peu de cavalerie, 200 vouivres dressées achetées aux Setariens.",
         "recruitment": "Salariat ; contrats de sept ans.",
         "doctrine": "Mobilité par le rail sur le plateau, postes fortifiés aux débouchés, action par capitaines interposés outre-mer.",
-        "navy": "Presque aucune : navires loués à la République de Miellane.",
+        "navy": "Presque aucune : navires loués à la République de Deux-Rives.",
         "fortifications": [
           "Hauteporte",
           "fort de la Brèche aux Salines",
@@ -3120,14 +3131,14 @@
         "weaknesses": "Incapable d'offensive commune ; manque de fer."
       },
       {
-        "entity": "pilotes_ildre",
+        "entity": "guilde_courants",
         "standing": "6 000 marins armés",
         "composition": "Équipages de bateaux à fond plat, harponneurs, plongeurs.",
         "recruitment": "Service des Rocs.",
         "doctrine": "Retirer ses pilotes et laisser la marée faire le reste.",
         "navy": "300 bateaux à fond plat, sans valeur en haute mer, imbattables sur les bancs.",
         "fortifications": [
-          "Hautroc",
+          "Haut-Récif",
           "Gorge-Gardée"
         ],
         "funding": "Péages.",
@@ -3153,28 +3164,28 @@
       {
         "name": "Le Sabordage",
         "years_ago": 25,
-        "cause": "La Compagnie veut une route sûre vers la mer d'Ildre.",
+        "cause": "La Compagnie veut une route sûre vers la mer de Hyldre.",
         "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.",
         "resentment": "Les clans du Haut veulent la reprendre."
       },
       {
         "name": "Le Coup de filet",
         "years_ago": 12,
-        "cause": "La République de Miellane fait valoir un contrat signé par un parent endetté de la maison Corvaine.",
+        "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.",
         "outcome": "Occupation de l'isthme en une saison.",
         "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."
       },
       {
         "name": "La Marée des Cent Coques",
         "years_ago": 7,
-        "cause": "La Compagnie veut briser le sel marin et les péages des Pilotes d'Ildre.",
-        "outcome": "Les Pilotes d'Ildre retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.",
+        "cause": "La Compagnie veut briser le sel marin et les péages des Guilde des Courants.",
+        "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.",
         "resentment": "La Compagnie cherche depuis à voler les cartes des Veines."
       }
     ],
     "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (la Compagnie). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
     "mercenaries": [
-      "Compagnies soldées de la République de Miellane",
+      "Compagnies soldées de la République de Deux-Rives",
       "Capitaines de concession de la Compagnie",
       "Champions à gages de la Rive Haute"
     ],
@@ -3218,7 +3229,7 @@
       "name_fr": "Terme de maître de jeu, jamais prononcé dans le monde",
       "name_en": "GM term only, never spoken in the world",
       "description": "Très ancienne religion unique dont chaque peuple humain a gardé un morceau. Proposition commune : quelque chose est dû, et le monde punit quand on ne le rend pas. Les cinq sanctions correspondent aux cinq espèces de dragons vrais ; la plupart des humains ne font pas ce rapprochement.",
-      "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Kessariens), ancien du pilier (Setariens), maître pilote (Ildrois), notaire ou témoin de serment (Velmanais), Diseur (Volnarais).",
+      "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Kessariens), ancien du pilier (Setariens), maître pilote (Hyldres), notaire ou témoin de serment (Velmes), Diseur (Volnes).",
       "shared_questions": [
         "D'où vient le monde ?",
         "Où vont les morts ?",
@@ -3229,7 +3240,7 @@
       "shared_calendar": {
         "moon": "Douze lunes de 30 jours ; l'année s'ouvre à la grande marée de printemps (Vive-Eau).",
         "season_of_settling": "La saison rouge, des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, est partout le temps où l'on règle ses dettes. Elle s'achève par la fête du Solde. Chaque peuple la célèbre à sa manière : Pesée des Sources, compte des bols, Jour des Bornes, Jour du Bilan, Nuit des Lanternes.",
-        "other_dates": "La Marche des Ildrois a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Volnarais tombe à la fin de Lune-Pâle.",
+        "other_dates": "La Marche des Hyldres a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Volnes tombe à la fin de Lune-Pâle.",
         "detail": "Calendrier complet en 10-history.json."
       },
       "shared_rites_of_passage": [
@@ -3239,9 +3250,9 @@
           "variants": {
             "Kessariens": "Première gorgée, bue au nom d'un parrain d'eau.",
             "Setariens": "L'enfant est porté au mât du sommet.",
-            "Ildrois": "Né « sous telle marée », qui devient son second nom.",
-            "Velmanais": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
-            "Volnarais": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+            "Hyldres": "Né « sous telle marée », qui devient son second nom.",
+            "Velmes": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
+            "Volnes": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
           }
         },
         {
@@ -3250,9 +3261,9 @@
           "variants": {
             "Kessariens": "Première dette d'eau contractée en son nom.",
             "Setariens": "Tendre seul une corde entre deux piliers.",
-            "Ildrois": "Traverser un banc à pied entre deux marées.",
-            "Velmanais": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
-            "Volnarais": "Passer seul une nuit de la longue nuit."
+            "Hyldres": "Traverser un banc à pied entre deux marées.",
+            "Velmes": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
+            "Volnes": "Passer seul une nuit de la longue nuit."
           }
         },
         {
@@ -3261,9 +3272,9 @@
           "variants": {
             "Kessariens": "Partage d'une source.",
             "Setariens": "Un pont est tendu entre les deux clans.",
-            "Ildrois": "Deux coques amarrées bord à bord pendant une marée.",
-            "Velmanais": "Contrat ou serment, pain rompu à deux.",
-            "Volnarais": "Annonce au Dit, devant tous."
+            "Hyldres": "Deux coques amarrées bord à bord pendant une marée.",
+            "Velmes": "Contrat ou serment, pain rompu à deux.",
+            "Volnes": "Annonce au Dit, devant tous."
           }
         },
         {
@@ -3272,9 +3283,9 @@
           "variants": {
             "Kessariens": "L'encoche est grattée de la tablette de sel.",
             "Setariens": "Le nœud est défait de la cordelette.",
-            "Ildrois": "« Rendu au flot » : on jette une pièce à la mer.",
-            "Velmanais": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
-            "Volnarais": "Le Diseur retire la dette de la récitation."
+            "Hyldres": "« Rendu au flot » : on jette une pièce à la mer.",
+            "Velmes": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
+            "Volnes": "Le Diseur retire la dette de la récitation."
           }
         },
         {
@@ -3283,9 +3294,9 @@
           "variants": {
             "Kessariens": "Ensevelis dans le sel, qui les garde.",
             "Setariens": "Descendus au fond du gouffre.",
-            "Ildrois": "Confiés au jusant sur un banc.",
-            "Velmanais": "Enterrés face à l'autre rive.",
-            "Volnarais": "Sous un tas de pierres, jamais dans un trou."
+            "Hyldres": "Confiés au jusant sur un banc.",
+            "Velmes": "Enterrés face à l'autre rive.",
+            "Volnes": "Sous un tas de pierres, jamais dans un trou."
           }
         }
       ],
@@ -3323,7 +3334,7 @@
         "behavior": "Prend, garde, ne rend jamais.",
         "event": "Trombes en meute",
         "stone": "pierre noire",
-        "linked_people": "Ildrois"
+        "linked_people": "Hyldres"
       },
       {
         "former": "faille",
@@ -3334,7 +3345,7 @@
         "behavior": "Tout ou rien, ne tolère aucun arrangement.",
         "event": "Secousses franches",
         "stone": "pierre grise",
-        "linked_people": "Velmanais"
+        "linked_people": "Velmes"
       },
       {
         "former": "givre",
@@ -3345,7 +3356,7 @@
         "behavior": "S'en tient à la lettre, au mot près.",
         "event": "Comètes de glace (événement draconique, sans lien avec la Trêve)",
         "stone": "pierre blanche",
-        "linked_people": "Volnarais"
+        "linked_people": "Volnes"
       }
     ],
     "civilizations": [
@@ -3596,12 +3607,12 @@
         }
       },
       {
-        "name": "Ildrois",
+        "name": "Hyldres",
         "belief_name": "le prêt de la lune",
         "due": {
           "creditor": "L'astre pâle",
           "owed": "La terre prêtée",
-          "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine d'Ildre est sous l'eau depuis ce jour.",
+          "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine de Hyldre est sous l'eau depuis ce jour.",
           "dragon": "Alve, le Possessif"
         },
         "knowledge": "Les tables de marée, exactes à quelques minutes ; l'existence de villes sous l'eau.",
@@ -3678,8 +3689,8 @@
         }
       },
       {
-        "name": "Velmanais",
-        "belief_name": "L'Église de Miellane",
+        "name": "Velmes",
+        "belief_name": "L'Église de Deux-Rives",
         "due": {
           "creditor": "L'autre rive",
           "owed": "La promesse tenue en entier : ce qui a été promis à l'autre rive s'exécute au jour dit, sans retard ni rabais ; une promesse tenue à moitié compte comme rompue.",
@@ -3704,7 +3715,7 @@
             "note": "Foi jurée."
           },
           {
-            "group": "Lacustres",
+            "group": "Roseliens",
             "type": "opinion",
             "note": "Tiède et pratique."
           }
@@ -3759,9 +3770,9 @@
             "Moitié tenue, toute rompue.",
             "Le lac nourrit les deux rives et n'en épouse aucune. (lacs)"
           ],
-          "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Lacustres : moissons, eau calme, vent.",
+          "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
           "conversational_rituals": {
-            "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Lacustres : on annonce son lac.",
+            "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
             "deal_closing": "Signature (Ambre) ; main sur la lame (Rive Haute) ; poignée et encoche (lacs).",
             "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Hauts-Riviens : « Dis-le devant témoins. »"
           },
@@ -3773,7 +3784,7 @@
         }
       },
       {
-        "name": "Volnarais",
+        "name": "Volnes",
         "belief_name": "La Trêve",
         "due": {
           "creditor": "Les Vasks",
@@ -3995,7 +4006,7 @@
         "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
       },
       {
-        "who": "Les Couseurs (l'Église de Miellane)",
+        "who": "Les Couseurs (l'Église de Deux-Rives)",
         "believed": "Il est une déchirure de plus.",
         "confirmed_or_refuted_by": "Qu'il tienne ou rompe sa parole."
       },
@@ -4005,12 +4016,12 @@
         "confirmed_or_refuted_by": "Ce que fait le Tesk en sa présence."
       },
       {
-        "who": "Les Ildrois",
+        "who": "Les Hyldres",
         "believed": "Il est une dette que quelqu'un devra payer.",
         "confirmed_or_refuted_by": "Ce que la mer rend ou reprend sur son passage."
       },
       {
-        "who": "Les Volnarais",
+        "who": "Les Volnes",
         "believed": "Il peut rompre la Trêve.",
         "confirmed_or_refuted_by": "Ce que fait la glace quand il approche."
       },
@@ -4282,7 +4293,7 @@
           "kind": "Alve",
           "count": 1,
           "territories": [
-            "Veines d'Ildre"
+            "Veines de Hyldre"
           ]
         }
       ],
@@ -4305,7 +4316,7 @@
         "Imprimerie en Ambre",
         "Voiliers de haute mer",
         "Tables de marée et sondage",
-        "Moulins à marée à Ildre",
+        "Moulins à marée à Hyldre",
         "Ponts de corde et câbles porteurs à Setar",
         "Chauffage par le sol à Volnar"
       ],
@@ -4324,7 +4335,7 @@
       "medicine": "Plantes de Setar, chirurgie à l'obsidienne, conservation à la pierre blanche. Aucun soin surnaturel.",
       "innovation_centers": [
         {
-          "place": "Kessar-Haute",
+          "place": "Gouffre-Blanc",
           "field": "Ingénieurs du rail et des fonderies ; arsenaux de Trois-Fours"
         },
         {
@@ -4336,7 +4347,7 @@
           "field": "Câbles, ponts, dressage des vouivres"
         },
         {
-          "place": "Hautroc",
+          "place": "Haut-Récif",
           "field": "Hydrographes et pilotes"
         }
       ],
@@ -4370,7 +4381,7 @@
           "name_en": "Springtide",
           "days": 30,
           "season": "printemps",
-          "notes": "Grande marée de printemps ; la Marche des Ildrois."
+          "notes": "Grande marée de printemps ; la Marche des Hyldres."
         },
         {
           "number": 2,
@@ -4481,7 +4492,7 @@
           },
           {
             "name": "an de l'Alliance",
-            "used_by": "la République de Miellane",
+            "used_by": "la République de Deux-Rives",
             "year0Event": "Union des villes marchandes (950)",
             "currentYear": 297
           }
@@ -4499,15 +4510,15 @@
         "name": "L'Âge d'azur",
         "name_en": "The Azure Age",
         "range": "Avant l'an 0 ; plusieurs millénaires",
-        "definition": "Une seule plaine habitée, là où sont aujourd'hui Ildre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
+        "definition": "Une seule plaine habitée, là où sont aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
         "what_remains": "Des ruines sous l'eau, les inscriptions de Kessar, le chant des Susurs.",
-        "how_known": "Légende. Les Ildrois en gardent des cartes."
+        "how_known": "Légende. Les Hyldres en gardent des cartes."
       },
       {
         "name": "L'Âge d'écume",
         "name_en": "The Foam Age",
         "range": "0 à 400",
-        "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; ce qu'on doit se fragmente avec eux. Les Ildrois sont ceux qui sont restés sur l'eau.",
+        "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; ce qu'on doit se fragmente avec eux. Les Hyldres sont ceux qui sont restés sur l'eau.",
         "key_events": [
           {
             "year": 0,
@@ -4515,7 +4526,7 @@
           },
           {
             "year": "vers 150",
-            "event": "Les premiers pilotes cartographient les Veines ; origine des Pilotes d'Ildre."
+            "event": "Les premiers pilotes cartographient les Veines ; origine des Guilde des Courants."
           },
           {
             "year": "vers 300",
@@ -4528,11 +4539,11 @@
         "name": "L'Âge de nacre",
         "name_en": "The Pearl Age",
         "range": "400 à 930",
-        "definition": "Une couronne unit Velmane, le Royaume Entier, et fonde l'Église de Miellane. Âge d'éclat et de grands travaux.",
+        "definition": "Une couronne unit Velmane, le Royaume Entier, et fonde l'Église de Deux-Rives. Âge d'éclat et de grands travaux.",
         "key_events": [
           {
             "year": 400,
-            "event": "Maelle la Couseuse réunit les deux rives par serment et fonde l'Église de Miellane."
+            "event": "Maelle la Couseuse réunit les deux rives par serment et fonde l'Église de Deux-Rives."
           },
           {
             "year": 440,
@@ -4557,7 +4568,7 @@
           },
           {
             "year": 950,
-            "event": "Les villes marchandes s'unissent : naissance de la République de Miellane."
+            "event": "Les villes marchandes s'unissent : naissance de la République de Deux-Rives."
           },
           {
             "year": "vers 960",
@@ -4565,10 +4576,10 @@
           },
           {
             "year": "1000 à 1200",
-            "event": "Seigneuries de Kessar ; essor du commerce ildrois ; longue rivalité des rives."
+            "event": "Seigneuries de Kessar ; essor du commerce hyldre ; longue rivalité des rives."
           }
         ],
-        "how_known": "Archives écrites de la République de Miellane à partir de 950."
+        "how_known": "Archives écrites de la République de Deux-Rives à partir de 950."
       },
       {
         "name": "L'Âge vermeil",
@@ -4598,7 +4609,7 @@
           },
           {
             "year": 1235,
-            "event": "Le Coup de filet : la République de Miellane s'empare du Seuil."
+            "event": "Le Coup de filet : la République de Deux-Rives s'empare du Seuil."
           },
           {
             "year": 1240,
@@ -4648,7 +4659,7 @@
     ],
     "cause_effect_chains": [
       "Dernière Marée → dispersion → cinq peuples et cinq morceaux de ce qu'on doit.",
-      "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnarais → refus actuel des concessions.",
+      "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnes → refus actuel des concessions.",
       "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
       "Machine d'Ilsa la Compagnie → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
     ],
@@ -4659,7 +4670,7 @@
       },
       {
         "past": "Prendre le Large",
-        "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnarais ont fui il y a huit siècles."
+        "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnes ont fui il y a huit siècles."
       },
       {
         "past": "Ilsa la Compagnie",
@@ -4716,7 +4727,7 @@
         "former_name": "Le Livre fermé",
         "type": "economic",
         "severity": "critical",
-        "place": "Kessar (Kessar-Haute, Trois-Fours, Trône-Fumant)",
+        "place": "Kessar (Gouffre-Blanc, Trois-Fours, Trône-Fumant)",
         "dragon": "Kuln du Trône-Fumant",
         "parties": [
           {
@@ -4779,11 +4790,11 @@
         "former_name": "La Longue Rouge",
         "type": "environmental",
         "severity": "rising",
-        "place": "Ildre (Hautroc, Gorge-Gardée, les Veines)",
+        "place": "Hyldre (Haut-Récif, Gorge-Gardée, les Veines)",
         "dragon": "Alve des Veines",
         "parties": [
           {
-            "entity_id": "pilotes_ildre",
+            "entity_id": "guilde_courants",
             "role": "defender",
             "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
           },
@@ -4810,24 +4821,24 @@
           "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, la Compagnie tente de forcer le passage une seconde fois."
         },
         "stages": {
-          "Larguer": "Grail arrive à Ildre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
+          "Larguer": "Grail arrive à Hyldre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
           "Tenir le cap": "Il sert de messager, de voleur de cartes ou de pilote d'occasion.",
           "Essuyer le grain": "Dans les Veines, il trouve le Alve et comprend ce qui retient la mer rouge.",
           "Toucher terre": "La Gorge reste ouverte, ferme, ou change de mains."
         },
         "beliefs_at_stake": [
-          "Ildrois : « il est une dette que quelqu'un devra payer »"
+          "Hyldres : « il est une dette que quelqu'un devra payer »"
         ],
         "possible_resolutions": [
           {
             "path": "La Gorge reste ouverte contre du bois et du grain",
             "likelihood": "selon le joueur",
-            "consequences": "Pilotes d'Ildre alliés, la Compagnie apaisée."
+            "consequences": "Guilde des Courants alliés, la Compagnie apaisée."
           },
           {
             "path": "Les cartes des Veines sont volées",
             "likelihood": "selon le joueur",
-            "consequences": "Les Pilotes d'Ildre retirent leurs pilotes ; la mer devient impraticable."
+            "consequences": "La Guilde des Courants retirent leurs pilotes ; la mer devient impraticable."
           }
         ]
       },
@@ -4868,7 +4879,7 @@
         "ticking_clock": {
           "description": "L'arrivée des foreuses sous la calotte.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnarais prennent les armes pour la première fois depuis huit siècles."
+          "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnes prennent les armes pour la première fois depuis huit siècles."
         },
         "stages": {
           "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
@@ -4877,7 +4888,7 @@
           "Toucher terre": "La Trêve tient, est rompue, ou est renégociée pour la première fois depuis huit siècles."
         },
         "beliefs_at_stake": [
-          "Volnarais : « il peut rompre la Trêve »"
+          "Volnes : « il peut rompre la Trêve »"
         ],
         "possible_resolutions": [
           {
@@ -4991,7 +5002,7 @@
         "ticking_clock": {
           "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
           "timeline": "étapes",
-          "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Miellane et la Compagnie n'ont plus d'adversaire sur la rive."
+          "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Deux-Rives et la Compagnie n'ont plus d'adversaire sur la rive."
         },
         "stages": {
           "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -5071,7 +5082,7 @@
           {
             "path": "La voie est détournée de la lèvre",
             "likelihood": "selon le joueur",
-            "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage."
+            "consequences": "Compromis : la République de Deux-Rives garde son rail, Estoc son péage."
           },
           {
             "path": "La voie est achevée telle quelle",
@@ -5348,7 +5359,7 @@
         "age": 58,
         "chapter": "Basses Eaux",
         "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
-        "location": "Kessar-Haute",
+        "location": "Gouffre-Blanc",
         "faction": "compagnie",
         "personality": {
           "strengths": [
@@ -5420,7 +5431,7 @@
         "age": 34,
         "chapter": "Basses Eaux",
         "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
-        "location": "Kessar-Haute",
+        "location": "Gouffre-Blanc",
         "faction": "compagnie",
         "personality": {
           "strengths": [
@@ -5670,7 +5681,7 @@
         ],
         "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil à la Compagnie.",
         "secrets": [
-          "Travaille pour la Compagnie contre la République de Miellane (voir 13)."
+          "Travaille pour la Compagnie contre la République de Deux-Rives (voir 13)."
         ],
         "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
         "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
@@ -5748,7 +5759,7 @@
           ],
           "emotional_default": "guarded",
           "speech_rhythm": "measured",
-          "cultural_voice_notes": "Haute-Velmanaise : annonce sa maison d'abord."
+          "cultural_voice_notes": "Haute-Velmese : annonce sa maison d'abord."
         },
         "reactive_profile": {
           "priorities": [
@@ -5819,7 +5830,7 @@
           ],
           "emotional_default": "earnest",
           "speech_rhythm": "clipped",
-          "cultural_voice_notes": "Haute-Velmanaise : « dis-le devant témoins »."
+          "cultural_voice_notes": "Haute-Velmese : « dis-le devant témoins »."
         },
         "reactive_profile": {
           "priorities": [
@@ -5885,7 +5896,7 @@
         "voice": {
           "vocabulary_level": "mixed",
           "verbal_habits": [
-            "parler-de-flot mêlé au velmanais",
+            "parler-de-flot mêlé au velme",
             "taquine"
           ],
           "emotional_default": "cheerful",
@@ -6104,8 +6115,8 @@
         "age": 55,
         "chapter": "Sang-de-Mer",
         "appearance": "Large, peau salée, plomb de sonde tatoué au poignet.",
-        "location": "Hautroc",
-        "faction": "pilotes_ildre",
+        "location": "Haut-Récif",
+        "faction": "guilde_courants",
         "personality": {
           "strengths": [
             "sang-froid",
@@ -6151,7 +6162,7 @@
           ],
           "emotional_default": "dry",
           "speech_rhythm": "measured",
-          "cultural_voice_notes": "Ildroisne : « bon flot »."
+          "cultural_voice_notes": "Hyldresne : « bon flot »."
         },
         "reactive_profile": {
           "priorities": [
@@ -6216,7 +6227,7 @@
           ],
           "emotional_default": "cheerful",
           "speech_rhythm": "rambling",
-          "cultural_voice_notes": "Ildrois des bancs."
+          "cultural_voice_notes": "Hyldres des bancs."
         },
         "reactive_profile": {
           "priorities": [
@@ -6234,7 +6245,7 @@
         "age": 72,
         "chapter": "Eaux Captives",
         "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
-        "location": "Le Champ du Dit",
+        "location": "Cap-des-Voix",
         "faction": "dit_volnar",
         "personality": {
           "strengths": [
@@ -6276,7 +6287,7 @@
           ],
           "emotional_default": "guarded",
           "speech_rhythm": "measured",
-          "cultural_voice_notes": "Volnarais : aucun mot de trop."
+          "cultural_voice_notes": "Volnes : aucun mot de trop."
         },
         "reactive_profile": {
           "priorities": [
@@ -6341,7 +6352,7 @@
           ],
           "emotional_default": "guarded",
           "speech_rhythm": "clipped",
-          "cultural_voice_notes": "Volnaraise."
+          "cultural_voice_notes": "Volnese."
         },
         "reactive_profile": {
           "priorities": [
@@ -6394,7 +6405,7 @@
         ],
         "current_agenda": "Rassembler la flotte contre l'expédition de la Compagnie.",
         "secrets": [
-          "Ancienne officière de la République de Miellane (voir 13)."
+          "Ancienne officière de la République de Deux-Rives (voir 13)."
         ],
         "treatment_of_subordinates": "Une voix parmi les autres.",
         "memorable_trait": "« Pas de roi. Pas de reine non plus, merci. »",
@@ -6484,7 +6495,7 @@
         "kind": "Alve",
         "name": "La Preneuse",
         "name_en": "The Taker",
-        "territory": "Veines d'Ildre",
+        "territory": "Veines de Hyldre",
         "character": "Possessif",
         "chapter": "Sang-de-Mer",
         "note": ""
@@ -6540,15 +6551,15 @@
         "status": "Vrai en partie : l'offrande compte réellement pour le Tesk, qui est orgueilleux ; le sort des morts n'a rien à y voir."
       },
       {
-        "belief": "le prêt de la lune (Ildrois)",
+        "belief": "le prêt de la lune (Hyldres)",
         "status": "Presque vrai : une dette a bien été saisie, mais le créancier n'était pas l'astre pâle."
       },
       {
-        "belief": "L'Église de Miellane (Velmanais)",
+        "belief": "L'Église de Deux-Rives (Velmes)",
         "status": "Vrai au sens propre pour 930 : la parole rompue était une promesse faite au Immel. Faux pour l'origine du monde."
       },
       {
-        "belief": "La Trêve (Volnarais)",
+        "belief": "La Trêve (Volnes)",
         "status": "Vraie, mot pour mot, y compris la clause que plus personne ne récite."
       },
       {
@@ -6655,7 +6666,7 @@
           "part": 2,
           "name": "Estran",
           "name_en": "Strand",
-          "region": "Ildre et Velmane",
+          "region": "Hyldre et Velmane",
           "chapters": [
             "Sang-de-Mer",
             "Lames de Fond",
@@ -6730,7 +6741,7 @@
         },
         {
           "chapter": "Eaux Captives",
-          "secret": "La Trêve contient une clause que le Diseur ne récite plus : elle tombe si un Volnarais vend la glace. Elle est donc déjà rompue, et la Retenue attend le premier forage. On a de plus lu à Signe un autre texte que celui qu'elle a signé.",
+          "secret": "La Trêve contient une clause que le Diseur ne récite plus : elle tombe si un Volnes vend la glace. Elle est donc déjà rompue, et la Retenue attend le premier forage. On a de plus lu à Signe un autre texte que celui qu'elle a signé.",
           "discovery_path": "Sommer Halvar de tout réciter devant le Dit ; faire lire le contrat à quelqu'un qui sait.",
           "lore_gained": "Le texte exact de la Trêve ; le caractère scrupuleux des Vasks."
         },
@@ -6748,7 +6759,7 @@
         },
         {
           "chapter": "Mer Croisée",
-          "secret": "Le contrat du Coup de filet prévoit que le Seuil revient à Corvaine si la République de Miellane le met en gage auprès d'un tiers. Silas Orme prépare ce gage pour la Compagnie ; Brune ne sait pas lire. En 930, le roi Orvan avait laissé entailler la lèvre du rift : la « parole rompue » était une promesse faite à l'Entier, et la Voie Neuve répète sa faute.",
+          "secret": "Le contrat du Coup de filet prévoit que le Seuil revient à Corvaine si la République de Deux-Rives le met en gage auprès d'un tiers. Silas Orme prépare ce gage pour la Compagnie ; Brune ne sait pas lire. En 930, le roi Orvan avait laissé entailler la lèvre du rift : la « parole rompue » était une promesse faite à l'Entier, et la Voie Neuve répète sa faute.",
           "discovery_path": "Anselme Dorn sait lire un contrat ; les chroniques des Couseurs, lues contre leur sens.",
           "lore_gained": "La vraie histoire d'Orvan le Décousu."
         },
@@ -6779,7 +6790,7 @@
       "Les écailles de Grail"
     ],
     "double_agents": [
-      "Silas Orme (la Compagnie contre la République de Miellane)",
+      "Silas Orme (la Compagnie contre la République de Deux-Rives)",
       "Oren du Delta (rente de la Compagnie)",
       "Coll Varech (vend les Veines)",
       "Mahaut Estoc (négocie avec la Compagnie)",
@@ -7003,7 +7014,7 @@
         "title_en": "What the Sea Keeps",
         "hook": "La mer rougit plus tôt que jamais et les Rocs ont faim. Edda Marne a relevé d'où part le rouge, et quelque chose remue dans les Veines.",
         "locations": [
-          "Hautroc",
+          "Haut-Récif",
           "Les bancs à basse mer, entre deux marées",
           "Une ville engloutie de la plaine, au fond d'une Veine"
         ],
@@ -7014,9 +7025,9 @@
         ],
         "stages": {
           "Larguer": {
-            "summary": "Grail arrive à Ildre pendant la Marche et suit les pèlerins à pied sur le sable.",
+            "summary": "Grail arrive à Hyldre pendant la Marche et suit les pèlerins à pied sur le sable.",
             "objectives": [
-              "Rejoindre Hautroc",
+              "Rejoindre Haut-Récif",
               "Rencontrer Edda Marne"
             ],
             "play": [
@@ -7064,7 +7075,7 @@
         "outcomes": [
           {
             "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-            "consequences": "Les Pilotes d'Ildre savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+            "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
           },
           {
             "choice": "Grail remonte un objet de la ville",
@@ -7076,7 +7087,7 @@
           }
         ],
         "beliefs_touched": [
-          "Ildrois : « il est une dette que quelqu'un devra payer »"
+          "Hyldres : « il est une dette que quelqu'un devra payer »"
         ],
         "optional_secret": "Les relevés d'Edda : la saison rouge suit les scories de pierre vive jetées à la mer.",
         "no_key_check": "La cloche de plongée et la pierre noire suffisent à descendre ; le registre Alve n'est acquis qu'après."
@@ -7154,7 +7165,7 @@
         "outcomes": [
           {
             "choice": "La voie est détournée de la lèvre",
-            "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage, l'Entier se rendort."
+            "consequences": "Compromis : la République de Deux-Rives garde son rail, Estoc son péage, l'Entier se rendort."
           },
           {
             "choice": "La voie est achevée telle quelle",
@@ -7162,7 +7173,7 @@
           },
           {
             "choice": "Le contrat est lu en public",
-            "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que la République de Miellane le met en gage. Silas Orme est pris à son propre texte."
+            "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que la République de Deux-Rives le met en gage. Silas Orme est pris à son propre texte."
           }
         ],
         "beliefs_touched": [
@@ -7182,7 +7193,7 @@
         "title_en": "To the Letter",
         "hook": "Les foreuses de la Compagnie arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
         "locations": [
-          "Suie-Havre et le Champ du Dit",
+          "Suie-Havre et Cap-des-Voix",
           "Le fjord gelé",
           "Le chantier de forage, au pied de la calotte",
           "Les grottes de glace bleue, sous la calotte"
@@ -7204,7 +7215,7 @@
             ]
           },
           "Tenir le cap": {
-            "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Volnarais vend la glace.",
+            "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Volnes vend la glace.",
             "objectives": [
               "Décider du sort du convoi",
               "Faire lire le contrat de Signe à quelqu'un qui sait"
@@ -7252,11 +7263,11 @@
           },
           {
             "choice": "Le forage a lieu",
-            "consequences": "La Lâchée emporte une vallée ; les Volnarais prennent les armes."
+            "consequences": "La Lâchée emporte une vallée ; les Volnes prennent les armes."
           }
         ],
         "beliefs_touched": [
-          "Volnarais : « il peut rompre la Trêve »"
+          "Volnes : « il peut rompre la Trêve »"
         ],
         "optional_secret": "On a lu à Signe un autre texte que celui qu'elle a signé.",
         "no_key_check": "Les grottes s'atteignent à la corde et au piolet ; le registre Vask n'est acquis qu'après."
@@ -7270,7 +7281,7 @@
         "part": "Grand Large",
         "title": "Mer de Verre",
         "title_en": "Glass Sea",
-        "hook": "Aucun personnage ne confie cette quête. Un récit volnarais parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
+        "hook": "Aucun personnage ne confie cette quête. Un récit volne parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
         "locations": [
           "La Traverse de Suie",
           "Le baleinier pris dans la banquise",
@@ -7497,7 +7508,7 @@
     "grail_starting_knowledge": {
       "lived": [
         "Trois-Fours",
-        "Kessar-Haute",
+        "Gouffre-Blanc",
         "les villes minières de Kessar"
       ],
       "visited": [
@@ -7506,8 +7517,8 @@
       ],
       "heard_of": [
         "Setar",
-        "Ildre",
-        "la République de Miellane",
+        "Hyldre",
+        "la République de Deux-Rives",
         "les Trois Maisons",
         "Volnar",
         "le Sillage"
@@ -7544,7 +7555,7 @@
       "sea_routes_and_veins": {
         "precise": {
           "scope": "chenaux personnellement pilotés",
-          "who": "maîtres pilotes des Pilotes d'Ildre"
+          "who": "maîtres pilotes des Guilde des Courants"
         },
         "vague": {
           "scope": "existence des Veines et des péages",
@@ -7843,7 +7854,7 @@
           "who": "Changeurs, Corvin Halde, Silas Orme"
         },
         "vague": {
-          "scope": "« la République de Miellane doit beaucoup »",
+          "scope": "« la République de Deux-Rives doit beaucoup »",
           "who": "marchands ambrins"
         },
         "none": {
@@ -7994,7 +8005,7 @@
       },
       "older_history": {
         "precise": {
-          "scope": "archives ambrines depuis 950 ; récitation volnaraise depuis 440",
+          "scope": "archives ambrines depuis 950 ; récitation volnee depuis 440",
           "who": "juristes, Diseur, Couseurs"
         },
         "vague": {
@@ -8054,7 +8065,7 @@
         "Une tempête vient toujours d'une offrande manquée.",
         "Les Susurs portent malheur."
       ],
-      "Ildrois": [
+      "Hyldres": [
         "Les continentaux sont lents d'esprit.",
         "L'astre pâle a repris la plaine.",
         "Nul ne peut cartographier les Veines sans être né sur un Roc."
@@ -8066,14 +8077,14 @@
       ],
       "Hauts-Riviens": [
         "Un écrit est une lâcheté.",
-        "La République de Miellane a volé le Seuil par traîtrise pure.",
+        "La République de Deux-Rives a volé le Seuil par traîtrise pure.",
         "Le rail ne passera jamais."
       ],
-      "Lacustres": [
+      "Roseliens": [
         "Les deux rives se valent et se battront toujours.",
         "Le Miroir-Mort est maudit."
       ],
-      "Volnarais": [
+      "Volnes": [
         "Tous les étrangers sont bavards et imprévoyants.",
         "La Trêve tient tant que le Dit ne vote pas le contraire."
       ],
@@ -8097,10 +8108,10 @@
     "date": "2026-11-29",
     "status": "Aucun point critique ouvert.",
     "checks_passed": [
-      "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Pilotes d'Ildre 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
+      "Armées et population : toutes les forces permanentes restent sous 2 % de la population (la Compagnie 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
       "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
       "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
-      "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Miellane, vouivres des Setariens.",
+      "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Deux-Rives, vouivres des Setariens.",
       "Routes : le grain, la pierre rouge, le fer et le bois suivent des voies praticables décrites en couche 1.",
       "Chronologie : toutes les dates relatives des couches 3 à 7 concordent avec les années de la couche 10 (1202, 1207, 1222, 1227, 1232, 1235, 1240, 1242, 1245).",
       "Âges des personnages : Grail né en 1228, l'année de la Galerie Neuf ; Maud a connu Ilsa ; Tavi avait 45 ans au Sabordage ; les héritières ont passé l'Épreuve à 18 ans.",
@@ -8130,7 +8141,7 @@
       },
       {
         "severity": "important",
-        "issue": "La route du nord entrait dans Ildre par un côté que la couche 1 ne décrivait pas.",
+        "issue": "La route du nord entrait dans Hyldre par un côté que la couche 1 ne décrivait pas.",
         "layers": [
           1,
           6
@@ -8203,7 +8214,7 @@
       "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
       "fixed": [
         "Durée de la soumission de Kessar : vingt-cinq ans et non vingt.",
-        "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Ildrois sont ceux qui sont restés.",
+        "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Hyldres sont ceux qui sont restés.",
         "Langues : trois branches d'un même parler ancien, et non trois familles.",
         "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
         "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
@@ -8232,7 +8243,7 @@
         },
         {
           "layer": 5,
-          "was": "Peine volnaraise : la mise hors la loi",
+          "was": "Peine volnee : la mise hors la loi",
           "now": "Le retrait du Dit : le Diseur cesse de vous nommer, donc vos droits et vos dettes ne sont plus dits. On ne vous chasse pas, on vous oublie à voix haute."
         },
         {

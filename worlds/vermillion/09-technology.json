@@ -244,7 +244,7 @@
         "kind": "Alve",
         "count": 1,
         "territories": [
-          "Veines d'Ildre"
+          "Veines de Hyldre"
         ]
       }
     ],
@@ -267,7 +267,7 @@
       "Imprimerie en Ambre",
       "Voiliers de haute mer",
       "Tables de marée et sondage",
-      "Moulins à marée à Ildre",
+      "Moulins à marée à Hyldre",
       "Ponts de corde et câbles porteurs à Setar",
       "Chauffage par le sol à Volnar"
     ],
@@ -286,7 +286,7 @@
     "medicine": "Plantes de Setar, chirurgie à l'obsidienne, conservation à la pierre blanche. Aucun soin surnaturel.",
     "innovation_centers": [
       {
-        "place": "Kessar-Haute",
+        "place": "Gouffre-Blanc",
         "field": "Ingénieurs du rail et des fonderies ; arsenaux de Trois-Fours"
       },
       {
@@ -298,7 +298,7 @@
         "field": "Câbles, ponts, dressage des vouivres"
       },
       {
-        "place": "Hautroc",
+        "place": "Haut-Récif",
         "field": "Hydrographes et pilotes"
       }
     ],

@@ -20,7 +20,7 @@
     "name_fr": "Terme de maître de jeu, jamais prononcé dans le monde",
     "name_en": "GM term only, never spoken in the world",
     "description": "Très ancienne religion unique dont chaque peuple humain a gardé un morceau. Proposition commune : quelque chose est dû, et le monde punit quand on ne le rend pas. Les cinq sanctions correspondent aux cinq espèces de dragons vrais ; la plupart des humains ne font pas ce rapprochement.",
-    "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Kessariens), ancien du pilier (Setariens), maître pilote (Ildrois), notaire ou témoin de serment (Velmanais), Diseur (Volnarais).",
+    "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Kessariens), ancien du pilier (Setariens), maître pilote (Hyldres), notaire ou témoin de serment (Velmes), Diseur (Volnes).",
     "shared_questions": [
       "D'où vient le monde ?",
       "Où vont les morts ?",
@@ -31,7 +31,7 @@
     "shared_calendar": {
       "moon": "Douze lunes de 30 jours ; l'année s'ouvre à la grande marée de printemps (Vive-Eau).",
       "season_of_settling": "La saison rouge, des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, est partout le temps où l'on règle ses dettes. Elle s'achève par la fête du Solde. Chaque peuple la célèbre à sa manière : Pesée des Sources, compte des bols, Jour des Bornes, Jour du Bilan, Nuit des Lanternes.",
-      "other_dates": "La Marche des Ildrois a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Volnarais tombe à la fin de Lune-Pâle.",
+      "other_dates": "La Marche des Hyldres a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Volnes tombe à la fin de Lune-Pâle.",
       "detail": "Calendrier complet en 10-history.json."
     },
     "shared_rites_of_passage": [
@@ -41,9 +41,9 @@
         "variants": {
           "Kessariens": "Première gorgée, bue au nom d'un parrain d'eau.",
           "Setariens": "L'enfant est porté au mât du sommet.",
-          "Ildrois": "Né « sous telle marée », qui devient son second nom.",
-          "Velmanais": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
-          "Volnarais": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+          "Hyldres": "Né « sous telle marée », qui devient son second nom.",
+          "Velmes": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
+          "Volnes": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
         }
       },
       {
@@ -52,9 +52,9 @@
         "variants": {
           "Kessariens": "Première dette d'eau contractée en son nom.",
           "Setariens": "Tendre seul une corde entre deux piliers.",
-          "Ildrois": "Traverser un banc à pied entre deux marées.",
-          "Velmanais": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
-          "Volnarais": "Passer seul une nuit de la longue nuit."
+          "Hyldres": "Traverser un banc à pied entre deux marées.",
+          "Velmes": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
+          "Volnes": "Passer seul une nuit de la longue nuit."
         }
       },
       {
@@ -63,9 +63,9 @@
         "variants": {
           "Kessariens": "Partage d'une source.",
           "Setariens": "Un pont est tendu entre les deux clans.",
-          "Ildrois": "Deux coques amarrées bord à bord pendant une marée.",
-          "Velmanais": "Contrat ou serment, pain rompu à deux.",
-          "Volnarais": "Annonce au Dit, devant tous."
+          "Hyldres": "Deux coques amarrées bord à bord pendant une marée.",
+          "Velmes": "Contrat ou serment, pain rompu à deux.",
+          "Volnes": "Annonce au Dit, devant tous."
         }
       },
       {
@@ -74,9 +74,9 @@
         "variants": {
           "Kessariens": "L'encoche est grattée de la tablette de sel.",
           "Setariens": "Le nœud est défait de la cordelette.",
-          "Ildrois": "« Rendu au flot » : on jette une pièce à la mer.",
-          "Velmanais": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
-          "Volnarais": "Le Diseur retire la dette de la récitation."
+          "Hyldres": "« Rendu au flot » : on jette une pièce à la mer.",
+          "Velmes": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
+          "Volnes": "Le Diseur retire la dette de la récitation."
         }
       },
       {
@@ -85,9 +85,9 @@
         "variants": {
           "Kessariens": "Ensevelis dans le sel, qui les garde.",
           "Setariens": "Descendus au fond du gouffre.",
-          "Ildrois": "Confiés au jusant sur un banc.",
-          "Velmanais": "Enterrés face à l'autre rive.",
-          "Volnarais": "Sous un tas de pierres, jamais dans un trou."
+          "Hyldres": "Confiés au jusant sur un banc.",
+          "Velmes": "Enterrés face à l'autre rive.",
+          "Volnes": "Sous un tas de pierres, jamais dans un trou."
         }
       }
     ],
@@ -125,7 +125,7 @@
       "behavior": "Prend, garde, ne rend jamais.",
       "event": "Trombes en meute",
       "stone": "pierre noire",
-      "linked_people": "Ildrois"
+      "linked_people": "Hyldres"
     },
     {
       "former": "faille",
@@ -136,7 +136,7 @@
       "behavior": "Tout ou rien, ne tolère aucun arrangement.",
       "event": "Secousses franches",
       "stone": "pierre grise",
-      "linked_people": "Velmanais"
+      "linked_people": "Velmes"
     },
     {
       "former": "givre",
@@ -147,7 +147,7 @@
       "behavior": "S'en tient à la lettre, au mot près.",
       "event": "Comètes de glace (événement draconique, sans lien avec la Trêve)",
       "stone": "pierre blanche",
-      "linked_people": "Volnarais"
+      "linked_people": "Volnes"
     }
   ],
   "civilizations": [
@@ -398,12 +398,12 @@
       }
     },
     {
-      "name": "Ildrois",
+      "name": "Hyldres",
       "belief_name": "le prêt de la lune",
       "due": {
         "creditor": "L'astre pâle",
         "owed": "La terre prêtée",
-        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine d'Ildre est sous l'eau depuis ce jour.",
+        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine de Hyldre est sous l'eau depuis ce jour.",
         "dragon": "Alve, le Possessif"
       },
       "knowledge": "Les tables de marée, exactes à quelques minutes ; l'existence de villes sous l'eau.",
@@ -480,8 +480,8 @@
       }
     },
     {
-      "name": "Velmanais",
-      "belief_name": "L'Église de Miellane",
+      "name": "Velmes",
+      "belief_name": "L'Église de Deux-Rives",
       "due": {
         "creditor": "L'autre rive",
         "owed": "La promesse tenue en entier : ce qui a été promis à l'autre rive s'exécute au jour dit, sans retard ni rabais ; une promesse tenue à moitié compte comme rompue.",
@@ -506,7 +506,7 @@
           "note": "Foi jurée."
         },
         {
-          "group": "Lacustres",
+          "group": "Roseliens",
           "type": "opinion",
           "note": "Tiède et pratique."
         }
@@ -561,9 +561,9 @@
           "Moitié tenue, toute rompue.",
           "Le lac nourrit les deux rives et n'en épouse aucune. (lacs)"
         ],
-        "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Lacustres : moissons, eau calme, vent.",
+        "metaphor_sources": "Ambrins : clauses, coutures, poids et balances. Hauts-Riviens : chevaux, lames, fer. Roseliens : moissons, eau calme, vent.",
         "conversational_rituals": {
-          "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Lacustres : on annonce son lac.",
+          "greeting": "Ambrins : on annonce son métier. Hauts-Riviens : on annonce sa maison. Roseliens : on annonce son lac.",
           "deal_closing": "Signature (Ambre) ; main sur la lame (Rive Haute) ; poignée et encoche (lacs).",
           "disagreement": "Ambrins : « Ce n'est pas dans le texte. » Hauts-Riviens : « Dis-le devant témoins. »"
         },
@@ -575,7 +575,7 @@
       }
     },
     {
-      "name": "Volnarais",
+      "name": "Volnes",
       "belief_name": "La Trêve",
       "due": {
         "creditor": "Les Vasks",
@@ -797,7 +797,7 @@
       "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
     },
     {
-      "who": "Les Couseurs (l'Église de Miellane)",
+      "who": "Les Couseurs (l'Église de Deux-Rives)",
       "believed": "Il est une déchirure de plus.",
       "confirmed_or_refuted_by": "Qu'il tienne ou rompe sa parole."
     },
@@ -807,12 +807,12 @@
       "confirmed_or_refuted_by": "Ce que fait le Tesk en sa présence."
     },
     {
-      "who": "Les Ildrois",
+      "who": "Les Hyldres",
       "believed": "Il est une dette que quelqu'un devra payer.",
       "confirmed_or_refuted_by": "Ce que la mer rend ou reprend sur son passage."
     },
     {
-      "who": "Les Volnarais",
+      "who": "Les Volnes",
       "believed": "Il peut rompre la Trêve.",
       "confirmed_or_refuted_by": "Ce que fait la glace quand il approche."
     },

@@ -1,9 +1,9 @@
 {
   "title": "Lexique de Vermillion",
-  "status": "refonte du 2026-11-30",
+  "status": "refonte du 2026-11-30, noms arrêtés par l'auteur",
   "language": "fr / en",
   "engine": {
-    "principle": "Moteur de dérivation : une racine opaque par région, d'où découlent le peuple, l'adjectif, la capitale et l'entité politique. Aucun nom n'est inventé seul.",
+    "principle": "Moteur de dérivation inversé, arrêté par l'auteur : les PEUPLES portent les noms opaques, les RÉGIONS restent descriptives, les CAPITALES sont des composés évocateurs, les ENTITÉS POLITIQUES des noms d'institution. Aucun nom n'est inventé seul.",
     "rule_by_category": [
       "Lieux : racine opaque de deux syllabes, ou toponyme descriptif pour les villes secondaires.",
       "Peuples : dérivés mécaniquement de la racine régionale.",
@@ -17,59 +17,52 @@
     ],
     "branches": {
       "ostranienne": "Kessar, Setar. Consonnes dures k, s, t ; voyelles brèves.",
-      "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnarais il y a huit siècles.",
-      "marine": "Ildre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
+      "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
+      "marine": "Hyldre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
     }
   },
   "roots": [
     {
-      "root": "Kessar",
-      "region": "Le plateau de sel",
       "people": "les Kessariens",
-      "adj": "kessarien",
-      "capital": "Kessar-Haute",
+      "region": "le Plateau Ostranien",
+      "capital": "Gouffre-Blanc",
       "polity": "La Compagnie de Kessar",
-      "outsider_nickname": "le Haut-Sel",
+      "older_institution": "Le Comptoir du Sel",
+      "nickname": "les Craies",
       "branch": "ostranienne"
     },
     {
-      "root": "Setar",
-      "region": "Les tours de pierre",
       "people": "les Setariens",
-      "adj": "setarien",
-      "capital": "Setar",
-      "polity": "Setar",
-      "outsider_nickname": "les Mille Piliers ; les Perchés",
+      "region": "les Tours Ostraniennes",
+      "capital": "Sept-Aiguilles",
+      "polity": "Le Grand Perchoir",
+      "assembly": "le Grand Nœud",
+      "nickname": "les Perchés",
       "branch": "ostranienne"
     },
     {
-      "root": "Velmane",
-      "region": "Le continent de l'est",
-      "people": "les Velmanais",
-      "adj": "velmanais",
-      "capital": "Miellane (république) ; Hautfer (maisons)",
-      "polity": "La République de Miellane ; Les Trois Maisons",
-      "outsider_nickname": "Deux-Rives",
-      "branch": "rivaine"
+      "people": "les Velmes",
+      "region": "Velmane, le continent de l'est",
+      "capital": "Deux-Rives (république) ; Hautfer (maisons)",
+      "polity": "La République de Deux-Rives ; Les Trois Maisons",
+      "subgroups": "Haut-Riviens, Roseliens, Ambrins",
+      "nickname": "les Deux-Faces",
+      "branch": "velmanaise"
     },
     {
-      "root": "Volnar",
-      "region": "L'île du nord",
-      "people": "les Volnarais",
-      "adj": "volnarais",
-      "capital": "aucune ; assemblée au Champ du Dit",
+      "people": "les Volnes",
+      "region": "Volnar, l'île du nord",
+      "capital": "Cap-des-Voix",
       "polity": "Le Dit de Volnar",
-      "outsider_nickname": "Givrefeu",
-      "branch": "rivaine"
+      "nickname": "les Grandes-Gueules",
+      "branch": "velmanaise, rameau isolé depuis huit siècles"
     },
     {
-      "root": "Ildre",
-      "region": "Les hauts-fonds",
-      "people": "les Ildrois",
-      "adj": "ildrois",
-      "capital": "Hautroc",
-      "polity": "Les Pilotes d'Ildre",
-      "outsider_nickname": "les Estrans",
+      "people": "les Hyldres",
+      "region": "Hyldre, les hauts-fonds",
+      "capital": "Haut-Récif",
+      "polity": "La Guilde des Courants",
+      "nickname": "les Écumes",
       "branch": "marine"
     }
   ],
@@ -112,7 +105,7 @@
       "Alve",
       "abyss",
       "abysse",
-      "Ildre",
+      "Hyldre",
       "Possessif"
     ]
   ],
@@ -162,7 +155,7 @@
     "count": 4,
     "kept": [
       [
-        "l'Église de Miellane",
+        "l'Église de Deux-Rives",
         "the Church of Miellane",
         "Nommée d'après son siège, comme l'Église de Rome"
       ],
@@ -237,7 +230,7 @@
     "Hauteporte",
     "Chenaie",
     "Seuil-Neuf",
-    "Hautroc",
+    "Haut-Récif",
     "Port-Sans-Roi",
     "Suie-Havre",
     "le Sillage",
@@ -248,24 +241,28 @@
   ],
   "cities": [
     [
-      "Kessar-Haute",
-      "capitale de Kessar (anciennement Souffleterre)"
+      "Gouffre-Blanc",
+      "capitale kessarienne, bâtie autour du cratère de sel"
     ],
     [
-      "Setar-Pont",
-      "cité des neuf piliers (anciennement Pont-Mère)"
+      "Sept-Aiguilles",
+      "cité setarienne des sept aiguilles reliées"
     ],
     [
-      "Miellane",
-      "capitale de la République"
+      "Deux-Rives",
+      "capitale de la République, sur les deux berges de l'Ambre"
     ],
     [
       "Hautfer",
       "siège de la maison Ferrande"
     ],
     [
-      "Hautroc",
-      "capitale d'Ildre"
+      "Haut-Récif",
+      "capitale hyldre"
+    ],
+    [
+      "Cap-des-Voix",
+      "lieu d'assemblée des Volnes"
     ],
     [
       "Trois-Fours",
@@ -282,6 +279,10 @@
     [
       "Roc-aux-Dents",
       "siège de la maison Estoc"
+    ],
+    [
+      "Miellane",
+      "port de la Rive d'Ambre"
     ],
     [
       "Suie-Havre",

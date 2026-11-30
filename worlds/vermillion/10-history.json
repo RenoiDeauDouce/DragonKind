@@ -12,7 +12,7 @@
         "name_en": "Springtide",
         "days": 30,
         "season": "printemps",
-        "notes": "Grande marée de printemps ; la Marche des Ildrois."
+        "notes": "Grande marée de printemps ; la Marche des Hyldres."
       },
       {
         "number": 2,
@@ -123,7 +123,7 @@
         },
         {
           "name": "an de l'Alliance",
-          "used_by": "la République de Miellane",
+          "used_by": "la République de Deux-Rives",
           "year0Event": "Union des villes marchandes (950)",
           "currentYear": 297
         }
@@ -141,15 +141,15 @@
       "name": "L'Âge d'azur",
       "name_en": "The Azure Age",
       "range": "Avant l'an 0 ; plusieurs millénaires",
-      "definition": "Une seule plaine habitée, là où sont aujourd'hui Ildre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
+      "definition": "Une seule plaine habitée, là où sont aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
       "what_remains": "Des ruines sous l'eau, les inscriptions de Kessar, le chant des Susurs.",
-      "how_known": "Légende. Les Ildrois en gardent des cartes."
+      "how_known": "Légende. Les Hyldres en gardent des cartes."
     },
     {
       "name": "L'Âge d'écume",
       "name_en": "The Foam Age",
       "range": "0 à 400",
-      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; ce qu'on doit se fragmente avec eux. Les Ildrois sont ceux qui sont restés sur l'eau.",
+      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; ce qu'on doit se fragmente avec eux. Les Hyldres sont ceux qui sont restés sur l'eau.",
       "key_events": [
         {
           "year": 0,
@@ -157,7 +157,7 @@
         },
         {
           "year": "vers 150",
-          "event": "Les premiers pilotes cartographient les Veines ; origine des Pilotes d'Ildre."
+          "event": "Les premiers pilotes cartographient les Veines ; origine des Guilde des Courants."
         },
         {
           "year": "vers 300",
@@ -170,11 +170,11 @@
       "name": "L'Âge de nacre",
       "name_en": "The Pearl Age",
       "range": "400 à 930",
-      "definition": "Une couronne unit Velmane, le Royaume Entier, et fonde l'Église de Miellane. Âge d'éclat et de grands travaux.",
+      "definition": "Une couronne unit Velmane, le Royaume Entier, et fonde l'Église de Deux-Rives. Âge d'éclat et de grands travaux.",
       "key_events": [
         {
           "year": 400,
-          "event": "Maelle la Couseuse réunit les deux rives par serment et fonde l'Église de Miellane."
+          "event": "Maelle la Couseuse réunit les deux rives par serment et fonde l'Église de Deux-Rives."
         },
         {
           "year": 440,
@@ -199,7 +199,7 @@
         },
         {
           "year": 950,
-          "event": "Les villes marchandes s'unissent : naissance de la République de Miellane."
+          "event": "Les villes marchandes s'unissent : naissance de la République de Deux-Rives."
         },
         {
           "year": "vers 960",
@@ -207,10 +207,10 @@
         },
         {
           "year": "1000 à 1200",
-          "event": "Seigneuries de Kessar ; essor du commerce ildrois ; longue rivalité des rives."
+          "event": "Seigneuries de Kessar ; essor du commerce hyldre ; longue rivalité des rives."
         }
       ],
-      "how_known": "Archives écrites de la République de Miellane à partir de 950."
+      "how_known": "Archives écrites de la République de Deux-Rives à partir de 950."
     },
     {
       "name": "L'Âge vermeil",
@@ -240,7 +240,7 @@
         },
         {
           "year": 1235,
-          "event": "Le Coup de filet : la République de Miellane s'empare du Seuil."
+          "event": "Le Coup de filet : la République de Deux-Rives s'empare du Seuil."
         },
         {
           "year": 1240,
@@ -290,7 +290,7 @@
   ],
   "cause_effect_chains": [
     "Dernière Marée → dispersion → cinq peuples et cinq morceaux de ce qu'on doit.",
-    "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnarais → refus actuel des concessions.",
+    "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnes → refus actuel des concessions.",
     "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
     "Machine d'Ilsa la Compagnie → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
@@ -301,7 +301,7 @@
     },
     {
       "past": "Prendre le Large",
-      "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnarais ont fui il y a huit siècles."
+      "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnes ont fui il y a huit siècles."
     },
     {
       "past": "Ilsa la Compagnie",

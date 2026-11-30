@@ -10,7 +10,7 @@
       "rank": "Hégémon",
       "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
       "population": "2,5 millions sur le plateau, 0,5 million sur la Côte des Os",
-      "capital": "Kessar-Haute, ville du rail et des fonderies, bâtie près des Souffleurs",
+      "capital": "Gouffre-Blanc, cité fortifiée bâtie autour d'un immense cratère d'extraction de sel gemme à ciel ouvert, vestige d'anciennes mers évaporées",
       "major_cities": [
         "Miroir (sel)",
         "Trois-Fours (fonderies)",
@@ -18,7 +18,7 @@
         "Port-Salin (Côte des Os)"
       ],
       "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau kessariens pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
-      "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Miellane.",
+      "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
       "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
       "internal_factions": [
         {
@@ -36,6 +36,10 @@
         {
           "name": "Les Fraternités du rail",
           "description": "Organisations de mineurs et de cheminots Poumons-courts, tolérées, surveillées."
+        },
+        {
+          "name": "Le Comptoir du Sel",
+          "description": "Oligarchie marchande du sel, ancienne maîtresse du plateau. Elle administrait Gouffre-Blanc, le raffinage et l'exportation bien avant qu'Ilsa Kessar ne fonde sa compagnie. Absorbée en 1227, elle garde le monopole du sel, siège à deux des Douze Parts, et considère la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elle a raison, et c'est bien le problème."
         }
       ],
       "reactive_profile": {
@@ -48,7 +52,7 @@
           {
             "priority": "tenir_les_routes_du_grain",
             "rank": 2,
-            "notes": "Descente des Nuées, Ildre, Seuil."
+            "notes": "Descente des Nuées, Hyldre, Seuil."
           },
           {
             "priority": "etendre_le_rail_hors_du_plateau",
@@ -104,7 +108,7 @@
             "toward": "miellane",
             "stance": "creancier_dominant",
             "basis": "Dette, rail, origine commune des capitaux",
-            "would_shift_if": "La République de Miellane répudie sa dette ou ferme le Seuil."
+            "would_shift_if": "La République de Deux-Rives répudie sa dette ou ferme le Seuil."
           },
           {
             "toward": "setar",
@@ -113,10 +117,10 @@
             "would_shift_if": "Les clans s'unissent pour couper la route."
           },
           {
-            "toward": "pilotes_ildre",
+            "toward": "guilde_courants",
             "stance": "client_exaspere",
             "basis": "Paie le passage du grain",
-            "would_shift_if": "Elle trouve une route qui évite Ildre."
+            "would_shift_if": "Elle trouve une route qui évite Hyldre."
           },
           {
             "toward": "trois_maisons",
@@ -152,11 +156,11 @@
     },
     {
       "entity_id": "miellane",
-      "entity_name": "La République de Miellane",
+      "entity_name": "La République de Deux-Rives",
       "rank": "Seconde puissance, endettée",
       "territory": "Rive d'Ambre, rive ouest des Sept Miroirs, côte ouest de la mer Fendue, le Seuil (depuis douze ans).",
-      "population": "7,5 millions, plus environ 4,5 millions de Lacustres sous sa protection",
-      "capital": "Miellane, sur l'estuaire de la République de Miellane",
+      "population": "7,5 millions, plus environ 4,5 millions de Roseliens sous sa protection",
+      "capital": "Deux-Rives, cité bâtie sur les deux berges de l'Ambre",
       "major_cities": [
         "Chenaie (arsenaux)",
         "Seuil-Neuf (transbordement)",
@@ -168,7 +172,7 @@
       "internal_factions": [
         {
           "name": "Banc des Armateurs",
-          "description": "Veulent la mer libre et la fin des péages ildroiss."
+          "description": "Veulent la mer libre et la fin des péages hyldres."
         },
         {
           "name": "Banc des Changeurs",
@@ -176,7 +180,7 @@
         },
         {
           "name": "Banc des Laboureurs",
-          "description": "Représentent mal les Lacustres de la rive ouest ; réclament moins d'impôt sur le grain."
+          "description": "Représentent mal les Roseliens de la rive ouest ; réclament moins d'impôt sur le grain."
         }
       ],
       "reactive_profile": {
@@ -245,7 +249,7 @@
             "would_shift_if": "Une maison trahit les deux autres."
           },
           {
-            "toward": "pilotes_ildre",
+            "toward": "guilde_courants",
             "stance": "plaideur",
             "basis": "Péages",
             "would_shift_if": "Les péages baissent."
@@ -270,7 +274,7 @@
       "entity_name": "Les Trois Maisons",
       "rank": "Puissance militaire divisée",
       "territory": "Rive Haute, rive est des Sept Miroirs, côte est de la mer Fendue, les Dents.",
-      "population": "4,5 millions, plus environ 4,5 millions de Lacustres sous leur protection",
+      "population": "4,5 millions, plus environ 4,5 millions de Roseliens sous leur protection",
       "capital": "Aucune. Les maisons se réunissent à la Haute-Table, fort neutre sur une butte de la lèvre est.",
       "major_cities": [
         "Hautfer (siège de Ferrande)",
@@ -298,7 +302,7 @@
           "heir": "Une fille, héritière désignée par l'Épreuve."
         }
       ],
-      "what_holds_it_together": "La haine de la République de Miellane, le droit de défi, les mariages.",
+      "what_holds_it_together": "La haine de la République de Deux-Rives, le droit de défi, les mariages.",
       "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec la Compagnie.",
       "reactive_profile": {
         "strategic_priorities": [
@@ -310,7 +314,7 @@
           {
             "priority": "empecher_le_rail_sur_la_rive",
             "rank": 2,
-            "notes": "Le rail rendrait la cavalerie inutile et la République de Miellane invulnérable."
+            "notes": "Le rail rendrait la cavalerie inutile et la République de Deux-Rives invulnérable."
           },
           {
             "priority": "prevaloir_sur_les_deux_autres_maisons",
@@ -360,7 +364,7 @@
             "toward": "compagnie",
             "stance": "fournisseur_hostile",
             "basis": "Vendent le fer, refusent le rail",
-            "would_shift_if": "La Compagnie arme la République de Miellane."
+            "would_shift_if": "La Compagnie arme la République de Deux-Rives."
           },
           {
             "toward": "bordee",
@@ -379,13 +383,13 @@
     },
     {
       "entity_id": "setar",
-      "entity_name": "Setar",
+      "entity_name": "Le Grand Perchoir",
       "rank": "Puissance défensive",
       "territory": "Setar et le delta de la Sourde.",
       "population": "5 millions",
-      "capital": "Aucune. Le Grand Nœud se tient chaque année à Setar-Pont, cité bâtie sur neuf piliers reliés.",
+      "capital": "Aucune. Le Grand Nœud, son assemblée annuelle, se tient à Sept-Aiguilles, cité bâtie sur sept aiguilles reliées.",
       "major_cities": [
-        "Setar-Pont",
+        "Sept-Aiguilles",
         "Cime-aux-Tambours",
         "Basse-Sourde (port du delta)"
       ],
@@ -417,7 +421,7 @@
           {
             "priority": "vendre_le_bois_cher",
             "rank": 3,
-            "notes": "La Compagnie, Pilotes d'Ildre et Ambre en ont tous besoin."
+            "notes": "La Compagnie, Guilde des Courants et Ambre en ont tous besoin."
           }
         ],
         "resource_constraints": {
@@ -461,7 +465,7 @@
             "would_shift_if": "Restitution ou partage du péage."
           },
           {
-            "toward": "pilotes_ildre",
+            "toward": "guilde_courants",
             "stance": "partenaire",
             "basis": "Bois contre sel et transport",
             "would_shift_if": "Hausse des péages du delta."
@@ -476,12 +480,12 @@
       }
     },
     {
-      "entity_id": "pilotes_ildre",
-      "entity_name": "Les Pilotes d'Ildre",
+      "entity_id": "guilde_courants",
+      "entity_name": "La Guilde des Courants",
       "rank": "Petite puissance de passage",
-      "territory": "Ildre et leurs Rocs, la Gorge, les Dormantes.",
+      "territory": "Hyldre et leurs Rocs, la Gorge, les Dormantes.",
       "population": "1,8 million",
-      "capital": "Hautroc, le plus grand rocher toujours émergé",
+      "capital": "Haut-Récif, le plus grand rocher toujours émergé",
       "major_cities": [
         "Gorge-Gardée (entrée sud)",
         "Veine-Close",
@@ -495,7 +499,7 @@
           {
             "priority": "garder_le_secret_des_veines",
             "rank": 1,
-            "notes": "Sans lui, les Pilotes d'Ildre ne sont rien."
+            "notes": "Sans lui, la Guilde des Courants ne sont rien."
           },
           {
             "priority": "nourrir_les_fermes",
@@ -530,7 +534,7 @@
             "pressure": "soudure_de_saison_rouge",
             "severity": "medium",
             "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
-            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Pilotes d'Ildre perdent leurs équipages."
+            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perdent leurs équipages."
           }
         ],
         "decision_tendencies": {
@@ -552,13 +556,13 @@
             "toward": "miellane",
             "stance": "plaideur_adverse",
             "basis": "Péages",
-            "would_shift_if": "La République de Miellane garantit le bois."
+            "would_shift_if": "La République de Deux-Rives garantit le bois."
           },
           {
             "toward": "bordee",
             "stance": "cousins_embarrassants",
-            "basis": "Beaucoup de gens du Sillage sont d'anciens Ildrois",
-            "would_shift_if": "Les pirates frappent dans Ildre."
+            "basis": "Beaucoup de gens du Sillage sont d'anciens Hyldres",
+            "would_shift_if": "Les pirates frappent dans Hyldre."
           }
         ],
         "breaking_points": [
@@ -567,7 +571,8 @@
             "response": "Retrait de tous les pilotes, fermeture de la Gorge."
           }
         ]
-      }
+      },
+      "note_on_scope": "Ils maîtrisent autant les courants marins que les flux commerciaux et les nouvelles qui circulent entre les continents : c'est par eux que le monde apprend ce qui s'y passe."
     }
   ],
   "free_lands": [
@@ -577,7 +582,7 @@
       "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
       "territory": "Côtes sud et est de Volnar, les Chaudières.",
       "population": "0,4 million",
-      "seat": "Le Champ du Dit, plaine d'assemblée dans la plus grande des Chaudières. Port principal : Suie-Havre.",
+      "seat": "Cap-des-Voix, où le Dit se réunit chaque été. Port principal : Suie-Havre.",
       "threat": "Depuis cinq ans, concessions de la Compagnie et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
       "reactive_profile": {
         "strategic_priorities": [
@@ -620,7 +625,7 @@
             "pressure": "fermiers_qui_vendent",
             "severity": "high",
             "description": "Chaque concession signée divise l'assemblée.",
-            "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Volnarais chassent les étrangers par les armes."
+            "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Volnes chassent les étrangers par les armes."
           }
         ],
         "decision_tendencies": {
@@ -658,7 +663,7 @@
       "entity_name": "La Bordée",
       "status": "Terre libre de capitaines pirates et de leurs îles, menacée. Acteur à part entière.",
       "territory": "Les soixante îles du Sillage.",
-      "population": "0,8 million avec les Dormantes non tenues par les Pilotes d'Ildre",
+      "population": "0,8 million avec les Dormantes non tenues par la Guilde des Courants",
       "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
       "threat": "La Compagnie veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
       "reactive_profile": {
@@ -737,11 +742,11 @@
   "contested_zones": [
     {
       "name": "Les Sept Miroirs",
-      "description": "Neuf millions de Lacustres. La frontière entre la République de Miellane et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
+      "description": "Neuf millions de Roseliens. La frontière entre la République de Deux-Rives et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
     },
     {
       "name": "Le Seuil",
-      "description": "Isthme acheté puis occupé par la République de Miellane il y a douze ans, au détriment de Corvaine."
+      "description": "Isthme acheté puis occupé par la République de Deux-Rives il y a douze ans, au détriment de Corvaine."
     },
     {
       "name": "La Descente des Nuées",
@@ -759,7 +764,7 @@
     },
     {
       "years_ago": 12,
-      "event": "La République de Miellane achète puis occupe le Seuil."
+      "event": "La République de Deux-Rives achète puis occupe le Seuil."
     },
     {
       "years_ago": 5,
@@ -767,7 +772,7 @@
     },
     {
       "years_ago": 2,
-      "event": "La Compagnie obtient de la République de Miellane la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
+      "event": "La Compagnie obtient de la République de Deux-Rives la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
     }
   ]
 }

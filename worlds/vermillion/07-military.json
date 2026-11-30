@@ -11,7 +11,7 @@
     "types": ["Arme d'épaule à un coup, lente à recharger", "Pistolet d'arçon à un coup", "Quelques pièces montées sur trains armés et navires"],
     "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
     "makers": "Arsenaux de la Compagnie à Trois-Fours ; quelques armuriers ambrins sous licence.",
-    "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Miellane, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
+    "spread": "Environ 1 500 tireurs chez la Compagnie, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. Les Trois Maisons les méprisent, Setar les interdit sur les ponts.",
     "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
     "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
   },
@@ -22,7 +22,7 @@
       "composition": "Infanterie salariée (piques, arbalètes, 1 500 tireurs), équipages de trains armés, peu de cavalerie, 200 vouivres dressées achetées aux Setariens.",
       "recruitment": "Salariat ; contrats de sept ans.",
       "doctrine": "Mobilité par le rail sur le plateau, postes fortifiés aux débouchés, action par capitaines interposés outre-mer.",
-      "navy": "Presque aucune : navires loués à la République de Miellane.",
+      "navy": "Presque aucune : navires loués à la République de Deux-Rives.",
       "fortifications": ["Hauteporte", "fort de la Brèche aux Salines", "la Porte Basse", "postes de concession sur Volnar"],
       "funding": "Recettes de la pierre rouge et des métaux.",
       "weaknesses": "Faible sur mer ; soldats d'altitude peu efficaces en bas, et inversement ; dépendance au grain."
@@ -61,13 +61,13 @@
       "weaknesses": "Incapable d'offensive commune ; manque de fer."
     },
     {
-      "entity": "pilotes_ildre",
+      "entity": "guilde_courants",
       "standing": "6 000 marins armés",
       "composition": "Équipages de bateaux à fond plat, harponneurs, plongeurs.",
       "recruitment": "Service des Rocs.",
       "doctrine": "Retirer ses pilotes et laisser la marée faire le reste.",
       "navy": "300 bateaux à fond plat, sans valeur en haute mer, imbattables sur les bancs.",
-      "fortifications": ["Hautroc", "Gorge-Gardée"],
+      "fortifications": ["Haut-Récif", "Gorge-Gardée"],
       "funding": "Péages.",
       "weaknesses": "Petite, sans bois, sans profondeur stratégique."
     },
@@ -88,12 +88,12 @@
   ],
   "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, la Compagnie 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
   "recent_wars": [
-    {"name": "Le Sabordage", "years_ago": 25, "cause": "La Compagnie veut une route sûre vers la mer d'Ildre.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
-    {"name": "Le Coup de filet", "years_ago": 12, "cause": "La République de Miellane fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
-    {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "La Compagnie veut briser le sel marin et les péages des Pilotes d'Ildre.", "outcome": "Les Pilotes d'Ildre retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.", "resentment": "La Compagnie cherche depuis à voler les cartes des Veines."}
+    {"name": "Le Sabordage", "years_ago": 25, "cause": "La Compagnie veut une route sûre vers la mer de Hyldre.", "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.", "resentment": "Les clans du Haut veulent la reprendre."},
+    {"name": "Le Coup de filet", "years_ago": 12, "cause": "La République de Deux-Rives fait valoir un contrat signé par un parent endetté de la maison Corvaine.", "outcome": "Occupation de l'isthme en une saison.", "resentment": "Corvaine tient le contrat pour une escroquerie couverte par la Règle de l'Écrit."},
+    {"name": "La Marée des Cent Coques", "years_ago": 7, "cause": "La Compagnie veut briser le sel marin et les péages des Guilde des Courants.", "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par la Compagnie se perd sur les bancs en une marée.", "resentment": "La Compagnie cherche depuis à voler les cartes des Veines."}
   ],
   "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (la Compagnie). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
-  "mercenaries": ["Compagnies soldées de la République de Miellane", "Capitaines de concession de la Compagnie", "Champions à gages de la Rive Haute"],
+  "mercenaries": ["Compagnies soldées de la République de Deux-Rives", "Capitaines de concession de la Compagnie", "Champions à gages de la Rive Haute"],
   "conventions": [
     {"name": "L'interdit de Lever le Fond", "text": "On ne provoque jamais un dragon pour le lancer sur un ennemi.", "status": "Seule règle de guerre admise par tous. Destinée à être violée."},
     {"name": "Loi de l'Hôte", "text": "Trois jours de sûreté à qui a partagé une table.", "status": "Rive Haute ; respectée par imitation ailleurs."},

@@ -6,7 +6,7 @@
   "currencies": [
     {
       "name": "Écu",
-      "issuer": "la République de Miellane",
+      "issuer": "la République de Deux-Rives",
       "material": "Argent, extrait presque entièrement de Kessar",
       "subdivision": "1 écu = 20 sous",
       "acceptance": "Partout dans le monde connu ; monnaie de référence.",
@@ -24,7 +24,7 @@
     {
       "name": "Perle",
       "issuer": "Aucun ; pêchée aux Dormantes",
-      "acceptance": "Grosse monnaie à Ildre et au Sillage ; une perle ronde vaut 5 à 40 écus."
+      "acceptance": "Grosse monnaie à Hyldre et au Sillage ; une perle ronde vaut 5 à 40 écus."
     },
     {
       "name": "Brique de sel",
@@ -45,7 +45,7 @@
       "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
     },
     {
-      "region": "Ildre",
+      "region": "Hyldre",
       "currency": "écu",
       "daily_common_wage": "5 sous",
       "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
@@ -96,26 +96,26 @@
         "mer Fendue",
         "les Dents",
         "la Gorge",
-        "Veines d'Ildre",
+        "Veines de Hyldre",
         "Basse-Sourde",
         "basse Sourde",
         "pied de la Descente des Nuées",
         "Hauteporte",
-        "rail jusqu'à Kessar-Haute"
+        "rail jusqu'à Gouffre-Blanc"
       ],
       "goods": "Grain, farine, bière",
       "tolls": [
         "Seuil (Ambre)",
         "Dents (Estoc)",
-        "Gorge et Veines (Pilotes d'Ildre)",
+        "Gorge et Veines (Guilde des Courants)",
         "Descente (clans en bas, la Compagnie en haut)"
       ],
-      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Miellane et le fleuve jusqu'à Miellane."
+      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
     },
     {
       "name": "Route rouge",
       "path": [
-        "Kessar-Haute",
+        "Gouffre-Blanc",
         "Brèche aux Salines",
         "Port-Salin",
         "océan par le sud d'Ostrane",
@@ -124,7 +124,7 @@
       ],
       "goods": "Pierre rouge, cuivre, étain, argent, sel gemme",
       "tolls": [
-        "Gorge (Pilotes d'Ildre)"
+        "Gorge (Guilde des Courants)"
       ],
       "stakes": "Proie favorite de la la Bordée."
     },
@@ -148,7 +148,7 @@
         "gouffres de Setar",
         "câbles et flottage",
         "Basse-Sourde",
-        "chantiers d'Ildre et de Chenaie"
+        "chantiers de Hyldre et de Chenaie"
       ],
       "goods": "Bois durs, ébène-fer",
       "tolls": [
@@ -160,7 +160,7 @@
       "name": "Route du nord",
       "path": [
         "Suie-Havre",
-        "côte nord de Velmane ou nord d'Ildre à marée haute",
+        "côte nord de Velmane ou nord de Hyldre à marée haute",
         "Miellane"
       ],
       "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "entity": "pilotes_ildre",
+      "entity": "guilde_courants",
       "exports": [
         "pilotage et péages",
         "sel marin",
@@ -268,7 +268,7 @@
     },
     {
       "name": "Banc des Changeurs",
-      "power": "Banque et crédit de la République de Miellane ; relais de la Compagnie."
+      "power": "Banque et crédit de la République de Deux-Rives ; relais de la Compagnie."
     },
     {
       "name": "Familles de pilotes",
@@ -295,7 +295,7 @@
     },
     {
       "entity": "miellane",
-      "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Lacustres."
+      "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Roseliens."
     },
     {
       "entity": "trois_maisons",
@@ -306,7 +306,7 @@
       "method": "Droit de pont et de câble, perçu par chaque clan."
     },
     {
-      "entity": "pilotes_ildre",
+      "entity": "guilde_courants",
       "method": "Péage au tonnage et pilotage obligatoire."
     }
   ],
@@ -322,7 +322,7 @@
   "crises_in_progress": [
     {
       "name": "Dette ambrine",
-      "description": "Les intérêts absorbent un quart des recettes de la République de Miellane ; la Compagnie peut exiger des gages."
+      "description": "Les intérêts absorbent un quart des recettes de la République de Deux-Rives ; la Compagnie peut exiger des gages."
     },
     {
       "name": "Hausse de la pierre rouge",
@@ -341,7 +341,7 @@
     "La Compagnie : mono-ressource à durée limitée, grain importé",
     "Ambre : dette, bois",
     "Trois Maisons : numéraire",
-    "Pilotes d'Ildre : pêche en déclin, secret unique",
+    "Guilde des Courants : pêche en déclin, secret unique",
     "Setar : fer et sel importés",
     "Volnar : grain d'hiver"
   ]

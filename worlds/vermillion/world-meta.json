@@ -6,7 +6,7 @@
   "worldMode": "fictional",
   "genre": "Fantasy d'action-aventure",
   "tone": "Haute en couleur, rapide et volontiers drôle, avec des enjeux réels : aucune faction n'est entièrement bonne ou mauvaise. Registre allégé le 2026-11-29 pour s'accorder aux références visuelles : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
-  "scale": "Trois continents (Ostrane, Velmane, Volnar), une mer de hauts-fonds (Ildre), un océan unique (la Vermeille), trois archipels ; cinq puissances",
+  "scale": "Trois continents (Ostrane, Velmane, Volnar), une mer de hauts-fonds (Hyldre), un océan unique (la Vermeille), trois archipels ; cinq puissances",
   "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
   "hasSupernatural": true,
   "supernaturalType": "magic",
@@ -23,7 +23,7 @@
         "name_en": "Springtide",
         "days": 30,
         "season": "printemps",
-        "notes": "Grande marée de printemps ; la Marche des Ildrois."
+        "notes": "Grande marée de printemps ; la Marche des Hyldres."
       },
       {
         "number": 2,
@@ -134,7 +134,7 @@
         },
         {
           "name": "an de l'Alliance",
-          "used_by": "la République de Miellane",
+          "used_by": "la République de Deux-Rives",
           "year0Event": "Union des villes marchandes (950)",
           "currentYear": 297
         }

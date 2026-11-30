@@ -3,10 +3,10 @@
   "title": "Monde physique",
   "status": "validated",
   "world_overview": {
-    "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Ildre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
+    "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Hyldre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
     "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
-    "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir d'Ildre.",
-    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Ildre sont un plateau continental ennoyé."
+    "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir de Hyldre.",
+    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre sont un plateau continental ennoyé."
   },
   "dragon_rule": {
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -85,7 +85,7 @@
           "key_passes": [
             {
               "name": "La Descente des Nuées",
-              "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer d'Ildre."
+              "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer de Hyldre."
             },
             {
               "name": "La Porte Basse",
@@ -99,7 +99,7 @@
         {
           "name": "La Sourde",
           "source": "Glaciers de la Cordillère du Levant",
-          "mouth": "Delta sur la mer d'Ildre",
+          "mouth": "Delta sur la mer de Hyldre",
           "length": "1 300 km",
           "tributaries": [
             "la Vrille",
@@ -124,7 +124,7 @@
         "Kessar : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
         "Setar, la région : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
         "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
-        "Mangroves du delta de la Sourde, à la limite d'Ildre."
+        "Mangroves du delta de la Sourde, à la limite de Hyldre."
       ],
       "natural_hazards": [
         "éruptions de la Cordillère du Couchant",
@@ -157,7 +157,7 @@
           "length": "2 300 km de chaque côté",
           "key_passes": [
             {
-              "name": "Les Marches de la République de Miellane",
+              "name": "Les Marches de la République de Deux-Rives",
               "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
             },
             {
@@ -184,7 +184,7 @@
         {
           "name": "L'Ambre",
           "source": "Collines de la Rive d'Ambre",
-          "mouth": "Mer d'Ildre, par un estuaire à mascaret",
+          "mouth": "Mer de Hyldre, par un estuaire à mascaret",
           "length": "900 km",
           "tributaries": [
             "la Miellée",
@@ -278,7 +278,7 @@
       "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Volnar, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
     },
     {
-      "name": "Mer d'Ildre",
+      "name": "Mer de Hyldre",
       "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Velmane, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
     },
     {
@@ -297,7 +297,7 @@
     },
     {
       "name": "Les Dormantes",
-      "description": "Environ 200 atolls coralliens au sud d'Ildre. Lagons, passes étroites, aucune eau douce hors la pluie."
+      "description": "Environ 200 atolls coralliens au sud de Hyldre. Lagons, passes étroites, aucune eau douce hors la pluie."
     },
     {
       "name": "Les Esquilles",
@@ -322,12 +322,12 @@
       "value": "Seul accès de Kessar à l'océan ouest."
     },
     {
-      "name": "Les Veines d'Ildre",
+      "name": "Les Veines de Hyldre",
       "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."
     },
     {
       "name": "La Gorge",
-      "value": "Ouverture sud de l'entonnoir d'Ildre, 300 km entre Ostrane et Velmane, où le flot entre et sort."
+      "value": "Ouverture sud de l'entonnoir de Hyldre, 300 km entre Ostrane et Velmane, où le flot entre et sort."
     },
     {
       "name": "La Traverse de Suie (Volnar)",
@@ -335,10 +335,10 @@
     },
     {
       "name": "Le Haut-Fond du Nord",
-      "value": "Seul accès à Ildre par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Volnar doivent transborder ou contourner Velmane par le sud."
+      "value": "Seul accès à Hyldre par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Volnar doivent transborder ou contourner Velmane par le sud."
     }
   ],
-  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur Setar et le sud d'Ildre. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Volnar. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
+  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur Setar et le sud de Hyldre. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Volnar. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
   "seasonal_patterns": [
     {
       "region": "Kessar",
@@ -383,7 +383,7 @@
       ]
     },
     {
-      "region": "Ildre",
+      "region": "Hyldre",
       "seasons": [
         {
           "name": "Mortes-eaux et vives-eaux",
@@ -553,7 +553,7 @@
       {
         "species": "Cormoran de pêche",
         "regions": [
-          "Ildre",
+          "Hyldre",
           "Dormantes"
         ],
         "uses": "Pêche.",
@@ -585,7 +585,7 @@
       },
       {
         "species": "Requin-lame",
-        "biome": "Mer Fendue et Veines d'Ildre",
+        "biome": "Mer Fendue et Veines de Hyldre",
         "threat_level": "Élevé",
         "behavior": "Suit le flot dans les chenaux, attaque les échoués."
       },
@@ -630,13 +630,13 @@
       },
       {
         "species": "Baleine grise des hauts-fonds",
-        "description": "Vient mettre bas dans Ildre ; s'échoue parfois à basse mer.",
-        "region": "Ildre"
+        "description": "Vient mettre bas dans Hyldre ; s'échoue parfois à basse mer.",
+        "region": "Hyldre"
       },
       {
         "species": "Crabe marcheur",
         "description": "Crabe géant des bancs, comestible, qui migre par milliers à marée basse.",
-        "region": "Ildre"
+        "region": "Hyldre"
       },
       {
         "species": "Poisson aveugle de la Sourde",
