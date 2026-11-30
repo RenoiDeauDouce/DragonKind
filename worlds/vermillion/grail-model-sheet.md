@@ -2,7 +2,7 @@
 
 Personnage jouable unique. Conçu pour la caméra isométrique et la méthode chibi 3D définies dans `art-direction-3d.md`. Toutes les valeurs sont des cibles de production, à ajuster après le premier essai en jeu.
 
-**Personnage original.** Rien ici ne reprend l'apparence du Grail du jeu de TriLunar. Chaque élément vient des couches du monde : il est tailleur de vif à Trois-Fours, il a dix-neuf ans, il porte le gage du Téphra mort, et ses écailles percent sous les bandes.
+**Personnage original.** Rien ici ne reprend l'apparence du Grail du jeu de TriLunar. Chaque élément vient des couches du monde : il est tailleur de vif à Trois-Fours, il a dix-neuf ans, il porte le gage du Kuln mort, et ses écailles percent sous les bandes.
 
 ## 1. Lecture avant tout
 

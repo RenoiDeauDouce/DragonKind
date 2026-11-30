@@ -20,47 +20,47 @@
       "varieties": [
         {
           "name": "Pierre rouge",
-          "dragon": "Téphra",
+          "dragon": "Kuln",
           "property": "Brûle très longtemps, très chaud, sans fumée. Combustible du rail, des forges et des fonderies.",
           "locations": [
-            "Haut-Sel, autour des Souffleurs (terres mortes de l'Endormi, en voie d'épuisement)",
-            "Givrefeu, sous la Grande Calotte : terres mortes d'un très ancien Téphra, le plus grand gisement intact du monde, mais enfoui sous la glace que tient un Sérac vivant",
+            "Kessar, autour des Souffleurs (terres mortes de l'Endormi, en voie d'épuisement)",
+            "Volnar, sous la Grande Calotte : terres mortes d'un très ancien Kuln, le plus grand gisement intact du monde, mais enfoui sous la glace que tient un Vask vivant",
             "Le Sillage, Tête-Ardente (terres vives du Fanal)",
             "Cordillère du Couchant, Trône-Fumant (terres vives de Vieille-Braise)"
           ]
         },
         {
           "name": "Pierre blanche",
-          "dragon": "Sérac",
+          "dragon": "Vask",
           "property": "Produit un froid durable. Conserve vivres, glace et remèdes ; permet le transport de denrées fraîches.",
           "locations": [
-            "Givrefeu, calotte et fjords du nord (terres vives des deux Séracs)",
+            "Volnar, calotte et fjords du nord (terres vives des deux Vasks)",
             "Glaciers de la Cordillère du Levant (terres mortes, petites)"
           ]
         },
         {
           "name": "Pierre grise",
-          "dragon": "Horst",
+          "dragon": "Immel",
           "property": "Libère une onde de choc à la percussion. Charges de mine, de carrière et de siège.",
           "locations": [
-            "Rift de Deux-Rives, le long des Lèvres (terres vives et mortes mêlées)"
+            "Rift de Velmane, le long des Lèvres (terres vives et mortes mêlées)"
           ]
         },
         {
           "name": "Pierre bleue",
-          "dragon": "Nimbe",
+          "dragon": "Tesk",
           "property": "Retient la foudre et la rend d'un coup ou lentement.",
           "locations": [
-            "Sommets des Mille Piliers (terres vives)",
+            "Sommets de Setar (terres vives)",
             "Crêtes de la Rive Haute (terres mortes, rares)"
           ]
         },
         {
           "name": "Pierre noire",
-          "dragon": "Hadal",
+          "dragon": "Alve",
           "property": "Flotte ou coule selon la pression. Lests, flotteurs, plongée.",
           "locations": [
-            "Veines des Estrans (terres vives de la Preneuse)",
+            "Veines d'Ildre (terres vives de la Preneuse)",
             "Fond de la mer Fendue (terres mortes, inaccessibles sans pierre noire)"
           ]
         }
@@ -73,15 +73,15 @@
     {
       "resource": "Perles des Dormantes",
       "strategic_value": "Monnaie de prestige ; plongée en apnée dans les lagons.",
-      "supply_chain": "Atolls, puis comptoirs des Estrans."
+      "supply_chain": "Atolls, puis comptoirs d'Ildre."
     },
     {
-      "resource": "Bois rares des Mille Piliers",
+      "resource": "Bois rares de Setar",
       "strategic_value": "Ébène-fer imputrescible pour quilles et traverses ; bois parfumés.",
       "supply_chain": "Abattage en gouffre, hissage par câble, flottage sur la basse Sourde."
     },
     {
-      "resource": "Obsidienne de Givrefeu",
+      "resource": "Obsidienne de Volnar",
       "strategic_value": "Lames très tranchantes, outils de chirurgie, verre.",
       "supply_chain": "Carrières des Veilleurs et de la Traverse de Suie."
     }
@@ -91,7 +91,7 @@
       "resource": "Sel gemme",
       "locations": [
         {
-          "region": "Haut-Sel, Miroir-Blanc",
+          "region": "Kessar, Miroir-Blanc",
           "controller": "",
           "abundance": "illimitée",
           "extraction_method": "découpe en dalles à la surface, en saison sèche"
@@ -107,7 +107,7 @@
       "resource": "Sel marin",
       "locations": [
         {
-          "region": "Estrans, marais salants des bancs hauts",
+          "region": "Ildre, marais salants des bancs hauts",
           "controller": "",
           "abundance": "forte, saisonnière",
           "extraction_method": "évaporation ; dépend du soleil et de la marée"
@@ -117,13 +117,13 @@
       "dependencies": [
         "été sec"
       ],
-      "supply_chain": "Récolte d'été, cabotage vers Deux-Rives et les Mille Piliers."
+      "supply_chain": "Récolte d'été, cabotage vers Velmane et Setar."
     },
     {
       "resource": "Cuivre, étain, argent",
       "locations": [
         {
-          "region": "Cordillère du Couchant et bords du Haut-Sel",
+          "region": "Cordillère du Couchant et bords de Kessar",
           "controller": "",
           "abundance": "forte",
           "extraction_method": "mines de filon en haute altitude"
@@ -140,19 +140,19 @@
       "resource": "Fer",
       "locations": [
         {
-          "region": "Rive Haute (Deux-Rives)",
+          "region": "Rive Haute (Velmane)",
           "controller": "",
           "abundance": "forte",
           "extraction_method": "mines à ciel ouvert et galeries"
         },
         {
-          "region": "Givrefeu, sables noirs",
+          "region": "Volnar, sables noirs",
           "controller": "",
           "abundance": "moyenne",
           "extraction_method": "lavage des sables"
         }
       ],
-      "strategic_value": "Armes, outils, rails. Le Haut-Sel n'en a pas.",
+      "strategic_value": "Armes, outils, rails. Kessar n'en a pas.",
       "dependencies": [
         "combustible : la Rive Haute brûle du charbon de bois faute de pierre rouge"
       ],
@@ -162,13 +162,13 @@
       "resource": "Soufre",
       "locations": [
         {
-          "region": "Haut-Sel, Givrefeu, le Sillage",
+          "region": "Kessar, Volnar, le Sillage",
           "controller": "",
           "abundance": "forte",
           "extraction_method": "ramassage autour des fumerolles"
         }
       ],
-      "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : Kessar en consomme de plus en plus.",
+      "strategic_value": "Mèches et allume-feu, blanchiment de la laine, soin de la vigne et du bétail. Sert surtout de liant pour stabiliser la pierre grise dans les charges de mine et les armes à feu : La Compagnie en consomme de plus en plus.",
       "dependencies": [],
       "supply_chain": "Local."
     },
@@ -191,19 +191,19 @@
     {
       "resource": "Charbon",
       "locations": [],
-      "strategic_value": "Quasi absent du monde : seulement tourbe (nord de Deux-Rives) et lignite pauvre. Cette absence rend la pierre rouge indispensable au rail.",
+      "strategic_value": "Quasi absent du monde : seulement tourbe (nord de Velmane) et lignite pauvre. Cette absence rend la pierre rouge indispensable au rail.",
       "dependencies": [],
       "supply_chain": ""
     }
   ],
   "agricultural_zones": [
     {
-      "zone": "Sept Miroirs (Deux-Rives)",
+      "zone": "Sept Miroirs (Velmane)",
       "production": "Blé, orge, légumes ; rendements très élevés sur cendre volcanique. Grenier du monde, excédentaire.",
       "exports_to": [
-        "Estrans",
-        "Haut-Sel",
-        "Givrefeu"
+        "Ildre",
+        "Kessar",
+        "Volnar"
       ]
     },
     {
@@ -219,19 +219,19 @@
       "production": "Chevaux, moutons, seigle."
     },
     {
-      "zone": "Mille Piliers",
+      "zone": "Setar",
       "production": "Riz en terrasses sur les sommets, épices, thé, plantes médicinales ; guano des grottes comme engrais. Autosuffisant, peu d'excédent faute de terres plates."
     },
     {
-      "zone": "Haut-Sel",
+      "zone": "Kessar",
       "production": "Laineux, tubercules d'altitude près de la Blanche-Morte : assez pour les Vieux-Sel. Les villes minières dépendent du grain importé."
     },
     {
-      "zone": "Estrans",
+      "zone": "Ildre",
       "production": "Pêche, coquillages, crabe marcheur, agneau de pré salé, algues. Déficitaire en grain."
     },
     {
-      "zone": "Givrefeu",
+      "zone": "Volnar",
       "production": "Pêche, baleine, phoque, moutons ; légumes dans les Chaudières. Fortement déficitaire."
     },
     {
@@ -247,27 +247,27 @@
     },
     {
       "resource": "Bois durs et ébène-fer",
-      "region": "Mille Piliers",
+      "region": "Setar",
       "status": "Abondant mais très difficile à sortir des gouffres."
     },
     {
       "resource": "Résineux",
-      "region": "Nord de Deux-Rives",
+      "region": "Nord de Velmane",
       "status": "Abondant, éloigné des chantiers."
     },
     {
       "resource": "Aucun bois",
-      "region": "Haut-Sel, Estrans, Givrefeu",
-      "status": "Dépendance totale à l'importation ; bois flotté à Givrefeu."
+      "region": "Kessar, Ildre, Volnar",
+      "status": "Dépendance totale à l'importation ; bois flotté à Volnar."
     }
   ],
   "water_sources": [
     {
-      "region": "Haut-Sel",
+      "region": "Kessar",
       "status": "Rare. La Blanche-Morte, quelques sources chaudes, neige des cordillères. Qui tient l'eau tient le plateau."
     },
     {
-      "region": "Estrans",
+      "region": "Ildre",
       "status": "Rare. Citernes de pluie sur les Rocs, sources sous-marines connues des seuls pilotes."
     },
     {
@@ -285,61 +285,61 @@
   ],
   "critical_dependencies": [
     {
-      "dependent_entity": "Haut-Sel",
+      "dependent_entity": "Kessar",
       "resource_needed": "Grain",
-      "supplier": "Sept Miroirs, par le Seuil, les Estrans et la Descente des Nuées",
+      "supplier": "Sept Miroirs, par le Seuil, Ildre et la Descente des Nuées",
       "vulnerability": "Trois points de blocage successifs. Les Vieux-Sel se suffisent en tubercules et en laineux ; ce sont les villes minières, environ 0,8 million de personnes, qui vivent de grain importé, soit quelque 160 000 tonnes par an montées à dos de laineux par la seule Descente des Nuées, déjà saturée. Une saison de blocus met les villes minières au pain sec et au chômage : les galeries ferment, les salaires cessent, et tout le plateau s'arrête avant que personne n'y meure."
     },
     {
-      "dependent_entity": "Haut-Sel",
+      "dependent_entity": "Kessar",
       "resource_needed": "Fer et bois",
-      "supplier": "Rive Haute (fer), Mille Piliers et Rive d'Ambre (bois)",
+      "supplier": "Rive Haute (fer), Setar et Rive d'Ambre (bois)",
       "vulnerability": "Pas de rail ni d'étais de mine sans importation."
     },
     {
-      "dependent_entity": "Deux-Rives",
+      "dependent_entity": "Velmane",
       "resource_needed": "Pierre rouge, cuivre, étain, argent",
-      "supplier": "Haut-Sel",
+      "supplier": "Kessar",
       "vulnerability": "Sa métallurgie plafonne au charbon de bois ; aucun rail possible sans pierre rouge."
     },
     {
-      "dependent_entity": "Estrans",
+      "dependent_entity": "Ildre",
       "resource_needed": "Bois de marine, pierre, grain",
-      "supplier": "Rive d'Ambre, Mille Piliers, Sept Miroirs",
+      "supplier": "Rive d'Ambre, Setar, Sept Miroirs",
       "vulnerability": "Une flotte se renouvelle tous les vingt ans ; les chênaies d'Ambre s'épuisent."
     },
     {
-      "dependent_entity": "Mille Piliers",
+      "dependent_entity": "Setar",
       "resource_needed": "Fer et sel",
-      "supplier": "Rive Haute, Haut-Sel ou Estrans",
+      "supplier": "Rive Haute, Kessar ou Ildre",
       "vulnerability": "Outils et conserves dépendent de la mer ou de la Descente des Nuées."
     },
     {
-      "dependent_entity": "Givrefeu",
+      "dependent_entity": "Volnar",
       "resource_needed": "Grain et bois",
-      "supplier": "Sept Miroirs, nord de Deux-Rives",
-      "vulnerability": "Ports du nord fermés six mois ; stocks d'hiver vitaux. En échange, l'île recouvre le plus grand gisement de pierre rouge intact du monde, sous la glace d'un Sérac vivant."
+      "supplier": "Sept Miroirs, nord de Velmane",
+      "vulnerability": "Ports du nord fermés six mois ; stocks d'hiver vitaux. En échange, l'île recouvre le plus grand gisement de pierre rouge intact du monde, sous la glace d'un Vask vivant."
     },
     {
       "dependent_entity": "Tous",
       "resource_needed": "Sel",
-      "supplier": "Haut-Sel ou Estrans",
-      "vulnerability": "Deux fournisseurs concurrents ; un mauvais été aux Estrans fait flamber le prix du sel gemme."
+      "supplier": "Kessar ou Ildre",
+      "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Ildre fait flamber le prix du sel gemme."
     }
   ],
   "depletion_risks": [
     {
-      "resource": "Pierre rouge des terres mortes du Haut-Sel",
+      "resource": "Pierre rouge des terres mortes de Kessar",
       "horizon": "Une génération de réserves",
       "consequence": "Pousse les exploitants vers les terres vives, donc vers les dragons vivants."
     },
     {
       "resource": "Chêne de marine de la Rive d'Ambre",
       "horizon": "Deux à trois décennies",
-      "consequence": "Tension sur les flottes des Estrans ; report sur les bois des Mille Piliers."
+      "consequence": "Tension sur les flottes d'Ildre ; report sur les bois de Setar."
     },
     {
-      "resource": "Pêche des Estrans",
+      "resource": "Pêche d'Ildre",
       "horizon": "En cours",
       "consequence": "La saison rouge s'allonge depuis quelques années sans cause connue ; les fins d'été sont de plus en plus maigres. Cause réelle en 13-secrets.json."
     }

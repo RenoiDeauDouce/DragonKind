@@ -6,7 +6,7 @@
   "worldMode": "fictional",
   "genre": "Fantasy d'action-aventure",
   "tone": "Haute en couleur, rapide et volontiers drôle, avec des enjeux réels : aucune faction n'est entièrement bonne ou mauvaise. Registre allégé le 2026-11-29 pour s'accorder aux références visuelles : injustice ordinaire plutôt que cruauté, ruine plutôt que mort.",
-  "scale": "Trois continents (Ostrane, Deux-Rives, Givrefeu), une mer de hauts-fonds (les Estrans), un océan unique (la Vermeille), trois archipels ; cinq puissances",
+  "scale": "Trois continents (Ostrane, Velmane, Volnar), une mer de hauts-fonds (Ildre), un océan unique (la Vermeille), trois archipels ; cinq puissances",
   "techLevel": "Épées et voiles, rail naissant, armes à feu récentes et instables (propulsées à la pierre grise)",
   "hasSupernatural": true,
   "supernaturalType": "magic",
@@ -23,7 +23,7 @@
         "name_en": "Springtide",
         "days": 30,
         "season": "printemps",
-        "notes": "Grande marée de printemps ; la Marche des Marégens."
+        "notes": "Grande marée de printemps ; la Marche des Ildrois."
       },
       {
         "number": 2,
@@ -95,7 +95,7 @@
         "name_en": "Longmoon",
         "days": 30,
         "season": "hiver",
-        "notes": "Solstice d'hiver ; longue nuit à Givrefeu."
+        "notes": "Solstice d'hiver ; longue nuit à Volnar."
       },
       {
         "number": 11,
@@ -103,7 +103,7 @@
         "name_en": "Palemoon",
         "days": 30,
         "season": "hiver",
-        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."
+        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Volnar en fin de lune."
       },
       {
         "number": 12,
@@ -128,13 +128,13 @@
       "alternative": [
         {
           "name": "an de la Compagnie",
-          "used_by": "Kessar",
+          "used_by": "La Compagnie",
           "year0Event": "Fondation de la compagnie (1202)",
           "currentYear": 45
         },
         {
           "name": "an de l'Alliance",
-          "used_by": "l'Ambre",
+          "used_by": "la République de Miellane",
           "year0Event": "Union des villes marchandes (950)",
           "currentYear": 297
         }
@@ -225,7 +225,7 @@
     "fr",
     "en"
   ],
-  "lexicon": "names.json",
+  "lexicon": "names.json (refonte du 2026-11-30, moteur de dérivation)",
   "outputFolder": "worlds/vermillion (dans le dépôt, et non /mnt/user-data/outputs comme le prévoit le skill)",
   "dragonQuests": "14-dragon-quests.json (proposé, à valider)",
   "combat": "Tour par tour, sur le terrain, sans écran séparé (combat-system.md). Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action vit désormais dans l'exploration et les énigmes.",

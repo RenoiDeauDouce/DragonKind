@@ -8,12 +8,12 @@
     "name": "Grail",
     "age": 19,
     "appearance": "Mince, mains abîmées de tailleur de vif, cicatrices de brûlure anciennes aux avant-bras qu'il cache sous des bandes.",
-    "location": "Trois-Fours (Haut-Sel)",
+    "location": "Trois-Fours (Kessar)",
     "faction": "aucune",
-    "situation": "Élevé par Bess dans sa boutique de taille. Parle, doute, plaisante ; n'est élu par rien ni personne. Porte le sang-vif du registre Téphra sans savoir pourquoi.",
+    "situation": "Élevé par Bess dans sa boutique de taille. Parle, doute, plaisante ; n'est élu par rien ni personne. Porte le sang-vif du registre Kuln sans savoir pourquoi.",
     "wants": "Faire son chemin ailleurs que dans une ville minière.",
     "needs": "Savoir d'où il vient et ce que son pouvoir lui coûtera.",
-    "fears": "Le débordement : blesser quelqu'un sans l'avoir voulu. Il en plaisante d'autant plus qu'il y pense tout le temps.",
+    "fears": "le débordement : blesser quelqu'un sans l'avoir voulu. Il en plaisante d'autant plus qu'il y pense tout le temps.",
     "voice": {
       "vocabulary_level": "simple",
       "verbal_habits": [
@@ -22,7 +22,7 @@
       ],
       "emotional_default": "earnest",
       "speech_rhythm": "clipped",
-      "cultural_voice_notes": "Parle salier des villes : dit la dette à voix basse, comme les enfants de mineurs."
+      "cultural_voice_notes": "Parle kessarien des villes : dit la dette à voix basse, comme les enfants de mineurs."
     }
   },
   "npcs": [
@@ -76,7 +76,7 @@
       "voice": {
         "vocabulary_level": "simple",
         "verbal_habits": [
-          "proverbes saliers",
+          "proverbes kessariens",
           "ne finit pas ses phrases quand le sujet la gêne"
         ],
         "emotional_default": "guarded",
@@ -157,7 +157,7 @@
           "protéger l'aire du Trône-Fumant"
         ],
         "tendencies": "Obéit en apparence, sabote en détail.",
-        "breaking_point": "Si Kessar creuse l'aire de son Aîné, il passe du côté de Grail."
+        "breaking_point": "Si la Compagnie creuse l'aire de son Aîné, il passe du côté de Grail."
       }
     },
     {
@@ -197,10 +197,10 @@
         {
           "with": "siss",
           "type": "ally",
-          "notes": "Soupçonne que le Chœur en sait plus que ses estampages."
+          "notes": "Soupçonne que le chant en sait plus que ses estampages."
         }
       ],
-      "current_agenda": "Rapprocher Grail des inscriptions du Haut-Sel.",
+      "current_agenda": "Rapprocher Grail des inscriptions de Kessar.",
       "secrets": [
         "Ses compagnons veulent enlever Grail (voir 13)."
       ],
@@ -228,12 +228,12 @@
     {
       "npc_id": "corvin_halde",
       "name": "Corvin Halde",
-      "title": "Directeur général de Kessar",
+      "title": "Directeur général de la Compagnie",
       "age": 58,
       "chapter": "Basses Eaux",
       "appearance": "Sec, soigné, gilet gris, carnet relié toujours en main.",
-      "location": "Souffleterre",
-      "faction": "kessar",
+      "location": "Kessar-Haute",
+      "faction": "compagnie",
       "personality": {
         "strengths": [
           "calme",
@@ -285,7 +285,7 @@
         ],
         "emotional_default": "dry",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "La Mesure : salue par un chiffre, conclut par « c'est noté »."
+        "cultural_voice_notes": "la doctrine de la Compagnie : salue par un chiffre, conclut par « c'est noté »."
       },
       "reactive_profile": {
         "priorities": [
@@ -299,13 +299,13 @@
     },
     {
       "npc_id": "maud_kessar",
-      "name": "Maud Kessar",
+      "name": "Maud la Compagnie",
       "title": "Ingénieure, détentrice d'une Part",
       "age": 34,
       "chapter": "Basses Eaux",
       "appearance": "Cheveux courts, manches roulées, cicatrice de vapeur à la joue.",
-      "location": "Souffleterre",
-      "faction": "kessar",
+      "location": "Kessar-Haute",
+      "faction": "compagnie",
       "personality": {
         "strengths": [
           "rigoureuse",
@@ -357,7 +357,7 @@
         ],
         "emotional_default": "earnest",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "La Mesure, prise au sérieux."
+        "cultural_voice_notes": "la doctrine de la Compagnie, prise au sérieux."
       },
       "reactive_profile": {
         "priorities": [
@@ -376,7 +376,7 @@
       "chapter": "Le Chalut",
       "appearance": "Trapu, souffle court d'ancien mineur, manteau de cuir cousu de poches d'éclats de cinq couleurs.",
       "location": "Itinérant",
-      "faction": "kessar",
+      "faction": "compagnie",
       "personality": {
         "strengths": [
           "méthodique",
@@ -502,7 +502,7 @@
           "les Vieux-Sel"
         ],
         "tendencies": "Refuse, attend, fait payer.",
-        "breaking_point": "Une source morte la jette contre Kessar ouvertement."
+        "breaking_point": "Une source morte la jette contre la Compagnie ouvertement."
       }
     },
     {
@@ -513,7 +513,7 @@
       "chapter": "Mer Croisée, Eaux Captives",
       "appearance": "Élégant, sourire égal, étui à plumes en argent.",
       "location": "Miellane, en déplacement",
-      "faction": "ambre",
+      "faction": "miellane",
       "personality": {
         "strengths": [
           "brillant",
@@ -552,9 +552,9 @@
           "notes": "Lui a fait signer la concession."
         }
       ],
-      "current_agenda": "Blinder les concessions de Givrefeu ; préparer l'acte qui gagera le Seuil à Kessar.",
+      "current_agenda": "Blinder les concessions de Volnar ; préparer l'acte qui gagera le Seuil à la Compagnie.",
       "secrets": [
-        "Travaille pour Kessar contre l'Ambre (voir 13)."
+        "Travaille pour la Compagnie contre la République de Miellane (voir 13)."
       ],
       "treatment_of_subordinates": "Charmant jusqu'à la signature, absent ensuite.",
       "memorable_trait": "« Je ne vous ai rien pris. Vous avez signé. »",
@@ -585,7 +585,7 @@
       "chapter": "Lames de Fond",
       "appearance": "Bras de forgeronne, tablier de cuir sur sa cotte, cheveux noués sous un bandeau brûlé.",
       "location": "Hautfer",
-      "faction": "trois_lames",
+      "faction": "trois_maisons",
       "personality": {
         "strengths": [
           "posée",
@@ -632,7 +632,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Haute-Rivaine : annonce sa maison d'abord."
+        "cultural_voice_notes": "Haute-Velmanaise : annonce sa maison d'abord."
       },
       "reactive_profile": {
         "priorities": [
@@ -651,7 +651,7 @@
       "chapter": "Lames de Fond, Mer Croisée",
       "appearance": "Cavalière sèche, cicatrice à l'arcade, monte sans selle par bravade.",
       "location": "Corvelande",
-      "faction": "trois_lames",
+      "faction": "trois_maisons",
       "personality": {
         "strengths": [
           "courage",
@@ -703,7 +703,7 @@
         ],
         "emotional_default": "earnest",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "Haute-Rivaine : « dis-le devant témoins »."
+        "cultural_voice_notes": "Haute-Velmanaise : « dis-le devant témoins »."
       },
       "reactive_profile": {
         "priorities": [
@@ -722,7 +722,7 @@
       "chapter": "Lames de Fond, le Brûlot",
       "appearance": "Sourire rapide, bottes de mer, sabre court de bord, bijoux de prise.",
       "location": "Roc-aux-Dents",
-      "faction": "trois_lames",
+      "faction": "trois_maisons",
       "personality": {
         "strengths": [
           "charme",
@@ -762,14 +762,14 @@
       ],
       "current_agenda": "Faire échouer la Voie Neuve par la mer.",
       "secrets": [
-        "Négocie avec Kessar (voir 13)."
+        "Négocie avec la Compagnie (voir 13)."
       ],
       "treatment_of_subordinates": "Familière, généreuse en prises, oublieuse des noms.",
       "memorable_trait": "« Pile, je t'aide. Face, je t'aide quand même, mais tu me devras. »",
       "voice": {
         "vocabulary_level": "mixed",
         "verbal_habits": [
-          "parler-de-flot mêlé au rivain",
+          "parler-de-flot mêlé au velmanais",
           "taquine"
         ],
         "emotional_default": "cheerful",
@@ -793,7 +793,7 @@
       "chapter": "Grand Frais",
       "appearance": "Minuscule, voix énorme, baguettes de tambour à la ceinture.",
       "location": "Cime-aux-Tambours",
-      "faction": "cordee",
+      "faction": "setar",
       "personality": {
         "strengths": [
           "autorité",
@@ -839,7 +839,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "Perchée : on ne discute pas d'en bas."
+        "cultural_voice_notes": "Setariene : on ne discute pas d'en bas."
       },
       "reactive_profile": {
         "priorities": [
@@ -858,7 +858,7 @@
       "chapter": "Grand Frais",
       "appearance": "Vêtu de soie ambrine, pieds nus de batelier.",
       "location": "Basse-Sourde",
-      "faction": "cordee",
+      "faction": "setar",
       "personality": {
         "strengths": [
           "conciliant",
@@ -892,7 +892,7 @@
       ],
       "current_agenda": "Faire échouer le vote de coupure.",
       "secrets": [
-        "Touche une rente de Kessar (voir 13)."
+        "Touche une rente de la Compagnie (voir 13)."
       ],
       "treatment_of_subordinates": "Familier, mauvais payeur.",
       "memorable_trait": "« Un pont coupé ne rapporte à personne. »",
@@ -904,7 +904,7 @@
         ],
         "emotional_default": "cheerful",
         "speech_rhythm": "flowing",
-        "cultural_voice_notes": "Perché du delta : moins de cérémonie sur les hauteurs."
+        "cultural_voice_notes": "Setarien du delta : moins de cérémonie sur les hauteurs."
       },
       "reactive_profile": {
         "priorities": [
@@ -912,7 +912,7 @@
           "sa peau"
         ],
         "tendencies": "Négocie avec tous.",
-        "breaking_point": "Démasqué au Grand Nœud, il fuit vers Kessar."
+        "breaking_point": "Démasqué au Grand Nœud, il fuit vers la Compagnie."
       }
     },
     {
@@ -922,7 +922,7 @@
       "age": 19,
       "chapter": "Grand Frais",
       "appearance": "Frêle, membrane repliée sous une cape, grandes oreilles, yeux plissés au jour.",
-      "location": "Gouffres des Mille Piliers",
+      "location": "Gouffres de Setar",
       "faction": "aucune (colonie de la Nuit de la Sourde)",
       "personality": {
         "strengths": [
@@ -935,7 +935,7 @@
           "sort mal en plein jour"
         ],
         "mannerisms": "Fredonne pour mesurer une salle.",
-        "wants": "Qu'on écoute le Chœur.",
+        "wants": "Qu'on écoute le chant.",
         "needs": "Admettre qu'il manque des parties au chant.",
         "fears": "Le feu en galerie."
       },
@@ -958,7 +958,7 @@
       ],
       "current_agenda": "Retrouver une partie perdue du chant.",
       "secrets": [
-        "Le Chœur contient ce que les inscriptions disent (voir 13)."
+        "le chant contient ce que les inscriptions disent (voir 13)."
       ],
       "treatment_of_subordinates": "Sans objet.",
       "memorable_trait": "Répète la dernière phrase entendue, une octave plus haut, pour s'en souvenir.",
@@ -989,7 +989,7 @@
       "chapter": "Sang-de-Mer",
       "appearance": "Large, peau salée, plomb de sonde tatoué au poignet.",
       "location": "Hautroc",
-      "faction": "sondeurs",
+      "faction": "pilotes_ildre",
       "personality": {
         "strengths": [
           "sang-froid",
@@ -1035,7 +1035,7 @@
         ],
         "emotional_default": "dry",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Marégenne : « bon flot »."
+        "cultural_voice_notes": "Ildroisne : « bon flot »."
       },
       "reactive_profile": {
         "priorities": [
@@ -1100,7 +1100,7 @@
         ],
         "emotional_default": "cheerful",
         "speech_rhythm": "rambling",
-        "cultural_voice_notes": "Marégen des bancs."
+        "cultural_voice_notes": "Ildrois des bancs."
       },
       "reactive_profile": {
         "priorities": [
@@ -1114,12 +1114,12 @@
     {
       "npc_id": "halvar",
       "name": "Halvar",
-      "title": "Diseur des Fermes Franches",
+      "title": "Diseur des Dit de Volnar",
       "age": 72,
       "chapter": "Eaux Captives",
       "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
       "location": "Le Champ du Dit",
-      "faction": "fermes_franches",
+      "faction": "dit_volnar",
       "personality": {
         "strengths": [
           "mémoire sans faute",
@@ -1160,7 +1160,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "measured",
-        "cultural_voice_notes": "Givrin : aucun mot de trop."
+        "cultural_voice_notes": "Volnarais : aucun mot de trop."
       },
       "reactive_profile": {
         "priorities": [
@@ -1179,7 +1179,7 @@
       "chapter": "Eaux Captives",
       "appearance": "Mains gercées, manteau rapiécé, trois enfants dans ses jambes.",
       "location": "Une ferme de la côte sud",
-      "faction": "fermes_franches",
+      "faction": "dit_volnar",
       "personality": {
         "strengths": [
           "dure à la peine",
@@ -1225,7 +1225,7 @@
         ],
         "emotional_default": "guarded",
         "speech_rhythm": "clipped",
-        "cultural_voice_notes": "Givrine."
+        "cultural_voice_notes": "Volnaraise."
       },
       "reactive_profile": {
         "priorities": [
@@ -1276,9 +1276,9 @@
           "notes": "Cousine."
         }
       ],
-      "current_agenda": "Rassembler la flotte contre l'expédition de Kessar.",
+      "current_agenda": "Rassembler la flotte contre l'expédition de la Compagnie.",
       "secrets": [
-        "Ancienne officière de l'Ambre (voir 13)."
+        "Ancienne officière de la République de Miellane (voir 13)."
       ],
       "treatment_of_subordinates": "Une voix parmi les autres.",
       "memorable_trait": "« Pas de roi. Pas de reine non plus, merci. »",
@@ -1305,7 +1305,7 @@
   "true_dragons": [
     {
       "dragon_id": "vieille_braise",
-      "kind": "Téphra",
+      "kind": "Kuln",
       "name": "Vieille-Braise",
       "name_en": "Old Ember",
       "territory": "Trône-Fumant",
@@ -1315,7 +1315,7 @@
     },
     {
       "dragon_id": "fanal",
-      "kind": "Téphra",
+      "kind": "Kuln",
       "name": "Le Fanal",
       "name_en": "The Beacon",
       "territory": "Tête-Ardente",
@@ -1325,7 +1325,7 @@
     },
     {
       "dragon_id": "retenue",
-      "kind": "Sérac",
+      "kind": "Vask",
       "name": "La Retenue",
       "name_en": "The Withheld",
       "territory": "Sous la Grande Calotte",
@@ -1335,7 +1335,7 @@
     },
     {
       "dragon_id": "blanc_silence",
-      "kind": "Sérac",
+      "kind": "Vask",
       "name": "Blanc-Silence",
       "name_en": "Whitehush",
       "territory": "Fjords du nord",
@@ -1345,30 +1345,30 @@
     },
     {
       "dragon_id": "entier",
-      "kind": "Horst",
+      "kind": "Immel",
       "name": "L'Entier",
       "name_en": "The Whole One",
-      "territory": "Rift de Deux-Rives",
+      "territory": "Rift de Velmane",
       "character": "Intransigeant",
       "chapter": "Mer Croisée",
       "note": ""
     },
     {
       "dragon_id": "aieul_des_cimes",
-      "kind": "Nimbe",
+      "kind": "Tesk",
       "name": "L'Aïeul des Cimes",
       "name_en": "Grandfather Crest",
-      "territory": "Au-dessus des Mille Piliers",
+      "territory": "Au-dessus de Setar",
       "character": "Orgueilleux",
       "chapter": "Grand Frais",
       "note": ""
     },
     {
       "dragon_id": "preneuse",
-      "kind": "Hadal",
+      "kind": "Alve",
       "name": "La Preneuse",
       "name_en": "The Taker",
-      "territory": "Veines des Estrans",
+      "territory": "Veines d'Ildre",
       "character": "Possessif",
       "chapter": "Sang-de-Mer",
       "note": ""
@@ -1376,10 +1376,10 @@
   ],
   "dead_dragon": {
     "dragon_id": "endormi",
-    "kind": "Téphra",
+    "kind": "Kuln",
     "name": "L'Endormi",
     "name_en": "The Sleeper-Below",
     "territory": "Les Souffleurs",
-    "note": "Mort. Ses terres mortes sont le gisement de Kessar."
+    "note": "Mort. Ses terres mortes sont le gisement de la Compagnie."
   }
 }

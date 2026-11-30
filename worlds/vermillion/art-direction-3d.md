@@ -140,7 +140,7 @@ Les chiffres de la passe précédente restent valables : ils donnent de la marge
 
 ### Une tension à régler
 
-Notre monde est vertical : les Mille Piliers, les gouffres, les parois à escalader. Or l'isométrie supporte mal la verticalité, parce que les étages se masquent les uns les autres. Trois réponses possibles, par ordre de coût :
+Notre monde est vertical : Setar, les gouffres, les parois à escalader. Or l'isométrie supporte mal la verticalité, parce que les étages se masquent les uns les autres. Trois réponses possibles, par ordre de coût :
 
 1. **Effacer les obstacles** entre la caméra et le personnage, par transparence. C'est la solution la plus courante et la moins chère.
 2. **Découper les niveaux par paliers**, avec un changement de hauteur de caméra au passage d'un étage.
@@ -152,7 +152,7 @@ Je recommande la première, et de réserver la troisième aux chapitres qui s'y 
 
 L'auteur indique le 2026-11-30 que la caméra s'inspire de Breath of Fire IV. Cette référence corrige le diagnostic que j'avais posé plus haut.
 
-**Ce que j'avais dit à tort.** J'avais présenté les Mille Piliers comme incompatibles avec l'isométrie, parce que les piliers se masquent. C'est faux : notre caméra tourne déjà par quarts de tour, et c'est exactement le mécanisme par lequel ce jeu résout l'occultation. Le joueur tourne pour voir derrière. Breath of Fire III, son prédécesseur, utilisait même la rotation comme ressort de jeu, pour trouver des objets et des leviers cachés derrière le décor.
+**Ce que j'avais dit à tort.** J'avais présenté Setar comme incompatibles avec l'isométrie, parce que les piliers se masquent. C'est faux : notre caméra tourne déjà par quarts de tour, et c'est exactement le mécanisme par lequel ce jeu résout l'occultation. Le joueur tourne pour voir derrière. Breath of Fire III, son prédécesseur, utilisait même la rotation comme ressort de jeu, pour trouver des objets et des leviers cachés derrière le décor.
 
 **Ce que la référence confirme.** Caméra orthographique rotative, sans inclinaison réglable, sur des décors en 3D simple, dont la richesse vient de la peinture des textures et d'un éclairage précalculé plutôt que de la géométrie. C'est précisément notre méthode : peu de polygones, beaucoup de peinture.
 
@@ -161,6 +161,6 @@ L'auteur indique le 2026-11-30 que la caméra s'inspire de Breath of Fire IV. Ce
 1. **Les quarts de tour manquent de précision** dans les environnements serrés. Nos niveaux doivent donc rester lisibles depuis les quatre angles, sans couloir étroit dont la lecture dépendrait d'un angle intermédiaire.
 2. **On se perd, surtout en ville.** Une ville dense vue de quatre angles désoriente. Il faut des repères hauts et uniques, visibles de partout : le mât d'offrande à Cime-aux-Tambours, les cheminées de Trois-Fours, la tour de signaux de Hauteporte.
 
-**Les Mille Piliers, résolus.** La région se joue en isométrie à trois conditions : le jeu se déroule sur la canopée, c'est-à-dire les sommets et les ponts, les gouffres servant de profondeur lisible et non de terrain ; chaque pilier jouable porte un repère unique ; et les descentes dans les gouffres sont des zones séparées, avec leur propre hauteur de caméra. Aucune retouche de la couche 1 n'est nécessaire.
+**Setar, résolus.** La région se joue en isométrie à trois conditions : le jeu se déroule sur la canopée, c'est-à-dire les sommets et les ponts, les gouffres servant de profondeur lisible et non de terrain ; chaque pilier jouable porte un repère unique ; et les descentes dans les gouffres sont des zones séparées, avec leur propre hauteur de caméra. Aucune retouche de la couche 1 n'est nécessaire.
 
-**Le plané du Nimbe.** Il reste lisible si le point de départ et le point d'arrivée sont visibles ensemble dans le cadre. Cela contraint la portée du plané, pas la caméra.
+**Le plané du Tesk.** Il reste lisible si le point de départ et le point d'arrivée sont visibles ensemble dans le cadre. Cela contraint la portée du plané, pas la caméra.

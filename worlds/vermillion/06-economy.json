@@ -2,50 +2,50 @@
   "layer": 6,
   "title": "Économie et commerce",
   "status": "validated",
-  "development_level": "Économie marchande préindustrielle, avec un îlot industriel sur le Haut-Sel (rail, fonderies). Inégalités fortes. Le protectionnisme par péage est la norme.",
+  "development_level": "Économie marchande préindustrielle, avec un îlot industriel sur Kessar (rail, fonderies). Inégalités fortes. Le protectionnisme par péage est la norme.",
   "currencies": [
     {
       "name": "Écu",
-      "issuer": "l'Ambre",
-      "material": "Argent, extrait presque entièrement du Haut-Sel",
+      "issuer": "la République de Miellane",
+      "material": "Argent, extrait presque entièrement de Kessar",
       "subdivision": "1 écu = 20 sous",
       "acceptance": "Partout dans le monde connu ; monnaie de référence.",
-      "notes": "Kessar tient la source du métal de la monnaie d'autrui.",
+      "notes": "La Compagnie tient la source du métal de la monnaie d'autrui.",
       "game_role": "Seule monnaie jouable."
     },
     {
       "name": "Bon du rail",
-      "issuer": "Kessar",
+      "issuer": "La Compagnie",
       "material": "Papier imprimé",
-      "acceptance": "Valeur pleine dans les magasins de Kessar seulement ; décote de 30 à 50 % ailleurs.",
+      "acceptance": "Valeur pleine dans les magasins de la Compagnie seulement ; décote de 30 à 50 % ailleurs.",
       "notes": "Les salaires du plateau sont payés en bons. Contrefaçon active.",
       "game_role": "Élément de récit seulement : explique la dépendance et la colère des mineurs. Ce n'est pas une monnaie jouable ; l'écu est la seule monnaie des systèmes de jeu."
     },
     {
       "name": "Perle",
       "issuer": "Aucun ; pêchée aux Dormantes",
-      "acceptance": "Grosse monnaie aux Estrans et au Sillage ; une perle ronde vaut 5 à 40 écus."
+      "acceptance": "Grosse monnaie à Ildre et au Sillage ; une perle ronde vaut 5 à 40 écus."
     },
     {
       "name": "Brique de sel",
       "issuer": "Aucun",
-      "acceptance": "Mille Piliers et Haut-Sel rural ; une brique vaut environ 2 sous."
+      "acceptance": "Setar et Kessar rural ; une brique vaut environ 2 sous."
     },
     {
       "name": "Troc et comptes de mémoire",
       "issuer": "Aucun",
-      "acceptance": "Givrefeu ; les dettes sont récitées au Dit."
+      "acceptance": "Volnar ; les dettes sont récitées au Dit."
     }
   ],
   "labor_anchors": [
     {
-      "region": "Haut-Sel (villes minières)",
+      "region": "Kessar (villes minières)",
       "currency": "bons du rail",
       "daily_common_wage": "8 sous en bons",
       "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
     },
     {
-      "region": "Estrans",
+      "region": "Ildre",
       "currency": "écu",
       "daily_common_wage": "5 sous",
       "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
@@ -69,13 +69,13 @@
       "purchasing_power_notes": "Peu de numéraire en circulation."
     },
     {
-      "region": "Mille Piliers",
+      "region": "Setar",
       "currency": "briques de sel, riz",
       "daily_common_wage": "Équivalent de 2 sous",
       "purchasing_power_notes": "Le sel et le fer y valent le double."
     },
     {
-      "region": "Givrefeu",
+      "region": "Volnar",
       "currency": "troc",
       "daily_common_wage": "Équivalent de 3 sous en poisson et laine",
       "purchasing_power_notes": "Le grain et le bois y valent le triple en hiver."
@@ -96,26 +96,26 @@
         "mer Fendue",
         "les Dents",
         "la Gorge",
-        "Veines des Estrans",
+        "Veines d'Ildre",
         "Basse-Sourde",
         "basse Sourde",
         "pied de la Descente des Nuées",
         "Hauteporte",
-        "rail jusqu'à Souffleterre"
+        "rail jusqu'à Kessar-Haute"
       ],
       "goods": "Grain, farine, bière",
       "tolls": [
         "Seuil (Ambre)",
         "Dents (Estoc)",
-        "Gorge et Veines (Sondeurs)",
-        "Descente (clans en bas, Kessar en haut)"
+        "Gorge et Veines (Pilotes d'Ildre)",
+        "Descente (clans en bas, la Compagnie en haut)"
       ],
-      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de l'Ambre et le fleuve jusqu'à Miellane."
+      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Miellane et le fleuve jusqu'à Miellane."
     },
     {
       "name": "Route rouge",
       "path": [
-        "Souffleterre",
+        "Kessar-Haute",
         "Brèche aux Salines",
         "Port-Salin",
         "océan par le sud d'Ostrane",
@@ -124,7 +124,7 @@
       ],
       "goods": "Pierre rouge, cuivre, étain, argent, sel gemme",
       "tolls": [
-        "Gorge (Sondeurs)"
+        "Gorge (Pilotes d'Ildre)"
       ],
       "stakes": "Proie favorite de la la Bordée."
     },
@@ -140,15 +140,15 @@
       "tolls": [
         "Seuil"
       ],
-      "stakes": "Les Maisons vendent à Kessar le fer de son rail."
+      "stakes": "Les Maisons vendent à la Compagnie le fer de son rail."
     },
     {
       "name": "Route du bois",
       "path": [
-        "gouffres des Mille Piliers",
+        "gouffres de Setar",
         "câbles et flottage",
         "Basse-Sourde",
-        "chantiers des Estrans et de Chenaie"
+        "chantiers d'Ildre et de Chenaie"
       ],
       "goods": "Bois durs, ébène-fer",
       "tolls": [
@@ -160,7 +160,7 @@
       "name": "Route du nord",
       "path": [
         "Suie-Havre",
-        "côte nord de Deux-Rives ou nord des Estrans à marée haute",
+        "côte nord de Velmane ou nord d'Ildre à marée haute",
         "Miellane"
       ],
       "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
@@ -170,7 +170,7 @@
   ],
   "exports_imports": [
     {
-      "entity": "kessar",
+      "entity": "compagnie",
       "exports": [
         "pierre rouge",
         "métaux et argent",
@@ -183,7 +183,7 @@
       ]
     },
     {
-      "entity": "ambre",
+      "entity": "miellane",
       "exports": [
         "grain de la rive ouest",
         "navires et fret",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "entity": "trois_lames",
+      "entity": "trois_maisons",
       "exports": [
         "fer et armes",
         "chevaux",
@@ -209,7 +209,7 @@
       ]
     },
     {
-      "entity": "cordee",
+      "entity": "setar",
       "exports": [
         "bois",
         "épices et thé",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "entity": "sondeurs",
+      "entity": "pilotes_ildre",
       "exports": [
         "pilotage et péages",
         "sel marin",
@@ -235,7 +235,7 @@
       ]
     },
     {
-      "entity": "fermes_franches",
+      "entity": "dit_volnar",
       "exports": [
         "huile de baleine",
         "soufre et obsidienne",
@@ -264,11 +264,11 @@
   "organizations": [
     {
       "name": "Les Douze Parts",
-      "power": "Capital de Kessar."
+      "power": "Capital de la Compagnie."
     },
     {
       "name": "Banc des Changeurs",
-      "power": "Banque et crédit de l'Ambre ; relais de Kessar."
+      "power": "Banque et crédit de la République de Miellane ; relais de la Compagnie."
     },
     {
       "name": "Familles de pilotes",
@@ -287,26 +287,26 @@
       "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
     }
   ],
-  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Kessar prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. La Compagnie prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
   "taxation": [
     {
-      "entity": "kessar",
+      "entity": "compagnie",
       "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
     },
     {
-      "entity": "ambre",
+      "entity": "miellane",
       "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Lacustres."
     },
     {
-      "entity": "trois_lames",
+      "entity": "trois_maisons",
       "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
     },
     {
-      "entity": "cordee",
+      "entity": "setar",
       "method": "Droit de pont et de câble, perçu par chaque clan."
     },
     {
-      "entity": "sondeurs",
+      "entity": "pilotes_ildre",
       "method": "Péage au tonnage et pilotage obligatoire."
     }
   ],
@@ -322,7 +322,7 @@
   "crises_in_progress": [
     {
       "name": "Dette ambrine",
-      "description": "Les intérêts absorbent un quart des recettes de l'Ambre ; Kessar peut exiger des gages."
+      "description": "Les intérêts absorbent un quart des recettes de la République de Miellane ; la Compagnie peut exiger des gages."
     },
     {
       "name": "Hausse de la pierre rouge",
@@ -334,15 +334,15 @@
     },
     {
       "name": "La Voie Neuve",
-      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de Kessar."
+      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de la Compagnie."
     }
   ],
   "vulnerabilities": [
-    "Kessar : mono-ressource à durée limitée, grain importé",
+    "La Compagnie : mono-ressource à durée limitée, grain importé",
     "Ambre : dette, bois",
-    "Trois Lames : numéraire",
-    "Sondeurs : pêche en déclin, secret unique",
-    "Cordée : fer et sel importés",
-    "Givrefeu : grain d'hiver"
+    "Trois Maisons : numéraire",
+    "Pilotes d'Ildre : pêche en déclin, secret unique",
+    "Setar : fer et sel importés",
+    "Volnar : grain d'hiver"
   ]
 }

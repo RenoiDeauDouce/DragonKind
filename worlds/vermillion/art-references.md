@@ -24,7 +24,7 @@ Notes d'analyse sur quarante images fournies par l'auteur comme références de 
 |---|---|---|---|
 | 6 | Maison à colombages (modèle 3D) | Tuiles surdimensionnées, toit affaissé, fenêtres rougeoyantes, roue de navire au pignon, aile sur pilotis. Textures peintes à la main. Origine inconnue. | Formes rondes et exagérées ; peu de polygones, beaucoup de peinture. |
 | 7 | Escalier en colimaçon (rendu temps réel) | Tour ronde vue d'en haut, rais de lumière, torches, rambarde bleue sur pierre chaude. | La lumière fait l'ambiance. |
-| 8 | Cité au-dessus des nuages | Colonnes de roche coiffées de bâtiments ronds aux toits jaunes. | Proche des Mille Piliers. |
+| 8 | Cité au-dessus des nuages | Colonnes de roche coiffées de bâtiments ronds aux toits jaunes. | Proche de Setar. |
 | 9 | Place du village (encre et lavis) | Pavés ronds, toits de travers, cuves ventrues reliées par des tuyaux. | Un Moyen Âge qui bricole ; proche de Trois-Fours. |
 | 10 | Canyon de colonnes | Piliers orange, ponts de corde, escaliers en spirale, portes à plusieurs hauteurs, bâtiment en forme de crâne. | Le décor est un terrain de jeu vertical. |
 

@@ -24,13 +24,13 @@
     {
       "quest_id": "vieille_braise",
       "dragon": "Vieille-Braise",
-      "kind": "Téphra",
+      "kind": "Kuln",
       "character": "Rancunier",
       "chapter": "Basses Eaux",
       "part": "Amont",
       "title": "Le Convoi du Trône",
       "title_en": "The Throne Run",
-      "hook": "Kessar envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
+      "hook": "La Compagnie envoie un train d'expédition vers le Trône-Fumant pour ouvrir sa première terre vive. Rikk y est enchaîné comme prospecteur : c'est l'aire de sa propre nichée qu'on lui demande de livrer.",
       "locations": [
         "Gare de triage de Trois-Fours",
         "Le train d'expédition, sur la ligne de la Brèche aux Salines",
@@ -40,7 +40,7 @@
       "cast": [
         "Rikk",
         "Ansel Rusk",
-        "Maud Kessar",
+        "Maud la Compagnie",
         "Yma Tarsal"
       ],
       "stages": {
@@ -74,7 +74,7 @@
           ],
           "play": [
             "Grimper sous la pluie de lave, d'abri en abri",
-            "Traverser une croûte de lave en la figeant à la pierre blanche, ou en la supportant avec le registre Téphra"
+            "Traverser une croûte de lave en la figeant à la pierre blanche, ou en la supportant avec le registre Kuln"
           ]
         },
         "Toucher terre": {
@@ -92,11 +92,11 @@
         "turn_rule": "Tout dégât infligé revient doublé trois tours plus tard. La prise monte en gardant et en encaissant."
       },
       "memory": "La mort de l'Endormi, son aîné : des humains de la plaine, avec des outils, autour d'un dragon qui ne se défend pas parce que le pacte le lui interdit.",
-      "reward": "Pleine maîtrise du registre Téphra (pluie de lave), puisque Grail le possède déjà. Droit d'appeler Vieille-Braise.",
+      "reward": "Pleine maîtrise du registre Kuln (pluie de lave), puisque Grail le possède déjà. Droit d'appeler Vieille-Braise.",
       "outcomes": [
         {
           "choice": "Rikk libéré, forage arrêté",
-          "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». Kessar perd sa première terre vive."
+          "consequences": "Rikk devient un allié et cesse de mener Rusk. Les Eyrins de la nichée confirment leur croyance : « il sent comme un Aîné ». La Compagnie perd sa première terre vive."
         },
         {
           "choice": "Forage arrêté, Rikk laissé à Rusk",
@@ -104,20 +104,20 @@
         },
         {
           "choice": "Grail a aidé le convoi",
-          "consequences": "Kessar le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
+          "consequences": "La Compagnie le croit utile et relâche la chasse un temps ; la nichée le tient pour un ennemi."
         }
       ],
       "beliefs_touched": [
-        "Kessar : « il est un gisement qui marche »",
+        "La Compagnie : « il est un gisement qui marche »",
         "Eyrins : « il sent comme un Aîné »"
       ],
       "optional_secret": "Dans le wagon de Rusk, le fragment de carte des Veines acheté à Coll Varech.",
-      "no_key_check": "Le registre Téphra aide à franchir la lave, mais la pierre blanche suffit."
+      "no_key_check": "Le registre Kuln aide à franchir la lave, mais la pierre blanche suffit."
     },
     {
       "quest_id": "aieul_des_cimes",
       "dragon": "L'Aïeul des Cimes",
-      "kind": "Nimbe",
+      "kind": "Tesk",
       "character": "Orgueilleux",
       "chapter": "Grand Frais",
       "part": "Amont",
@@ -144,11 +144,11 @@
           ],
           "play": [
             "Courir, sauter et grimper sur des ponts que le vent arrache",
-            "Déjouer les pièges à intrus des Perchés : cordes à contrepoids, planches basculantes, filets"
+            "Déjouer les pièges à intrus des Setariens : cordes à contrepoids, planches basculantes, filets"
           ]
         },
         "Tenir le cap": {
-          "summary": "Les tambours annoncent les coupures. Grail peut plaider au Grand Nœud, démonter la tour, ou la défendre. Siss lui montre les routes d'en bas, que les Perchés ignorent.",
+          "summary": "Les tambours annoncent les coupures. Grail peut plaider au Grand Nœud, démonter la tour, ou la défendre. Siss lui montre les routes d'en bas, que les Setariens ignorent.",
           "objectives": [
             "Prendre parti devant le Grand Nœud",
             "Gagner la confiance de Siss ou d'Oren"
@@ -183,31 +183,31 @@
         "turn_rule": "Un tour où Grail inflige plus de dégâts que le dragon annule toute la prise. Il faut rester en dessous."
       },
       "memory": "Des humains debout sur les sommets, bras ouverts, qui portaient la foudre sans en mourir : les Garants, quand ils répondaient pour la plaine.",
-      "reward": "Registre Nimbe : planer sur les ascendances, foudre. Droit d'appeler l'Aïeul.",
+      "reward": "Registre Tesk : planer sur les ascendances, foudre. Droit d'appeler l'Aïeul.",
       "outcomes": [
         {
           "choice": "La tour est abaissée sous le mât",
-          "consequences": "Les tempêtes cessent. La Cordée s'ouvre à Grail ; Kessar y voit une humiliation."
+          "consequences": "Les tempêtes cessent. Setar s'ouvre à Grail ; la Compagnie y voit une humiliation."
         },
         {
           "choice": "Les ponts sont coupés",
-          "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. Kessar marche sur le delta."
+          "consequences": "La Descente des Nuées est fermée, les galeries du plateau s'arrêtent faute de vivres. La Compagnie marche sur le delta."
         },
         {
           "choice": "La tour reste, l'Aïeul a été tenu",
-          "consequences": "L'orage s'apaise pour un temps : la croyance des Perchés est ébranlée, puisque l'offense demeure et que la cime se tait."
+          "consequences": "L'orage s'apaise pour un temps : la croyance des Setariens est ébranlée, puisque l'offense demeure et que la cime se tait."
         }
       ],
       "beliefs_touched": [
-        "Perchés : « il porte ce qui doit rester à la cime »"
+        "Setariens : « il porte ce qui doit rester à la cime »"
       ],
-      "optional_secret": "Siss chante ce que le Chœur garde du Sabordage : le pont que Tavi a coupé sans les trois jours de tambour.",
-      "no_key_check": "On atteint le sommet à dos de vouivre ou à la main ; le registre Nimbe n'est acquis qu'après."
+      "optional_secret": "Siss chante ce que le chant garde du Sabordage : le pont que Tavi a coupé sans les trois jours de tambour.",
+      "no_key_check": "On atteint le sommet à dos de vouivre ou à la main ; le registre Tesk n'est acquis qu'après."
     },
     {
       "quest_id": "preneuse",
       "dragon": "La Preneuse",
-      "kind": "Hadal",
+      "kind": "Alve",
       "character": "Possessif",
       "chapter": "Sang-de-Mer",
       "part": "Estran",
@@ -226,7 +226,7 @@
       ],
       "stages": {
         "Larguer": {
-          "summary": "Grail arrive aux Estrans pendant la Marche et suit les pèlerins à pied sur le sable.",
+          "summary": "Grail arrive à Ildre pendant la Marche et suit les pèlerins à pied sur le sable.",
           "objectives": [
             "Rejoindre Hautroc",
             "Rencontrer Edda Marne"
@@ -272,11 +272,11 @@
         "turn_rule": "Elle prend un objet par tour. La prise ne monte que les tours où Grail lui en offre un de lui-même ; l'objet offert est perdu pour de bon."
       },
       "memory": "La mer tenue à distance pendant des siècles, comme on retient son souffle. Puis l'instant où l'Endormi meurt, et où elle cesse de retenir.",
-      "reward": "Registre Hadal : plonger longtemps, pression et entraves. Droit d'appeler la Preneuse.",
+      "reward": "Registre Alve : plonger longtemps, pression et entraves. Droit d'appeler la Preneuse.",
       "outcomes": [
         {
           "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-          "consequences": "Les Sondeurs savent enfin d'où part le rouge : les scories de Kessar à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+          "consequences": "Les Pilotes d'Ildre savent enfin d'où part le rouge : les scories de la Compagnie à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
         },
         {
           "choice": "Grail remonte un objet de la ville",
@@ -288,15 +288,15 @@
         }
       ],
       "beliefs_touched": [
-        "Marégens : « il est une dette que quelqu'un devra payer »"
+        "Ildrois : « il est une dette que quelqu'un devra payer »"
       ],
       "optional_secret": "Les relevés d'Edda : la saison rouge suit les scories de pierre vive jetées à la mer.",
-      "no_key_check": "La cloche de plongée et la pierre noire suffisent à descendre ; le registre Hadal n'est acquis qu'après."
+      "no_key_check": "La cloche de plongée et la pierre noire suffisent à descendre ; le registre Alve n'est acquis qu'après."
     },
     {
       "quest_id": "entier",
       "dragon": "L'Entier",
-      "kind": "Horst",
+      "kind": "Immel",
       "character": "Intransigeant",
       "chapter": "Mer Croisée",
       "part": "Estran",
@@ -362,11 +362,11 @@
         "turn_rule": "Garde, objet ou attaque partielle remettent la prise à zéro. Chaque tour doit être un engagement complet."
       },
       "memory": "Une reine qui jure sur la lèvre du rift de ne jamais l'entailler. Puis, des siècles après, un roi à court d'argent qui laisse ouvrir une carrière au même endroit : le serment de Maelle, et la faute d'Orvan.",
-      "reward": "Registre Horst : briser un obstacle, onde de choc. Droit d'appeler l'Entier.",
+      "reward": "Registre Immel : briser un obstacle, onde de choc. Droit d'appeler l'Entier.",
       "outcomes": [
         {
           "choice": "La voie est détournée de la lèvre",
-          "consequences": "Compromis : l'Ambre garde son rail, Estoc son péage, l'Entier se rendort."
+          "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage, l'Entier se rendort."
         },
         {
           "choice": "La voie est achevée telle quelle",
@@ -374,25 +374,25 @@
         },
         {
           "choice": "Le contrat est lu en public",
-          "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que l'Ambre le met en gage. Silas Orme est pris à son propre texte."
+          "consequences": "La clause de retour apparaît : le Seuil revient à Corvaine dès que la République de Miellane le met en gage. Silas Orme est pris à son propre texte."
         }
       ],
       "beliefs_touched": [
         "Les Couseurs : « il est une déchirure de plus »"
       ],
       "optional_secret": "La vraie histoire d'Orvan le Décousu, que les chroniques des deux rives racontent à l'envers.",
-      "no_key_check": "Les charges se désamorcent à la main ; le registre Horst n'est acquis qu'après."
+      "no_key_check": "Les charges se désamorcent à la main ; le registre Immel n'est acquis qu'après."
     },
     {
       "quest_id": "retenue",
       "dragon": "La Retenue",
-      "kind": "Sérac",
+      "kind": "Vask",
       "character": "Scrupuleux",
       "chapter": "Eaux Captives",
       "part": "Grand Large",
       "title": "Au mot près",
       "title_en": "To the Letter",
-      "hook": "Les foreuses de Kessar arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
+      "hook": "Les foreuses de la Compagnie arrivent à Suie-Havre. Le Dit n'a jamais voté. Sous la calotte, un lac caché attend le premier trou.",
       "locations": [
         "Suie-Havre et le Champ du Dit",
         "Le fjord gelé",
@@ -416,7 +416,7 @@
           ]
         },
         "Tenir le cap": {
-          "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Givrin vend la glace.",
+          "summary": "Grail peut escorter le convoi des foreuses, le saboter, ou sommer Halvar de réciter la Trêve en entier. S'il le fait, la clause oubliée sort : la Trêve tombe dès qu'un Volnarais vend la glace.",
           "objectives": [
             "Décider du sort du convoi",
             "Faire lire le contrat de Signe à quelqu'un qui sait"
@@ -434,7 +434,7 @@
             "Ressortir"
           ],
           "play": [
-            "Dévaler une avalanche de séracs sur un bouclier ou un traîneau",
+            "Dévaler une avalanche de vasks sur un bouclier ou un traîneau",
             "Grimper dans des cheminées de glace qui se referment"
           ]
         },
@@ -452,11 +452,11 @@
         "turn_rule": "Le dragon annonce une suite de commandes au premier tour. La prise ne monte que si Grail la répète exactement."
       },
       "memory": "Un homme seul sur la glace, Tarn le Diseur, qui propose un marché à voix haute et le répète jusqu'à ce que chaque mot soit accepté.",
-      "reward": "Registre Sérac (geler une surface d'eau, figer) s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler la Retenue.",
+      "reward": "Registre Vask (geler une surface d'eau, figer) s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler la Retenue.",
       "outcomes": [
         {
           "choice": "Le forage est empêché",
-          "consequences": "La Trêve tient. Les Fermes Franches s'ouvrent à Grail ; Kessar perd son meilleur gisement."
+          "consequences": "La Trêve tient. Le Dit de Volnar s'ouvrent à Grail ; la Compagnie perd son meilleur gisement."
         },
         {
           "choice": "La Trêve est renégociée",
@@ -464,25 +464,25 @@
         },
         {
           "choice": "Le forage a lieu",
-          "consequences": "La Lâchée emporte une vallée ; les Givrins prennent les armes."
+          "consequences": "La Lâchée emporte une vallée ; les Volnarais prennent les armes."
         }
       ],
       "beliefs_touched": [
-        "Givrins : « il peut rompre la Trêve »"
+        "Volnarais : « il peut rompre la Trêve »"
       ],
       "optional_secret": "On a lu à Signe un autre texte que celui qu'elle a signé.",
-      "no_key_check": "Les grottes s'atteignent à la corde et au piolet ; le registre Sérac n'est acquis qu'après."
+      "no_key_check": "Les grottes s'atteignent à la corde et au piolet ; le registre Vask n'est acquis qu'après."
     },
     {
       "quest_id": "blanc_silence",
       "dragon": "Blanc-Silence",
-      "kind": "Sérac",
+      "kind": "Vask",
       "character": "Scrupuleux",
       "chapter": "Mer de Verre (quête isolée)",
       "part": "Grand Large",
       "title": "Mer de Verre",
       "title_en": "Glass Sea",
-      "hook": "Aucun personnage ne confie cette quête. Un récit givrin parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
+      "hook": "Aucun personnage ne confie cette quête. Un récit volnarais parle d'un fjord où rien ne fait de bruit. Un baleinier ambrin y est pris dans la glace, équipage disparu.",
       "locations": [
         "La Traverse de Suie",
         "Le baleinier pris dans la banquise",
@@ -538,7 +538,7 @@
         "turn_rule": "Même règle que la Retenue, mais la suite est plus longue et n'est annoncée qu'une fois."
       },
       "memory": "Une femme, il y a très longtemps, qui s'agenouille devant lui et lui rend ce qu'elle portait. Elle repart sans écailles. C'est le seul souvenir de tout le jeu où un Garant rend son gage, et il montre comment.",
-      "reward": "Registre Sérac s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler Blanc-Silence.",
+      "reward": "Registre Vask s'il manque encore ; sinon sa pleine maîtrise (comètes de glace). Droit d'appeler Blanc-Silence.",
       "outcomes": [
         {
           "choice": "Grail a tenu l'étreinte",
@@ -546,23 +546,23 @@
         },
         {
           "choice": "Grail n'a pas fait la quête",
-          "consequences": "Rien n'est perdu : la fin « rendre le gage » reste accessible par Siss et le Chœur, plus difficilement."
+          "consequences": "Rien n'est perdu : la fin « rendre le gage » reste accessible par Siss et le chant, plus difficilement."
         }
       ],
       "beliefs_touched": [],
       "optional_secret": "Le journal du baleinier : l'équipage cherchait de la pierre blanche pour le compte de Silas Orme.",
-      "no_key_check": "Aucun registre n'est requis ; on peut la faire dès l'arrivée à Givrefeu."
+      "no_key_check": "Aucun registre n'est requis ; on peut la faire dès l'arrivée à Volnar."
     },
     {
       "quest_id": "fanal",
       "dragon": "Le Fanal",
-      "kind": "Téphra",
+      "kind": "Kuln",
       "character": "Rancunier",
       "chapter": "Le Brûlot (fil)",
       "part": "Grand Large",
       "title": "Le Brûlot",
       "title_en": "The Fireship",
-      "hook": "La flotte de chasse que Kessar finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
+      "hook": "La flotte de chasse que la Compagnie finance fait voile vers Tête-Ardente. Isha Vell rassemble la Bordée. Mahaut Estoc arrive avec ses navires de course, et personne ne sait pour qui elle joue.",
       "locations": [
         "Port-Sans-Roi",
         "Le pont des navires, pendant la bataille",
@@ -594,7 +594,7 @@
           "play": [
             "Énigme de pierre rouge : charger un brûlot sans qu'il s'emballe avant l'heure"
           ],
-          "point_of_no_return": "La flotte de Kessar est en vue."
+          "point_of_no_return": "La flotte de la Compagnie est en vue."
         },
         "Essuyer le grain": {
           "summary": "La bataille. Abordages, feu, et Tête-Ardente qui gronde derrière.",
@@ -622,7 +622,7 @@
         "turn_rule": "Même règle que Vieille-Braise, mais le Fanal ne se lasse pas : la prise monte plus lentement."
       },
       "memory": "Rien de l'Âge d'azur. Seulement une naissance dans le feu, seul, avec déjà en lui une colère dont il ignore la cause. Les dragons aussi ont hérité d'une dette qu'ils n'ont pas contractée : le Fanal est le miroir de Grail.",
-      "reward": "Pleine maîtrise du registre Téphra (pluie de lave) si Vieille-Braise ne l'a pas déjà donnée. Droit d'appeler le Fanal.",
+      "reward": "Pleine maîtrise du registre Kuln (pluie de lave) si Vieille-Braise ne l'a pas déjà donnée. Droit d'appeler le Fanal.",
       "outcomes": [
         {
           "choice": "L'interdit est respecté, la flotte repoussée",
@@ -630,15 +630,15 @@
         },
         {
           "choice": "Grail a Levé le Fond",
-          "consequences": "La flotte de Kessar est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
+          "consequences": "La flotte de la Compagnie est anéantie par le dragon. Tous les peuples l'apprennent : il devient celui qui a brisé la seule règle commune, et le Chalut passe à son dernier cran."
         },
         {
-          "choice": "La flotte de Kessar l'emporte",
+          "choice": "La flotte de la Compagnie l'emporte",
           "consequences": "Les foreurs débarquent à Tête-Ardente ; la Bordée éclate."
         }
       ],
       "beliefs_touched": [
-        "Kessar : « il est un gisement qui marche »"
+        "La Compagnie : « il est un gisement qui marche »"
       ],
       "optional_secret": "Isha Vell connaît le plan de chasse : elle servait dans cette flotte.",
       "no_key_check": "Aucun registre n'est requis pour rejoindre l'île."

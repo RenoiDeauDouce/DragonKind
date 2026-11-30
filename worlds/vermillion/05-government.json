@@ -2,38 +2,38 @@
   "layer": 5,
   "title": "Gouvernement et lois",
   "status": "validated",
-  "dominant_philosophies": "Le contrat (Kessar, Ambre), la coutume (Cordée, Fermes Franches), l'épreuve (Trois Lames, Sondeurs, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+  "dominant_philosophies": "Le contrat (la Compagnie, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Pilotes d'Ildre, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
   "entities": [
     {
-      "entity_id": "kessar",
+      "entity_id": "compagnie",
       "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
       "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
       "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
       "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
       "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
-      "rights": "La terre appartient à Kessar ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+      "rights": "La terre appartient à la Compagnie ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
       "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
       "signature_laws": [
         {"name": "Loi du Souffle", "text": "Le nouvel arrivant incapable de travailler en altitude après trente jours redescend à ses frais.", "reveals": "La plupart s'endettent pour rester ou pour partir, et ne redescendent jamais."},
         {"name": "Règle des Mues", "text": "Un Eyrin ne peut être embauché que par le concessionnaire sur les terres duquel sa nichée a été recensée.", "reveals": "Présentée comme une protection, elle leur interdit surtout de faire jouer la concurrence. Ils sont libres, et personne d'autre n'a le droit de les payer."},
-        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que Kessar n'a jamais osé abolir."}
+        {"name": "Charte de l'Eau", "text": "Nulle prise d'eau sans le sceau d'un Maître de l'Eau.", "reveals": "Seule limite que la Compagnie n'a jamais osé abolir."}
       ]
     },
     {
-      "entity_id": "ambre",
+      "entity_id": "miellane",
       "government_type": "République marchande. Un sénat de corporations, les Bancs (Armateurs, Changeurs, Laboureurs, Drapiers, Charpentiers), élit un Premier Syndic pour six ans, non renouvelable.",
       "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
       "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
       "bureaucracy": "Notaires publics dans chaque ville ; douanes efficaces au Seuil.",
-      "real_power": "Le Banc des Changeurs, par la dette, et à travers lui Kessar.",
+      "real_power": "Le Banc des Changeurs, par la dette, et à travers lui la Compagnie.",
       "rights": "Tout homme ou femme libre peut contracter. Les Lacustres de la rive ouest paient l'impôt sans siéger.",
       "corruption": "Rare au sens strict : tout ce qui s'achète s'achète par contrat.",
       "signature_laws": [
-        {"name": "Règle de l'Écrit", "text": "Nul n'est tenu par une parole, seulement par un écrit signé.", "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Givrefeu ont cédé des concessions."}
+        {"name": "Règle de l'Écrit", "text": "Nul n'est tenu par une parole, seulement par un écrit signé.", "reveals": "Qui ne sait pas lire se fait dépouiller en toute légalité. C'est par elle que des fermiers de Volnar ont cédé des concessions."}
       ]
     },
     {
-      "entity_id": "trois_lames",
+      "entity_id": "trois_maisons",
       "government_type": "Trois maisons seigneuriales souveraines, réunies au besoin à la Haute-Table, où la décision exige l'accord des trois.",
       "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
       "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
@@ -47,38 +47,38 @@
       ]
     },
     {
-      "entity_id": "cordee",
+      "entity_id": "setar",
       "government_type": "Confédération de clans. Chaque pilier est souverain, mené par un ancien ou une ancienne. Assemblée annuelle, le Grand Nœud, sans pouvoir de contrainte.",
       "succession": "Par choix des anciens du clan.",
       "legal_system": "Coutume. Les litiges entre clans se règlent par arbitrage d'un troisième pilier.",
       "bureaucracy": "Aucune ; comptes tenus en cordelettes à nœuds.",
       "real_power": "Les clans qui tiennent les ponts les plus fréquentés et les tambours de signalisation.",
       "rights": "Les Susurs sont interdits de séjour sur les sommets à la nuit tombée.",
-      "corruption": "Les rentes de Kessar versées à certains clans du Haut.",
+      "corruption": "Les rentes de la Compagnie versées à certains clans du Haut.",
       "signature_laws": [
         {"name": "Loi des Trois Jours", "text": "Couper un pont sans l'avoir annoncé au tambour pendant trois jours est le seul crime puni de « descente ».", "reveals": "L'alliance est un ouvrage ; la trahison est un sabotage. La descente est l'exil au fond du gouffre, pays des morts."}
       ]
     },
     {
-      "entity_id": "sondeurs",
+      "entity_id": "pilotes_ildre",
       "government_type": "Conseil de maîtres pilotes, une quarantaine, présidé à tour de rôle par marée de vive-eau.",
       "succession": "Par épreuve : mener un navire à travers les Veines, de nuit, sans carte.",
       "legal_system": "Droit de la mer coutumier, jugé par trois pilotes.",
       "bureaucracy": "Bureaux de péage à la Gorge et aux principales Veines.",
       "real_power": "Les familles qui détiennent les cartes des Veines.",
-      "rights": "Tout Marégen né sur un Roc a voix aux assemblées de son rocher.",
+      "rights": "Tout Ildrois né sur un Roc a voix aux assemblées de son rocher.",
       "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
       "signature_laws": [
         {"name": "Droit d'échouage", "text": "Toute coque posée sur un banc à basse mer appartient au premier qui l'atteint à pied, sauf si l'équipage reste à bord.", "reveals": "Les équipages ne quittent jamais leur navire ; certains vivent de provoquer les échouages."}
       ]
     },
     {
-      "entity_id": "fermes_franches",
+      "entity_id": "dit_volnar",
       "government_type": "Assemblée libre, le Dit, réunie chaque été au Champ du Dit. Aucun chef, aucun impôt. Un Diseur récite la loi de mémoire.",
       "succession": "Le Diseur est choisi pour sa mémoire, à vie.",
       "legal_system": "Loi orale ; peine la plus lourde : le retrait du Dit. Le Diseur cesse de vous nommer dans la récitation, donc vos dettes, vos droits et vos terres ne sont plus dits par personne. On ne vous chasse pas : on vous oublie à voix haute.",
       "signature_laws": [
-        {"name": "Loi de la Glace qui Parle", "text": "Nul ne creuse sous la calotte sans le vote du Dit.", "reveals": "Les Givrins savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."}
+        {"name": "Loi de la Glace qui Parle", "text": "Nul ne creuse sous la calotte sans le vote du Dit.", "reveals": "Les Volnarais savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."}
       ]
     },
     {

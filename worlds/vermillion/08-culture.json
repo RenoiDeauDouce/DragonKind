@@ -17,10 +17,10 @@
     "character_rule": "Chaque peuple a fini par ressembler à son créancier : pour écrire un personnage, partir du trait de caractère du dragon lié."
   },
   "common_root": {
-    "name_fr": "Le Dû",
-    "name_en": "The Due",
+    "name_fr": "Terme de maître de jeu, jamais prononcé dans le monde",
+    "name_en": "GM term only, never spoken in the world",
     "description": "Très ancienne religion unique dont chaque peuple humain a gardé un morceau. Proposition commune : quelque chose est dû, et le monde punit quand on ne le rend pas. Les cinq sanctions correspondent aux cinq espèces de dragons vrais ; la plupart des humains ne font pas ce rapprochement.",
-    "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Saliers), ancien du pilier (Perchés), maître pilote (Marégens), notaire ou témoin de serment (Rivains), Diseur (Givrins).",
+    "officiant": "Partout, l'officiant est un teneur de compte : Maître de l'Eau (Kessariens), ancien du pilier (Setariens), maître pilote (Ildrois), notaire ou témoin de serment (Velmanais), Diseur (Volnarais).",
     "shared_questions": [
       "D'où vient le monde ?",
       "Où vont les morts ?",
@@ -31,7 +31,7 @@
     "shared_calendar": {
       "moon": "Douze lunes de 30 jours ; l'année s'ouvre à la grande marée de printemps (Vive-Eau).",
       "season_of_settling": "La saison rouge, des derniers jours de Lune-Rousse à la grande marée de Mer-Rendue, est partout le temps où l'on règle ses dettes. Elle s'achève par la fête du Solde. Chaque peuple la célèbre à sa manière : Pesée des Sources, compte des bols, Jour des Bornes, Jour du Bilan, Nuit des Lanternes.",
-      "other_dates": "La Marche des Marégens a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Givrins tombe à la fin de Lune-Pâle.",
+      "other_dates": "La Marche des Ildrois a lieu aux deux grandes marées (Vive-Eau et Mer-Rendue). Le Premier Soleil des Volnarais tombe à la fin de Lune-Pâle.",
       "detail": "Calendrier complet en 10-history.json."
     },
     "shared_rites_of_passage": [
@@ -39,125 +39,126 @@
         "rite": "Naissance",
         "common_form": "On inscrit l'enfant au compte.",
         "variants": {
-          "Saliers": "Première gorgée, bue au nom d'un parrain d'eau.",
-          "Perchés": "L'enfant est porté au mât du sommet.",
-          "Marégens": "Né « sous telle marée », qui devient son second nom.",
-          "Rivains": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
-          "Givrins": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
+          "Kessariens": "Première gorgée, bue au nom d'un parrain d'eau.",
+          "Setariens": "L'enfant est porté au mât du sommet.",
+          "Ildrois": "Né « sous telle marée », qui devient son second nom.",
+          "Velmanais": "Acte écrit (Ambre) ou serment des parrains (Rive Haute).",
+          "Volnarais": "Nommé au Dit suivant ; le Diseur l'ajoute à la récitation."
         }
       },
       {
         "rite": "Âge adulte",
         "common_form": "On devient capable de devoir.",
         "variants": {
-          "Saliers": "Première dette d'eau contractée en son nom.",
-          "Perchés": "Tendre seul une corde entre deux piliers.",
-          "Marégens": "Traverser un banc à pied entre deux marées.",
-          "Rivains": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
-          "Givrins": "Passer seul une nuit de la longue nuit."
+          "Kessariens": "Première dette d'eau contractée en son nom.",
+          "Setariens": "Tendre seul une corde entre deux piliers.",
+          "Ildrois": "Traverser un banc à pied entre deux marées.",
+          "Velmanais": "Première signature (Ambre) ; premier serment, ou l'Épreuve pour un héritier (Rive Haute).",
+          "Volnarais": "Passer seul une nuit de la longue nuit."
         }
       },
       {
         "rite": "Engagement",
         "common_form": "On lie deux comptes.",
         "variants": {
-          "Saliers": "Partage d'une source.",
-          "Perchés": "Un pont est tendu entre les deux clans.",
-          "Marégens": "Deux coques amarrées bord à bord pendant une marée.",
-          "Rivains": "Contrat ou serment, pain rompu à deux.",
-          "Givrins": "Annonce au Dit, devant tous."
+          "Kessariens": "Partage d'une source.",
+          "Setariens": "Un pont est tendu entre les deux clans.",
+          "Ildrois": "Deux coques amarrées bord à bord pendant une marée.",
+          "Velmanais": "Contrat ou serment, pain rompu à deux.",
+          "Volnarais": "Annonce au Dit, devant tous."
         }
       },
       {
         "rite": "Dette soldée",
         "common_form": "On ferme un compte en public.",
         "variants": {
-          "Saliers": "L'encoche est grattée de la tablette de sel.",
-          "Perchés": "Le nœud est défait de la cordelette.",
-          "Marégens": "« Rendu au flot » : on jette une pièce à la mer.",
-          "Rivains": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
-          "Givrins": "Le Diseur retire la dette de la récitation."
+          "Kessariens": "L'encoche est grattée de la tablette de sel.",
+          "Setariens": "Le nœud est défait de la cordelette.",
+          "Ildrois": "« Rendu au flot » : on jette une pièce à la mer.",
+          "Velmanais": "Contrat déchiré en deux (Ambre) ; poignée de main devant les mêmes témoins (Rive Haute).",
+          "Volnarais": "Le Diseur retire la dette de la récitation."
         }
       },
       {
         "rite": "Mort",
         "common_form": "On rend le corps au créancier.",
         "variants": {
-          "Saliers": "Ensevelis dans le sel, qui les garde.",
-          "Perchés": "Descendus au fond du gouffre.",
-          "Marégens": "Confiés au jusant sur un banc.",
-          "Rivains": "Enterrés face à l'autre rive.",
-          "Givrins": "Sous un tas de pierres, jamais dans un trou."
+          "Kessariens": "Ensevelis dans le sel, qui les garde.",
+          "Setariens": "Descendus au fond du gouffre.",
+          "Ildrois": "Confiés au jusant sur un banc.",
+          "Velmanais": "Enterrés face à l'autre rive.",
+          "Volnarais": "Sous un tas de pierres, jamais dans un trou."
         }
       }
-    ]
+    ],
+    "gm_only": "Personne dans Vermillion ne sait que les cinq croyances partagent une racine : c'est un secret de la couche 13. Cette racine n'a donc aucun nom dans le monde. Les lettrés de la Parenté l'appellent au mieux « l'ancien accord », et ils sont les seuls."
   },
   "dragon_kinds": [
     {
       "former": "braise",
-      "name_fr": "Téphra",
+      "name_fr": "Kuln",
       "name_en": "Tephra",
       "character": "Rancunier",
       "character_en": "Grudging",
       "behavior": "Patient, n'oublie aucune offense, se venge tard.",
       "event": "Pluie de lave",
       "stone": "pierre rouge",
-      "linked_people": "Saliers"
+      "linked_people": "Kessariens"
     },
     {
       "former": "orage",
-      "name_fr": "Nimbe",
+      "name_fr": "Tesk",
       "name_en": "Nimbus",
       "character": "Orgueilleux",
       "character_en": "Proud",
       "behavior": "Susceptible, exige la préséance.",
       "event": "Orages secs, tempêtes",
       "stone": "pierre bleue",
-      "linked_people": "Perchés"
+      "linked_people": "Setariens"
     },
     {
       "former": "abysse",
-      "name_fr": "Hadal",
-      "name_en": "Hadal",
+      "name_fr": "Alve",
+      "name_en": "Alve",
       "character": "Possessif",
       "character_en": "Possessive",
       "behavior": "Prend, garde, ne rend jamais.",
       "event": "Trombes en meute",
       "stone": "pierre noire",
-      "linked_people": "Marégens"
+      "linked_people": "Ildrois"
     },
     {
       "former": "faille",
-      "name_fr": "Horst",
-      "name_en": "Horst",
+      "name_fr": "Immel",
+      "name_en": "Immel",
       "character": "Intransigeant",
       "character_en": "Unbending",
       "behavior": "Tout ou rien, ne tolère aucun arrangement.",
       "event": "Secousses franches",
       "stone": "pierre grise",
-      "linked_people": "Rivains"
+      "linked_people": "Velmanais"
     },
     {
       "former": "givre",
-      "name_fr": "Sérac",
+      "name_fr": "Vask",
       "name_en": "Serac",
       "character": "Scrupuleux",
       "character_en": "Exacting",
       "behavior": "S'en tient à la lettre, au mot près.",
       "event": "Comètes de glace (événement draconique, sans lien avec la Trêve)",
       "stone": "pierre blanche",
-      "linked_people": "Givrins"
+      "linked_people": "Volnarais"
     }
   ],
   "civilizations": [
     {
-      "name": "Saliers",
-      "belief_name": "Le Compte",
+      "name": "Kessariens",
+      "belief_name": "le compte des eaux",
       "due": {
         "creditor": "Le plateau",
         "owed": "L'eau",
         "sanction": "La sécheresse, quand la source tarit",
-        "dragon": "Téphra, le Rancunier (l'Endormi, mort)"
+        "dragon": "Kuln, le Rancunier (l'Endormi, mort)"
       },
       "knowledge": "L'eau du plateau est rare et se mesure. La chaleur des Souffleurs vient d'un dragon mort dont on a trouvé les os.",
       "believed_content": {
@@ -214,7 +215,7 @@
       },
       "gender_roles": "Le droit d'eau se transmet par les femmes ; les troupeaux par les hommes.",
       "art_architecture": "Maisons de blocs de sel et de brique crue, basses, à cour fermée. Tissages de laine à motifs comptés.",
-      "education": "Comptes et mesures appris tôt ; écoles du rail chez Kessar.",
+      "education": "Comptes et mesures appris tôt ; écoles du rail chez la Compagnie.",
       "voice": {
         "proverbs": [
           "L'eau se souvient de qui l'a bue.",
@@ -236,9 +237,9 @@
       }
     },
     {
-      "name": "Kessar",
-      "belief_name": "La Mesure",
-      "relation_to_due": "Négation du Dû : rien n'est dû, tout s'achète. C'est ce qui rend Kessar scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
+      "name": "La Compagnie",
+      "belief_name": "la doctrine de la Compagnie",
+      "relation_to_due": "Négation de ce qu'on doit : rien n'est dû, tout s'achète. C'est ce qui rend la Compagnie scandaleux aux yeux de tous les autres, au-delà de sa puissance.",
       "knowledge": "Tonnages extraits, horaires, salaires.",
       "believed_content": {
         "type": "dogme",
@@ -306,13 +307,13 @@
       }
     },
     {
-      "name": "Perchés",
-      "belief_name": "Les Deux Sens",
+      "name": "Setariens",
+      "belief_name": "le haut et le bas",
       "due": {
         "creditor": "La cime",
         "owed": "La préséance : la première part de toute chose monte au sommet, et rien ne se bâtit plus haut que le mât d'offrande.",
         "sanction": "Les tempêtes",
-        "dragon": "Nimbe, l'Orgueilleux"
+        "dragon": "Tesk, l'Orgueilleux"
       },
       "knowledge": "Un dragon niche au-dessus des piliers et la foudre frappe les sommets.",
       "believed_content": {
@@ -397,13 +398,13 @@
       }
     },
     {
-      "name": "Marégens",
-      "belief_name": "L'Astre prêteur",
+      "name": "Ildrois",
+      "belief_name": "le prêt de la lune",
       "due": {
         "creditor": "L'astre pâle",
         "owed": "La terre prêtée",
-        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine des Estrans est sous l'eau depuis ce jour.",
-        "dragon": "Hadal, le Possessif"
+        "sanction": "La Dernière Marée : la mer monte et ne redescend plus ; ce qui n'a pas été rendu à temps est repris pour de bon. La plaine d'Ildre est sous l'eau depuis ce jour.",
+        "dragon": "Alve, le Possessif"
       },
       "knowledge": "Les tables de marée, exactes à quelques minutes ; l'existence de villes sous l'eau.",
       "believed_content": {
@@ -479,13 +480,13 @@
       }
     },
     {
-      "name": "Rivains",
-      "belief_name": "Le Raccord",
+      "name": "Velmanais",
+      "belief_name": "L'Église de Miellane",
       "due": {
         "creditor": "L'autre rive",
         "owed": "La promesse tenue en entier : ce qui a été promis à l'autre rive s'exécute au jour dit, sans retard ni rabais ; une promesse tenue à moitié compte comme rompue.",
         "sanction": "La déchirure",
-        "dragon": "Horst, l'Intransigeant"
+        "dragon": "Immel, l'Intransigeant"
       },
       "knowledge": "Les deux rives s'écartent de quelques centimètres par an, et on le mesure.",
       "believed_content": {
@@ -574,15 +575,15 @@
       }
     },
     {
-      "name": "Givrins",
+      "name": "Volnarais",
       "belief_name": "La Trêve",
       "due": {
-        "creditor": "Les Séracs",
+        "creditor": "Les Vasks",
         "owed": "La glace intacte : on ne perce ni la calotte ni le sol gelé, jamais plus bas qu'un fer de bêche.",
         "sanction": "La Lâchée : la glace relâche d'un coup l'eau qu'elle retenait. On entend venir la crue et l'on a le temps de monter ; elle emporte les granges, les ponts et les bêtes, et il faut dix ans pour s'en remettre.",
-        "dragon": "Sérac, le Scrupuleux"
+        "dragon": "Vask, le Scrupuleux"
       },
-      "knowledge": "Les Séracs existent. Des crues ont suivi des percements. Des lacs se cachent sous la glace.",
+      "knowledge": "Les Vasks existent. Des crues ont suivi des percements. Des lacs se cachent sous la glace.",
       "believed_content": {
         "type": "conviction",
         "text": "Les ancêtres ont conclu un marché : « nous laissons la glace entière, elle garde son eau »."
@@ -658,11 +659,11 @@
     }
   ],
   "older_beliefs_outside_the_due": {
-    "note": "Eyrins et Susurs ne relèvent pas du Dû. Leurs croyances sont plus anciennes et presque inconnues des humains, parce que personne ne prend la peine d'écouter des peuples méprisés. Elles ignorent toutes deux l'idée de dette.",
+    "note": "Eyrins et Susurs ne relèvent pas de ce qu'on doit. Leurs croyances sont plus anciennes et presque inconnues des humains, parce que personne ne prend la peine d'écouter des peuples méprisés. Elles ignorent toutes deux l'idée de dette.",
     "beliefs": [
       {
         "people": "Eyrins",
-        "belief_name_fr": "Le Giron",
+        "belief_name_fr": "la garde de l'Aîné",
         "belief_name_en": "The Fold",
         "knowledge": "Ils sentent où est leur Aîné, le dragon vrai de leur aire.",
         "believed_content": {
@@ -702,7 +703,7 @@
       },
       {
         "people": "Susurs",
-        "belief_name_fr": "Le Chœur",
+        "belief_name_fr": "le chant",
         "belief_name_en": "The Choir",
         "knowledge": "Les routes souterraines, apprises par le chant.",
         "believed_content": {
@@ -745,8 +746,8 @@
   "forbidden_belief": {
     "name_fr": "La Parenté",
     "name_en": "The Kinship",
-    "relation_to_due": "Le Dû poussé à son terme : le créancier a toujours été le même, et l'on doit aux dragons parce qu'on est de leur sang.",
-    "knowledge": "Des inscriptions que nul ne lit couvrent certaines roches du Haut-Sel.",
+    "relation_to_due": "ce qu'on doit poussé à son terme : le créancier a toujours été le même, et l'on doit aux dragons parce qu'on est de leur sang.",
+    "knowledge": "Des inscriptions que nul ne lit couvrent certaines roches de Kessar.",
     "believed_content": {
       "type": "foi",
       "text": "Humains et dragons furent parents. La proposition porte sur le passé : elle n'annonce personne."
@@ -786,37 +787,37 @@
         "description": "Leur activité principale est de relever les inscriptions pour les déchiffrer. Ils chercheront à examiner Grail avant de le vénérer."
       }
     ],
-    "repression": "Kessar la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
+    "repression": "La Compagnie la pourchasse parce qu'elle interdirait de creuser ; les Couseurs parce qu'elle contredit leur récit. Tous deux la craignent parce qu'elle pourrait être prouvée.",
     "true_status": "Vraie en partie, fausse sur un point important : voir 13-secrets.json."
   },
   "beliefs_about_grail": [
     {
-      "who": "Kessar",
+      "who": "La Compagnie",
       "believed": "Il est un gisement qui marche.",
       "confirmed_or_refuted_by": "Qu'on puisse ou non extraire quelque chose de lui."
     },
     {
-      "who": "Les Couseurs (le Raccord)",
+      "who": "Les Couseurs (l'Église de Miellane)",
       "believed": "Il est une déchirure de plus.",
       "confirmed_or_refuted_by": "Qu'il tienne ou rompe sa parole."
     },
     {
-      "who": "Les Perchés",
+      "who": "Les Setariens",
       "believed": "Il porte ce qui doit rester à la cime.",
-      "confirmed_or_refuted_by": "Ce que fait le Nimbe en sa présence."
+      "confirmed_or_refuted_by": "Ce que fait le Tesk en sa présence."
     },
     {
-      "who": "Les Marégens",
+      "who": "Les Ildrois",
       "believed": "Il est une dette que quelqu'un devra payer.",
       "confirmed_or_refuted_by": "Ce que la mer rend ou reprend sur son passage."
     },
     {
-      "who": "Les Givrins",
+      "who": "Les Volnarais",
       "believed": "Il peut rompre la Trêve.",
       "confirmed_or_refuted_by": "Ce que fait la glace quand il approche."
     },
     {
-      "who": "Les Saliers",
+      "who": "Les Kessariens",
       "believed": "Il est la dette de l'Endormi qui revient.",
       "confirmed_or_refuted_by": "Ce que deviennent les sources sur son passage."
     },
@@ -832,7 +833,7 @@
     }
   ],
   "cultural_frictions": [
-    "Kessar exporte la Mesure : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
+    "La Compagnie exporte la doctrine de la Compagnie : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
     "Les deux obédiences des Couseurs se disputent les paroisses des lacs.",
     "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues."
   ]

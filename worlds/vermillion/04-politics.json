@@ -2,23 +2,23 @@
   "layer": 4,
   "title": "Entités politiques",
   "status": "validated",
-  "balance_of_power": "Une puissance clairement en tête : la Kessar. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
+  "balance_of_power": "Une puissance clairement en tête : la la Compagnie. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
   "major_powers": [
     {
-      "entity_id": "kessar",
-      "entity_name": "Kessar",
+      "entity_id": "compagnie",
+      "entity_name": "La Compagnie de Kessar",
       "rank": "Hégémon",
-      "territory": "Tout le Haut-Sel, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Givrefeu, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
+      "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
       "population": "2,5 millions sur le plateau, 0,5 million sur la Côte des Os",
-      "capital": "Souffleterre, ville du rail et des fonderies, bâtie près des Souffleurs",
+      "capital": "Kessar-Haute, ville du rail et des fonderies, bâtie près des Souffleurs",
       "major_cities": [
         "Miroir (sel)",
         "Trois-Fours (fonderies)",
         "Hauteporte (tête de la Descente des Nuées)",
         "Port-Salin (Côte des Os)"
       ],
-      "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau saliers pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
-      "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de l'Ambre.",
+      "origin": "Compagnie fondée il y a quarante-cinq ans par des financiers ambrins et des maîtres de l'eau kessariens pour exploiter la pierre rouge. Elle a racheté ou soumis les anciennes seigneuries du plateau en vingt-cinq ans et s'est donné les attributs d'un État.",
+      "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Miellane.",
       "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
       "internal_factions": [
         {
@@ -43,17 +43,17 @@
           {
             "priority": "securiser_de_nouvelles_terres_vives",
             "rank": 1,
-            "notes": "Question de survie à vingt ou trente ans. Cibles : le gisement rouge enfoui sous la calotte de Givrefeu, Tête-Ardente sur le Sillage, le Trône-Fumant."
+            "notes": "Question de survie à vingt ou trente ans. Cibles : le gisement rouge enfoui sous la calotte de Volnar, Tête-Ardente sur le Sillage, le Trône-Fumant."
           },
           {
             "priority": "tenir_les_routes_du_grain",
             "rank": 2,
-            "notes": "Descente des Nuées, Estrans, Seuil."
+            "notes": "Descente des Nuées, Ildre, Seuil."
           },
           {
             "priority": "etendre_le_rail_hors_du_plateau",
             "rank": 3,
-            "notes": "La Voie Neuve est une tête de pont sur Deux-Rives."
+            "notes": "La Voie Neuve est une tête de pont sur Velmane."
           }
         ],
         "resource_constraints": {
@@ -101,34 +101,34 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "ambre",
+            "toward": "miellane",
             "stance": "creancier_dominant",
             "basis": "Dette, rail, origine commune des capitaux",
-            "would_shift_if": "L'Ambre répudie sa dette ou ferme le Seuil."
+            "would_shift_if": "La République de Miellane répudie sa dette ou ferme le Seuil."
           },
           {
-            "toward": "cordee",
+            "toward": "setar",
             "stance": "hostile_contenu",
             "basis": "Prise du haut de la Descente il y a vingt-cinq ans",
             "would_shift_if": "Les clans s'unissent pour couper la route."
           },
           {
-            "toward": "sondeurs",
+            "toward": "pilotes_ildre",
             "stance": "client_exaspere",
             "basis": "Paie le passage du grain",
-            "would_shift_if": "Elle trouve une route qui évite les Estrans."
+            "would_shift_if": "Elle trouve une route qui évite Ildre."
           },
           {
-            "toward": "trois_lames",
+            "toward": "trois_maisons",
             "stance": "acheteur_mefiant",
             "basis": "A besoin de leur fer",
             "would_shift_if": "Une maison accepte le rail sur ses terres."
           },
           {
-            "toward": "fermes_franches",
+            "toward": "dit_volnar",
             "stance": "predateur_patient",
-            "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Sérac vivant",
-            "would_shift_if": "Les Fermes Franches trouvent un protecteur."
+            "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Vask vivant",
+            "would_shift_if": "Le Dit de Volnar trouvent un protecteur."
           },
           {
             "toward": "bordee",
@@ -147,15 +147,16 @@
             "response": "Fuite en avant : saisie ouverte de terres vives."
           }
         ]
-      }
+      },
+      "short_name": "la Compagnie"
     },
     {
-      "entity_id": "ambre",
-      "entity_name": "L'Ambre",
+      "entity_id": "miellane",
+      "entity_name": "La République de Miellane",
       "rank": "Seconde puissance, endettée",
       "territory": "Rive d'Ambre, rive ouest des Sept Miroirs, côte ouest de la mer Fendue, le Seuil (depuis douze ans).",
       "population": "7,5 millions, plus environ 4,5 millions de Lacustres sous sa protection",
-      "capital": "Miellane, sur l'estuaire de l'Ambre",
+      "capital": "Miellane, sur l'estuaire de la République de Miellane",
       "major_cities": [
         "Chenaie (arsenaux)",
         "Seuil-Neuf (transbordement)",
@@ -163,15 +164,15 @@
       ],
       "origin": "Alliance de villes marchandes unies il y a trois siècles contre les seigneurs de la rive d'en face.",
       "what_holds_it_together": "Le commerce, le droit des contrats, la flotte.",
-      "what_threatens_it": "Sa dette envers Kessar, l'épuisement de ses chênaies, une armée de mercenaires.",
+      "what_threatens_it": "Sa dette envers la Compagnie, l'épuisement de ses chênaies, une armée de mercenaires.",
       "internal_factions": [
         {
           "name": "Banc des Armateurs",
-          "description": "Veulent la mer libre et la fin des péages marégens."
+          "description": "Veulent la mer libre et la fin des péages ildroiss."
         },
         {
           "name": "Banc des Changeurs",
-          "description": "Liés à Kessar ; défendent le rail et la dette."
+          "description": "Liés à la Compagnie ; défendent le rail et la dette."
         },
         {
           "name": "Banc des Laboureurs",
@@ -188,12 +189,12 @@
           {
             "priority": "desserrer_la_dette",
             "rank": 2,
-            "notes": "Sans rompre avec Kessar."
+            "notes": "Sans rompre avec la Compagnie."
           },
           {
             "priority": "trouver_du_bois",
             "rank": 3,
-            "notes": "Mille Piliers ou nord de Deux-Rives."
+            "notes": "Setar ou nord de Velmane."
           }
         ],
         "resource_constraints": {
@@ -211,7 +212,7 @@
             "pierre rouge"
           ],
           "desperate": [
-            "crédit si Kessar le coupe"
+            "crédit si la Compagnie le coupe"
           ]
         },
         "internal_pressures": [
@@ -219,7 +220,7 @@
             "pressure": "dette",
             "severity": "high",
             "description": "Les intérêts absorbent un quart des recettes.",
-            "breaking_point": "Si Kessar exige le Seuil en gage, le sénat se déchire."
+            "breaking_point": "Si la Compagnie exige le Seuil en gage, le sénat se déchire."
           }
         ],
         "decision_tendencies": {
@@ -232,41 +233,41 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "debiteur_inquiet",
             "basis": "Dette et rail",
             "would_shift_if": "Une autre source de crédit ou de pierre rouge apparaît."
           },
           {
-            "toward": "trois_lames",
+            "toward": "trois_maisons",
             "stance": "rival_hereditaire",
             "basis": "Lacs, Seuil",
             "would_shift_if": "Une maison trahit les deux autres."
           },
           {
-            "toward": "sondeurs",
+            "toward": "pilotes_ildre",
             "stance": "plaideur",
             "basis": "Péages",
             "would_shift_if": "Les péages baissent."
           },
           {
-            "toward": "fermes_franches",
+            "toward": "dit_volnar",
             "stance": "exploitant",
             "basis": "Baleiniers sur la côte sud",
-            "would_shift_if": "Kessar y prend tout."
+            "would_shift_if": "La Compagnie y prend tout."
           }
         ],
         "breaking_points": [
           {
             "condition": "Perte du Seuil",
-            "response": "Mobilisation générale, appel à Kessar quel qu'en soit le prix."
+            "response": "Mobilisation générale, appel à la Compagnie quel qu'en soit le prix."
           }
         ]
       }
     },
     {
-      "entity_id": "trois_lames",
-      "entity_name": "Les Trois Lames",
+      "entity_id": "trois_maisons",
+      "entity_name": "Les Trois Maisons",
       "rank": "Puissance militaire divisée",
       "territory": "Rive Haute, rive est des Sept Miroirs, côte est de la mer Fendue, les Dents.",
       "population": "4,5 millions, plus environ 4,5 millions de Lacustres sous leur protection",
@@ -276,12 +277,12 @@
         "Corvelande (siège de Corvaine)",
         "Roc-aux-Dents (siège d'Estoc)"
       ],
-      "origin": "Anciens capitaines d'un royaume de Deux-Rives disparu, restés maîtres de leurs terres.",
+      "origin": "Anciens capitaines d'un royaume de Velmane disparu, restés maîtres de leurs terres.",
       "houses": [
         {
           "name": "Ferrande",
           "domain": "Nord, mines et forges",
-          "character": "Riche en fer, pauvre en tout le reste. Vend ses rails à Kessar et s'en méfie.",
+          "character": "Riche en fer, pauvre en tout le reste. Vend ses rails à la Compagnie et s'en méfie.",
           "heir": "Une fille, héritière désignée par l'Épreuve."
         },
         {
@@ -297,8 +298,8 @@
           "heir": "Une fille, héritière désignée par l'Épreuve."
         }
       ],
-      "what_holds_it_together": "La haine de l'Ambre, le droit de défi, les mariages.",
-      "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec Kessar.",
+      "what_holds_it_together": "La haine de la République de Miellane, le droit de défi, les mariages.",
+      "what_threatens_it": "Rivalité des trois héritières, pauvreté en numéraire, tentation de chaque maison de traiter seule avec la Compagnie.",
       "reactive_profile": {
         "strategic_priorities": [
           {
@@ -309,7 +310,7 @@
           {
             "priority": "empecher_le_rail_sur_la_rive",
             "rank": 2,
-            "notes": "Le rail rendrait la cavalerie inutile et l'Ambre invulnérable."
+            "notes": "Le rail rendrait la cavalerie inutile et la République de Miellane invulnérable."
           },
           {
             "priority": "prevaloir_sur_les_deux_autres_maisons",
@@ -350,16 +351,16 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "ambre",
+            "toward": "miellane",
             "stance": "ennemi",
             "basis": "Lacs, Seuil",
             "would_shift_if": "Restitution du Seuil."
           },
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "fournisseur_hostile",
             "basis": "Vendent le fer, refusent le rail",
-            "would_shift_if": "Kessar arme l'Ambre."
+            "would_shift_if": "La Compagnie arme la République de Miellane."
           },
           {
             "toward": "bordee",
@@ -377,20 +378,20 @@
       }
     },
     {
-      "entity_id": "cordee",
-      "entity_name": "La Cordée",
+      "entity_id": "setar",
+      "entity_name": "Setar",
       "rank": "Puissance défensive",
-      "territory": "Les Mille Piliers et le delta de la Sourde.",
+      "territory": "Setar et le delta de la Sourde.",
       "population": "5 millions",
-      "capital": "Aucune. Le Grand Nœud se tient chaque année à Pont-Mère, cité bâtie sur neuf piliers reliés.",
+      "capital": "Aucune. Le Grand Nœud se tient chaque année à Setar, cité bâtie sur neuf piliers reliés.",
       "major_cities": [
-        "Pont-Mère",
+        "Setar",
         "Cime-aux-Tambours",
         "Basse-Sourde (port du delta)"
       ],
       "origin": "Réseau d'alliances entre clans, tissé pont après pont depuis des siècles, sans acte de fondation.",
       "what_holds_it_together": "Les ponts : chaque alliance est un ouvrage qu'il faut entretenir à deux.",
-      "what_threatens_it": "L'argent de Kessar, qui achète des clans un par un ; le mépris des Susurs, dont dépend sa messagerie.",
+      "what_threatens_it": "L'argent de la Compagnie, qui achète des clans un par un ; le mépris des Susurs, dont dépend sa messagerie.",
       "internal_factions": [
         {
           "name": "Clans du Haut",
@@ -416,7 +417,7 @@
           {
             "priority": "vendre_le_bois_cher",
             "rank": 3,
-            "notes": "Kessar, Sondeurs et Ambre en ont tous besoin."
+            "notes": "La Compagnie, Pilotes d'Ildre et Ambre en ont tous besoin."
           }
         ],
         "resource_constraints": {
@@ -440,7 +441,7 @@
           {
             "pressure": "clans_achetes",
             "severity": "medium",
-            "description": "Plusieurs clans du Haut touchent une rente de Kessar.",
+            "description": "Plusieurs clans du Haut touchent une rente de la Compagnie.",
             "breaking_point": "Si l'un d'eux laisse passer des troupes, les ponts sont coupés par dizaines."
           }
         ],
@@ -454,13 +455,13 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "hostile",
             "basis": "Descente des Nuées",
             "would_shift_if": "Restitution ou partage du péage."
           },
           {
-            "toward": "sondeurs",
+            "toward": "pilotes_ildre",
             "stance": "partenaire",
             "basis": "Bois contre sel et transport",
             "would_shift_if": "Hausse des péages du delta."
@@ -475,10 +476,10 @@
       }
     },
     {
-      "entity_id": "sondeurs",
-      "entity_name": "Les Sondeurs",
+      "entity_id": "pilotes_ildre",
+      "entity_name": "Les Pilotes d'Ildre",
       "rank": "Petite puissance de passage",
-      "territory": "Les Estrans et leurs Rocs, la Gorge, les Dormantes.",
+      "territory": "Ildre et leurs Rocs, la Gorge, les Dormantes.",
       "population": "1,8 million",
       "capital": "Hautroc, le plus grand rocher toujours émergé",
       "major_cities": [
@@ -488,13 +489,13 @@
       ],
       "origin": "Corporation de pilotes devenue gouvernement, faute de tout autre pouvoir sur une terre qui disparaît deux fois par jour.",
       "what_holds_it_together": "Le secret des Veines et le monopole du pilotage.",
-      "what_threatens_it": "La saison rouge qui s'allonge, le manque de bois, le projet de Kessar de se passer d'elle.",
+      "what_threatens_it": "La saison rouge qui s'allonge, le manque de bois, le projet de la Compagnie de se passer d'elle.",
       "reactive_profile": {
         "strategic_priorities": [
           {
             "priority": "garder_le_secret_des_veines",
             "rank": 1,
-            "notes": "Sans lui, les Sondeurs ne sont rien."
+            "notes": "Sans lui, les Pilotes d'Ildre ne sont rien."
           },
           {
             "priority": "nourrir_les_fermes",
@@ -529,7 +530,7 @@
             "pressure": "soudure_de_saison_rouge",
             "severity": "medium",
             "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
-            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Sondeurs perdent leurs équipages."
+            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et les Pilotes d'Ildre perdent leurs équipages."
           }
         ],
         "decision_tendencies": {
@@ -542,22 +543,22 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "fournisseur_menace",
             "basis": "Passage du grain",
-            "would_shift_if": "Kessar cherche à cartographier les Veines."
+            "would_shift_if": "La Compagnie cherche à cartographier les Veines."
           },
           {
-            "toward": "ambre",
+            "toward": "miellane",
             "stance": "plaideur_adverse",
             "basis": "Péages",
-            "would_shift_if": "L'Ambre garantit le bois."
+            "would_shift_if": "La République de Miellane garantit le bois."
           },
           {
             "toward": "bordee",
             "stance": "cousins_embarrassants",
-            "basis": "Beaucoup de gens du Sillage sont d'anciens Marégens",
-            "would_shift_if": "Les pirates frappent dans les Estrans."
+            "basis": "Beaucoup de gens du Sillage sont d'anciens Ildrois",
+            "would_shift_if": "Les pirates frappent dans Ildre."
           }
         ],
         "breaking_points": [
@@ -571,13 +572,13 @@
   ],
   "free_lands": [
     {
-      "entity_id": "fermes_franches",
-      "entity_name": "Les Fermes Franches",
+      "entity_id": "dit_volnar",
+      "entity_name": "Le Dit de Volnar",
       "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
-      "territory": "Côtes sud et est de Givrefeu, les Chaudières.",
+      "territory": "Côtes sud et est de Volnar, les Chaudières.",
       "population": "0,4 million",
       "seat": "Le Champ du Dit, plaine d'assemblée dans la plus grande des Chaudières. Port principal : Suie-Havre.",
-      "threat": "Depuis cinq ans, concessions de Kessar et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Téphra, plus riches que celles du Haut-Sel ; pour les atteindre, il faut percer la glace d'un Sérac vivant.",
+      "threat": "Depuis cinq ans, concessions de la Compagnie et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
       "reactive_profile": {
         "strategic_priorities": [
           {
@@ -619,7 +620,7 @@
             "pressure": "fermiers_qui_vendent",
             "severity": "high",
             "description": "Chaque concession signée divise l'assemblée.",
-            "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Givrins chassent les étrangers par les armes."
+            "breaking_point": "Si un dragon s'éveille à cause d'une mine, les Volnarais chassent les étrangers par les armes."
           }
         ],
         "decision_tendencies": {
@@ -632,13 +633,13 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "mefiance_croissante",
             "basis": "Concessions",
             "would_shift_if": "Une mine provoque une catastrophe."
           },
           {
-            "toward": "ambre",
+            "toward": "miellane",
             "stance": "client_force",
             "basis": "Achètent son grain",
             "would_shift_if": "Un autre fournisseur."
@@ -657,9 +658,9 @@
       "entity_name": "La Bordée",
       "status": "Terre libre de capitaines pirates et de leurs îles, menacée. Acteur à part entière.",
       "territory": "Les soixante îles du Sillage.",
-      "population": "0,8 million avec les Dormantes non tenues par les Sondeurs",
+      "population": "0,8 million avec les Dormantes non tenues par les Pilotes d'Ildre",
       "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
-      "threat": "Kessar veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
+      "threat": "La Compagnie veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
       "reactive_profile": {
         "strategic_priorities": [
           {
@@ -670,7 +671,7 @@
           {
             "priority": "vivre_des_prises",
             "rank": 2,
-            "notes": "Convois de Kessar d'abord."
+            "notes": "Convois de la Compagnie d'abord."
           },
           {
             "priority": "garder_tete_ardente",
@@ -698,7 +699,7 @@
           {
             "pressure": "capitaines_a_vendre",
             "severity": "medium",
-            "description": "Kessar offre des lettres de course.",
+            "description": "La Compagnie offre des lettres de course.",
             "breaking_point": "Si un tiers des capitaines accepte, la Bordée éclate."
           }
         ],
@@ -712,13 +713,13 @@
         },
         "relationship_dispositions": [
           {
-            "toward": "kessar",
+            "toward": "compagnie",
             "stance": "proie_et_ennemi",
             "basis": "Convois, Tête-Ardente",
             "would_shift_if": "Lettres de course généreuses."
           },
           {
-            "toward": "trois_lames",
+            "toward": "trois_maisons",
             "stance": "complice",
             "basis": "Maison Estoc",
             "would_shift_if": "Trahison d'Estoc."
@@ -726,7 +727,7 @@
         ],
         "breaking_points": [
           {
-            "condition": "Débarquement de Kessar à Tête-Ardente",
+            "condition": "Débarquement de la Compagnie à Tête-Ardente",
             "response": "Rassemblement de toute la flotte, alliance avec quiconque s'y oppose."
           }
         ]
@@ -736,37 +737,37 @@
   "contested_zones": [
     {
       "name": "Les Sept Miroirs",
-      "description": "Neuf millions de Lacustres. La frontière entre l'Ambre et les Trois Lames passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
+      "description": "Neuf millions de Lacustres. La frontière entre la République de Miellane et les Trois Maisons passe au milieu des lacs. Chaque commune de lac paie sa protection à la rive qui la tient. Cœur disputé du monde."
     },
     {
       "name": "Le Seuil",
-      "description": "Isthme acheté puis occupé par l'Ambre il y a douze ans, au détriment de Corvaine."
+      "description": "Isthme acheté puis occupé par la République de Miellane il y a douze ans, au détriment de Corvaine."
     },
     {
       "name": "La Descente des Nuées",
-      "description": "Le haut tenu par Kessar depuis vingt-cinq ans, le bas par les clans perchés."
+      "description": "Le haut tenu par la Compagnie depuis vingt-cinq ans, le bas par les clans setariens."
     }
   ],
   "recent_territorial_changes": [
     {
       "years_ago": 25,
-      "event": "Kessar prend le haut de la Descente des Nuées aux clans perchés."
+      "event": "La Compagnie prend le haut de la Descente des Nuées aux clans setariens."
     },
     {
       "years_ago": 20,
-      "event": "Kessar achève la soumission des seigneuries du Haut-Sel."
+      "event": "La Compagnie achève la soumission des seigneuries de Kessar."
     },
     {
       "years_ago": 12,
-      "event": "L'Ambre achète puis occupe le Seuil."
+      "event": "La République de Miellane achète puis occupe le Seuil."
     },
     {
       "years_ago": 5,
-      "event": "Premières concessions de Kessar et stations ambrines sur la côte sud de Givrefeu."
+      "event": "Premières concessions de la Compagnie et stations ambrines sur la côte sud de Volnar."
     },
     {
       "years_ago": 2,
-      "event": "Kessar obtient de l'Ambre la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
+      "event": "La Compagnie obtient de la République de Miellane la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
     }
   ]
 }

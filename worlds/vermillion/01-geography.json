@@ -3,10 +3,10 @@
   "title": "Monde physique",
   "status": "validated",
   "world_overview": {
-    "known_world": "Trois continents (Ostrane, Deux-Rives, Givrefeu) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, les Estrans. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
+    "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Ildre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
     "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
-    "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir des Estrans.",
-    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Deux-Rives est déchirée par un rift jeune orienté nord-sud. Givrefeu est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Les Estrans sont un plateau continental ennoyé."
+    "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir d'Ildre.",
+    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Ildre sont un plateau continental ennoyé."
   },
   "dragon_rule": {
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -24,27 +24,27 @@
     "draconic_only": [
       {
         "event": "Pluie de lave",
-        "dragon": "Téphra",
+        "dragon": "Kuln",
         "description": "Projection de roche fondue sur des dizaines de kilomètres, hors de toute éruption."
       },
       {
         "event": "Comètes de glace",
-        "dragon": "Sérac",
+        "dragon": "Vask",
         "description": "Blocs de glace précipités depuis la haute altitude, en salves."
       },
       {
         "event": "Secousses franches",
-        "dragon": "Horst",
+        "dragon": "Immel",
         "description": "Séismes brefs, peu profonds et très localisés, y compris sur un sol géologiquement stable."
       },
       {
         "event": "Orages secs",
-        "dragon": "Nimbe",
+        "dragon": "Tesk",
         "description": "Foudre sans pluie, en nappes, qui embrase la végétation et aveugle les montures volantes."
       },
       {
         "event": "Trombes en meute",
-        "dragon": "Hadal",
+        "dragon": "Alve",
         "description": "Groupes de trombes marines qui se déplacent contre le vent."
       }
     ],
@@ -57,8 +57,8 @@
       "climate_zones": [
         "désert côtier de brouillard (côte ouest, courant froid)",
         "haute montagne",
-        "plateau froid et sec d'altitude (Haut-Sel)",
-        "tropical humide à mousson (Mille Piliers)",
+        "plateau froid et sec d'altitude (Kessar)",
+        "tropical humide à mousson (Setar)",
         "subtropical (nord)"
       ],
       "mountain_ranges": [
@@ -69,7 +69,7 @@
           "key_passes": [
             {
               "name": "La Brèche aux Salines",
-              "strategic_value": "3 900 m. Seul accès praticable entre les ports de la côte ouest et le Haut-Sel ; débouché du sel et des minerais vers l'océan."
+              "strategic_value": "3 900 m. Seul accès praticable entre les ports de la côte ouest et Kessar ; débouché du sel et des minerais vers l'océan."
             },
             {
               "name": "Le Pas du Condamné",
@@ -80,12 +80,12 @@
         },
         {
           "name": "Cordillère du Levant",
-          "description": "Chaîne plissée plus ancienne, 4 000 à 5 500 m, qui borde le Haut-Sel à l'est. Son versant est capte les alizés et alimente les fleuves des Mille Piliers. Glaciers tropicaux au-dessus de 5 000 m.",
+          "description": "Chaîne plissée plus ancienne, 4 000 à 5 500 m, qui borde Kessar à l'est. Son versant est capte les alizés et alimente les fleuves de Setar. Glaciers tropicaux au-dessus de 5 000 m.",
           "length": "2 400 km",
           "key_passes": [
             {
               "name": "La Descente des Nuées",
-              "strategic_value": "4 100 m. Unique route carrossable du plateau vers les Mille Piliers : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer des Estrans."
+              "strategic_value": "4 100 m. Unique route carrossable du plateau vers Setar : 3 500 m de dénivelé en 80 km, dans la forêt de nuages. Verrou du commerce entre l'intérieur et la mer d'Ildre."
             },
             {
               "name": "La Porte Basse",
@@ -99,7 +99,7 @@
         {
           "name": "La Sourde",
           "source": "Glaciers de la Cordillère du Levant",
-          "mouth": "Delta sur la mer des Estrans",
+          "mouth": "Delta sur la mer d'Ildre",
           "length": "1 300 km",
           "tributaries": [
             "la Vrille",
@@ -117,32 +117,32 @@
           "tributaries": [],
           "settlements_on_river": [],
           "navigable": false,
-          "economic_importance": "Seule eau douce pérenne du Haut-Sel. Qui tient ses rives tient le plateau."
+          "economic_importance": "Seule eau douce pérenne de Kessar. Qui tient ses rives tient le plateau."
         }
       ],
       "biomes": [
-        "Haut-Sel : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
-        "Mille Piliers : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
+        "Kessar : plateau à 3 700 m, 1 500 km sur 500. Lacs salés (le Miroir-Blanc, 12 000 km²), champs de geysers, herbe rase, air mince. Bassin fermé, aucune rivière n'en sort.",
+        "Setar : karst à tours sur 1 100 km le long du versant est. Piliers de 100 à 400 m, gouffres de jungle, rivières souterraines, grottes géantes. Forêt de nuages sur les pentes hautes.",
         "Côte des Os : désert de brouillard sur la côte ouest, large de 50 à 150 km, sans pluie mais noyé de brume marine.",
-        "Mangroves du delta de la Sourde, à la limite des Estrans."
+        "Mangroves du delta de la Sourde, à la limite d'Ildre."
       ],
       "natural_hazards": [
         "éruptions de la Cordillère du Couchant",
         "séismes de subduction et raz-de-marée sur la côte ouest",
-        "glissements de terrain et crues éclair dans les Mille Piliers en saison des pluies",
+        "glissements de terrain et crues éclair dans Setar en saison des pluies",
         "effondrements de gouffres",
-        "mal des hauteurs et froid nocturne sur le Haut-Sel",
+        "mal des hauteurs et froid nocturne sur Kessar",
         "inondation en pellicule des lacs salés en saison humide"
       ],
       "notable_features": [
         "Le Miroir-Blanc : en saison humide, quelques centimètres d'eau transforment le lac salé en miroir parfait ; l'horizon disparaît et les convois se perdent.",
-        "Les Souffleurs : champ de 300 geysers au centre du Haut-Sel, source d'eau chaude et de vapeur.",
+        "Les Souffleurs : champ de 300 geysers au centre de Kessar, source d'eau chaude et de vapeur.",
         "La Nuit de la Sourde : 200 km de cours souterrain, avec des salles assez vastes pour abriter une ville.",
         "Les Courants-Montants : ascendances puissantes et régulières le long de la Cordillère du Levant, route naturelle des montures volantes."
       ]
     },
     {
-      "name": "Deux-Rives",
+      "name": "Velmane",
       "area_description": "Continent de l'est, tempéré, 2 800 km du nord au sud (25° à 55° N) sur 1 500 km de large, fendu dans sa longueur par un rift. La moitié ouest est la Rive d'Ambre, la moitié est la Rive Haute.",
       "climate_zones": [
         "tempéré océanique (Rive d'Ambre)",
@@ -157,7 +157,7 @@
           "length": "2 300 km de chaque côté",
           "key_passes": [
             {
-              "name": "Les Marches de l'Ambre",
+              "name": "Les Marches de la République de Miellane",
               "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
             },
             {
@@ -182,9 +182,9 @@
           "economic_importance": "Relie les sept lacs entre eux. Navigable de lac en lac sauf trois chutes, contournées par portage. Artère du grenier du monde."
         },
         {
-          "name": "L'Ambre",
+          "name": "La République de Miellane",
           "source": "Collines de la Rive d'Ambre",
-          "mouth": "Mer des Estrans, par un estuaire à mascaret",
+          "mouth": "Mer d'Ildre, par un estuaire à mascaret",
           "length": "900 km",
           "tributaries": [
             "la Miellée",
@@ -207,7 +207,7 @@
         "éruptions des volcans des Lèvres",
         "dégazages mortels de certains lacs profonds",
         "tempêtes d'hiver encaissées dans la mer Fendue",
-        "mascaret de l'Ambre"
+        "mascaret de la République de Miellane"
       ],
       "notable_features": [
         "Le Seuil : isthme de transbordement entre lacs et mer.",
@@ -217,7 +217,7 @@
       ]
     },
     {
-      "name": "Givrefeu",
+      "name": "Volnar",
       "area_description": "Île-continent du nord, 1 500 km sur 900, entre 58° et 72° N, posée sur la dorsale de l'océan.",
       "climate_zones": [
         "subpolaire océanique (côtes sud)",
@@ -259,7 +259,7 @@
       "natural_hazards": [
         "crues glaciaires soudaines quand un volcan s'éveille sous la glace : on les entend venir et la vallée a le temps de monter, les granges et les ponts non",
         "éruptions sous-glaciaires et nuages de cendres",
-        "avalanches de neige et de séracs",
+        "avalanches de neige et de vasks",
         "crevasses",
         "nuit polaire de trois mois",
         "blizzards"
@@ -275,19 +275,19 @@
   "oceans_and_seas": [
     {
       "name": "La Vermeille",
-      "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Givrefeu, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
+      "description": "Océan unique. Courant froid le long de la côte ouest d'Ostrane, courant chaud remontant vers Volnar, qui garde ses côtes sud libres de glace. Floraison rouge en fin d'été."
     },
     {
-      "name": "Mer des Estrans",
-      "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Deux-Rives, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
+      "name": "Mer d'Ildre",
+      "description": "Plateau continental ennoyé de 1 200 km sur 1 000, entre Ostrane et Velmane, ouvert en entonnoir vers le sud. Profondeur rarement supérieure à 40 m. Marnage de 12 à 15 m. À marée basse émergent des plaines de sable de plusieurs milliers de km² ; à marée haute, seuls restent les rochers (les Rocs) et les bancs les plus hauts. Chenaux profonds et mouvants (les Veines). Au nord, l'entonnoir se referme sur le Haut-Fond du Nord, un dédale de bancs que seuls les bateaux à fond plat franchissent, à pleine mer et avec un pilote."
     },
     {
       "name": "Mer Fendue",
-      "description": "Bras de mer du rift de Deux-Rives, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."
+      "description": "Bras de mer du rift de Velmane, 900 km sur 60, profond de 2 000 m, entre deux falaises. Ouvert au sud sur la Vermeille par les Dents, passe de 18 km semée d'écueils."
     },
     {
       "name": "Mer de Verre",
-      "description": "Mer polaire au nord de Givrefeu, prise par la banquise huit mois par an."
+      "description": "Mer polaire au nord de Volnar, prise par la banquise huit mois par an."
     }
   ],
   "archipelagos": [
@@ -297,16 +297,16 @@
     },
     {
       "name": "Les Dormantes",
-      "description": "Environ 200 atolls coralliens au sud des Estrans. Lagons, passes étroites, aucune eau douce hors la pluie."
+      "description": "Environ 200 atolls coralliens au sud d'Ildre. Lagons, passes étroites, aucune eau douce hors la pluie."
     },
     {
       "name": "Les Esquilles",
-      "description": "Chapelet d'écueils et d'îlots basaltiques au large de Givrefeu, noyés de brume, colonies d'oiseaux et de phoques."
+      "description": "Chapelet d'écueils et d'îlots basaltiques au large de Volnar, noyés de brume, colonies d'oiseaux et de phoques."
     }
   ],
   "strategic_chokepoints": [
     {
-      "name": "Le Seuil (Deux-Rives)",
+      "name": "Le Seuil (Velmane)",
       "value": "Isthme de 40 km entre les lacs et la mer Fendue ; tout le grain des Sept Miroirs y transite."
     },
     {
@@ -315,33 +315,33 @@
     },
     {
       "name": "La Descente des Nuées (Ostrane)",
-      "value": "Seule route carrossable entre le Haut-Sel et les Mille Piliers."
+      "value": "Seule route carrossable entre Kessar et Setar."
     },
     {
       "name": "La Brèche aux Salines (Ostrane)",
-      "value": "Seul accès du Haut-Sel à l'océan ouest."
+      "value": "Seul accès de Kessar à l'océan ouest."
     },
     {
-      "name": "Les Veines des Estrans",
+      "name": "Les Veines d'Ildre",
       "value": "Chenaux profonds qui restent navigables à marée basse ; leur tracé change et leur connaissance vaut une fortune."
     },
     {
       "name": "La Gorge",
-      "value": "Ouverture sud de l'entonnoir des Estrans, 300 km entre Ostrane et Deux-Rives, où le flot entre et sort."
+      "value": "Ouverture sud de l'entonnoir d'Ildre, 300 km entre Ostrane et Velmane, où le flot entre et sort."
     },
     {
-      "name": "La Traverse de Suie (Givrefeu)",
+      "name": "La Traverse de Suie (Volnar)",
       "value": "Seule route terrestre à travers l'île."
     },
     {
       "name": "Le Haut-Fond du Nord",
-      "value": "Seul accès aux Estrans par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Givrefeu doivent transborder ou contourner Deux-Rives par le sud."
+      "value": "Seul accès à Ildre par le nord, praticable à pleine mer pour les fonds plats. Les navires de haute mer venant de Volnar doivent transborder ou contourner Velmane par le sud."
     }
   ],
-  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur les Mille Piliers et le sud des Estrans. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Givrefeu. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
+  "climate_overview": "Alizés d'est sous 30° N : ils arrosent le versant est d'Ostrane et laissent sa côte ouest sèche. Vents d'ouest au-delà de 35° N : ils arrosent la Rive d'Ambre et laissent la Rive Haute plus sèche. Mousson d'été sur Setar et le sud d'Ildre. Ouragans en fin d'été sur le Sillage et les Dormantes. Le courant chaud tempère le sud de Volnar. Le climat ferme des routes selon la saison sans jamais rendre une région inaccessible toute l'année.",
   "seasonal_patterns": [
     {
-      "region": "Haut-Sel",
+      "region": "Kessar",
       "seasons": [
         {
           "name": "Saison sèche",
@@ -362,7 +362,7 @@
       ]
     },
     {
-      "region": "Mille Piliers",
+      "region": "Setar",
       "seasons": [
         {
           "name": "Grandes pluies",
@@ -383,7 +383,7 @@
       ]
     },
     {
-      "region": "Estrans",
+      "region": "Ildre",
       "seasons": [
         {
           "name": "Mortes-eaux et vives-eaux",
@@ -412,7 +412,7 @@
       ]
     },
     {
-      "region": "Deux-Rives",
+      "region": "Velmane",
       "seasons": [
         {
           "name": "Printemps",
@@ -449,7 +449,7 @@
       ]
     },
     {
-      "region": "Givrefeu",
+      "region": "Volnar",
       "seasons": [
         {
           "name": "Longue nuit",
@@ -512,7 +512,7 @@
       {
         "species": "Laineux",
         "regions": [
-          "Haut-Sel"
+          "Kessar"
         ],
         "uses": "Bât, laine, viande ; supporte l'altitude et le sel.",
         "cultural_importance": "Mesure de la richesse sur le plateau."
@@ -520,7 +520,7 @@
       {
         "species": "Cheval",
         "regions": [
-          "Deux-Rives"
+          "Velmane"
         ],
         "uses": "Selle, trait, guerre.",
         "cultural_importance": "Marque de rang sur la Rive Haute."
@@ -537,7 +537,7 @@
       {
         "species": "Chèvre des piliers",
         "regions": [
-          "Mille Piliers"
+          "Setar"
         ],
         "uses": "Lait, viande ; grimpe partout.",
         "cultural_importance": "Dot traditionnelle."
@@ -545,7 +545,7 @@
       {
         "species": "Chien de traîneau",
         "regions": [
-          "Givrefeu"
+          "Volnar"
         ],
         "uses": "Traction, chasse, garde.",
         "cultural_importance": "Un attelage vaut une maison."
@@ -553,7 +553,7 @@
       {
         "species": "Cormoran de pêche",
         "regions": [
-          "Estrans",
+          "Ildre",
           "Dormantes"
         ],
         "uses": "Pêche.",
@@ -562,8 +562,8 @@
       {
         "species": "Vouivre dressée",
         "regions": [
-          "Mille Piliers",
-          "Haut-Sel",
+          "Setar",
+          "Kessar",
           "ponctuellement ailleurs"
         ],
         "uses": "Monture volante, messagerie, guerre.",
@@ -573,19 +573,19 @@
     "apex_predators": [
       {
         "species": "Ours des glaces",
-        "biome": "Côtes et banquise de Givrefeu",
+        "biome": "Côtes et banquise de Volnar",
         "threat_level": "Élevé",
         "behavior": "Solitaire, chasse l'homme sans crainte."
       },
       {
         "species": "Chat-brume",
-        "biome": "Forêt de nuages et gouffres des Mille Piliers",
+        "biome": "Forêt de nuages et gouffres de Setar",
         "threat_level": "Élevé",
         "behavior": "Félin grimpeur, embuscade depuis les parois."
       },
       {
         "species": "Requin-lame",
-        "biome": "Mer Fendue et Veines des Estrans",
+        "biome": "Mer Fendue et Veines d'Ildre",
         "threat_level": "Élevé",
         "behavior": "Suit le flot dans les chenaux, attaque les échoués."
       },
@@ -597,7 +597,7 @@
       },
       {
         "species": "Condor du sel",
-        "biome": "Haut-Sel",
+        "biome": "Kessar",
         "threat_level": "Faible pour l'homme valide",
         "behavior": "Charognard géant, suit les convois en difficulté."
       }
@@ -619,7 +619,7 @@
         "species": "Dragon vrai",
         "territory": "Plus de 200 km de rayon. Sept individus vivants dans tout le monde connu (voir 09-technology.json et 12-npcs.json).",
         "power_tier": "Rang 3",
-        "ecology": "Intelligent, très longue vie. Cinq espèces, chacune liée à un milieu et dotée d'un caractère : Téphra (braise, rancunier), Nimbe (orage, orgueilleux), Hadal (abysse, possessif), Horst (faille, intransigeant), Sérac (givre, scrupuleux). Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Vit plusieurs millénaires : les plus vieux ont connu l'Âge d'azur."
+        "ecology": "Intelligent, très longue vie. Cinq espèces, chacune liée à un milieu et dotée d'un caractère : Kuln (braise, rancunier), Tesk (orage, orgueilleux), Alve (abysse, possessif), Immel (faille, intransigeant), Vask (givre, scrupuleux). Cause unique des événements draconiques sur son territoire. Vouivres et drakes de son milieu gravitent autour de lui. Vit plusieurs millénaires : les plus vieux ont connu l'Âge d'azur."
       }
     ],
     "notable_fauna": [
@@ -630,18 +630,18 @@
       },
       {
         "species": "Baleine grise des hauts-fonds",
-        "description": "Vient mettre bas dans les Estrans ; s'échoue parfois à basse mer.",
-        "region": "Estrans"
+        "description": "Vient mettre bas dans Ildre ; s'échoue parfois à basse mer.",
+        "region": "Ildre"
       },
       {
         "species": "Crabe marcheur",
         "description": "Crabe géant des bancs, comestible, qui migre par milliers à marée basse.",
-        "region": "Estrans"
+        "region": "Ildre"
       },
       {
         "species": "Poisson aveugle de la Sourde",
         "description": "Indique aux guides les eaux respirables des galeries.",
-        "region": "Mille Piliers"
+        "region": "Setar"
       }
     ]
   }

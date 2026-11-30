@@ -40,7 +40,7 @@
       "physical": "1,40 m, très légers (25 à 30 kg), membrane entre les bras et les flancs, grandes oreilles, yeux faibles. Planent de paroi en paroi sur 100 à 200 m ; ne volent pas.",
       "lifespan": "Environ 45 ans",
       "innate_abilities": "Se repèrent au son dans le noir complet. Ouïe très fine. Éblouis par le plein jour.",
-      "habitat": "Grottes et gouffres des Mille Piliers, cours souterrain de la Sourde, falaises des Lèvres sur Deux-Rives.",
+      "habitat": "Grottes et gouffres de Setar, cours souterrain de la Sourde, falaises des Lèvres sur Velmane.",
       "society": "Colonies de quelques centaines, sans chef fixe : les décisions se prennent en chœur, à la voix. Mémoire collective chantée.",
       "food_building_humor_fear": "Mangent poissons aveugles, insectes, fruits de nuit, champignons de grotte. Ne bâtissent pas : aménagent corniches et filets. Humour fondé sur l'écho et les voix déformées. Craignent le feu en galerie et le plein midi.",
       "human_view": "Dits voleurs, porteurs de malheur, « âmes du fond ». Interdits de séjour sur les sommets à la nuit tombée. Pourtant payés comme messagers, guides et sondeurs de galeries, car eux seuls connaissent les routes souterraines.",
@@ -50,8 +50,8 @@
   ],
   "peoples": [
     {
-      "name": "Saliers",
-      "region": "Haut-Sel (Ostrane)",
+      "name": "Kessariens",
+      "region": "Kessar (Ostrane)",
       "population": "2,5 millions, dont environ 0,8 million de Poumons-courts",
       "identity": "Montagnards au souffle long, trapus, à la poitrine large. Bâtissent en blocs de sel et en brique crue. Mangent tubercules gelés-séchés, viande de laineux, infusion salée. Humour pince-sans-rire, plaisanteries sur les gens d'en bas qui s'évanouissent. Craignent la soif et la saison du miroir.",
       "misbeliefs": "Tiennent les gens d'en bas pour mous, à cause de l'air épais.",
@@ -69,39 +69,39 @@
       "literacy": "Moyenne ; forte dans les compagnies du rail."
     },
     {
-      "name": "Perchés",
-      "region": "Mille Piliers (Ostrane)",
+      "name": "Setariens",
+      "region": "Setar (Ostrane)",
       "population": "5 millions",
       "identity": "Un clan par pilier, des ponts de corde et des câbles entre voisins. Riz, épices, poisson de rivière, thé. Bâtissent en bois et bambou, en encorbellement au-dessus du vide. On s'insulte en criant d'un sommet à l'autre et l'écho fait partie de la blague. Le fond des gouffres est le pays des morts : on y descend les défunts, on n'en remonte rien.",
       "misbeliefs": "Pensent que les gens des terres plates n'ont pas d'équilibre, donc pas de parole.",
       "subgroups": [
         {
           "name": "Gens du delta",
-          "description": "Perchés descendus vivre dans les mangroves de la Sourde, pêcheurs et bateliers, regardés de haut."
+          "description": "Setariens descendus vivre dans les mangroves de la Sourde, pêcheurs et bateliers, regardés de haut."
         }
       ],
       "urbanization": "Faible : villages de sommet, quelques cités-ponts.",
       "literacy": "Faible ; cordelettes à nœuds pour les comptes."
     },
     {
-      "name": "Marégens",
-      "region": "Estrans",
+      "name": "Ildrois",
+      "region": "Ildre",
       "population": "1,8 million",
       "identity": "Comptent le temps en marées, non en jours. Seuls à être restés sur les lieux de l'ancienne plaine. Vivent sur les Rocs (rochers toujours émergés) et à bord de navires à fond plat. Coquillages, crabe marcheur, agneau de pré salé, algues. Bâtissent en bois importé et en os de baleine. Plaisantent sur les terriens noyés. Craignent le brouillard sur les bancs et la perte des tables de marée.",
       "misbeliefs": "Plaignent les continentaux, « prisonniers du sol », et les croient lents d'esprit.",
       "subgroups": [
         {
           "name": "Dormantins",
-          "description": "Marégens des atolls, plongeurs de perles."
+          "description": "Ildrois des atolls, plongeurs de perles."
         }
       ],
-      "diaspora": "Pilotes marégens dans tous les ports du monde.",
+      "diaspora": "Pilotes ildroiss dans tous les ports du monde.",
       "urbanization": "Forte : presque tous vivent dans les cités des Rocs ou à bord.",
       "literacy": "Forte chez les pilotes (tables, cartes) ; les cartes des Veines sont des secrets de famille."
     },
     {
-      "name": "Rivains",
-      "region": "Deux-Rives",
+      "name": "Velmanais",
+      "region": "Velmane",
       "population": "21 millions",
       "identity": "Le peuple le plus nombreux, une seule langue, trois visages régionaux.",
       "subgroups": [
@@ -129,8 +129,8 @@
       "literacy": "Forte chez les Ambrins, moyenne ailleurs."
     },
     {
-      "name": "Givrins",
-      "region": "Givrefeu",
+      "name": "Volnarais",
+      "region": "Volnar",
       "population": "0,4 million",
       "identity": "Fermes isolées dans les Chaudières, ports de pêche sur la côte sud. Poisson séché, mouton, pain de seigle importé. Maisons de tourbe et de bois flotté, chauffées par le sol. Récits appris par cœur, récités l'hiver. Litote permanente : « un peu de vent » désigne une tempête. Craignent le silence qui précède une crue.",
       "misbeliefs": "Tiennent tous les autres pour bavards et imprévoyants.",
@@ -149,7 +149,7 @@
     {
       "name": "Ports de la Côte des Os",
       "population": "0,5 million",
-      "description": "Comptoirs mêlés de Saliers, de Marégens et d'Ambrins."
+      "description": "Comptoirs mêlés de Kessariens, de Ildrois et d'Ambrins."
     }
   ],
   "languages": {
@@ -158,22 +158,22 @@
       {
         "name": "Branche ostranienne",
         "members": [
-          "salier",
+          "kessarien",
           "perché"
         ],
         "note": "Cousins éloignés, non intercompréhensibles."
       },
       {
-        "name": "Branche rivaine",
+        "name": "Branche velmanaise",
         "members": [
-          "rivain (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
-          "givrin (rameau isolé depuis huit siècles)"
+          "velmanais (parlers lacustre, ambrin, haut-rivien, intercompréhensibles)",
+          "volnarais (rameau isolé depuis huit siècles)"
         ]
       },
       {
         "name": "Branche marine",
         "members": [
-          "marégen",
+          "ildrois",
           "dormantin",
           "créole du Sillage"
         ],
@@ -184,32 +184,32 @@
       "eyrin",
       "susur"
     ],
-    "lingua_franca": "Le parler-de-flot, sabir marégen compris dans tous les ports.",
+    "lingua_franca": "Le parler-de-flot, sabir ildrois compris dans tous les ports.",
     "dead_languages": [
-      "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions du Haut-Sel. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
+      "Le parler de la plaine, dans son écriture ancienne : c'est la langue des inscriptions de Kessar. L'écriture s'est perdue avec la plaine, si bien que personne ne les lit plus. Leur contenu est en 13-secrets.json."
     ],
     "scripts": [
-      "Alphabet rivain (le plus répandu)",
-      "Signes de pilote marégens",
-      "Cordelettes à nœuds des Perchés",
-      "Entailles de sel des Saliers"
+      "Alphabet velmanais (le plus répandu)",
+      "Signes de pilote ildroiss",
+      "Cordelettes à nœuds des Setariens",
+      "Entailles de sel des Kessariens"
     ]
   },
   "migration_history": [
     {
       "name": "La Dernière Marée",
       "when": "An 0, il y a 1 247 ans",
-      "description": "La plaine basse des Estrans est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Marégens, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
+      "description": "La plaine basse d'Ildre est noyée. Ses survivants se dispersent et deviennent, en quelques siècles, les cinq peuples humains. Ceux qui restent sur l'eau sont les ancêtres des Ildrois, qui gardent seuls le souvenir de la plaine et des cartes de ses villes englouties."
     },
     {
       "name": "Prendre le Large",
       "when": "Il y a environ huit siècles",
-      "description": "En 440, des Rivains du nord refusent les mines du Royaume Entier, quittent Deux-Rives pour Givrefeu et deviennent les Givrins (voir 10-history.json)."
+      "description": "En 440, des Velmanais du nord refusent les mines du Royaume Entier, quittent Velmane pour Volnar et deviennent les Volnarais (voir 10-history.json)."
     },
     {
       "name": "La Montaison",
       "when": "Depuis quarante ans",
-      "description": "Le rail et la pierre rouge attirent sur le Haut-Sel des centaines de milliers de gens d'en bas, surtout des Rivains pauvres et des Perchés du delta. Bouleversement démographique majeur du présent."
+      "description": "Le rail et la pierre rouge attirent sur Kessar des centaines de milliers de gens d'en bas, surtout des Velmanais pauvres et des Setariens du delta. Bouleversement démographique majeur du présent."
     }
   ],
   "frictions": [
@@ -230,7 +230,7 @@
   "animal_folk": {
     "decision": "Tranché le 2026-11-30. Parti pris emprunté à Final Fantasy IX : des gens à tête et à pelage d'animal vivent parmi les humains, et personne n'explique jamais pourquoi.",
     "no_collective_name": "Ils n'ont aucun nom collectif, et c'est le cœur du parti pris : personne dans Vermillion ne les pense comme un groupe. Une forgeronne-taupe de Trois-Fours est une forgeronne. On dit son métier, jamais son espèce.",
-    "status": "Ce ne sont ni un sixième peuple ni une espèce au sens de la couche 3. Ils n'ont ni territoire, ni langue propre, ni place à part dans le Dû : ils appartiennent au peuple de la région où ils sont nés, en parlent la langue et en suivent les usages.",
+    "status": "Ce ne sont ni un sixième peuple ni une espèce au sens de la couche 3. Ils n'ont ni territoire, ni langue propre, ni place à part dans ce qu'on doit : ils appartiennent au peuple de la région où ils sont nés, en parlent la langue et en suivent les usages.",
     "proportion": "Environ un habitant sur vingt, partout, sans concentration régionale.",
     "examples": [
       "Une forgeronne-taupe, courte et myope, dans les ateliers de Trois-Fours",

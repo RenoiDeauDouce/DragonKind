@@ -39,23 +39,23 @@
       "former_name": "Le Livre fermé",
       "type": "economic",
       "severity": "critical",
-      "place": "Haut-Sel (Souffleterre, Trois-Fours, Trône-Fumant)",
-      "dragon": "Téphra du Trône-Fumant",
+      "place": "Kessar (Kessar-Haute, Trois-Fours, Trône-Fumant)",
+      "dragon": "Kuln du Trône-Fumant",
       "parties": [
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "group": "Les Douze Parts",
           "role": "defender",
           "motivation": "Gagner du temps pour ouvrir d'autres terres vives avant que le chiffre soit connu ; elles croient ainsi sauver l'emploi de tous."
         },
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "group": "Ingénieurs et Fraternités du rail",
           "role": "aggressor",
           "motivation": "Les mineurs ont le droit de savoir que leur gagne-pain s'épuise."
         },
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "group": "Maîtres de l'Eau",
           "role": "opportunist",
           "motivation": "Reprendre la main sur le plateau si la compagnie vacille."
@@ -63,10 +63,10 @@
       ],
       "root_causes": [
         "épuisement des terres mortes",
-        "dogme de la Mesure",
+        "dogme de la doctrine de la Compagnie",
         "dépendance de tout le monde à la pierre rouge"
       ],
-      "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que Kessar veut ouvrir.",
+      "current_state": "Le prix de l'éclat monte ; une expédition se prépare vers le Trône-Fumant, première terre vive que la Compagnie veut ouvrir.",
       "ticking_clock": {
         "description": "Le Jour du Bilan, à Mer-Rendue : le chiffre des réserves sera affiché, ou étouffé.",
         "timeline": "étapes",
@@ -75,23 +75,23 @@
       "stages": {
         "Larguer": "Grail voit le prix de l'éclat grimper et découvre que les galeries s'enfoncent de plus en plus loin.",
         "Tenir le cap": "Il aide à sortir le vrai chiffre, ou aide les Parts à le garder.",
-        "Essuyer le grain": "L'expédition du Trône-Fumant provoque le Téphra ; pluie de lave sur les cols.",
+        "Essuyer le grain": "L'expédition du Trône-Fumant provoque le Kuln ; pluie de lave sur les cols.",
         "Toucher terre": "Le Bilan est lu : la vérité éclate, ou le mensonge tient un an de plus."
       },
       "beliefs_at_stake": [
-        "Kessar : « il est un gisement qui marche »",
-        "Saliers : « il est la dette de l'Endormi qui revient »"
+        "La Compagnie : « il est un gisement qui marche »",
+        "Kessariens : « il est la dette de l'Endormi qui revient »"
       ],
       "possible_resolutions": [
         {
           "path": "Le chiffre est affiché",
           "likelihood": "selon le joueur",
-          "consequences": "Kessar affaiblie, mineurs alliés, les Parts ennemies déclarées."
+          "consequences": "La Compagnie affaiblie, mineurs alliés, les Parts ennemies déclarées."
         },
         {
           "path": "Le chiffre reste caché",
           "likelihood": "selon le joueur",
-          "consequences": "Kessar reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
+          "consequences": "La Compagnie reconnaissante et plus dangereuse ; l'expédition vers les terres vives s'accélère."
         }
       ]
     },
@@ -102,21 +102,21 @@
       "former_name": "La Longue Rouge",
       "type": "environmental",
       "severity": "rising",
-      "place": "Les Estrans (Hautroc, Gorge-Gardée, les Veines)",
-      "dragon": "Hadal des Veines",
+      "place": "Ildre (Hautroc, Gorge-Gardée, les Veines)",
+      "dragon": "Alve des Veines",
       "parties": [
         {
-          "entity_id": "sondeurs",
+          "entity_id": "pilotes_ildre",
           "role": "defender",
           "motivation": "Tenir les Rocs jusqu'à la fin de la saison rouge : doubler les péages ou fermer la Gorge."
         },
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "role": "aggressor",
           "motivation": "Le grain du plateau passe par la Gorge ; il lui faut ce passage ou les cartes des Veines."
         },
         {
-          "entity_id": "ambre",
+          "entity_id": "miellane",
           "role": "opportunist",
           "motivation": "Obtenir une baisse des péages en échange de bois."
         }
@@ -124,33 +124,33 @@
       "root_causes": [
         "allongement de la saison rouge",
         "pêche en déclin",
-        "dépendance du Haut-Sel au grain"
+        "dépendance de Kessar au grain"
       ],
       "current_state": "La mer rougit plus tôt que jamais ; les réserves des Rocs sont basses.",
       "ticking_clock": {
         "description": "Les vaches maigres de la saison rouge : poisson séché, prix doublés, humeur exécrable.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, Kessar tente de forcer le passage une seconde fois."
+        "outcome_if_unresolved": "La Gorge ferme, le plateau se met au pain sec et les galeries ferment, la Compagnie tente de forcer le passage une seconde fois."
       },
       "stages": {
-        "Larguer": "Grail arrive aux Estrans pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
+        "Larguer": "Grail arrive à Ildre pendant la Marche et tombe au milieu d'une empoignade pour un baril de salaison.",
         "Tenir le cap": "Il sert de messager, de voleur de cartes ou de pilote d'occasion.",
-        "Essuyer le grain": "Dans les Veines, il trouve le Hadal et comprend ce qui retient la mer rouge.",
+        "Essuyer le grain": "Dans les Veines, il trouve le Alve et comprend ce qui retient la mer rouge.",
         "Toucher terre": "La Gorge reste ouverte, ferme, ou change de mains."
       },
       "beliefs_at_stake": [
-        "Marégens : « il est une dette que quelqu'un devra payer »"
+        "Ildrois : « il est une dette que quelqu'un devra payer »"
       ],
       "possible_resolutions": [
         {
           "path": "La Gorge reste ouverte contre du bois et du grain",
           "likelihood": "selon le joueur",
-          "consequences": "Sondeurs alliés, Kessar apaisée."
+          "consequences": "Pilotes d'Ildre alliés, la Compagnie apaisée."
         },
         {
           "path": "Les cartes des Veines sont volées",
           "likelihood": "selon le joueur",
-          "consequences": "Les Sondeurs retirent leurs pilotes ; la mer devient impraticable."
+          "consequences": "Les Pilotes d'Ildre retirent leurs pilotes ; la mer devient impraticable."
         }
       ]
     },
@@ -161,22 +161,22 @@
       "former_name": "Le Percement",
       "type": "social",
       "severity": "critical",
-      "place": "Givrefeu (Suie-Havre, les Chaudières, la Grande Calotte)",
-      "dragon": "Sérac de la calotte",
+      "place": "Volnar (Suie-Havre, les Chaudières, la Grande Calotte)",
+      "dragon": "Vask de la calotte",
       "parties": [
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "role": "aggressor",
-          "motivation": "Atteindre le plus grand gisement de pierre rouge intact du monde, enfoui sous la glace d'un Sérac vivant ; la concession est signée en bonne forme."
+          "motivation": "Atteindre le plus grand gisement de pierre rouge intact du monde, enfoui sous la glace d'un Vask vivant ; la concession est signée en bonne forme."
         },
         {
-          "entity_id": "fermes_franches",
+          "entity_id": "dit_volnar",
           "group": "Le Dit",
           "role": "defender",
           "motivation": "La Trêve : nul ne perce la glace."
         },
         {
-          "entity_id": "fermes_franches",
+          "entity_id": "dit_volnar",
           "group": "Signataires",
           "role": "opportunist",
           "motivation": "Ils avaient besoin de grain pour l'hiver et ne croient plus à la Trêve."
@@ -185,28 +185,28 @@
       "root_causes": [
         "Règle de l'Écrit appliquée à un peuple de l'oral",
         "grain d'hiver",
-        "pression de Kessar sur les terres vives"
+        "pression de la Compagnie sur les terres vives"
       ],
       "current_state": "Les foreuses sont en route ; le Dit n'a jamais donné son accord.",
       "ticking_clock": {
         "description": "L'arrivée des foreuses sous la calotte.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Givrins prennent les armes pour la première fois depuis huit siècles."
+        "outcome_if_unresolved": "Le forage perce un lac caché : la Lâchée emporte les granges et les ponts de la vallée, personne n'y meurt, et les Volnarais prennent les armes pour la première fois depuis huit siècles."
       },
       "stages": {
         "Larguer": "Grail débarque à Suie-Havre et assiste à une séance du Dit.",
         "Tenir le cap": "Il escorte ou sabote le convoi des foreuses.",
-        "Essuyer le grain": "Sous la glace, le Sérac ; la crue menace.",
+        "Essuyer le grain": "Sous la glace, le Vask ; la crue menace.",
         "Toucher terre": "La Trêve tient, est rompue, ou est renégociée pour la première fois depuis huit siècles."
       },
       "beliefs_at_stake": [
-        "Givrins : « il peut rompre la Trêve »"
+        "Volnarais : « il peut rompre la Trêve »"
       ],
       "possible_resolutions": [
         {
           "path": "Le forage est empêché",
           "likelihood": "selon le joueur",
-          "consequences": "Fermes Franches alliées ; Kessar perd sa meilleure issue."
+          "consequences": "Dit de Volnar alliées ; la Compagnie perd sa meilleure issue."
         },
         {
           "path": "Le forage a lieu",
@@ -222,23 +222,23 @@
       "former_name": "Le Mât dépassé",
       "type": "diplomatic",
       "severity": "rising",
-      "place": "Mille Piliers (Hauteporte, Cime-aux-Tambours, Pont-Mère)",
-      "dragon": "Nimbe des Mille Piliers",
+      "place": "Setar (Hauteporte, Cime-aux-Tambours, Setar)",
+      "dragon": "Tesk de Setar",
       "parties": [
         {
-          "entity_id": "cordee",
+          "entity_id": "setar",
           "group": "Clans du Haut",
           "role": "aggressor",
           "motivation": "La tour de signaux de Hauteporte dépasse le mât d'offrande ; il faut couper les ponts vers l'ouest."
         },
         {
-          "entity_id": "cordee",
+          "entity_id": "setar",
           "group": "Clans du Delta",
           "role": "mediator",
           "motivation": "Ils vivent du commerce et craignent la ruine."
         },
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "role": "defender",
           "motivation": "La tour règle la circulation de la Descente ; l'abattre, c'est céder à une superstition."
         }
@@ -246,7 +246,7 @@
       "root_causes": [
         "Le Sabordage de 1222",
         "la préséance due à la cime",
-        "clans achetés par Kessar"
+        "clans achetés par la Compagnie"
       ],
       "current_state": "Les tempêtes redoublent ; les tambours annoncent déjà des coupures.",
       "ticking_clock": {
@@ -257,22 +257,22 @@
       "stages": {
         "Larguer": "Grail traverse les piliers sous l'orage et voit la tour.",
         "Tenir le cap": "Il plaide au Grand Nœud, abat la tour, ou la défend.",
-        "Essuyer le grain": "Au-dessus des sommets, le Nimbe ; orage sec.",
+        "Essuyer le grain": "Au-dessus des sommets, le Tesk ; orage sec.",
         "Toucher terre": "Les ponts tiennent ou tombent."
       },
       "beliefs_at_stake": [
-        "Perchés : « il porte ce qui doit rester à la cime »"
+        "Setariens : « il porte ce qui doit rester à la cime »"
       ],
       "possible_resolutions": [
         {
           "path": "La tour est abaissée",
           "likelihood": "selon le joueur",
-          "consequences": "Cordée alliée ; Kessar humiliée."
+          "consequences": "Setar alliée ; la Compagnie humiliée."
         },
         {
           "path": "Les ponts sont coupés",
           "likelihood": "selon le joueur",
-          "consequences": "Les galeries du plateau ferment faute de vivres ; Kessar occupe la Descente jusqu'au delta."
+          "consequences": "Les galeries du plateau ferment faute de vivres ; la Compagnie occupe la Descente jusqu'au delta."
         }
       ]
     },
@@ -284,22 +284,22 @@
       "type": "succession",
       "severity": "rising",
       "place": "Rive Haute (Corvelande, Hautfer, Roc-aux-Dents, la Haute-Table)",
-      "dragon": "Aucun directement ; l'issue décide si les Trois Lames agissent ensemble dans Mer Croisée.",
+      "dragon": "Aucun directement ; l'issue décide si les Trois Maisons agissent ensemble dans Mer Croisée.",
       "parties": [
         {
-          "entity_id": "trois_lames",
+          "entity_id": "trois_maisons",
           "group": "Maison Corvaine",
           "role": "aggressor",
           "motivation": "Reprendre le Seuil ; son chef est mourant."
         },
         {
-          "entity_id": "trois_lames",
+          "entity_id": "trois_maisons",
           "group": "Maison Ferrande",
           "role": "defender",
           "motivation": "Garder ses ventes de fer et la paix qui les permet."
         },
         {
-          "entity_id": "trois_lames",
+          "entity_id": "trois_maisons",
           "group": "Maison Estoc",
           "role": "opportunist",
           "motivation": "Sauver le péage des Dents, que la Voie Neuve ruinerait."
@@ -314,7 +314,7 @@
       "ticking_clock": {
         "description": "La mort du chef Corvaine ouvre la question de la préséance à la Haute-Table.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; l'Ambre et Kessar n'ont plus d'adversaire sur la rive."
+        "outcome_if_unresolved": "Guerre de préséance entre les maisons ; la République de Miellane et la Compagnie n'ont plus d'adversaire sur la rive."
       },
       "stages": {
         "Larguer": "Grail rencontre l'une des trois héritières, selon la route par laquelle il arrive.",
@@ -329,12 +329,12 @@
         {
           "path": "Les trois jurent ensemble",
           "likelihood": "selon le joueur",
-          "consequences": "Les Trois Lames unies pour Mer Croisée."
+          "consequences": "Les Trois Maisons unies pour Mer Croisée."
         },
         {
           "path": "Une seule l'emporte",
           "likelihood": "selon le joueur",
-          "consequences": "Deux maisons humiliées, tentées de traiter avec Kessar."
+          "consequences": "Deux maisons humiliées, tentées de traiter avec la Compagnie."
         }
       ]
     },
@@ -345,28 +345,28 @@
       "former_name": "La Voie Neuve",
       "type": "military",
       "severity": "rising",
-      "place": "Deux-Rives (Miellane, le Seuil, les Lèvres)",
-      "dragon": "Horst du rift",
+      "place": "Velmane (Miellane, le Seuil, les Lèvres)",
+      "dragon": "Immel du rift",
       "parties": [
         {
-          "entity_id": "ambre",
+          "entity_id": "miellane",
           "role": "aggressor",
           "motivation": "Le rail jusqu'au Seuil allège sa dette."
         },
         {
-          "entity_id": "kessar",
+          "entity_id": "compagnie",
           "role": "aggressor",
           "motivation": "Mettre le grain des lacs à portée de ses trains."
         },
         {
-          "entity_id": "trois_lames",
+          "entity_id": "trois_maisons",
           "role": "defender",
           "motivation": "Le rail rend la cavalerie inutile et ruine le péage des Dents."
         },
         {
           "entity_id": "bordee",
           "role": "opportunist",
-          "motivation": "Alliée d'Estoc ; tout ce qui affaiblit Kessar la sert."
+          "motivation": "Alliée d'Estoc ; tout ce qui affaiblit la Compagnie la sert."
         }
       ],
       "root_causes": [
@@ -378,28 +378,28 @@
       "ticking_clock": {
         "description": "L'arrivée du rail au Seuil.",
         "timeline": "étapes",
-        "outcome_if_unresolved": "Le rail touche le Seuil ; les Trois Lames attaquent si elles sont unies, sinon la rive Haute est étranglée."
+        "outcome_if_unresolved": "Le rail touche le Seuil ; les Trois Maisons attaquent si elles sont unies, sinon la rive Haute est étranglée."
       },
       "stages": {
         "Larguer": "Grail prend le train de chantier ou suit les cavaliers qui l'épient.",
         "Tenir le cap": "Il protège le chantier, le sabote, ou cherche un autre tracé.",
-        "Essuyer le grain": "Les charges réveillent le Horst ; secousses franches sur le Seuil.",
+        "Essuyer le grain": "Les charges réveillent le Immel ; secousses franches sur le Seuil.",
         "Toucher terre": "La voie est achevée, détournée ou abandonnée."
       },
       "beliefs_at_stake": [
         "Les Couseurs : « il est une déchirure de plus »",
-        "Kessar : « il est un gisement qui marche »"
+        "La Compagnie : « il est un gisement qui marche »"
       ],
       "possible_resolutions": [
         {
           "path": "La voie est détournée de la lèvre",
           "likelihood": "selon le joueur",
-          "consequences": "Compromis : l'Ambre garde son rail, Estoc son péage."
+          "consequences": "Compromis : la République de Miellane garde son rail, Estoc son péage."
         },
         {
           "path": "La voie est achevée telle quelle",
           "likelihood": "selon le joueur",
-          "consequences": "Guerre sur le Seuil ; le Horst frappe."
+          "consequences": "Guerre sur le Seuil ; le Immel frappe."
         }
       ]
     }
@@ -410,7 +410,7 @@
       "name": "Le Chalut",
       "name_en": "The Trawl",
       "former_name": "La Chasse",
-      "description": "Dès que Grail use du sang-vif, Kessar le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
+      "description": "Dès que Grail use du sang-vif, la Compagnie le cherche comme un gisement. La pression monte avec la trace qu'il laisse, non avec le calendrier.",
       "escalation": [
         "Gardes ordinaires",
         "Eyrins pisteurs",
@@ -424,16 +424,16 @@
       "name": "Le Brûlot",
       "name_en": "The Fireship",
       "former_name": "Tête-Ardente",
-      "description": "Kessar prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Téphra.",
-      "dragon": "Téphra de Tête-Ardente"
+      "description": "La Compagnie prépare une expédition vers Tête-Ardente, sur le Sillage. La Bordée s'allie à quiconque s'y oppose. C'est le second Kuln.",
+      "dragon": "Kuln de Tête-Ardente"
     }
   ],
   "isolated_quest": {
     "quest_id": "mer_de_verre",
     "name": "Mer de Verre",
     "name_en": "Glass Sea",
-    "description": "Le Sérac des fjords du nord n'est rattaché à aucun chapitre : une quête qu'on découvre en explorant.",
-    "dragon": "Sérac des fjords du nord"
+    "description": "Le Vask des fjords du nord n'est rattaché à aucun chapitre : une quête qu'on découvre en explorant.",
+    "dragon": "Vask des fjords du nord"
   },
-  "dragon_coverage": "Sept dragons, sept occasions : Basses Eaux, le Brûlot (Téphras) ; Eaux Captives, Mer de Verre (Séracs) ; Mer Croisée (Horst) ; Grand Frais (Nimbe) ; Sang-de-Mer (Hadal)."
+  "dragon_coverage": "Sept dragons, sept occasions : Basses Eaux, le Brûlot (Kulns) ; Eaux Captives, Mer de Verre (Vasks) ; Mer Croisée (Immel) ; Grand Frais (Tesk) ; Sang-de-Mer (Alve)."
 }

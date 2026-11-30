@@ -1,23 +1,23 @@
 {
   "worldId": "vermillion",
   "generatedAt": "2026-11-29",
-  "principle": "Ce fichier règle ce qu'un personnage sait selon son lieu, son métier et son milieu. Pour Dragonkind, il s'applique d'abord à Grail : un tailleur de vif de dix-neuf ans, élevé à Trois-Fours, qui n'a jamais quitté le Haut-Sel. Il sert aussi à écrire ce que chaque personnage rencontré peut lui apprendre.",
+  "principle": "Ce fichier règle ce qu'un personnage sait selon son lieu, son métier et son milieu. Pour Dragonkind, il s'applique d'abord à Grail : un tailleur de vif de dix-neuf ans, élevé à Trois-Fours, qui n'a jamais quitté Kessar. Il sert aussi à écrire ce que chaque personnage rencontré peut lui apprendre.",
   "grail_starting_knowledge": {
     "lived": [
       "Trois-Fours",
-      "Souffleterre",
-      "les villes minières du Haut-Sel"
+      "Kessar-Haute",
+      "les villes minières de Kessar"
     ],
     "visited": [
       "Miroir",
       "Hauteporte"
     ],
     "heard_of": [
-      "les Mille Piliers",
-      "les Estrans",
-      "l'Ambre",
-      "les Trois Lames",
-      "Givrefeu",
+      "Setar",
+      "Ildre",
+      "la République de Miellane",
+      "les Trois Maisons",
+      "Volnar",
       "le Sillage"
     ],
     "unknown": [
@@ -47,12 +47,12 @@
       "none": {
         "scope": "autres continents"
       },
-      "notes": "Un Salier connaît son plateau et ignore à quoi ressemble la mer."
+      "notes": "Un Kessarien connaît son plateau et ignore à quoi ressemble la mer."
     },
     "sea_routes_and_veins": {
       "precise": {
         "scope": "chenaux personnellement pilotés",
-        "who": "maîtres pilotes des Sondeurs"
+        "who": "maîtres pilotes des Pilotes d'Ildre"
       },
       "vague": {
         "scope": "existence des Veines et des péages",
@@ -71,7 +71,7 @@
       },
       "vague": {
         "scope": "existence de la Nuit de la Sourde",
-        "who": "Perchés"
+        "who": "Setariens"
       },
       "none": {
         "scope": "tout le reste",
@@ -134,12 +134,12 @@
         "scope": "le mécanisme exact",
         "who": "tous sauf la trame principale"
       },
-      "wrong_knowledge": "La Mesure enseigne que la pierre vive est un minerai comme un autre."
+      "wrong_knowledge": "la doctrine de la Compagnie enseigne que la pierre vive est un minerai comme un autre."
     },
     "reserves": {
       "precise": {
         "scope": "chiffre réel",
-        "who": "Corvin Halde, Maud Kessar, deux ou trois ingénieurs"
+        "who": "Corvin Halde, Maud la Compagnie, deux ou trois ingénieurs"
       },
       "vague": {
         "scope": "« le prix monte »",
@@ -199,10 +199,10 @@
       },
       "vague": {
         "scope": "« ils sentent la pierre », « ils connaissent les grottes »",
-        "who": "mineurs, Perchés"
+        "who": "mineurs, Setariens"
       },
       "none": {
-        "scope": "le Giron, le Chœur, leur origine",
+        "scope": "la garde de l'Aîné, le chant, leur origine",
         "who": "tous les humains"
       },
       "wrong_knowledge": "Les Eyrins seraient nés des mues de dragon et serviraient les dragons par peur. Les Susurs seraient des voleurs porteurs de malheur."
@@ -213,7 +213,7 @@
       },
       "vague": {
         "scope": "sa ville",
-        "who": "bureaux de Kessar, notaires ambrins"
+        "who": "bureaux de la Compagnie, notaires ambrins"
       },
       "none": {
         "scope": "le reste"
@@ -351,7 +351,7 @@
         "who": "Changeurs, Corvin Halde, Silas Orme"
       },
       "vague": {
-        "scope": "« l'Ambre doit beaucoup »",
+        "scope": "« la République de Miellane doit beaucoup »",
         "who": "marchands ambrins"
       },
       "none": {
@@ -412,7 +412,7 @@
         "who": "voyageurs"
       },
       "none": {
-        "scope": "croyances lointaines ; la racine commune du Dû",
+        "scope": "croyances lointaines ; la racine commune de ce qu'on doit",
         "who": "presque tous"
       },
       "notes": "Personne ne voit que les cinq croyances sont des morceaux d'une seule. C'est une découverte de la trame."
@@ -424,7 +424,7 @@
       },
       "vague": {
         "scope": "« une hérésie qui refuse la pierre »",
-        "who": "Couseurs, bureaux de Kessar"
+        "who": "Couseurs, bureaux de la Compagnie"
       },
       "none": {
         "scope": "le reste"
@@ -502,7 +502,7 @@
     },
     "older_history": {
       "precise": {
-        "scope": "archives ambrines depuis 950 ; récitation givrine depuis 440",
+        "scope": "archives ambrines depuis 950 ; récitation volnaraise depuis 440",
         "who": "juristes, Diseur, Couseurs"
       },
       "vague": {
@@ -511,9 +511,9 @@
       },
       "none": {
         "scope": "l'Âge d'azur",
-        "who": "tous ; le Chœur des Susurs excepté"
+        "who": "tous ; le chant des Susurs excepté"
       },
-      "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. Kessar présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
+      "wrong_knowledge": "Chaque rive affirme qu'Orvan a trahi l'autre. La Compagnie présente Ilsa comme la fondatrice d'un empire qu'elle n'a pas voulu."
     }
   },
   "tensions": {
@@ -547,22 +547,22 @@
     }
   },
   "wrong_knowledge_by_culture": {
-    "Saliers": [
+    "Kessariens": [
       "Les gens d'en bas sont mous à cause de l'air épais.",
       "Une source baisse parce que quelqu'un a pris sans compter.",
       "Les Poumons-courts repartiront quand la pierre manquera."
     ],
-    "Kessar": [
+    "La Compagnie": [
       "Tout se compte.",
       "Un dragon est un gisement qui marche.",
       "Les réserves suffiront."
     ],
-    "Perchés": [
+    "Setariens": [
       "Les gens des terres plates n'ont ni équilibre ni parole.",
       "Une tempête vient toujours d'une offrande manquée.",
       "Les Susurs portent malheur."
     ],
-    "Marégens": [
+    "Ildrois": [
       "Les continentaux sont lents d'esprit.",
       "L'astre pâle a repris la plaine.",
       "Nul ne peut cartographier les Veines sans être né sur un Roc."
@@ -570,24 +570,24 @@
     "Ambrins": [
       "Ce qui n'est pas écrit n'a pas eu lieu.",
       "Les Hauts-Riviens sont des brutes sans loi.",
-      "La dette envers Kessar est une affaire de comptes."
+      "La dette envers la Compagnie est une affaire de comptes."
     ],
     "Hauts-Riviens": [
       "Un écrit est une lâcheté.",
-      "L'Ambre a volé le Seuil par traîtrise pure.",
+      "La République de Miellane a volé le Seuil par traîtrise pure.",
       "Le rail ne passera jamais."
     ],
     "Lacustres": [
       "Les deux rives se valent et se battront toujours.",
       "Le Miroir-Mort est maudit."
     ],
-    "Givrins": [
+    "Volnarais": [
       "Tous les étrangers sont bavards et imprévoyants.",
       "La Trêve tient tant que le Dit ne vote pas le contraire."
     ],
     "Gens du Sillage": [
       "Tête-Ardente n'a de valeur que comme amer.",
-      "Kessar ne viendra jamais si loin."
+      "La Compagnie ne viendra jamais si loin."
     ],
     "Eyrins": [
       "Les humains ne sentent rien du tout.",
