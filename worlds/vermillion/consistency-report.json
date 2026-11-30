@@ -191,6 +191,18 @@
       "5 vers 6",
       "11 vers 12",
       "12 vers 13 et 14"
+    ],
+    "later_decisions": [
+      {
+        "date": "2026-11-30",
+        "decision": "Gens-animaux à la manière de Final Fantasy IX : présents, sans explication et sans nom collectif.",
+        "cascade": "Couche 3 (ajout), carte des savoirs (une règle de non-savoir). Aucune autre couche touchée : ils n'ont ni territoire, ni faction, ni place dans le Dû."
+      },
+      {
+        "date": "2026-11-30",
+        "decision": "Caméra inspirée de Breath of Fire IV.",
+        "cascade": "Annule l'incohérence que j'avais signalée sur les Mille Piliers : la rotation par quarts de tour résout l'occultation. La couche 1 reste inchangée. Deux risques de conception sont consignés dans art-direction-3d.md : imprécision des quarts de tour en espace serré, et désorientation en ville."
+      }
     ]
   }
 }

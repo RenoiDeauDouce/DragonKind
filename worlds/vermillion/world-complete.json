@@ -2533,7 +2533,23 @@
         "question": "On les paie mal, on se moque d'eux, et on ne peut pas se passer d'eux. Eux le savent très bien."
       }
     ],
-    "friction_level": "Tensions fortes mais sans haine héréditaire : des alliances restent possibles en jeu."
+    "friction_level": "Tensions fortes mais sans haine héréditaire : des alliances restent possibles en jeu.",
+    "animal_folk": {
+      "decision": "Tranché le 2026-11-30. Parti pris emprunté à Final Fantasy IX : des gens à tête et à pelage d'animal vivent parmi les humains, et personne n'explique jamais pourquoi.",
+      "no_collective_name": "Ils n'ont aucun nom collectif, et c'est le cœur du parti pris : personne dans Vermillion ne les pense comme un groupe. Une forgeronne-taupe de Trois-Fours est une forgeronne. On dit son métier, jamais son espèce.",
+      "status": "Ce ne sont ni un sixième peuple ni une espèce au sens de la couche 3. Ils n'ont ni territoire, ni langue propre, ni place à part dans le Dû : ils appartiennent au peuple de la région où ils sont nés, en parlent la langue et en suivent les usages.",
+      "proportion": "Environ un habitant sur vingt, partout, sans concentration régionale.",
+      "examples": [
+        "Une forgeronne-taupe, courte et myope, dans les ateliers de Trois-Fours",
+        "Un pilote-cormoran aux Rocs, que personne ne trouve remarquable",
+        "Un porteur-ours sur les quais de Miellane",
+        "Une vieille tailleuse de vif à tête de belette, voisine de Bess"
+      ],
+      "what_is_never_said": "Aucun personnage ne s'en étonne, ne le commente ni ne le raille. Un joueur qui demande pourquoi n'obtient jamais de réponse, parce qu'il n'y a pas de question.",
+      "not_to_confuse_with": "Rien à voir avec les Eyrins ni les Susurs, qui sont des espèces distinctes, méprisées, et dont l'origine est une révélation de la trame (voir 13-secrets.json). Les gens-animaux, eux, ne sont ni méprisés ni expliqués.",
+      "production": "Ils réutilisent les deux gabarits de corps existants, humain et petit, avec une tête et des mains échangées. Coût marginal : une tête par espèce animale, peinte sur le même atlas.",
+      "tone_role": "C'est par eux que le monde gagne la bonhomie des références visuelles, sans toucher à la trame ni aux factions."
+    }
   },
   "04-politics": {
     "layer": 4,
@@ -8458,6 +8474,20 @@
         "none": {
           "scope": "le reste"
         }
+      },
+      "animal_folk": {
+        "precise": {
+          "scope": "aucun",
+          "who": "personne"
+        },
+        "vague": {
+          "scope": "aucun",
+          "who": "personne"
+        },
+        "none": {
+          "scope": "la question elle-même"
+        },
+        "notes": "Les gens à tête d'animal ne relèvent pas du savoir : personne ne les pense comme un groupe, donc personne ne sait rien d'eux en tant que tels. Un joueur qui interroge un personnage sur leur origine n'obtient ni réponse, ni gêne, ni plaisanterie : l'interlocuteur ne comprend pas la question. Voir 03-peoples.json, animal_folk."
       }
     },
     "politics": {
@@ -9019,6 +9049,18 @@
         "5 vers 6",
         "11 vers 12",
         "12 vers 13 et 14"
+      ],
+      "later_decisions": [
+        {
+          "date": "2026-11-30",
+          "decision": "Gens-animaux à la manière de Final Fantasy IX : présents, sans explication et sans nom collectif.",
+          "cascade": "Couche 3 (ajout), carte des savoirs (une règle de non-savoir). Aucune autre couche touchée : ils n'ont ni territoire, ni faction, ni place dans le Dû."
+        },
+        {
+          "date": "2026-11-30",
+          "decision": "Caméra inspirée de Breath of Fire IV.",
+          "cascade": "Annule l'incohérence que j'avais signalée sur les Mille Piliers : la rotation par quarts de tour résout l'occultation. La couche 1 reste inchangée. Deux risques de conception sont consignés dans art-direction-3d.md : imprécision des quarts de tour en espace serré, et désorientation en ville."
+        }
       ]
     }
   }
