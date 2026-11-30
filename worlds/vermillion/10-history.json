@@ -236,7 +236,7 @@
         },
         {
           "year": 1232,
-          "event": "Premières armes à feu. Mort d'Ilsa le Comptoir."
+          "event": "Premières armes à feu. Mort d'Ilsa Kessar."
         },
         {
           "year": 1235,
@@ -282,7 +282,7 @@
       "memory": "Son nom est une insulte ; le rite annuel du Décousu vient de lui. Chaque rive affirme qu'il a trahi l'autre."
     },
     {
-      "name": "Ilsa le Comptoir",
+      "name": "Ilsa Kessar",
       "era": "Âge vermeil",
       "role": "Ingénieure, ingénieure du Comptoir du Sel, qui le convertit du sel à la pierre vive. Morte en 1232.",
       "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
@@ -292,7 +292,7 @@
     "Dernière Marée → dispersion → cinq peuples et cinq morceaux de ce qu'on doit.",
     "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnes → refus actuel des concessions.",
     "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
-    "Machine d'Ilsa le Comptoir → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
+    "Machine d'Ilsa Kessar → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
   "present_consequences": [
     {
@@ -304,7 +304,7 @@
       "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnes ont fui il y a huit siècles."
     },
     {
-      "past": "Ilsa le Comptoir",
+      "past": "Ilsa Kessar",
       "present": "Le Comptoir porte le nom d'une morte dont on trahit peut-être l'intention."
     }
   ],

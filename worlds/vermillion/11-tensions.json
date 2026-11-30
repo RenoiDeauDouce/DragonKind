@@ -241,6 +241,12 @@
           "entity_id": "comptoir",
           "role": "defender",
           "motivation": "La tour règle la circulation de la Descente ; l'abattre, c'est céder à une superstition."
+        },
+        {
+          "entity_id": "perchoir",
+          "group": "Clans du Delta",
+          "role": "opportunist",
+          "motivation": "La contrebande de pierre bleue les enrichit ; une rupture ouverte la tuerait."
         }
       ],
       "root_causes": [
@@ -274,7 +280,8 @@
           "likelihood": "selon le joueur",
           "consequences": "Les galeries du plateau ferment faute de vivres ; le Comptoir occupe la Descente jusqu'au delta."
         }
-      ]
+      ],
+      "stakes_added": "Derrière la querelle du mât, l'enjeu réel est la pierre bleue : couper les signaux arrêterait le rail plus sûrement que couper les ponts, et les clans du Haut commencent à le comprendre."
     },
     {
       "tension_id": "lames_de_fond",

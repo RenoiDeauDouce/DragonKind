@@ -51,7 +51,13 @@
         "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
         "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
         "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
-      ]
+      ],
+      "imperative_mandate": {
+        "rule": "Le porte-parole des Hautes-Vallées ne peut déposer sa voix au Triumvirat que muni d'un parchemin de créance signé par au moins deux des Trois Maisons.",
+        "consequence": "Tant que les maisons se déchirent, la voix des Hautes-Vallées est gelée, et le Triumvirat décide à deux voix sur deux : le Val d'Ambre et le Mormarais gouvernent seuls.",
+        "exploit": "Les juristes du Val d'Ambre n'ont donc pas besoin de gagner un vote : il leur suffit d'acheter ou de bloquer une seule maison pour paralyser la délégation qui détient toute l'armée de la fédération.",
+        "origin": "Clause imposée par le Val d'Ambre au pacte fédéral, présentée alors comme une protection contre un porte-parole tyrannique."
+      }
     },
     {
       "entity_id": "triumvirat",
@@ -78,7 +84,13 @@
         "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
         "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
         "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
-      ]
+      ],
+      "imperative_mandate": {
+        "rule": "Le porte-parole des Hautes-Vallées ne peut déposer sa voix au Triumvirat que muni d'un parchemin de créance signé par au moins deux des Trois Maisons.",
+        "consequence": "Tant que les maisons se déchirent, la voix des Hautes-Vallées est gelée, et le Triumvirat décide à deux voix sur deux : le Val d'Ambre et le Mormarais gouvernent seuls.",
+        "exploit": "Les juristes du Val d'Ambre n'ont donc pas besoin de gagner un vote : il leur suffit d'acheter ou de bloquer une seule maison pour paralyser la délégation qui détient toute l'armée de la fédération.",
+        "origin": "Clause imposée par le Val d'Ambre au pacte fédéral, présentée alors comme une protection contre un porte-parole tyrannique."
+      }
     },
     {
       "entity_id": "perchoir",
@@ -126,7 +138,20 @@
           "reveals": "Les Volnes savent ce que réveille une mine en terre vive. Les concessions de la côte sud contournent cette loi : elles sont « sur la côte »."
         }
       ],
-      "real_power": "Celui qui parle juste et longtemps. Le Diseur ne gouverne pas : il récite la loi de mémoire, et sa récitation tranche."
+      "real_power": "Celui qui parle juste et longtemps. Le Diseur ne gouverne pas : il récite la loi de mémoire, et sa récitation tranche.",
+      "floor_rules": {
+        "principle": "Nul n'est interrompu tant qu'il ne se répète pas. Il n'existe pas de hors-sujet : un Volne soutiendra que tout se tient.",
+        "arbiter": "Le Diseur, ou l'un de ses Écouteurs, apprentis qui mémorisent chaque séance. Eux seuls peuvent lever le bâton et dire « Déjà dit ».",
+        "sanction": "Qui est déclaré « Déjà dit » perd la parole pour toute la session d'été, pas seulement pour la séance. L'endurance est donc le système, et la mémoire en est la limite : personne ne parle longtemps sans se répéter.",
+        "appeal": "L'orateur peut contester : le Diseur doit alors réciter mot pour mot le passage répété. S'il ne le peut pas, il perd sa charge."
+      },
+      "winter_office": {
+        "name": "Le Porte-Voix d'Hiver",
+        "name_en": "the Winter Voice",
+        "rule": "À la clôture de chaque session, le Parlement désigne un Porte-Voix d'Hiver, qui décide seul jusqu'à la réouverture.",
+        "accountability": "À la rentrée, il doit rendre compte de chaque décision, mot pour mot, devant les Écouteurs. Une seule contradiction avec ce qu'ils ont mémorisé le met hors charge.",
+        "why_it_matters": "C'est le seul moment où un Volne détient un pouvoir personnel, et c'est l'hiver que signent les concessions."
+      }
     },
     {
       "entity_id": "bordee",

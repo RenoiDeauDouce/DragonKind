@@ -8,7 +8,7 @@
       "entity_id": "comptoir",
       "entity_name": "Le Comptoir du Sel",
       "rank": "Hégémon",
-      "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Miellane et le Seuil.",
+      "territory": "Tout Kessar, la Brèche aux Salines et les ports de la Côte des Os, le haut de la Descente des Nuées, la Porte Basse. Concessions outre-mer : côte sud de Volnar, la Voie Neuve, ligne de rail en construction entre Deux-Rives et le Seuil.",
       "population": "2,5 millions sur le plateau, 0,5 million sur la Côte des Os",
       "capital": "Gouffre-Blanc, cité fortifiée bâtie autour d'un immense cratère d'extraction de sel gemme à ciel ouvert, vestige d'anciennes mers évaporées",
       "major_cities": [
@@ -17,7 +17,7 @@
         "Hauteporte (tête de la Descente des Nuées)",
         "Port-Salin (Côte des Os)"
       ],
-      "origin": "Comptoir de sel gemme fondé il y a plus de deux siècles pour tenir le monopole du Plateau. Il y a quarante-cinq ans, Ilsa Kessar, ingénieure venue du Val d'Ambre, y fait tourner la première machine à pierre rouge ; le comptoir s'y convertit en vingt ans, rachète ou soumet les anciennes seigneuries, et se donne les attributs d'un État. Il porte encore le nom du commerce qu'il a délaissé : le sel ne fait plus qu'un dixième de ses recettes.",
+      "origin": "Comptoir de sel gemme fondé il y a plus de deux siècles sur le monopole du Plateau. En 1202, il y a quarante-cinq ans, Ilsa Kessar y fait tourner la première machine à pierre rouge ; la conversion du sel à la pierre vive prend vingt ans, de 1202 à 1222, et le comptoir soumet les dernières seigneuries en 1227. Deux générations ont passé : le monde entier a intégré la pierre vive, et le sel ne fait plus qu'un dixième des recettes.",
       "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
       "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
       "internal_factions": [
@@ -147,7 +147,8 @@
         ]
       },
       "short_name": "Le Comptoir",
-      "name_note": "On dit « le Comptoir ». Le sel du nom est un vestige, et les vieux de Gouffre-Blanc le rappellent chaque fois qu'on parle de pierre vive."
+      "name_note": "On dit « le Comptoir ». Le sel du nom est un vestige de deux siècles d'histoire, et les vieux de Gouffre-Blanc le rappellent chaque fois qu'on parle de pierre vive. Ilsa Kessar est morte en 1232, il y a quinze ans : sa petite-fille Maud siège encore.",
+      "dependency_on_setar": "Le rail ne roule pas sans pierre bleue : elle alimente les signaux lumineux de toute la ligne. Or les seuls gisements exploitables sont aux sommets de Setar, en terres vives du Tesk. Le Comptoir dépend donc d'un peuple qu'il a attaqué il y a vingt-cinq ans."
     },
     {
       "entity_id": "triumvirat",
@@ -408,7 +409,10 @@
             "response": "Coupure générale des ponts vers l'ouest, embuscades dans les gouffres."
           }
         ]
-      }
+      },
+      "leverage_over_comptoir": "Setar tient la pierre bleue, sans laquelle les signaux du rail s'éteignent. C'est son unique prise sur le Comptoir, et les clans du Haut le savent : couper la pierre bleue arrêterait les trains plus sûrement que couper les ponts.",
+      "labour_diaspora": "Les Setariens sont les seuls à récolter la pierre vive en paroi verticale. Le Comptoir en embauche quelques milliers sur le Plateau pour les fronts de taille que nul autre n'atteint, logés à part comme les Poumons-courts. Ils rentrent au pays tous les deux ans, et rapportent ce qu'ils ont vu.",
+      "smuggling": "La moitié de la pierre bleue quitte Setar par le delta et la Guilde des Courants, hors des registres du Comptoir, à deux fois son prix officiel. Les clans du Delta vivent de ce commerce ; ceux du Haut le jugent déshonorant et en profitent."
     },
     {
       "entity_id": "guilde_courants",
@@ -709,7 +713,7 @@
     },
     {
       "years_ago": 2,
-      "event": "Le Comptoir obtient de la République de Deux-Rives la concession d'une ligne de rail entre Miellane et le Seuil ; travaux en cours."
+      "event": "Le Comptoir obtient de la République de Deux-Rives la concession d'une ligne de rail entre Deux-Rives et le Seuil ; travaux en cours."
     }
   ]
 }

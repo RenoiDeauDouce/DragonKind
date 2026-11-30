@@ -166,6 +166,23 @@
       "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
       "tolls": [],
       "stakes": "Fermée aux ports du nord six mois par an."
+    },
+    {
+      "name": "Route bleue",
+      "path": [
+        "sommets de Setar",
+        "câbles et portage",
+        "Basse-Sourde",
+        "delta",
+        "Hauts-Fonds",
+        "Gouffre-Blanc par la Descente"
+      ],
+      "goods": "Pierre bleue",
+      "tolls": [
+        "Descente des Nuées",
+        "delta"
+      ],
+      "stakes": "Officiellement monopole du Comptoir. La moitié passe en réalité par la Guilde des Courants, à deux fois le prix."
     }
   ],
   "exports_imports": [
@@ -285,6 +302,10 @@
     {
       "name": "Tailleurs de vif",
       "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
+    },
+    {
+      "name": "Grimpeurs setariens",
+      "power": "Quelques milliers d'ouvriers-acrobates loués au Comptoir pour les fronts de taille en paroi verticale que nul autre n'atteint. Logés à part sur le Plateau, ils rentrent au pays tous les deux ans et rapportent ce qu'ils ont vu."
     }
   ],
   "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
@@ -317,7 +338,8 @@
     "Œufs et jeunes vouivres",
     "Copies des cartes des Veines",
     "Faux bons du rail",
-    "Armes à feu hors des arsenaux autorisés"
+    "Armes à feu hors des arsenaux autorisés",
+    "Pierre bleue setarienne vendue hors registre du Comptoir"
   ],
   "crises_in_progress": [
     {

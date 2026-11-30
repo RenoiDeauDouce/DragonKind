@@ -53,7 +53,8 @@
           "locations": [
             "Sommets de Setar (terres vives)",
             "Crêtes de la Rive Haute (terres mortes, rares)"
-          ]
+          ],
+          "strategic_note": "Seule variété dont Setar détient le monopole de fait. Sans elle, les signaux du rail s'éteignent et les trains roulent à l'aveugle. C'est l'unique prise de Setar sur le Comptoir, et la moitié de la production part en contrebande par le delta."
         },
         {
           "name": "Pierre noire",
@@ -325,6 +326,18 @@
       "resource_needed": "Sel",
       "supplier": "Kessar ou Hyldre",
       "vulnerability": "Deux fournisseurs concurrents ; un mauvais été à Hyldre fait flamber le prix du sel gemme."
+    },
+    {
+      "dependent_entity": "Le Comptoir du Sel",
+      "resource_needed": "Pierre bleue",
+      "supplier": "Setar, sommets en terres vives du Tesk",
+      "vulnerability": "Le rail ne roule en sécurité que par ses signaux. Le Comptoir a attaqué Setar il y a vingt-cinq ans et dépend d'elle depuis."
+    },
+    {
+      "dependent_entity": "Setar",
+      "resource_needed": "Débouché pour sa pierre bleue",
+      "supplier": "Le Comptoir officiellement, la Guilde des Courants en contrebande",
+      "vulnerability": "Les clans du Delta vivent du commerce clandestin ; ceux du Haut le méprisent et en profitent."
     }
   ],
   "depletion_risks": [
