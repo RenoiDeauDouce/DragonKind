@@ -201,6 +201,18 @@
           "name": "La Première Dalle",
           "from": "contenu",
           "description": "Fête d'ouverture de la saison du sel : la première dalle découpée est rendue au lac."
+        },
+        {
+          "name": "Le sel de table",
+          "from": "attitude",
+          "description": "Les vieux de Gouffre-Blanc refusent le sel raffiné à la pierre rouge et n'achètent que du sel de dalle, coupé à la main, deux fois plus cher et plus gris. Le servir est une déclaration politique.",
+          "player_sees": "visible : à chaque table, le sel dit qui l'on est."
+        },
+        {
+          "name": "Le bruit",
+          "from": "attitude",
+          "description": "Les quartiers des ingénieurs vivent au sifflet et à la cloche des équipes. Les Vieux-Sel tiennent le bruit pour une grossièreté et bâtissent leurs cours fermées à l'écart.",
+          "player_sees": "visible : la ville est audiblement coupée en deux."
         }
       ],
       "taboos": [
@@ -234,7 +246,9 @@
           "Ne jamais dire qu'on a soif devant un étranger",
           "Ne pas annoncer un chiffre qu'on ne peut pas prouver"
         ]
-      }
+      },
+      "core_idea": "Le culte nostalgique du sel pur contre le matérialisme bruyant des ingénieurs. Deux générations séparent les deux, et elles vivent dans la même ville.",
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     },
     {
       "name": "Le Comptoir",
@@ -304,7 +318,9 @@
         "verbal_taboos": [
           "Le mot « épuisement »"
         ]
-      }
+      },
+      "core_idea": "Le matérialisme des ingénieurs, bruyant, chiffré, sincère. Ils ne méprisent pas le sel : ils ne comprennent pas qu'on puisse y tenir.",
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     },
     {
       "name": "Setariens",
@@ -395,7 +411,8 @@
           "Nommer un mort sur un sommet",
           "Dire « tomber » à propos d'un vivant"
         ]
-      }
+      },
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     },
     {
       "name": "Hyldres",
@@ -425,11 +442,6 @@
       "possible_proof": "Ce que contiennent les villes englouties.",
       "usages": [
         {
-          "name": "Rien n'est donné",
-          "from": "contenu",
-          "description": "On ne dit pas « donner » mais « prêter jusqu'au flot ». Le droit d'échouage en découle : ce que le jusant laisse sur le sable est prêté au premier qui l'atteint."
-        },
-        {
           "name": "La Marche",
           "from": "contenu",
           "description": "Aux grandes marées d'équinoxe, on va à pied jusqu'aux ruines et on y laisse une pièce, comme un intérêt."
@@ -443,11 +455,42 @@
           "name": "Rien ne revient",
           "from": "preuve",
           "description": "Il est interdit de rapporter quoi que ce soit des ruines ou d'y creuser. L'usage empêche ainsi de vérifier le récit."
+        },
+        {
+          "name": "Rien n'est donné",
+          "from": "contenu",
+          "description": "On ne dit pas « donner » mais « prêter jusqu'au flot ». Le droit d'échouage en découle : ce que le jusant laisse sur le sable est prêté au premier qui l'atteint.",
+          "player_sees": "visible : chaque marchand hyldre reformule une offre de Grail dans ce vocabulaire."
+        },
+        {
+          "name": "On ne bâtit pas en pierre",
+          "from": "contenu",
+          "description": "Bois, os de baleine, toile. Une maison hyldre se démonte en une marée. Bâtir en dur passe pour un pari insensé contre la mer, et les rares murs de pierre des Rocs sont des ruines qu'on montre aux enfants.",
+          "player_sees": "visible : les villes d'Hyldre ne ressemblent à aucune autre du jeu."
+        },
+        {
+          "name": "La rancune d'une saison",
+          "from": "contenu",
+          "description": "Une dette de sang, une injure, un procès : tout s'éteint à la saison rouge, qu'on ait réglé ou non. Qui ressort une affaire de l'an passé est moqué.",
+          "player_sees": "visible par un détail : un Hyldre refuse d'aider Grail à se venger d'une offense trop vieille, et s'en étonne sincèrement."
+        },
+        {
+          "name": "Le sauvetage",
+          "from": "contenu",
+          "description": "Porter secours à un naufragé est le seul acte qu'aucun Hyldre ne refuse, même à un ennemi, même en pleine course. Celui qui s'y dérobe est rayé des routiers : plus aucun pilote ne le guidera, ce qui revient à une condamnation à mort lente.",
+          "player_sees": "visible : un pilote hyldre abandonne une poursuite pour repêcher un homme, au pire moment pour Grail."
+        },
+        {
+          "name": "La Marche",
+          "from": "contenu",
+          "description": "Aux grandes marées, on va à pied jusqu'aux ruines et on y laisse une pièce."
         }
       ],
       "taboos": [
-        "Compter en jours et non en marées",
-        "Rapporter un objet des villes englouties"
+        "Compter en jours",
+        "Bâtir en pierre",
+        "Rapporter un objet des villes englouties",
+        "Refuser un sauvetage"
       ],
       "answers": {
         "origin": "L'astre pâle a découvert la terre pour un temps.",
@@ -477,7 +520,10 @@
           "Dire « jamais » ou « toujours » : seule la mer le peut",
           "Parler des cartes des Veines devant un terrien"
         ]
-      }
+      },
+      "core_idea": "Rien ne s'accumule. Ce que la mer prête, elle le reprend, donc on ne bâtit pas en pierre et on ne garde pas une rancune plus d'une saison.",
+      "the_contradiction": "Le sauvetage est sacré et l'échouage est licite. Un Hyldre sauvera l'équipage et prendra la cargaison, sans y voir la moindre contradiction : l'homme n'est pas une chose prêtée, la cargaison si.",
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     },
     {
       "name": "Velmes",
@@ -572,7 +618,8 @@
           "Dire « à peu près » d'une promesse",
           "Rive Haute : demander « par écrit »"
         ]
-      }
+      },
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     },
     {
       "name": "Volnes",
@@ -603,11 +650,6 @@
       "possible_proof": "La première mine ouverte sous la calotte.",
       "usages": [
         {
-          "name": "Pas plus bas que la bêche",
-          "from": "contenu",
-          "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres. Fondement de la Loi de la Glace qui Parle."
-        },
-        {
           "name": "La cave",
           "from": "attitude",
           "description": "Les signataires de concessions se font creuser une cave, pour montrer qu'ils n'y croient plus."
@@ -631,11 +673,41 @@
           "name": "Déjà dit",
           "from": "preuve",
           "description": "Le Diseur lève le bâton et déclare la répétition. C'est la seule parole qui en interrompe une autre, et la seule que l'on puisse contester, en exigeant qu'il récite le passage."
+        },
+        {
+          "name": "On ne se tait pas",
+          "from": "contenu",
+          "description": "Entrer quelque part sans parler est une offense. On annonce ce qu'on vient faire, longuement, avant de franchir une porte. Un taiseux est tenu pour un homme qui cache une dette ou une maladie.",
+          "player_sees": "visible : tout Volne salue Grail par un discours, et se méfie de lui s'il répond court."
+        },
+        {
+          "name": "La mesure du souffle",
+          "from": "attitude",
+          "description": "On estime la santé, l'honnêteté et le rang d'un inconnu à sa capacité de tenir une phrase sans reprendre haleine. Les enfants s'entraînent, les vieux trichent en parlant bas.",
+          "player_sees": "visible : un marchand volne juge Grail avant qu'il ait dit trois mots."
+        },
+        {
+          "name": "Pas plus bas que la bêche",
+          "from": "contenu",
+          "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres.",
+          "player_sees": "visible : aucune cave dans un village volne, et des cairns partout."
+        },
+        {
+          "name": "Les contrats d'hiver",
+          "from": "preuve",
+          "description": "Tout ce qui se signe hors session est tenu pour maudit, parce que nul ne l'a entendu. On dit d'un homme ruiné qu'il a « signé en hiver ». La formule est passée dans la langue et sert d'insulte.",
+          "player_sees": "visible : Signe est traitée ainsi dans son village, et cela explique son isolement mieux qu'un long discours."
+        },
+        {
+          "name": "Le Premier Soleil",
+          "from": "contenu",
+          "description": "Fin de la longue nuit. Le Diseur récite les termes de la Trêve, mot pour mot, et le Porte-Voix d'Hiver rend compte de ses huit mois."
         }
       ],
       "taboos": [
+        "Se taire",
         "Creuser",
-        "Se vanter, de peur d'attirer l'attention d'en haut"
+        "Reformuler la parole d'autrui au lieu de la citer"
       ],
       "answers": {
         "origin": "Les ancêtres sont arrivés et ont demandé la permission.",
@@ -668,7 +740,9 @@
           "Reformuler une parole d'autrui au lieu de la citer"
         ]
       },
-      "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste."
+      "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste.",
+      "core_idea": "On juge un homme à son souffle. Le silence est suspect, l'hiver est un vide, et ce qui s'y signe est maudit.",
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
     }
   ],
   "older_beliefs_outside_the_due": {

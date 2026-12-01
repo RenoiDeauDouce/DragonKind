@@ -2250,7 +2250,12 @@
             "brings": "L'argent, la flotte de haute mer, les juristes, et le Seuil depuis douze ans"
           }
         ],
-        "governing_note": "On dit « le Triumvirat » pour son conseil, « Deux-Rives » pour la ville et pour la république."
+        "governing_note": "On dit « le Triumvirat » pour son conseil, « Deux-Rives » pour la ville et pour la république.",
+        "delegation_truths": {
+          "mormarais": "Le Mormarais se croit arbitre et se plaint de ne pas peser. En vérité, l'exemption des barges lui rapporte chaque année plus que sa part, et Estoc peut la retirer d'un mot. Sa voix décisive est à la merci d'un privilège non écrit, donc indéfendable en séance : ce n'est pas un arbitre, c'est un client qui s'ignore.",
+          "val_d_ambre": "Le Val d'Ambre n'est pas le manipulateur qu'il paraît : il est le seul à pouvoir être ruiné. Il verse les trois quarts du numéraire pour une voix sur trois, ses chênaies sont épuisées, son armée est de solde et se dissout si l'argent cesse, un partenaire fédéral rançonne ses navires, et il détient le tiers d'Obligations de Pierre adossées à un gisement qui s'épuise. Il court après le temps exactement comme Corvin Halde, et pour la même raison. La Voie Neuve n'est pas de l'avidité : c'est sa seule chance de payer la dette avant que les Obligations ne s'effondrent.",
+          "hautes_vallees": "Militairement creuses sur le papier, puisqu'elles s'arment au Val d'Ambre. Ferrande garde pourtant du fer à Hautfer, et nul n'a jamais vérifié ses comptes. C'est ce qui empêche la délégation d'être une fiction."
+        }
       },
       {
         "entity_id": "perchoir",
@@ -3219,7 +3224,8 @@
     "crises_in_progress": [
       {
         "name": "La dette fédérale",
-        "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie."
+        "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie.",
+        "the_other_side": "Vu du Val d'Ambre : il paie, il est rançonné par un allié, et son capital est adossé à un gisement qui meurt. Il n'étrangle pas la fédération, il se noie avec elle et tente de la tirer au sec par le rail."
       },
       {
         "name": "Hausse de la pierre rouge",
@@ -3658,6 +3664,18 @@
             "name": "La Première Dalle",
             "from": "contenu",
             "description": "Fête d'ouverture de la saison du sel : la première dalle découpée est rendue au lac."
+          },
+          {
+            "name": "Le sel de table",
+            "from": "attitude",
+            "description": "Les vieux de Gouffre-Blanc refusent le sel raffiné à la pierre rouge et n'achètent que du sel de dalle, coupé à la main, deux fois plus cher et plus gris. Le servir est une déclaration politique.",
+            "player_sees": "visible : à chaque table, le sel dit qui l'on est."
+          },
+          {
+            "name": "Le bruit",
+            "from": "attitude",
+            "description": "Les quartiers des ingénieurs vivent au sifflet et à la cloche des équipes. Les Vieux-Sel tiennent le bruit pour une grossièreté et bâtissent leurs cours fermées à l'écart.",
+            "player_sees": "visible : la ville est audiblement coupée en deux."
           }
         ],
         "taboos": [
@@ -3691,7 +3709,9 @@
             "Ne jamais dire qu'on a soif devant un étranger",
             "Ne pas annoncer un chiffre qu'on ne peut pas prouver"
           ]
-        }
+        },
+        "core_idea": "Le culte nostalgique du sel pur contre le matérialisme bruyant des ingénieurs. Deux générations séparent les deux, et elles vivent dans la même ville.",
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       },
       {
         "name": "Le Comptoir",
@@ -3761,7 +3781,9 @@
           "verbal_taboos": [
             "Le mot « épuisement »"
           ]
-        }
+        },
+        "core_idea": "Le matérialisme des ingénieurs, bruyant, chiffré, sincère. Ils ne méprisent pas le sel : ils ne comprennent pas qu'on puisse y tenir.",
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       },
       {
         "name": "Setariens",
@@ -3852,7 +3874,8 @@
             "Nommer un mort sur un sommet",
             "Dire « tomber » à propos d'un vivant"
           ]
-        }
+        },
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       },
       {
         "name": "Hyldres",
@@ -3882,11 +3905,6 @@
         "possible_proof": "Ce que contiennent les villes englouties.",
         "usages": [
           {
-            "name": "Rien n'est donné",
-            "from": "contenu",
-            "description": "On ne dit pas « donner » mais « prêter jusqu'au flot ». Le droit d'échouage en découle : ce que le jusant laisse sur le sable est prêté au premier qui l'atteint."
-          },
-          {
             "name": "La Marche",
             "from": "contenu",
             "description": "Aux grandes marées d'équinoxe, on va à pied jusqu'aux ruines et on y laisse une pièce, comme un intérêt."
@@ -3900,11 +3918,42 @@
             "name": "Rien ne revient",
             "from": "preuve",
             "description": "Il est interdit de rapporter quoi que ce soit des ruines ou d'y creuser. L'usage empêche ainsi de vérifier le récit."
+          },
+          {
+            "name": "Rien n'est donné",
+            "from": "contenu",
+            "description": "On ne dit pas « donner » mais « prêter jusqu'au flot ». Le droit d'échouage en découle : ce que le jusant laisse sur le sable est prêté au premier qui l'atteint.",
+            "player_sees": "visible : chaque marchand hyldre reformule une offre de Grail dans ce vocabulaire."
+          },
+          {
+            "name": "On ne bâtit pas en pierre",
+            "from": "contenu",
+            "description": "Bois, os de baleine, toile. Une maison hyldre se démonte en une marée. Bâtir en dur passe pour un pari insensé contre la mer, et les rares murs de pierre des Rocs sont des ruines qu'on montre aux enfants.",
+            "player_sees": "visible : les villes d'Hyldre ne ressemblent à aucune autre du jeu."
+          },
+          {
+            "name": "La rancune d'une saison",
+            "from": "contenu",
+            "description": "Une dette de sang, une injure, un procès : tout s'éteint à la saison rouge, qu'on ait réglé ou non. Qui ressort une affaire de l'an passé est moqué.",
+            "player_sees": "visible par un détail : un Hyldre refuse d'aider Grail à se venger d'une offense trop vieille, et s'en étonne sincèrement."
+          },
+          {
+            "name": "Le sauvetage",
+            "from": "contenu",
+            "description": "Porter secours à un naufragé est le seul acte qu'aucun Hyldre ne refuse, même à un ennemi, même en pleine course. Celui qui s'y dérobe est rayé des routiers : plus aucun pilote ne le guidera, ce qui revient à une condamnation à mort lente.",
+            "player_sees": "visible : un pilote hyldre abandonne une poursuite pour repêcher un homme, au pire moment pour Grail."
+          },
+          {
+            "name": "La Marche",
+            "from": "contenu",
+            "description": "Aux grandes marées, on va à pied jusqu'aux ruines et on y laisse une pièce."
           }
         ],
         "taboos": [
-          "Compter en jours et non en marées",
-          "Rapporter un objet des villes englouties"
+          "Compter en jours",
+          "Bâtir en pierre",
+          "Rapporter un objet des villes englouties",
+          "Refuser un sauvetage"
         ],
         "answers": {
           "origin": "L'astre pâle a découvert la terre pour un temps.",
@@ -3934,7 +3983,10 @@
             "Dire « jamais » ou « toujours » : seule la mer le peut",
             "Parler des cartes des Veines devant un terrien"
           ]
-        }
+        },
+        "core_idea": "Rien ne s'accumule. Ce que la mer prête, elle le reprend, donc on ne bâtit pas en pierre et on ne garde pas une rancune plus d'une saison.",
+        "the_contradiction": "Le sauvetage est sacré et l'échouage est licite. Un Hyldre sauvera l'équipage et prendra la cargaison, sans y voir la moindre contradiction : l'homme n'est pas une chose prêtée, la cargaison si.",
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       },
       {
         "name": "Velmes",
@@ -4029,7 +4081,8 @@
             "Dire « à peu près » d'une promesse",
             "Rive Haute : demander « par écrit »"
           ]
-        }
+        },
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       },
       {
         "name": "Volnes",
@@ -4060,11 +4113,6 @@
         "possible_proof": "La première mine ouverte sous la calotte.",
         "usages": [
           {
-            "name": "Pas plus bas que la bêche",
-            "from": "contenu",
-            "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres. Fondement de la Loi de la Glace qui Parle."
-          },
-          {
             "name": "La cave",
             "from": "attitude",
             "description": "Les signataires de concessions se font creuser une cave, pour montrer qu'ils n'y croient plus."
@@ -4088,11 +4136,41 @@
             "name": "Déjà dit",
             "from": "preuve",
             "description": "Le Diseur lève le bâton et déclare la répétition. C'est la seule parole qui en interrompe une autre, et la seule que l'on puisse contester, en exigeant qu'il récite le passage."
+          },
+          {
+            "name": "On ne se tait pas",
+            "from": "contenu",
+            "description": "Entrer quelque part sans parler est une offense. On annonce ce qu'on vient faire, longuement, avant de franchir une porte. Un taiseux est tenu pour un homme qui cache une dette ou une maladie.",
+            "player_sees": "visible : tout Volne salue Grail par un discours, et se méfie de lui s'il répond court."
+          },
+          {
+            "name": "La mesure du souffle",
+            "from": "attitude",
+            "description": "On estime la santé, l'honnêteté et le rang d'un inconnu à sa capacité de tenir une phrase sans reprendre haleine. Les enfants s'entraînent, les vieux trichent en parlant bas.",
+            "player_sees": "visible : un marchand volne juge Grail avant qu'il ait dit trois mots."
+          },
+          {
+            "name": "Pas plus bas que la bêche",
+            "from": "contenu",
+            "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres.",
+            "player_sees": "visible : aucune cave dans un village volne, et des cairns partout."
+          },
+          {
+            "name": "Les contrats d'hiver",
+            "from": "preuve",
+            "description": "Tout ce qui se signe hors session est tenu pour maudit, parce que nul ne l'a entendu. On dit d'un homme ruiné qu'il a « signé en hiver ». La formule est passée dans la langue et sert d'insulte.",
+            "player_sees": "visible : Signe est traitée ainsi dans son village, et cela explique son isolement mieux qu'un long discours."
+          },
+          {
+            "name": "Le Premier Soleil",
+            "from": "contenu",
+            "description": "Fin de la longue nuit. Le Diseur récite les termes de la Trêve, mot pour mot, et le Porte-Voix d'Hiver rend compte de ses huit mois."
           }
         ],
         "taboos": [
+          "Se taire",
           "Creuser",
-          "Se vanter, de peur d'attirer l'attention d'en haut"
+          "Reformuler la parole d'autrui au lieu de la citer"
         ],
         "answers": {
           "origin": "Les ancêtres sont arrivés et ont demandé la permission.",
@@ -4125,7 +4203,9 @@
             "Reformuler une parole d'autrui au lieu de la citer"
           ]
         },
-        "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste."
+        "speech_culture": "Peuple d'orateurs. Non pas taciturnes, mais exacts et interminables : on parle longuement pour dire peu, et la litote est une manière de tenir une heure sur un hiver. Le Parlement de Cap-des-Voix siège tout l'été, et chacun y a droit à la parole aussi longtemps qu'il la garde juste.",
+        "core_idea": "On juge un homme à son souffle. Le silence est suspect, l'hiver est un vide, et ce qui s'y signe est maudit.",
+        "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
       }
     ],
     "older_beliefs_outside_the_due": {
@@ -8609,6 +8689,55 @@
           "date": "2026-11-30",
           "decision": "Les sept quêtes de dragon sont validées.",
           "cascade": "Aucune : elles étaient déjà cohérentes avec les couches 11, 12 et 13, et leur étreinte a été mise à jour avant validation."
+        }
+      ]
+    },
+    "player_visibility_test": {
+      "added": "2026-12-01",
+      "rule": "Tout mécanisme ajouté à une couche doit répondre à une question : qu'est-ce que le joueur en voit ?",
+      "why": "Grail est un tailleur de vif de dix-neuf ans, vu de loin en caméra isométrique, dans des dialogues courts. Un monde enrichi dans une dimension que le jeu ne montre pas est du travail perdu, et pour une personne seule le temps est la ressource rare.",
+      "three_verdicts": [
+        {
+          "verdict": "visible",
+          "meaning": "Le joueur le rencontre en jeu, sans qu'on le lui explique.",
+          "keep": "Tel quel."
+        },
+        {
+          "verdict": "visible par un détail",
+          "meaning": "Invisible en soi, mais une scène ou un objet le rend perceptible.",
+          "keep": "Garder, en notant la scène qui le montre."
+        },
+        {
+          "verdict": "invisible",
+          "meaning": "Aucune scène possible.",
+          "keep": "Garder seulement si cela rend une faction cohérente quand elle agit ; ne jamais l'étoffer davantage."
+        }
+      ],
+      "worked_examples": [
+        {
+          "mechanism": "Le taux du fer",
+          "verdict": "visible par un détail",
+          "scene": "Une file de charrettes haut-riviennes refoulées à la pesée ambrine, et le charretier qui compte et recompte."
+        },
+        {
+          "mechanism": "Les Obligations de Pierre",
+          "verdict": "visible par un détail",
+          "scene": "L'affichage du Jour du Bilan, et la foule qui lit les colonnes."
+        },
+        {
+          "mechanism": "L'exemption des barges",
+          "verdict": "visible par un détail",
+          "scene": "Une barge à grain qui passe les Dents sans payer, sous les yeux de Grail et d'un armateur qui blêmit."
+        },
+        {
+          "mechanism": "Le courtage des Bancs",
+          "verdict": "invisible",
+          "scene": "Aucune. Conservé pour la cohérence des Bancs, à ne plus développer."
+        },
+        {
+          "mechanism": "Le mandat impératif",
+          "verdict": "visible",
+          "scene": "Le parchemin de créance qui circule entre trois maisons et que nul ne signe : c'est le chapitre Lames de Fond."
         }
       ]
     }

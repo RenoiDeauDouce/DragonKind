@@ -328,7 +328,8 @@
   "crises_in_progress": [
     {
       "name": "La dette fédérale",
-      "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie."
+      "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie.",
+      "the_other_side": "Vu du Val d'Ambre : il paie, il est rançonné par un allié, et son capital est adossé à un gisement qui meurt. Il n'étrangle pas la fédération, il se noie avec elle et tente de la tirer au sec par le rail."
     },
     {
       "name": "Hausse de la pierre rouge",

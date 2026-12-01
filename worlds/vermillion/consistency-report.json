@@ -218,5 +218,54 @@
         "cascade": "Aucune : elles étaient déjà cohérentes avec les couches 11, 12 et 13, et leur étreinte a été mise à jour avant validation."
       }
     ]
+  },
+  "player_visibility_test": {
+    "added": "2026-12-01",
+    "rule": "Tout mécanisme ajouté à une couche doit répondre à une question : qu'est-ce que le joueur en voit ?",
+    "why": "Grail est un tailleur de vif de dix-neuf ans, vu de loin en caméra isométrique, dans des dialogues courts. Un monde enrichi dans une dimension que le jeu ne montre pas est du travail perdu, et pour une personne seule le temps est la ressource rare.",
+    "three_verdicts": [
+      {
+        "verdict": "visible",
+        "meaning": "Le joueur le rencontre en jeu, sans qu'on le lui explique.",
+        "keep": "Tel quel."
+      },
+      {
+        "verdict": "visible par un détail",
+        "meaning": "Invisible en soi, mais une scène ou un objet le rend perceptible.",
+        "keep": "Garder, en notant la scène qui le montre."
+      },
+      {
+        "verdict": "invisible",
+        "meaning": "Aucune scène possible.",
+        "keep": "Garder seulement si cela rend une faction cohérente quand elle agit ; ne jamais l'étoffer davantage."
+      }
+    ],
+    "worked_examples": [
+      {
+        "mechanism": "Le taux du fer",
+        "verdict": "visible par un détail",
+        "scene": "Une file de charrettes haut-riviennes refoulées à la pesée ambrine, et le charretier qui compte et recompte."
+      },
+      {
+        "mechanism": "Les Obligations de Pierre",
+        "verdict": "visible par un détail",
+        "scene": "L'affichage du Jour du Bilan, et la foule qui lit les colonnes."
+      },
+      {
+        "mechanism": "L'exemption des barges",
+        "verdict": "visible par un détail",
+        "scene": "Une barge à grain qui passe les Dents sans payer, sous les yeux de Grail et d'un armateur qui blêmit."
+      },
+      {
+        "mechanism": "Le courtage des Bancs",
+        "verdict": "invisible",
+        "scene": "Aucune. Conservé pour la cohérence des Bancs, à ne plus développer."
+      },
+      {
+        "mechanism": "Le mandat impératif",
+        "verdict": "visible",
+        "scene": "Le parchemin de créance qui circule entre trois maisons et que nul ne signe : c'est le chapitre Lames de Fond."
+      }
+    ]
   }
 }

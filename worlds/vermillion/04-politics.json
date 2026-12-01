@@ -319,7 +319,12 @@
           "brings": "L'argent, la flotte de haute mer, les juristes, et le Seuil depuis douze ans"
         }
       ],
-      "governing_note": "On dit « le Triumvirat » pour son conseil, « Deux-Rives » pour la ville et pour la république."
+      "governing_note": "On dit « le Triumvirat » pour son conseil, « Deux-Rives » pour la ville et pour la république.",
+      "delegation_truths": {
+        "mormarais": "Le Mormarais se croit arbitre et se plaint de ne pas peser. En vérité, l'exemption des barges lui rapporte chaque année plus que sa part, et Estoc peut la retirer d'un mot. Sa voix décisive est à la merci d'un privilège non écrit, donc indéfendable en séance : ce n'est pas un arbitre, c'est un client qui s'ignore.",
+        "val_d_ambre": "Le Val d'Ambre n'est pas le manipulateur qu'il paraît : il est le seul à pouvoir être ruiné. Il verse les trois quarts du numéraire pour une voix sur trois, ses chênaies sont épuisées, son armée est de solde et se dissout si l'argent cesse, un partenaire fédéral rançonne ses navires, et il détient le tiers d'Obligations de Pierre adossées à un gisement qui s'épuise. Il court après le temps exactement comme Corvin Halde, et pour la même raison. La Voie Neuve n'est pas de l'avidité : c'est sa seule chance de payer la dette avant que les Obligations ne s'effondrent.",
+        "hautes_vallees": "Militairement creuses sur le papier, puisqu'elles s'arment au Val d'Ambre. Ferrande garde pourtant du fer à Hautfer, et nul n'a jamais vérifié ses comptes. C'est ce qui empêche la délégation d'être une fiction."
+      }
     },
     {
       "entity_id": "perchoir",
