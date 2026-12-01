@@ -41,7 +41,7 @@
       "standing": "Aucune armée fédérale. Trois forces de délégation : 45 000 mercenaires soldés par le Val d'Ambre, 30 000 cavaliers des Hautes-Vallées (Corvaine 14 000, Ferrande 9 000, Estoc 7 000), et les milices de roselière du Mormarais, environ 20 000 hommes mal armés mais chez eux.",
       "the_central_flaw": "Le Val d'Ambre finance une armée qu'il ne commande pas ; les Hautes-Vallées commandent une armée qu'elles ne peuvent pas payer. Aucune des deux ne peut faire la guerre seule, et les faire marcher ensemble exige deux voix sur trois.",
       "federal_command": "Il n'existe qu'en campagne. Le Triumvirat vote la guerre à deux voix sur trois, puis nomme un Connétable pour cette campagne seulement. L'usage veut qu'il ne soit jamais de la délégation qui a proposé la guerre, ce qui donne à chaque campagne un chef que son propre camp surveille.",
-      "frozen_voice": "Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée. La fédération peut alors voter la guerre à deux voix sur deux, et se trouve en guerre avec une armée qui n'a pas voté pour.",
+      "frozen_voice": "La règle reste deux voix sur trois. Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée, et le Val d'Ambre et le Mormarais réunissent à eux seuls les deux voix requises : deux pour, zéro contre, une gelée. Les Hautes-Vallées sont donc battues par leur propre incapacité à s'entendre, ce qui est plus humiliant que d'être mises en minorité.",
       "composition": "Piquiers et arbalétriers soldés, quelques centaines de tireurs, cavalerie lourde et légère, archers montés, 150 vouivres, milices de bateliers.",
       "recruitment": "Contrats à la saison pour les mercenaires. Service dû par les cavaliers libres. Levée de bassin au Mormarais.",
       "doctrine": "Le Val d'Ambre défend les villes et la mer ; les Hautes-Vallées chargent et razzient ; le Mormarais inonde ses propres marais et attend. Trois doctrines qui ne se coordonnent pas.",
@@ -55,7 +55,13 @@
         "la Haute-Table"
       ],
       "funding": "Chaque délégation paie les siens. La part fédérale ne couvre que les campagnes votées.",
-      "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés."
+      "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés.",
+      "the_leash": {
+        "problem": "Une guerre votée sans les Hautes-Vallées se mène avec leurs 30 000 cavaliers. Nommer un batelier du Mormarais à leur tête finirait au désastre ; nommer un Haut-Rivien, c'est confier la campagne à qui a voté contre.",
+        "answer": "Les arsenaux fédéraux sont en territoire ambrin. Lances, armures et fers à cheval y sont stockés et distribués campagne par campagne, et leurs garnisons sont payées à l'écu par les Bancs. Un cavalier haut-rivien monte avec son cheval et sa fierté ; il s'arme au Val d'Ambre.",
+        "consequence": "Les Hautes-Vallées peuvent refuser de marcher, pas marcher contre. Et chaque hiver, les Trois Maisons réclament des arsenaux chez elles, ce que le Val d'Ambre refuse par deux voix sur trois.",
+        "the_crack": "Hautfer forge le fer. Rien n'empêche Ferrande d'en garder, et personne n'a jamais vérifié ses comptes."
+      }
     },
     {
       "entity": "perchoir",

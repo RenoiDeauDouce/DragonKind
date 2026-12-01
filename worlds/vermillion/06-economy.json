@@ -345,6 +345,10 @@
     {
       "name": "Les péages intérieurs",
       "description": "Les Dents, tenues par Estoc, taxent les navires ambrins. La Voie Neuve les contournerait par la terre : c'est la vraie raison pour laquelle Estoc combat le rail, et personne ne le dit en séance."
+    },
+    {
+      "name": "Le taux du fer",
+      "description": "Les juristes ambrins fixent seuls le prix auquel ils rachètent le fer des Hautes-Vallées pour servir la dette fédérale. Les Trois Maisons parlent de vol ; chaque séance s'y enlise."
     }
   ],
   "vulnerabilities": [
@@ -377,6 +381,19 @@
       }
     ],
     "the_flaw": "La dette fédérale est libellée en écus. Seul le Val d'Ambre peut la servir, donc seul le Val d'Ambre négocie avec le Comptoir, au nom des trois. Les deux autres délégations découvrent les termes après signature.",
-    "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances."
+    "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances.",
+    "conversion": {
+      "mechanism": "Les délégations qui paient en nature ne peuvent pas servir une dette libellée en écus. Les Bancs du Val d'Ambre rachètent donc le fer brut des Hautes-Vallées et le grain du Mormarais, puis versent les écus au Comptoir pour le compte des trois.",
+      "the_rate": "Le taux de rachat est fixé chaque année par les juristes ambrins, au motif qu'eux seuls connaissent les cours de la mer.",
+      "the_grievance": "Les Hautes-Vallées accusent le Val d'Ambre de sous-évaluer leur fer d'un bon tiers, donc de gonfler mécaniquement ce qu'elles doivent. Le Val d'Ambre répond que le fer brut ne vaut rien sans les navires qui l'emportent. La querelle revient à chaque séance et n'a jamais été tranchée, parce que la trancher exigerait deux voix sur trois.",
+      "who_profits": "À chaque conversion, les Bancs prélèvent une commission de courtage. Plus la dette dure, plus elle rapporte à celui qui la sert."
+    },
+    "the_grain_exemption": {
+      "name": "L'exemption des barges",
+      "rule": "Les barges à grain du Mormarais passent les Dents sans péage. Estoc ne les prend jamais en mer.",
+      "why": "Sans quoi la course d'Estoc étranglerait le commerce fluvial des Roseliens autant que celui des armateurs ambrins.",
+      "effect": "L'alliance objective des seigneurs de guerre des Hautes-Vallées et des paysans-bateliers du Mormarais contre les banquiers du Val d'Ambre ne tient pas à un calcul politique : elle tient à une exemption qui vaut, chaque année, davantage que la part du Mormarais.",
+      "status": "Jamais écrite. Jamais niée. Les armateurs ambrins la soupçonnent et n'ont aucune preuve."
+    }
   }
 }

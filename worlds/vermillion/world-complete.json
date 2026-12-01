@@ -2079,7 +2079,15 @@
         },
         "short_name": "Le Comptoir",
         "name_note": "On dit « le Comptoir ». Le sel du nom est un vestige de deux siècles d'histoire, et les vieux de Gouffre-Blanc le rappellent chaque fois qu'on parle de pierre vive. Ilsa Kessar est morte en 1232, il y a quinze ans : sa petite-fille Maud siège encore.",
-        "dependency_on_setar": "Le rail ne roule pas sans pierre bleue : elle alimente les signaux lumineux de toute la ligne. Or les seuls gisements exploitables sont aux sommets de Setar, en terres vives du Tesk. Le Comptoir dépend donc d'un peuple qu'il a attaqué il y a vingt-cinq ans."
+        "dependency_on_setar": "Le rail ne roule pas sans pierre bleue : elle alimente les signaux lumineux de toute la ligne. Or les seuls gisements exploitables sont aux sommets de Setar, en terres vives du Tesk. Le Comptoir dépend donc d'un peuple qu'il a attaqué il y a vingt-cinq ans.",
+        "constitution": {
+          "name": "Parts de Sel et Obligations de Pierre",
+          "parts_de_sel": "Les douze Parts d'origine, titres du monopole salinier, héréditaires et invendables. Elles donnent la voix au conseil et rien d'autre : le sel ne rapporte plus grand-chose.",
+          "obligations_de_pierre": "Titres émis depuis quarante ans sur les concessions de pierre vive. Elles rapportent tout l'argent et ne donnent aucune voix. Elles se vendent, et les Bancs du Val d'Ambre en détiennent déjà près du tiers.",
+          "the_conflict": "Ceux qui décident ne gagnent plus rien ; ceux qui gagnent ne décident pas. Les porteurs d'Obligations réclament une voix, les Parts refusent de diluer les douze.",
+          "the_stake": "Si les Obligations obtiennent le vote, le Comptoir passe de fait sous contrôle ambrin, et la plus grande puissance du monde change de mains sans un coup de feu.",
+          "why_it_matters_now": "Corvin Halde ne peut pas avouer l'épuisement des gisements sans effondrer les Obligations, donc sans ruiner ceux qui les portent, donc sans livrer le conseil aux Parts d'En-Bas. Son mensonge n'est pas seulement une faute : c'est ce qui tient la maison debout."
+        }
       },
       {
         "entity_id": "triumvirat",
@@ -2438,10 +2446,16 @@
             }
           ]
         },
-        "note_on_scope": "Ils maîtrisent autant les courants marins que les flux commerciaux et les nouvelles qui circulent entre les continents : c'est par eux que le monde apprend ce qui s'y passe."
-      }
-    ],
-    "free_lands": [
+        "note_on_scope": "Ils maîtrisent autant les courants marins que les flux commerciaux et les nouvelles qui circulent entre les continents : c'est par eux que le monde apprend ce qui s'y passe.",
+        "constitution": {
+          "name": "Le Secret du Routier et la Loi de l'Échouage",
+          "secret_du_routier": "Le routier est le livre de chenaux d'une famille de pilotes. Il ne se vend pas, ne se copie pas, et se transmet à un seul héritier. Un maître pilote qui le divulgue est rayé, et sa famille avec lui.",
+          "loi_de_l_echouage": "Toute coque posée sur un banc à basse mer appartient au premier qui l'atteint à pied, sauf si l'équipage reste à bord.",
+          "the_conflict": "Le premier article enrichit ceux qui font passer les navires ; le second enrichit ceux qui les voient échouer. La Guilde vit des deux et ne peut renoncer ni à l'un ni à l'autre.",
+          "the_stake": "Chaque naufrage pose la même question : accident, ou routier mal donné ? La Guilde juge elle-même ces affaires, et n'a jamais condamné un maître pilote.",
+          "why_it_matters_now": "La saison rouge s'allonge, la pêche décline, et l'échouage rapporte désormais plus que le pilotage. La Guilde dérive vers ce qu'elle réprime."
+        }
+      },
       {
         "entity_id": "parlement",
         "entity_name": "Le Parlement",
@@ -2528,8 +2542,19 @@
           "Cap-des-Voix",
           "Suie-Havre (port)",
           "les Chaudières (fermes des Marches Froides)"
-        ]
-      },
+        ],
+        "rank": "Quatrième puissance. Libre, sans chef et sans impôt, mais puissance de plein droit : elle couvre le plus grand gisement de pierre rouge intact du monde et personne ne peut l'ignorer.",
+        "constitution": {
+          "name": "La souveraineté de l'haleine et le vide hivernal",
+          "souverainete_de_l_haleine": "On détient la parole aussi longtemps qu'on la tient sans se répéter. Le pouvoir n'est ni élu ni hérité : il se garde en parlant, et se perd au premier « Déjà dit ».",
+          "vide_hivernal": "Le Parlement ne siège que l'été. Huit mois par an, Volnar n'a pour tout gouvernement qu'un Porte-Voix d'Hiver qui décide seul et rend compte en rentrant.",
+          "the_conflict": "Un peuple qui refuse les chefs se donne chaque automne un chef unique, sans contrôle, pour les deux tiers de l'année.",
+          "the_stake": "Tout ce qui se signe à Volnar se signe en hiver. Les concessions du Comptoir, les contrats ambrins, les ventes de terre : aucune n'a jamais été débattue.",
+          "why_it_matters_now": "Les étrangers l'ont compris avant les Volnes. On n'envoie plus d'émissaire à Volnar l'été."
+        }
+      }
+    ],
+    "free_lands": [
       {
         "entity_id": "bordee",
         "entity_name": "La Bordée",
@@ -2645,6 +2670,47 @@
       {
         "years_ago": 2,
         "event": "Le Comptoir obtient de la République de Deux-Rives la concession d'une ligne de rail entre Deux-Rives et le Seuil ; travaux en cours."
+      }
+    ],
+    "poles": [
+      {
+        "pole": "Ostrane",
+        "nature": "Bicéphale",
+        "powers": [
+          "Le Comptoir du Sel",
+          "Le Grand Perchoir"
+        ],
+        "relation": "Deux puissances sur un continent, liées par une dépendance croisée : le Comptoir tient la pierre rouge et le rail, Setar tient la pierre bleue sans laquelle les signaux s'éteignent. Elles se sont fait la guerre il y a vingt-cinq ans et commercent tous les jours."
+      },
+      {
+        "pole": "Velmane",
+        "nature": "Fédérale",
+        "powers": [
+          "La République de Deux-Rives"
+        ],
+        "relation": "Trois délégations, deux voix sur trois, une armée qu'aucune ne peut mettre en marche seule."
+      },
+      {
+        "pole": "Volnar",
+        "nature": "Délibérative",
+        "powers": [
+          "Le Parlement"
+        ],
+        "relation": "Sans chef ni impôt, assise sur le gisement que tout le monde convoite."
+      },
+      {
+        "pole": "Les Hauts-Fonds",
+        "nature": "Corporative",
+        "powers": [
+          "La Guilde des Courants"
+        ],
+        "relation": "Petite, indispensable, neutre par calcul."
+      }
+    ],
+    "outside_the_poles": [
+      {
+        "name": "La Bordée",
+        "note": "Le Sillage : assemblée de capitaines, sans territoire ni peuple propre. Agit sur les quatre pôles sans appartenir à aucun."
       }
     ]
   },
@@ -3170,6 +3236,10 @@
       {
         "name": "Les péages intérieurs",
         "description": "Les Dents, tenues par Estoc, taxent les navires ambrins. La Voie Neuve les contournerait par la terre : c'est la vraie raison pour laquelle Estoc combat le rail, et personne ne le dit en séance."
+      },
+      {
+        "name": "Le taux du fer",
+        "description": "Les juristes ambrins fixent seuls le prix auquel ils rachètent le fer des Hautes-Vallées pour servir la dette fédérale. Les Trois Maisons parlent de vol ; chaque séance s'y enlise."
       }
     ],
     "vulnerabilities": [
@@ -3202,7 +3272,20 @@
         }
       ],
       "the_flaw": "La dette fédérale est libellée en écus. Seul le Val d'Ambre peut la servir, donc seul le Val d'Ambre négocie avec le Comptoir, au nom des trois. Les deux autres délégations découvrent les termes après signature.",
-      "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances."
+      "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances.",
+      "conversion": {
+        "mechanism": "Les délégations qui paient en nature ne peuvent pas servir une dette libellée en écus. Les Bancs du Val d'Ambre rachètent donc le fer brut des Hautes-Vallées et le grain du Mormarais, puis versent les écus au Comptoir pour le compte des trois.",
+        "the_rate": "Le taux de rachat est fixé chaque année par les juristes ambrins, au motif qu'eux seuls connaissent les cours de la mer.",
+        "the_grievance": "Les Hautes-Vallées accusent le Val d'Ambre de sous-évaluer leur fer d'un bon tiers, donc de gonfler mécaniquement ce qu'elles doivent. Le Val d'Ambre répond que le fer brut ne vaut rien sans les navires qui l'emportent. La querelle revient à chaque séance et n'a jamais été tranchée, parce que la trancher exigerait deux voix sur trois.",
+        "who_profits": "À chaque conversion, les Bancs prélèvent une commission de courtage. Plus la dette dure, plus elle rapporte à celui qui la sert."
+      },
+      "the_grain_exemption": {
+        "name": "L'exemption des barges",
+        "rule": "Les barges à grain du Mormarais passent les Dents sans péage. Estoc ne les prend jamais en mer.",
+        "why": "Sans quoi la course d'Estoc étranglerait le commerce fluvial des Roseliens autant que celui des armateurs ambrins.",
+        "effect": "L'alliance objective des seigneurs de guerre des Hautes-Vallées et des paysans-bateliers du Mormarais contre les banquiers du Val d'Ambre ne tient pas à un calcul politique : elle tient à une exemption qui vaut, chaque année, davantage que la part du Mormarais.",
+        "status": "Jamais écrite. Jamais niée. Les armateurs ambrins la soupçonnent et n'ont aucune preuve."
+      }
     }
   },
   "07-military": {
@@ -3248,7 +3331,7 @@
         "standing": "Aucune armée fédérale. Trois forces de délégation : 45 000 mercenaires soldés par le Val d'Ambre, 30 000 cavaliers des Hautes-Vallées (Corvaine 14 000, Ferrande 9 000, Estoc 7 000), et les milices de roselière du Mormarais, environ 20 000 hommes mal armés mais chez eux.",
         "the_central_flaw": "Le Val d'Ambre finance une armée qu'il ne commande pas ; les Hautes-Vallées commandent une armée qu'elles ne peuvent pas payer. Aucune des deux ne peut faire la guerre seule, et les faire marcher ensemble exige deux voix sur trois.",
         "federal_command": "Il n'existe qu'en campagne. Le Triumvirat vote la guerre à deux voix sur trois, puis nomme un Connétable pour cette campagne seulement. L'usage veut qu'il ne soit jamais de la délégation qui a proposé la guerre, ce qui donne à chaque campagne un chef que son propre camp surveille.",
-        "frozen_voice": "Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée. La fédération peut alors voter la guerre à deux voix sur deux, et se trouve en guerre avec une armée qui n'a pas voté pour.",
+        "frozen_voice": "La règle reste deux voix sur trois. Si les Trois Maisons ne signent pas le parchemin de créance, la voix des Hautes-Vallées est gelée, et le Val d'Ambre et le Mormarais réunissent à eux seuls les deux voix requises : deux pour, zéro contre, une gelée. Les Hautes-Vallées sont donc battues par leur propre incapacité à s'entendre, ce qui est plus humiliant que d'être mises en minorité.",
         "composition": "Piquiers et arbalétriers soldés, quelques centaines de tireurs, cavalerie lourde et légère, archers montés, 150 vouivres, milices de bateliers.",
         "recruitment": "Contrats à la saison pour les mercenaires. Service dû par les cavaliers libres. Levée de bassin au Mormarais.",
         "doctrine": "Le Val d'Ambre défend les villes et la mer ; les Hautes-Vallées chargent et razzient ; le Mormarais inonde ses propres marais et attend. Trois doctrines qui ne se coordonnent pas.",
@@ -3262,7 +3345,13 @@
           "la Haute-Table"
         ],
         "funding": "Chaque délégation paie les siens. La part fédérale ne couvre que les campagnes votées.",
-        "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés."
+        "weaknesses": "Deux moitiés qui se détestent, trois doctrines, un commandement qui n'existe qu'après un vote, et des péages intérieurs que l'on perçoit sur ses propres alliés.",
+        "the_leash": {
+          "problem": "Une guerre votée sans les Hautes-Vallées se mène avec leurs 30 000 cavaliers. Nommer un batelier du Mormarais à leur tête finirait au désastre ; nommer un Haut-Rivien, c'est confier la campagne à qui a voté contre.",
+          "answer": "Les arsenaux fédéraux sont en territoire ambrin. Lances, armures et fers à cheval y sont stockés et distribués campagne par campagne, et leurs garnisons sont payées à l'écu par les Bancs. Un cavalier haut-rivien monte avec son cheval et sa fierté ; il s'arme au Val d'Ambre.",
+          "consequence": "Les Hautes-Vallées peuvent refuser de marcher, pas marcher contre. Et chaque hiver, les Trois Maisons réclament des arsenaux chez elles, ce que le Val d'Ambre refuse par deux voix sur trois.",
+          "the_crack": "Hautfer forge le fer. Rien n'empêche Ferrande d'en garder, et personne n'a jamais vérifié ses comptes."
+        }
       },
       {
         "entity": "perchoir",
