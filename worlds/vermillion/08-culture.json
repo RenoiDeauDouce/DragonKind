@@ -354,16 +354,6 @@
       "possible_proof": "Un sommet frappé ou épargné après une offrande oubliée.",
       "usages": [
         {
-          "name": "Jamais vers le bas",
-          "from": "contenu",
-          "description": "On ne tend rien à un vivant placé plus bas que soi : on descend à sa hauteur. Seuls les morts reçoivent d'en haut."
-        },
-        {
-          "name": "La part de la cime",
-          "from": "contenu",
-          "description": "Le premier bol de chaque récolte est porté au mât du sommet. Aucun toit ne dépasse le mât."
-        },
-        {
           "name": "L'offrande déléguée",
           "from": "attitude",
           "description": "Les clans du delta paient des Susurs pour la monter à leur place, alors que les Susurs sont interdits de sommet la nuit."
@@ -377,11 +367,42 @@
           "name": "La Nuit des Lanternes",
           "from": "contenu",
           "description": "À la saison rouge, on descend des lumières dans les gouffres pour les morts."
+        },
+        {
+          "name": "Jamais vers le bas",
+          "from": "contenu",
+          "description": "On ne tend rien à un vivant placé plus bas que soi : on descend à sa hauteur. Seuls les morts reçoivent d'en haut.",
+          "player_sees": "visible : un Setarien refuse un objet que Grail lui tend depuis un palier inférieur, et descend le chercher."
+        },
+        {
+          "name": "La part de la cime",
+          "from": "contenu",
+          "description": "Le premier bol de chaque récolte monte au mât d'offrande. Aucun toit ne dépasse le mât.",
+          "player_sees": "visible : la silhouette de chaque village est plafonnée par son mât."
+        },
+        {
+          "name": "Le nœud vaut signature",
+          "from": "contenu",
+          "description": "Un accord se noue à deux mains sur une même corde, et le nœud se garde. Les familles conservent des coffres de nœuds, qui sont leurs archives. Défaire un nœud sans l'autre partie est un vol.",
+          "player_sees": "visible : Grail reçoit un nœud au lieu d'un contrat, et doit le rapporter pour prouver un accord."
+        },
+        {
+          "name": "Le retour des grimpeurs",
+          "from": "attitude",
+          "description": "Ceux qui partent travailler les parois de Kessar reviennent tous les deux ans, avec de l'argent, des manières d'en bas et des mots de Kessarien. On les fête et on s'en méfie. Les anciens disent qu'ils ont « pris le pli du plat ».",
+          "player_sees": "visible : une fête de retour, et les regards obliques qui vont avec."
+        },
+        {
+          "name": "La corde coupée",
+          "from": "preuve",
+          "description": "Les clans du Haut refusent la contrebande de pierre bleue et tiennent ceux du Delta pour déshonorés. Ils en vivent pourtant, par les droits de pont que le trafic alimente, et ne comptent jamais cette part-là.",
+          "player_sees": "visible par un détail : un ancien du Haut refuse l'argent du delta devant témoins, et l'accepte par le droit de pont."
         }
       ],
       "taboos": [
         "Remonter un objet tombé au fond",
-        "Bâtir plus haut que le mât"
+        "Bâtir plus haut que le mât",
+        "Défaire seul un nœud conclu à deux"
       ],
       "answers": {
         "origin": "La cime a laissé monter les premiers.",
@@ -412,7 +433,9 @@
           "Dire « tomber » à propos d'un vivant"
         ]
       },
-      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran.",
+      "core_idea": "La hauteur est le rang, et tout contrat est un nœud. Un peuple dont toute la morale repose sur la préséance envoie sa jeunesse travailler sur les parois d'autrui, pour de l'argent.",
+      "the_contradiction": "Rien ne doit dépasser le mât, et pourtant la tour de signaux de Hauteporte le dépasse depuis vingt-cinq ans. Rien n'est plus déshonorant que la contrebande, et elle paie les ponts. Setar vit de ce qu'elle condamne."
     },
     {
       "name": "Hyldres",
@@ -575,14 +598,27 @@
           "description": "Rive Haute : on jure devant témoins ; demander un écrit est une insulte qui ouvre le droit de défi."
         },
         {
-          "name": "La poignée et l'encoche",
-          "from": "attitude",
-          "description": "Lacs : une poignée de main, puis une entaille au montant de la porte, pour satisfaire les deux rives."
-        },
-        {
           "name": "Le Jour des Bornes",
           "from": "preuve",
           "description": "À la saison rouge, on mesure l'écart de l'année, puis chaque paroisse désigne le Décousu, celui dont la parole rompue en serait la cause. Faute de prouver le dogme, on prouve une faute."
+        },
+        {
+          "name": "On verra à la crue",
+          "from": "contenu",
+          "description": "Formule roselienne qui clôt toute discussion sur l'avenir. Elle n'est ni un refus ni une promesse : elle renvoie la preuve au moment où elle sera possible.",
+          "player_sees": "visible : elle revient dans chaque dialogue du Mormarais."
+        },
+        {
+          "name": "La corvée de digue",
+          "from": "contenu",
+          "description": "Chaque bassin entretient sa digue en commun, sans rôle ni registre. Qui n'est pas venu deux crues de suite perd l'usage de l'eau, et personne n'a eu besoin de l'écrire.",
+          "player_sees": "visible : Grail peut y prendre part, et c'est le seul moyen d'être reçu au Mormarais."
+        },
+        {
+          "name": "Rompre à deux",
+          "from": "contenu",
+          "description": "On ne mange pas son pain sans en tendre la moitié. Le seul usage que les trois pays partagent sans se disputer.",
+          "player_sees": "visible : partout sur Velmane."
         }
       ],
       "taboos": [
@@ -619,7 +655,33 @@
           "Rive Haute : demander « par écrit »"
         ]
       },
-      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran."
+      "player_visibility": "Chaque usage porte désormais sa mention « player_sees ». Les usages sans mention sont conservés pour la cohérence, non pour l'écran.",
+      "core_idea": "Une seule langue, une seule foi, et trois façons incompatibles de prouver qu'on a promis. C'est tout le problème de la fédération, et il est culturel avant d'être constitutionnel.",
+      "the_three_proofs": [
+        {
+          "people": "Haut-Riviens",
+          "proof": "Le serment prononcé devant témoins.",
+          "why": "Un homme vaut sa parole dite ; exiger autre chose est l'accuser.",
+          "weakness": "Rien n'en reste quand les témoins meurent.",
+          "player_sees": "visible : on jure devant Grail, main sur la lame, et demander un écrit ouvre le droit de défi."
+        },
+        {
+          "people": "Ambrins",
+          "proof": "L'écrit signé.",
+          "why": "Ce qui n'est pas écrit n'a pas eu lieu.",
+          "weakness": "Qui ne lit pas se fait dépouiller en toute légalité.",
+          "player_sees": "visible : Silas Orme tend la plume avant d'avoir fini d'expliquer."
+        },
+        {
+          "people": "Roseliens",
+          "proof": "Le travail fait.",
+          "why": "On ne jure pas et on ne signe pas : on vient. La promesse est prouvée par celui qui s'est présenté à la digue quand l'eau est montée.",
+          "weakness": "Cette preuve arrive toujours après coup. Un Roselien ne peut donc rien promettre à l'avance, et c'est pour cela qu'il pèse si peu au conseil : on ne peut pas voter avec une preuve qui n'existe pas encore.",
+          "player_sees": "visible : un Roselien répond « on verra à la crue » à chaque engagement qu'on lui demande, et Grail le prend d'abord pour un refus."
+        }
+      ],
+      "the_political_consequence": "Le Mormarais détient la voix qui fait la majorité et ne sait culturellement promettre que le passé. Il ne peut donc honorer qu'une chose déjà faite : voilà pourquoi une exemption déjà accordée l'achète mieux que n'importe quelle promesse d'avenir. Sa faiblesse politique n'est pas un manque de ruse, c'est sa morale.",
+      "outsider_view": "Les étrangers les appellent les Deux-Faces parce qu'ils entendent une seule langue sur deux rives et ne savent jamais à laquelle ils parlent. Ils en comptent deux : il y en a trois, et c'est la troisième qui décide."
     },
     {
       "name": "Volnes",
@@ -920,8 +982,10 @@
     }
   ],
   "cultural_frictions": [
-    "Le Comptoir exporte la doctrine du Comptoir : écoles, horaires, salaires. Les autres y voient une impiété, pas seulement une concurrence.",
-    "Les deux obédiences des Couseurs se disputent les paroisses des lacs.",
-    "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues."
+    "Le Comptoir exporte ses horaires et ses chiffres. Les autres y voient une impiété autant qu'une concurrence.",
+    "À Velmane, trois preuves de la promesse qui ne se reconnaissent pas : le serment, l'écrit, le travail fait.",
+    "À Setar, les clans du Haut condamnent une contrebande dont leurs ponts vivent.",
+    "Les croyances des Eyrins et des Susurs sont ignorées plutôt que combattues.",
+    "Chez les Volnes, le silence d'un étranger passe pour un aveu."
   ]
 }
