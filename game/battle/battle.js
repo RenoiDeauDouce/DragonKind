@@ -1,16 +1,17 @@
 /* Scène de combat isométrique d'EmberBorn, style 16 bits, sans personnage.
- * Tout est dessiné par ce fichier : sol, zones, emplacements, axe d'attaque, panneaux, police.
+ * Tout est dessiné par ce fichier : sol, zones, cases des emplacements, panneaux, police.
  * Résolution logique 480 x 270, agrandie en entier par le CSS (image-rendering: pixelated).
  *
  * Repère : c (colonne) suit l'axe d'attaque, du haut-gauche (ennemis, c = 0) vers le bas-droite
  * (héros, c = COLS) ; r (rangée) va du haut-droite vers le bas-gauche. Une case fait 32 x 16 px (pente 2:1, 26,57°).
  *
+ * Les emplacements sont des cases pleines (E1 à E4 pour les ennemis, H1 à H4 pour les héros).
  * API : const scene = BATTLE.createScene(canvas, options)
  *   scene.slots                      -> [{ id, side, c, r, size, x, y }] (x, y = point d'appui au sol, au centre de la case)
  *   scene.place(id, actor)           -> pose un acteur { draw(ctx, x, y, t) } sur l'emplacement
  *   scene.clear(id)                  -> retire l'acteur
  *   scene.setEnemies(list) / scene.setParty(list) -> données des panneaux
- *   scene.set({ grid, markers, axis, embers })     -> affichages
+ *   scene.set({ grid, markers, embers })           -> affichages
  *   scene.tileToScreen(c, r), scene.screenToTile(x, y)
  *   BATTLE.slimeActor(SLIME, anim) -> acteur prêt pour le slime de game/slime/slime.js
  * Fonctionne dans le navigateur (window.BATTLE) et sous Node (module.exports, sans le rendu). */
@@ -165,6 +166,10 @@
       ctx.fillRect(cx - hw + k, cy + yo, 1, 1); ctx.fillRect(cx + hw - 1 - k, cy + yo, 1, 1);
     }
   }
+  function fillDiamond(ctx, cx, cy, hw, color) {
+    ctx.fillStyle = color;
+    for (let yo = 0; yo < hw / 2; yo++) { const h = hw - 2 * yo; ctx.fillRect(cx - h, cy - 1 - yo, 2 * h, 1); ctx.fillRect(cx - h, cy + yo, 2 * h, 1); }
+  }
   // Coins de visée isométriques (marqueur discret).
   function corners(ctx, cx, cy, hw, color) {
     ctx.fillStyle = color; const hh = hw / 2;
@@ -177,24 +182,6 @@
   function shadow(ctx, cx, cy, rw, color) {
     ctx.fillStyle = color; const rh = rw / 2;
     for (let y = -rh; y <= rh; y++) { const w = Math.round(rw * Math.sqrt(1 - (y * y) / (rh * rh + 0.01))); if (w > 0) ctx.fillRect(cx - w, cy + y, w * 2, 1); }
-  }
-
-  // Flèche peinte au sol le long de l'axe c, de c0 vers c1, centrée sur la rangée r ; alpha tramé (0 à 1).
-  function floorArrow(ctx, c0, c1, r, color, edge, alpha) {
-    const dir = Math.sign(c1 - c0), L = Math.abs(c1 - c0), HEAD = 0.55;
-    const inside = (x, y) => {
-      const t = screenToTile(x + 0.5, y + 0.5), u = (t.c - c0) * dir, v = Math.abs(t.r - r);
-      if (u < 0 || u > L) return false;
-      return u < L - HEAD ? v < 0.17 : v < 0.42 * (L - u) / HEAD;
-    };
-    const pts = [tileToScreen(c0, r - 0.4), tileToScreen(c0, r + 0.4), tileToScreen(c1, r - 0.4), tileToScreen(c1, r + 0.4)];
-    const x0 = Math.floor(Math.min(...pts.map((q) => q.x))), x1 = Math.ceil(Math.max(...pts.map((q) => q.x)));
-    const y0 = Math.floor(Math.min(...pts.map((q) => q.y))), y1 = Math.ceil(Math.max(...pts.map((q) => q.y)));
-    for (let y = y0; y <= y1 + 1; y++) for (let x = x0; x <= x1; x++) {
-      if (BAYER[(y & 3) * 4 + (x & 3)] / 16 >= alpha) continue;
-      if (inside(x, y)) px(ctx, x, y, inside(x, y - 1) ? color : edge);
-      else if (inside(x, y - 1)) px(ctx, x, y, C.night0);
-    }
   }
 
   // ---- Panneaux d'interface. ----
@@ -221,7 +208,7 @@
 
   // ---- Scène. ----
   function createScene(canvas, options) {
-    const o = Object.assign({ grid: true, markers: true, axis: true, embers: true }, options || {});
+    const o = Object.assign({ grid: true, markers: true, embers: true }, options || {});
     canvas.width = W; canvas.height = H;
     const ctx = canvas.getContext('2d'); ctx.imageSmoothingEnabled = false;
     const doc = canvas.ownerDocument || document;
@@ -247,23 +234,16 @@
       }
     }
 
-    function drawAxis(t) {
-      const k = (t * 0.45) % 1, a = Math.min(1, Math.sin(k * Math.PI) * 1.6) * 0.85, mid = ROWS / 2, d = k * 0.8;
-      floorArrow(ctx, 1.6 + d, 4.0 + d, mid, C.ember, C.emberHi, a);
-      floorArrow(ctx, COLS - 1.6 - d, COLS - 4.0 - d, mid, C.mp, '#8fdcfd', a);
-    }
-
+    // Chaque emplacement est une case pleine : un ennemi ou un héros à venir s'y tiendra.
     function drawMarkers(t) {
       const pulse = (Math.sin(t * 3) + 1) / 2;
       for (const s of slots) {
-        const occupied = !!actors[s.id];
-        const enemy = s.side === 'enemy', hw = s.size === 'L' ? 18 : s.size === 'S' ? 12 : 14;
-        const isHover = hover && hover.id === s.id;
-        if (!occupied) shadow(ctx, s.x, s.y, hw - 8, enemy ? C.red0 : C.blu0);
+        const enemy = s.side === 'enemy', isHover = hover && hover.id === s.id, occupied = !!actors[s.id];
         if (!o.markers && !isHover) continue;
-        const col = isHover ? C.ink : enemy ? (pulse > 0.5 ? C.emberHi : C.ember) : (pulse > 0.5 ? '#8fdcfd' : C.mp);
-        if (!occupied || isHover) corners(ctx, s.x, s.y, hw, col);
-        if (!occupied && !isHover) px(ctx, s.x, s.y, col), px(ctx, s.x - 1, s.y, col);
+        fillDiamond(ctx, s.x, s.y, TW / 2, enemy ? C.red3 : C.blu3);
+        fillDiamond(ctx, s.x, s.y, TW / 2 - 4, enemy ? C.red2 : C.blu2);
+        diamond(ctx, s.x, s.y, TW / 2, isHover ? C.ink : enemy ? (pulse > 0.5 ? C.emberHi : C.ember) : (pulse > 0.5 ? '#8fdcfd' : C.mp));
+        if (!occupied) drawText(ctx, s.id, s.x - 5, s.y - 4, C.ink, C.night0);
       }
     }
 
@@ -314,7 +294,6 @@
     function frame(t) {
       ctx.drawImage(floorLayer(), 0, 0);
       if (o.embers) drawEmbers(t);
-      if (o.axis) drawAxis(t);
       drawMarkers(t);
       drawActors(t);
       drawHoverTile();

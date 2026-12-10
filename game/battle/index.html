@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scène de combat isométrique</title>
-<meta name="claude:search" content="Décor d'une scène de combat de RPG au tour par tour en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec des emplacements marqués, l'axe d'attaque animé, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les emplacements ou l'axe.">
+<meta name="claude:search" content="Décor d'une scène de combat de RPG au tour par tour en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
@@ -56,15 +56,14 @@ code{overflow-wrap:anywhere}
 <body>
 <header class="band"><div class="wrap">
   <h1>Scène de combat isométrique</h1>
-  <p>Le plateau de combat d'EmberBorn, sans personnage&nbsp;: zones, emplacements, axe d'attaque et panneaux, dessinés pixel par pixel par le code.</p>
+  <p>Le plateau de combat d'EmberBorn, sans personnage&nbsp;: les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
 </div></header>
 
 <main class="band wrap" style="padding-top:0">
-  <div class="stage"><canvas id="scene" width="480" height="270" aria-label="Plateau isométrique : zone des ennemis en haut à gauche, zone des héros en bas à droite, liste des ennemis et points de vie de l'équipe en bas"></canvas></div>
+  <div class="stage"><canvas id="scene" width="480" height="270" aria-label="Plateau isométrique : cases des ennemis en haut à gauche, zone des héros en bas à droite, liste des ennemis et points de vie de l'équipe en bas"></canvas></div>
   <div class="bar" role="group" aria-label="Affichage">
     <label><input type="checkbox" id="grid" checked> Grille <kbd>G</kbd></label>
-    <label><input type="checkbox" id="markers" checked> Emplacements <kbd>E</kbd></label>
-    <label><input type="checkbox" id="axis" checked> Axe d'attaque <kbd>A</kbd></label>
+    <label><input type="checkbox" id="markers" checked> Cases des combattants <kbd>E</kbd></label>
     <label><input type="checkbox" id="embers" checked> Braises <kbd>B</kbd></label>
     <span id="readout" role="status">Survolez une case</span>
   </div>
@@ -76,7 +75,7 @@ code{overflow-wrap:anywhere}
     <ul class="keys">
       <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Le plus gros (E1) se tient en retrait près du coin, les autres en avant.</span></li>
       <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas.</span></li>
-      <li><span class="sw" style="background:#de7a36"></span><span><b>Ligne de partage et axe d'attaque.</b> La ligne de braise coupe le plateau en deux&nbsp;; les flèches au sol montrent l'unique axe d'attaque, du haut-gauche vers le bas-droite et retour.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Cases des combattants.</b> Chaque case pleine et numérotée représente un combattant&nbsp;: E1 à E4 pour les ennemis, H1 à H4 pour les héros. La ligne de braise sépare les deux camps.</span></li>
       <li><span class="sw" style="background:#3f4868"></span><span><b>Panneaux.</b> La liste des ennemis reste en bas à gauche, du côté des ennemis, et les PV de l'équipe en bas à droite, du côté des héros&nbsp;; le centre du plateau reste libre. Les valeurs affichées sont factices.</span></li>
     </ul>
     <table>
@@ -111,7 +110,7 @@ scene.start();</code></pre>
     $('scene').style.width = k >= 1 ? (B.W * k) + 'px' : '100%';
   });
   fit.observe(stage);
-  const keys = { g: 'grid', e: 'markers', a: 'axis', b: 'embers' };
+  const keys = { g: 'grid', e: 'markers', b: 'embers' };
   for (const k of Object.values(keys)) $(k).addEventListener('change', (ev) => scene.set({ [k]: ev.target.checked }));
   addEventListener('keydown', (ev) => {
     const k = keys[ev.key.toLowerCase()];
