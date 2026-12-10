@@ -325,46 +325,59 @@
     void N;
     return { w: W, h: Hh, data: fin };
   }
-  function portraitCanvas() {
-    if (cache.portrait) return cache.portrait;
+  function portraitCanvas(variant) {
+    const key = 'portrait' + (variant || 'aren'); if (cache[key]) return cache[key];
     const c = document.createElement('canvas'); c.width = 32; c.height = 32;
-    c.getContext('2d').putImageData(toImageData(portrait()), 0, 0);
-    return (cache.portrait = c);
+    c.getContext('2d').putImageData(toImageData(portrait(), variant), 0, 0);
+    return (cache[key] = c);
   }
 
-  const rgb = PALETTE.map((h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]);
-  function toImageData(fr) {
-    const id = new ImageData(fr.w, fr.h);
+  // Variantes de palette : même corps, autres couleurs (cheveux 1-5, veste 6-9, écharpe 10-13, magie 33-37).
+  const VARIANTS = {
+    aren: {},
+    lyse: { 1: '#2e2450', 2: '#5a4a8e', 3: '#8f7fc4', 4: '#c6b8ea', 5: '#f2ecff', 6: '#1d5a5a', 7: '#2a8a86', 8: '#46b8a8', 9: '#9ae6d2',
+      10: '#4a2a6a', 11: '#7a3e9a', 12: '#a866c0', 13: '#d8a0e0', 33: '#1c3a8a', 34: '#2f6ae0', 35: '#5aa8f8', 36: '#b0e0ff', 37: '#f0faff' },
+    kip: { 1: '#4a1a10', 2: '#8a341a', 3: '#c85a28', 4: '#ec903a', 5: '#ffd08a', 6: '#2e5a24', 7: '#4a8a34', 8: '#6cb848', 9: '#b4e48a',
+      10: '#1f2f7a', 11: '#2f4fb0', 12: '#4f7ae0', 13: '#9ab8f8', 33: '#1e6a4a', 34: '#3aa86a', 35: '#7ad89a', 36: '#c8f4d8', 37: '#f4fff8' }
+  };
+  const hex3 = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+  const RGB = {};
+  function paletteOf(variant) {
+    const v = variant || 'aren';
+    return RGB[v] || (RGB[v] = PALETTE.map((h, k) => hex3((VARIANTS[v] || {})[k] || h)));
+  }
+  function toImageData(fr, variant) {
+    const rgb = paletteOf(variant), id = new ImageData(fr.w, fr.h);
     for (let k = 0; k < fr.data.length; k++) { const c = fr.data[k]; if (c === T) continue; const p = rgb[c]; id.data.set([p[0], p[1], p[2], 255], k * 4); }
     return id;
   }
-  function frameCanvas(anim, i) {
-    const key = anim + i; if (cache[key]) return cache[key];
+  function frameCanvas(anim, i, variant) {
+    const key = anim + i + (variant || 'aren'); if (cache[key]) return cache[key];
     const c = document.createElement('canvas'); c.width = FW; c.height = FH;
-    c.getContext('2d').putImageData(toImageData(render(anim, i)), 0, 0);
+    c.getContext('2d').putImageData(toImageData(render(anim, i), variant), 0, 0);
     return (cache[key] = c);
   }
-  function drawFrame(ctx, anim, i, x, y, scale) {
+  function drawFrame(ctx, anim, i, x, y, scale, variant) {
     ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(frameCanvas(anim, i), x, y, FW * (scale || 1), FH * (scale || 1));
+    ctx.drawImage(frameCanvas(anim, i, variant), x, y, FW * (scale || 1), FH * (scale || 1));
   }
   const COLS = Math.max(...ORDER.map((n) => ANIMS[n].frames.length));
-  function buildSheet() {
+  function buildSheet(variant) {
     const c = document.createElement('canvas'); c.width = FW * COLS; c.height = FH * ORDER.length;
     const g = c.getContext('2d');
-    ORDER.forEach((n, r) => ANIMS[n].frames.forEach((_, i) => g.drawImage(frameCanvas(n, i), i * FW, r * FH)));
+    ORDER.forEach((n, r) => ANIMS[n].frames.forEach((_, i) => g.drawImage(frameCanvas(n, i, variant), i * FW, r * FH)));
     return c;
   }
   // Acteur pour la scène de combat : pied au point d'appui de la case.
   function actor(anim, opts) {
     anim = anim || 'idle';
-    const A = ANIMS[anim], phase = (opts && opts.phase) || 0;
+    const A = ANIMS[anim], phase = (opts && opts.phase) || 0, variant = opts && opts.variant;
     return { draw(ctx, x, y, t) {
       const k = Math.floor((t + phase) * A.fps), n = A.frames.length;
-      drawFrame(ctx, anim, A.loop ? k % n : Math.min(k, n - 1), x - CX, y - BASE, 1);
+      drawFrame(ctx, anim, A.loop ? k % n : Math.min(k, n - 1), x - CX, y - BASE, 1, variant);
     } };
   }
 
-  const HERO = { FW, FH, BASE, CX, COLS, TRANSPARENT: T, PALETTE, TONES, ANIMS, ORDER, render, portrait, portraitCanvas, toImageData, frameCanvas, drawFrame, buildSheet, actor };
+  const HERO = { FW, FH, BASE, CX, COLS, TRANSPARENT: T, PALETTE, VARIANTS, paletteOf, TONES, ANIMS, ORDER, render, portrait, portraitCanvas, toImageData, frameCanvas, drawFrame, buildSheet, actor };
   if (typeof module !== 'undefined' && module.exports) module.exports = HERO; else root.HERO = HERO;
 })(typeof window !== 'undefined' ? window : globalThis);

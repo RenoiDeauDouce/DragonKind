@@ -74,7 +74,9 @@
     6: '.###.#....#....####.#...##...#.###.', 7: '#####....#...#...#...#....#....#...', 8: '.###.#...##...#.###.#...##...#.###.',
     9: '.###.#...##...#.####....#....#.###.', '/': '....#...#....#...#...#....#...#....', ':': '.......#....#.........#....#.......',
     '.': '..........................##...##..', '-': '................###................', "'": '..#....#...#.......................',
-    '\u00c9': '...#.######....####.#....#....#####', '\u00c8': '.#...######....####.#....#....#####', '\u00d7': '.....#...#.#.#...#...#.#.#...#.....', ' ': '.'.repeat(35)
+    '\u00c9': '...#.######....####.#....#....#####', '\u00c8': '.#...######....####.#....#....#####', '\u00d7': '.....#...#.#.#...#...#.#.#...#.....', '!': '..#....#....#....#....#.........#..', '+': '.......#....#..#####..#....#.......',
+    '\u00ca': '..#..######....####.#....#....#####', '>': '#.....#.....#.....#...#...#...#....',
+    '?': '.###.#...#....#...#...#.........#..', ',': '....................##....#...#.....', ' ': '.'.repeat(35)
   };
   const GLYPH = {};
   for (const k in G) GLYPH[k] = G[k].padEnd(35, '.');
@@ -227,7 +229,9 @@
     const byId = {}; slots.forEach((s) => (byId[s.id] = s));
     const actors = {};
     let enemies = ENEMIES.map((e) => Object.assign({}, e)), party = PARTY.map((p) => Object.assign({}, p));
-    let floor = { grid: null, plain: null }, hover = null, raf = 0, t0 = 0;
+    let floor = { grid: null, plain: null }, hover = null, raf = 0, t0 = 0, target = null, active = null, activeIdx = 0;
+    let shakeAmp = 0, shakeEnd = 0, now = 0;
+    const fxLayers = [], uiLayers = [], clicks = [];
     const embers = Array.from({ length: 26 }, (_, i) => ({ x: (i * 97) % W, y: (i * 53) % H, s: 6 + (i % 5) * 3, ph: i * 1.7 }));
     const listeners = [];
 
@@ -249,7 +253,7 @@
     function drawMarkers(t) {
       const pulse = (Math.sin(t * 3) + 1) / 2;
       for (const s of slots) {
-        const enemy = s.side === 'enemy', isHover = hover && hover.id === s.id, occupied = !!actors[s.id];
+        const enemy = s.side === 'enemy', isHover = (hover && hover.id === s.id) || target === s.id || active === s.id, occupied = !!actors[s.id];
         if (!o.markers && !isHover) continue;
         fillDiamond(ctx, s.x, s.y, TW / 2, enemy ? C.red3 : C.blu3);
         fillDiamond(ctx, s.x, s.y, TW / 2 - 4, enemy ? C.red2 : C.blu2);
@@ -287,7 +291,7 @@
       const rows = groups.slice(0, 4), w = 150, h = 10 + rows.length * 11, x = 8, y = H - h - 8;
       panel(ctx, x, y, w, h, 'ENNEMIS', C.ember);
       rows.forEach((g, n) => {
-        const yy = y + 7 + n * 11, hl = hover && g.slots.includes(hover.id);
+        const yy = y + 7 + n * 11, hl = (hover && g.slots.includes(hover.id)) || g.slots.includes(target);
         if (hl) { ctx.fillStyle = C.red1; ctx.fillRect(x + 3, yy - 2, w - 6, 11); }
         drawText(ctx, g.name, x + 8, yy, g.n > 0 ? C.ink : C.dim, C.night0);
         const cnt = '×' + g.n;
@@ -297,9 +301,9 @@
 
     // Petite jauge de PV au-dessus d'un ennemi visé (survol).
     function drawTargetGauge() {
-      if (!hover || !hover.id) return;
-      const s = byId[hover.id], e = enemies.find((q) => q.slot === hover.id);
-      if (!s || !e || s.side !== 'enemy') return;
+      const id = target || (hover && hover.id); if (!id) return;
+      const s = byId[id], e = enemies.find((q) => q.slot === id);
+      if (!s || !e || s.side !== 'enemy' || e.hp <= 0) return;
       const x = s.x - 12, y = s.y - 30;
       bar(ctx, x, y, 24, 2, e.hp, hpColor(e.hp), C.hpBack);
       ctx.fillStyle = C.emberHi; ctx.fillRect(s.x - 1, y - 5, 3, 1); ctx.fillRect(s.x, y - 4, 1, 1); // curseur
@@ -307,8 +311,18 @@
 
     // Carte du héros actif : portrait qui déborde du cadre, PV en grands chiffres, barre de PV longue, PM en fine barre au ras du bord.
     function drawPartyPanel() {
-      const p = party[0]; if (!p) return;
+      const p = party[activeIdx] || party[0]; if (!p) return;
       const w = 172, h = 44, x = W - w - 8, y = H - h - 8, v = p.hp / p.hpMax, hl = hover && hover.id === p.slot;
+      // Les autres héros : bandeaux compacts (nom, PV, PM) empilés au-dessus de la carte.
+      party.filter((q) => q !== p).forEach((q, n) => {
+        const bx = x + 36, by = y - 22 - n * 13, vv = q.hp / q.hpMax;
+        ctx.fillStyle = C.night0; ctx.fillRect(bx - 1, by - 1, w - 34, 12);
+        ctx.fillStyle = C.night2; ctx.fillRect(bx, by, w - 36, 10);
+        drawText(ctx, q.name, bx + 3, by + 2, q.hp > 0 ? C.ink : C.dim, C.night0);
+        bar(ctx, bx + 36, by + 3, 60, 3, vv, hpColor(vv), C.hpBack);
+        drawText(ctx, String(q.hp), bx + 100, by + 2, vv <= 0.25 ? C.hpCrit : C.mute, C.night0);
+        if (q.mpMax) bar(ctx, bx + 36, by + 8, 60, 1, q.mp / q.mpMax, C.mp, C.mpBack);
+      });
       panel(ctx, x, y, w, h, p.name, hl ? C.emberHi : C.mp, 44);
       // Portrait : cadre 34 x 34 qui dépasse au-dessus du panneau.
       const fx = x + 5, fy = y - 12;
@@ -331,14 +345,22 @@
     }
 
     function frame(t) {
+      now = t;
+      // Tremblement d'écran : seul le monde bouge, l'interface reste fixe.
+      const sh = t < shakeEnd ? Math.round(shakeAmp * (Math.random() * 2 - 1)) : 0;
+      ctx.save(); ctx.translate(sh, sh ? Math.round(shakeAmp * (Math.random() - 0.5)) : 0);
+      ctx.fillStyle = C.night0; ctx.fillRect(-4, -4, W + 8, H + 8);
       ctx.drawImage(floorLayer(), 0, 0);
       if (o.embers) drawEmbers(t);
       drawMarkers(t);
       drawActors(t);
+      fxLayers.forEach((fn) => fn(ctx, t));
+      ctx.restore();
       drawHoverTile();
       drawTargetGauge();
       drawEnemyPanel();
       drawPartyPanel();
+      uiLayers.forEach((fn) => fn(ctx, t));
     }
 
     function loop(now) { if (!t0) t0 = now; frame((now - t0) / 1000); raf = requestAnimationFrame(loop); }
@@ -355,6 +377,12 @@
       listeners.forEach((fn) => fn(hover));
     }
     canvas.addEventListener('pointermove', onMove);
+    function toLogical(ev) { const b = canvas.getBoundingClientRect(); return { x: (ev.clientX - b.left) * (W / b.width), y: (ev.clientY - b.top) * (H / b.height) }; }
+    canvas.addEventListener('pointerdown', (ev) => {
+      onMove(ev);
+      const p = toLogical(ev);
+      clicks.forEach((fn) => fn({ x: p.x, y: p.y, id: hover ? hover.id : null, tile: hover }));
+    });
     canvas.addEventListener('pointerleave', () => { hover = null; listeners.forEach((fn) => fn(hover)); });
 
     return {
@@ -367,6 +395,13 @@
       set(opts) { Object.assign(o, opts); },
       get options() { return Object.assign({}, o); },
       onHover(fn) { listeners.push(fn); },
+      onClick(fn) { clicks.push(fn); },
+      addLayer(fn, layer) { (layer === 'ui' ? uiLayers : fxLayers).push(fn); }, // 'fx' : au-dessus des acteurs, tremble avec le monde ; 'ui' : au-dessus de l'interface
+      setTarget(id) { target = id || null; },
+      setActive(slotId, partyIndex) { active = slotId || null; activeIdx = partyIndex || 0; },
+      shake(px, seconds) { shakeAmp = px; shakeEnd = now + seconds; },
+      get time() { return now; },
+      drawText, drawTextBig, textWidth, panel, bar, colors: C,
       render(t) { frame(t || 0); },
       start() { if (!raf) raf = requestAnimationFrame(loop); },
       stop() { cancelAnimationFrame(raf); raf = 0; }

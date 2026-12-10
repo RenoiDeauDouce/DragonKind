@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scène de combat isométrique</title>
-<meta name="claude:search" content="Scène de combat de RPG au tour par tour, avec quatre slimes bleus animés côté ennemi et un héros bagarreur vu de dos, en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
+<title>Combat d'EmberBorn, prototype jouable</title>
+<meta name="claude:search" content="Prototype jouable d'un combat de RPG au tour par tour en pixel art 16 bits, vue isométrique : trois héros vus de dos contre quatre slimes bleus. Menu de commandes Attaque, Magie, Garde, Potion, choix de la cible, résolution dans l'ordre d'Agilité, combos élémentaires quand deux sorts compatibles se suivent, dégâts animés, victoire ou défaite. Jouable au clavier, à la souris et au tactile.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
@@ -55,76 +55,66 @@ code{overflow-wrap:anywhere}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <h1>Scène de combat isométrique</h1>
-  <p>Le plateau de combat d'EmberBorn&nbsp;: quatre slimes bleus face au héros bagarreur, en pixel art 16 bits&nbsp;; les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
+  <h1>Combat d'EmberBorn, prototype jouable</h1>
+  <p>Trois héros contre quatre slimes bleus, au tour par tour. On choisit les commandes de chaque héros, puis le tour se résout dans l'ordre d'Agilité. Deux sorts compatibles lancés à la suite fusionnent en combo.</p>
 </div></header>
 
 <main class="band wrap" style="padding-top:0">
-  <div class="stage"><canvas id="scene" width="480" height="270" aria-label="Plateau isométrique : cases des ennemis en haut à gauche, zone des héros en bas à droite, liste des ennemis et points de vie de l'équipe en bas"></canvas></div>
+  <div class="stage"><canvas id="scene" width="480" height="270" tabindex="0" aria-label="Combat au tour par tour : ennemis en haut à gauche, héros en bas à droite, menu de commandes en bas au centre" aria-describedby="help"></canvas></div>
   <div class="bar" role="group" aria-label="Affichage">
+    <button class="copy" id="restart">Recommencer <kbd style="color:#12152a">R</kbd></button>
     <label><input type="checkbox" id="grid" checked> Grille <kbd>G</kbd></label>
-    <label><input type="checkbox" id="markers" checked> Cases des combattants <kbd>E</kbd></label>
+    <label><input type="checkbox" id="markers" checked> Cases <kbd>E</kbd></label>
     <label><input type="checkbox" id="embers" checked> Braises <kbd>B</kbd></label>
-    <span id="readout" role="status">Survolez une case</span>
+    <span id="readout" role="status" aria-live="polite"></span>
   </div>
 </main>
 
 <section class="band wrap two">
   <div>
-    <h2>Organisation du plateau</h2>
-    <ul class="keys">
-      <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Quatre slimes bleus occupent pour l'instant les cases E1 à E4.</span></li>
-      <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas. Le bagarreur aux cheveux sarcelle tient H2, en première ligne.</span></li>
-      <li><span class="sw" style="background:#de7a36"></span><span><b>Cases des combattants.</b> Chaque case pleine et numérotée représente un combattant&nbsp;: E1 à E4 pour les ennemis, H1 à H4 pour les héros. La ligne de braise sépare les deux camps.</span></li>
-      <li><span class="sw" style="background:#3f4868"></span><span><b>Interface.</b> En bas à gauche, l'indicateur des ennemis donne un type par ligne avec le nombre encore debout. En bas à droite, la carte du héros montre son portrait, ses PV en grand sur une barre longue et ses PM sur une fine barre. Survoler un ennemi affiche sa jauge de PV. Les valeurs sont factices.</span></li>
+    <h2>Commandes</h2>
+    <ul class="keys" id="help">
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Choisir.</b> Flèches haut et bas, ou W et S. En visée, les flèches gauche et droite passent aussi d'une cible à l'autre.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Valider, revenir.</b> Entrée, Espace ou Z pour valider&nbsp;; Échap, Retour arrière ou X pour revenir, jusqu'au héros précédent.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Souris et tactile.</b> Un clic sur une ligne du menu la valide. Un clic sur un slime l'attaque directement, ou lui lance le sort surligné dans le menu Magie.</span></li>
     </ul>
+    <h2 style="margin-top:24px">Les héros</h2>
     <table>
-      <thead><tr><th>Emplacement</th><th>Camp</th><th class="n">Case</th><th class="n">Appui (px)</th></tr></thead>
-      <tbody id="slots"></tbody>
+      <thead><tr><th>Héros</th><th>Sorts</th><th class="n">PV</th><th class="n">PM</th><th class="n">Agilité</th></tr></thead>
+      <tbody id="heroes"></tbody>
     </table>
   </div>
   <div>
-    <h2>Poser un sprite</h2>
-    <p style="color:var(--mute)">Le fichier <code>battle.js</code> expose la scène et ses emplacements, sans dépendance. Un acteur est un objet <code>{ draw(ctx, x, y, t) }</code>&nbsp;: <code>(x, y)</code> est le point d'appui au sol, au centre de la case, en pixels logiques de l'écran de 480&nbsp;×&nbsp;270.</p>
-<pre><code id="snippet">&lt;script src="../slime/slime.js"&gt;&lt;/script&gt;
-&lt;script src="battle.js"&gt;&lt;/script&gt;
-const scene = BATTLE.createScene(canvas);
-scene.place('E1', BATTLE.slimeActor(SLIME, 'idle'));
-scene.place('E2', BATTLE.slimeActor(SLIME, 'idle', { phase: 0.35 }));
-scene.setEnemies([{ slot: 'E1', name: 'SLIME BLEU A', hp: 1 },
-                  { slot: 'E2', name: 'SLIME BLEU B', hp: 1 }]);
-scene.start();</code></pre>
-    <button class="copy" id="copy">Copier l'exemple</button><span id="copied" role="status"></span>
-    <p class="note">Les acteurs sont dessinés du fond vers le premier plan selon leur case. Le slime est calé sur sa ligne de sol (<code>y = 46</code> dans son image de 64&nbsp;×&nbsp;56) et dessiné en vue 3/4 face, les yeux tournés vers les héros.</p>
+    <h2>Règles du tour</h2>
+    <ul class="keys">
+      <li><span class="sw" style="background:#2443b8"></span><span><b>Agilité.</b> Une fois les commandes choisies, toutes les actions, ennemis compris, sont triées par Agilité décroissante. À égalité, les héros passent d'abord. La file s'affiche en haut de l'écran pendant la résolution.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Combo.</b> Quand deux sorts de héros se suivent dans la file, sans ennemi entre eux, et forment une paire compatible, ils fusionnent en un sort 1,8 fois plus fort qui frappe la cible du second. Braise et Rafale donnent Tempête de cendres, Onde et Rafale donnent Gel, Braise et Onde donnent Vapeur. Le menu Magie annonce le combo possible.</span></li>
+      <li><span class="sw" style="background:#4ea9f8"></span><span><b>Garde.</b> Elle divise par deux les dégâts reçus pendant tout le tour, quel que soit l'ordre.</span></li>
+      <li><span class="sw" style="background:#93302a"></span><span><b>Cible tombée.</b> Si la cible est déjà à terre, l'action se reporte sur l'adversaire le plus proche sur la grille.</span></li>
+    </ul>
+    <p class="note">La logique vit dans <code>game/combat/combat.js</code>, sans aucun dessin, et se teste sous Node. Le projet Godot de <code>game/godot/</code> en est la traduction en GDScript.</p>
   </div>
 </section>
 
 <script src="../slime/slime.js" charset="utf-8"></script>
 <script src="../hero/hero.js" charset="utf-8"></script>
+<script src="../combat/combat.js" charset="utf-8"></script>
+<script src="../combat/stats.js" charset="utf-8"></script>
 <script src="battle.js" charset="utf-8"></script>
+<script src="play.js" charset="utf-8"></script>
 <script>
 {
   const B = window.BATTLE, $ = (id) => document.getElementById(id);
-  const scene = B.createScene($('scene'));
-  // Quatre slimes dans la zone ennemie, animations décalées pour qu'ils ne respirent pas en même temps.
-  const SLIMES = [['E1', 0], ['E2', 0.35], ['E3', 0.7], ['E4', 0.2]];
-  if (window.SLIME) {
-    SLIMES.forEach(([id, ph]) => scene.place(id, B.slimeActor(window.SLIME, 'idle', { phase: ph })));
-    scene.setEnemies(SLIMES.map(([id], n) => ({ slot: id, name: 'SLIME BLEU', hp: [1, 0.7, 1, 0.4][n] })));
-  }
-  // Un seul héros pour l'instant : le bagarreur, en première ligne sur H2 (vu de dos en 3/4).
-  if (window.HERO) {
-    scene.place('H2', window.HERO.actor('idle'));
-    scene.setParty([{ slot: 'H2', name: 'H\u00c9ROS', hp: 132, hpMax: 150, mp: 24, mpMax: 40, portrait: window.HERO.portraitCanvas() }]);
-  }
+  const canvas = $('scene'), scene = B.createScene(canvas);
+  const game = window.PLAY.create(scene, canvas, { HERO, SLIME, COMBAT, STATS, seed: 7 });
+  window.GAME = game;
   scene.start();
   // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.
-  const stage = $('scene').parentElement;
-  const fit = new ResizeObserver(() => {
+  const stage = canvas.parentElement;
+  new ResizeObserver(() => {
     const k = Math.floor(stage.clientWidth / B.W);
-    $('scene').style.width = k >= 1 ? (B.W * k) + 'px' : '100%';
-  });
-  fit.observe(stage);
+    canvas.style.width = k >= 1 ? (B.W * k) + 'px' : '100%';
+  }).observe(stage);
   const keys = { g: 'grid', e: 'markers', b: 'embers' };
   for (const k of Object.values(keys)) $(k).addEventListener('change', (ev) => scene.set({ [k]: ev.target.checked }));
   addEventListener('keydown', (ev) => {
@@ -132,18 +122,22 @@ scene.start();</code></pre>
     if (!k || ev.ctrlKey || ev.metaKey || ev.altKey) return;
     const box = $(k); box.checked = !box.checked; scene.set({ [k]: box.checked });
   });
+  // Les flèches et l'espace pilotent le menu, pas le défilement de la page.
+  addEventListener('keydown', (ev) => { if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(ev.key) && ev.target === document.body) ev.preventDefault(); }, { capture: true });
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { scene.set({ embers: false }); $('embers').checked = false; }
-  scene.onHover((h) => {
-    $('readout').textContent = !h ? 'Survolez une case'
-      : (h.id ? 'Emplacement ' + h.id + ' · ' : '') + 'colonne ' + h.i + ', rangée ' + h.j + (h.i < B.SPLIT ? ' · ennemis' : ' · héros');
-  });
-  $('slots').innerHTML = scene.slots.map((s) =>
-    '<tr><td><span class="pix">' + s.id + '</span></td><td>' + (s.side === 'enemy' ? 'Ennemi' : 'Héros') + (s.size === 'L' ? ' (grand)' : s.size === 'S' ? ' (petit)' : '') +
-    '</td><td class="n">c' + s.c + ' r' + s.r + '</td><td class="n">' + s.x + ', ' + s.y + '</td></tr>').join('');
-  $('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText($('snippet').textContent); $('copied').textContent = 'Copié'; }
-    catch (e) { $('copied').textContent = 'Copie refusée par le navigateur'; }
-  });
+  $('restart').addEventListener('click', () => { game.restart(); canvas.focus(); });
+  // Annonce de l'état du combat, pour savoir où l'on en est sans regarder le canvas.
+  let said = '';
+  setInterval(() => {
+    const c = game.combat, h = c.get(game.current);
+    const text = game.phase === 'end' ? (c.state === COMBAT.STATE.VICTORY ? 'Victoire au tour ' + c.turn + '.' : 'Défaite.') + ' R pour rejouer.'
+      : game.phase === 'busy' ? 'Tour ' + c.turn + ' : résolution.'
+      : 'Tour ' + c.turn + ' : ' + h.name.charAt(0) + h.name.slice(1).toLowerCase() + ' choisit sa commande.';
+    if (text !== said) $('readout').textContent = said = text;
+  }, 250);
+  $('heroes').innerHTML = STATS.heroes.map((h) => '<tr><td><span class="pix">' + h.name + '</span></td><td>' +
+    h.spells.map((s) => COMBAT.SPELLS[s].name.charAt(0) + COMBAT.SPELLS[s].name.slice(1).toLowerCase() + ' (' + COMBAT.SPELLS[s].cost + ' PM)').join(', ') +
+    '</td><td class="n">' + h.hp + '</td><td class="n">' + h.mp + '</td><td class="n">' + h.agi + '</td></tr>').join('');
 }
 </script>
 </body>
