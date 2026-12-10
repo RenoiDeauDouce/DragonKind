@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scène de combat isométrique</title>
-<meta name="claude:search" content="Décor d'une scène de combat de RPG au tour par tour en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
+<meta name="claude:search" content="Scène de combat de RPG au tour par tour, avec quatre slimes bleus animés côté ennemi, en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
@@ -56,7 +56,7 @@ code{overflow-wrap:anywhere}
 <body>
 <header class="band"><div class="wrap">
   <h1>Scène de combat isométrique</h1>
-  <p>Le plateau de combat d'EmberBorn, sans personnage&nbsp;: les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
+  <p>Le plateau de combat d'EmberBorn avec quatre slimes bleus dans la zone ennemie&nbsp;: les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
 </div></header>
 
 <main class="band wrap" style="padding-top:0">
@@ -73,7 +73,7 @@ code{overflow-wrap:anywhere}
   <div>
     <h2>Organisation du plateau</h2>
     <ul class="keys">
-      <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Le plus gros (E1) se tient en retrait près du coin, les autres en avant.</span></li>
+      <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Quatre slimes bleus occupent pour l'instant les cases E1 à E4.</span></li>
       <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas.</span></li>
       <li><span class="sw" style="background:#de7a36"></span><span><b>Cases des combattants.</b> Chaque case pleine et numérotée représente un combattant&nbsp;: E1 à E4 pour les ennemis, H1 à H4 pour les héros. La ligne de braise sépare les deux camps.</span></li>
       <li><span class="sw" style="background:#3f4868"></span><span><b>Panneaux.</b> La liste des ennemis reste en bas à gauche, du côté des ennemis, et les PV de l'équipe en bas à droite, du côté des héros&nbsp;; le centre du plateau reste libre. Les valeurs affichées sont factices.</span></li>
@@ -89,19 +89,28 @@ code{overflow-wrap:anywhere}
 <pre><code id="snippet">&lt;script src="../slime/slime.js"&gt;&lt;/script&gt;
 &lt;script src="battle.js"&gt;&lt;/script&gt;
 const scene = BATTLE.createScene(canvas);
-scene.place('E2', BATTLE.slimeActor(SLIME, 'idle'));
-scene.setEnemies([{ slot: 'E2', name: 'SLIME BLEU', hp: 1 }]);
+scene.place('E1', BATTLE.slimeActor(SLIME, 'idle'));
+scene.place('E2', BATTLE.slimeActor(SLIME, 'idle', { phase: 0.35 }));
+scene.setEnemies([{ slot: 'E1', name: 'SLIME BLEU A', hp: 1 },
+                  { slot: 'E2', name: 'SLIME BLEU B', hp: 1 }]);
 scene.start();</code></pre>
     <button class="copy" id="copy">Copier l'exemple</button><span id="copied" role="status"></span>
     <p class="note">Les acteurs sont dessinés du fond vers le premier plan selon leur case. Le slime est calé sur sa ligne de sol (<code>y = 46</code> dans son image de 64&nbsp;×&nbsp;56), mais sa planche actuelle est en vue 3/4 dos&nbsp;: un ennemi devra être redessiné de face pour ce plateau.</p>
   </div>
 </section>
 
+<script src="../slime/slime.js" charset="utf-8"></script>
 <script src="battle.js" charset="utf-8"></script>
 <script>
 {
   const B = window.BATTLE, $ = (id) => document.getElementById(id);
   const scene = B.createScene($('scene'));
+  // Quatre slimes dans la zone ennemie, animations décalées pour qu'ils ne respirent pas en même temps.
+  const SLIMES = [['E1', 0], ['E2', 0.35], ['E3', 0.7], ['E4', 0.2]];
+  if (window.SLIME) {
+    SLIMES.forEach(([id, ph]) => scene.place(id, B.slimeActor(window.SLIME, 'idle', { phase: ph })));
+    scene.setEnemies(SLIMES.map(([id], n) => ({ slot: id, name: 'SLIME BLEU ' + 'ABCD'[n], hp: 1 })));
+  }
   scene.start();
   // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.
   const stage = $('scene').parentElement;

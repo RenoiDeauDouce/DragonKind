@@ -13,7 +13,7 @@
  *   scene.setEnemies(list) / scene.setParty(list) -> données des panneaux
  *   scene.set({ grid, markers, embers })           -> affichages
  *   scene.tileToScreen(c, r), scene.screenToTile(x, y)
- *   BATTLE.slimeActor(SLIME, anim) -> acteur prêt pour le slime de game/slime/slime.js
+ *   BATTLE.slimeActor(SLIME, anim, { phase }) -> acteur prêt pour le slime de game/slime/slime.js (phase : décalage en secondes)
  * Fonctionne dans le navigateur (window.BATTLE) et sous Node (module.exports, sans le rendu). */
 (function (root) {
   'use strict';
@@ -255,7 +255,7 @@
     function drawHoverTile() {
       if (!hover) return;
       const p = tileToScreen(hover.i + 0.5, hover.j + 0.5);
-      diamond(ctx, Math.round(p.x), Math.round(p.y), TW / 2, 'rgba(230,236,255,0.55)');
+      if (!hover.id) diamond(ctx, Math.round(p.x), Math.round(p.y), TW / 2, 'rgba(230,236,255,0.55)'); // une case d'emplacement est déjà surlignée sous l'acteur
       const label = (hover.id ? 'EMPLACEMENT ' + hover.id + '  ' : '') + 'C' + hover.i + ' R' + hover.j;
       const w = textWidth(label) + 8, x = Math.max(2, Math.min(W - w - 2, Math.round(p.x - w / 2))), y = Math.round(p.y) - 34;
       ctx.fillStyle = C.night0; ctx.fillRect(x - 1, y - 1, w + 2, 13);
@@ -335,11 +335,11 @@
 
   // Acteur pour le slime de game/slime/slime.js : son point d'appui est (CX, BASE) dans l'image 64 x 56.
   function slimeActor(SLIME, anim, opts) {
-    const a = SLIME.ANIMS[anim || 'idle'], scale = (opts && opts.scale) || 1;
+    const a = SLIME.ANIMS[anim || 'idle'], scale = (opts && opts.scale) || 1, phase = (opts && opts.phase) || 0;
     return {
       anim: anim || 'idle',
       draw(ctx, x, y, t) {
-        const n = a.frames.length, k = Math.floor(t * a.fps);
+        const n = a.frames.length, k = Math.floor((t + phase) * a.fps);
         const i = a.loop ? k % n : Math.min(k, n - 1);
         SLIME.drawFrame(ctx, this.anim, i, x - SLIME.CX * scale, y - SLIME.BASE * scale, scale);
       }

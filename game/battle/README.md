@@ -3,7 +3,7 @@
 Plateau de combat d'EmberBorn **sans personnage**, entièrement dessiné par le code : aucune image source.
 
 - `battle.js` : sol isométrique en plongée (cases de 32 × 16 px, pente 2:1, soit 26,57°), zones ennemie (haut-gauche, rouge) et héros (bas-droite, bleu), ligne de partage, 8 cases pleines et numérotées qui représentent chacune un combattant, panneaux « Ennemis » (bas-gauche) et « Équipe » (bas-droite), police bitmap 5 × 7. Fonctionne dans le navigateur (`window.BATTLE`) et sous Node (`require`, sans le rendu).
-- `index.html` : page de la scène (survol des cases, bascules grille, cases et braises avec les touches G, E, B). Ouvrir le fichier dans un navigateur suffit.
+- `index.html` : page de la scène, avec quatre slimes bleus (`../slime/slime.js`) sur E1 à E4 (survol des cases, bascules grille, cases et braises avec les touches G, E, B). Ouvrir le fichier dans un navigateur suffit.
 
 Résolution logique 480 × 270, agrandie en entier par le CSS (`image-rendering: pixelated`).
 
