@@ -61,4 +61,4 @@ xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/captu
 
 ## Limites connues
 
-- Les sprites sont les planches dessinées en code ; les planches générées avec SpriteCook ne sont pas encore intégrées.
+- Aren utilise le sprite généré avec SpriteCook (`assets/hero_aren_spritecook.png`, identifiants dans `assets/spritecook-assets.json`) : une seule image fixe, réduite à la densité de pixels du plateau, dont les 7 animations sont des déplacements et des teintes. De vraies animations dessinées restent à faire. Lyse, Kip et les slimes gardent les planches dessinées en code.

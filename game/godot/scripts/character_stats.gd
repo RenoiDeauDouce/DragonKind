@@ -27,4 +27,6 @@ enum Team { HERO, ENEMY }
 @export_group("Apparence")
 ## Planche de sprites : une rangée par animation (voir BattlerView.ANIMS).
 @export var sprite_sheet: Texture2D
+## Format de la planche (BattlerView.SHEETS) ; vide : « hero » pour un héros, « slime » pour un ennemi.
+@export var sheet_kind := ""
 @export var portrait: Texture2D

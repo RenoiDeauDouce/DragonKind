@@ -1,0 +1,15 @@
+{
+  "assets": [
+    {
+      "asset_id": "d0404172-35b9-4644-a58c-9868d3004ad9",
+      "label": "Aren, vue 3/4 dos (variante 2, retenue)",
+      "local": "hero_aren_spritecook.png",
+      "sha12": "37ee22034f06",
+      "note": "Image SpriteCook de 182 px réduite à 56 px de haut, retournée pour regarder vers le haut-gauche, contour extérieur ajouté ; 7 animations construites à partir de cette image fixe."
+    },
+    {
+      "asset_id": "9e296201-cbc5-44c3-a77f-1156df40c3aa",
+      "label": "Aren, vue 3/4 dos (variante 1, non utilisée)"
+    }
+  ]
+}

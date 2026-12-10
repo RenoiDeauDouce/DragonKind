@@ -160,7 +160,8 @@ func restart() -> void:
 	for b in manager.all:
 		var v := BattlerView.new()
 		add_child(v)
-		v.setup(b.stats.sprite_sheet, "hero" if b.is_hero() else "slime", phases[n % 4] if not b.is_hero() else n * 0.37)
+		var kind: String = b.stats.sheet_kind if b.stats.sheet_kind != "" else ("hero" if b.is_hero() else "slime")
+		v.setup(b.stats.sprite_sheet, kind, phases[n % 4] if not b.is_hero() else n * 0.37)
 		v.set_home(cell_center(SLOTS[b.slot]))
 		views[b.id] = v
 		shown[b.id] = { "hp": b.hp, "mp": b.mp }
