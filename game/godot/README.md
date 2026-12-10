@@ -1,0 +1,65 @@
+# EmberBorn, combat en 2.5D (Godot 4)
+
+Portage Godot 4.3 du prototype de combat de `../battle/` : plateau en 3D vu par une caméra isométrique fixe, combattants en sprites 2D en billboard, logique traduite de `../combat/combat.js` en GDScript.
+
+![Combo Gel dans la scène Godot](docs/capture_combo.png)
+
+## Lancer
+
+Ouvrir le dossier `game/godot` dans Godot 4.3 ou plus récent, puis lancer la scène principale (F5). Le moteur de rendu est « Compatibilité », pour tourner aussi sur des machines modestes.
+
+Commandes : flèches haut et bas pour choisir, Entrée ou Espace pour valider, Échap pour revenir (jusqu'au héros précédent), flèches gauche et droite pour changer de cible, R pour rejouer à la fin. Une manette fonctionne aussi, par les actions `ui_*` de Godot. La souris n'est pas encore branchée dans cette version.
+
+## Architecture
+
+```
+game/godot/
+  project.godot              fenêtre 960 x 540, filtrage au plus proche, rendu Compatibilité, action « restart » (R)
+  scenes/battle.tscn         un seul nœud Node3D : tout le reste est construit par battle_scene.gd
+  scripts/
+    character_stats.gd       CharacterStats (Resource) : statistiques de base d'un combattant, éditables dans l'inspecteur
+    battler.gd               Battler (RefCounted) : un combattant en cours de combat (PV, PM, garde, commande)
+    battle_manager.gd        BattleManager (Node) : machine à états du combat, sans affichage ; traduction de combat.js
+    rng32.gd                 Rng32 : aléa mulberry32, mêmes tirages que la version JavaScript
+    battle_scene.gd          contrôleur : plateau 3D, caméra, entrées, lecture animée des événements
+    battler_view.gd          BattlerView : Sprite3D en billboard calé par les pieds, animations de la planche
+    battle_hud.gd            BattleHud (CanvasLayer) : ennemis, carte du héros, menu, file d'actions, bandeau
+  data/                      une ressource .tres par combattant (aren, lyse, kip, slime_e1 à slime_e4)
+  assets/                    planches de sprites exportées du prototype JavaScript, et sprites.json (tables d'animation)
+  tests/
+    test_combat.gd           10 tests de la logique, sans fenêtre
+    parity.json              trois combats complets de référence, produits par game/combat/parity.js
+    capture.gd               joue un tour au clavier simulé et enregistre des captures
+```
+
+La séparation suit trois couches. Les **données** (`CharacterStats`, en `.tres`) ne bougent pas pendant le combat. La **logique** (`BattleManager` et `Battler`) ne connaît ni la scène ni l'affichage : `resolve_turn()` renvoie une liste d'événements (`attack`, `magic`, `combo`, `guard`, `item`, `ko`, `end`…) avec les mêmes clés qu'en JavaScript. La **présentation** (`battle_scene.gd`, `BattlerView`, `BattleHud`) joue ces événements un par un avec des `await` et des `Tween`, en suivant ses propres valeurs affichées de PV et de PM.
+
+Machine à états : `COMMANDES` (chaque héros vivant choisit Attaque, Magie, Garde ou Potion, puis une cible) → `RÉSOLUTION` (IA des ennemis, tri par Agilité, résolution action par action, combos) → retour à `COMMANDES`, ou `VICTOIRE` ou `DÉFAITE`. Les signaux `state_changed` et `turn_resolved` permettent de brancher d'autres écrans.
+
+## Le rendu 2.5D
+
+- **Repère.** Une case de la grille mesure 1 × 1 sur le plan XZ. La colonne suit +X et la rangée suit +Z, comme `c` et `r` dans `battle.js` ; la zone ennemie couvre les colonnes 0 à 4.
+- **Caméra.** Orthographique, placée sur la diagonale de la grille avec une plongée de 30° : une case s'affiche en losange 2:1, exactement comme dans le prototype. La hauteur visible correspond à 270 pixels logiques, si bien qu'un pixel de sprite vaut un pixel du plateau.
+- **Sprites.** `Sprite3D` en billboard complet, filtrage au plus proche, `pixel_size` = √2 / 32. Le point d'appui (les pieds) est posé sur le centre de la case par `offset`.
+- **Sol.** Les matériaux du sol sont transparents et dessinés avant les sprites (`render_priority` négative), sans écrire de profondeur : l'ombre des sprites, sous la ligne des pieds, n'est jamais coupée par le sol.
+
+## Tests
+
+```
+godot --headless --path game/godot --import
+godot --headless --path game/godot -s res://tests/test_combat.gd
+```
+
+Les 8 tests de `combat.test.js` y sont repris, plus deux contrôles de parité : les tirages de mulberry32 et trois combats complets (graines 7, 42 et 2026) donnent exactement le même journal d'événements qu'en JavaScript. Après une modification des règles côté JavaScript, relancer `node game/combat/parity.js`, puis ce test.
+
+Captures de contrôle (rendu réel, par exemple sous Xvfb) :
+
+```
+xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/capture.gd -- /tmp/captures
+```
+
+## Limites connues
+
+- Interface en police par défaut de Godot ; la police bitmap 5 × 7 du prototype n'est pas encore portée.
+- Pas de souris ni de toucher dans la version Godot.
+- Les éclats de sorts sont des sphères simples, en attendant des effets dessinés.

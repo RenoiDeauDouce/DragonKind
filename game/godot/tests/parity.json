@@ -1,0 +1,1172 @@
+{
+ "rng": [
+  0.011704753153026104,
+  0.06195825757458806,
+  0.97690763277933,
+  0.6990287057124078,
+  0.5214452685322613,
+  0.4055216880515218,
+  0.4662326325196773,
+  0.23992518591694534
+ ],
+ "fights": [
+  {
+   "seed": 7,
+   "state": "VICTOIRE",
+   "turns": 7,
+   "log": [
+    {
+     "type": "turn",
+     "turn": 1
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 38,
+     "hp": 32
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeA",
+     "damage": 17,
+     "hp": 15
+    },
+    {
+     "type": "guard",
+     "actor": "slimeB"
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 11,
+     "hp": 99
+    },
+    {
+     "type": "attack",
+     "actor": "slimeA",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 9,
+     "hp": 141
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 11,
+     "hp": 130
+    },
+    {
+     "type": "turn",
+     "turn": 2
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 40,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeA"
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 15,
+     "hp": 55
+    },
+    {
+     "type": "attack",
+     "actor": "slimeB",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 9,
+     "hp": 121
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 9,
+     "hp": 112
+    },
+    {
+     "type": "guard",
+     "actor": "slimeD"
+    },
+    {
+     "type": "turn",
+     "turn": 3
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeB",
+     "damage": 38,
+     "hp": 17
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 17,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeB"
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "spikes",
+     "target": "aren",
+     "damage": 17,
+     "hp": 95
+    },
+    {
+     "type": "guard",
+     "actor": "slimeD"
+    },
+    {
+     "type": "turn",
+     "turn": 4
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeC",
+     "damage": 35,
+     "hp": 35
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeC",
+     "damage": 16,
+     "hp": 19
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 11,
+     "hp": 109
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "spikes",
+     "target": "aren",
+     "damage": 14,
+     "hp": 81
+    },
+    {
+     "type": "turn",
+     "turn": 5
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeC",
+     "damage": 37,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeC"
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeD",
+     "damage": 18,
+     "hp": 52
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 12,
+     "hp": 87
+    },
+    {
+     "type": "turn",
+     "turn": 6
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 36,
+     "hp": 16
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeD",
+     "damage": 15,
+     "hp": 1
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 9,
+     "hp": 72
+    },
+    {
+     "type": "turn",
+     "turn": 7
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 18,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeD"
+    },
+    {
+     "type": "end",
+     "result": "victory"
+    }
+   ]
+  },
+  {
+   "seed": 42,
+   "state": "VICTOIRE",
+   "turns": 7,
+   "log": [
+    {
+     "type": "turn",
+     "turn": 1
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 40,
+     "hp": 30
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeA",
+     "damage": 16,
+     "hp": 14
+    },
+    {
+     "type": "attack",
+     "actor": "slimeB",
+     "skill": "spikes",
+     "target": "kip",
+     "damage": 16,
+     "hp": 104
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 12,
+     "hp": 98
+    },
+    {
+     "type": "attack",
+     "actor": "slimeA",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 12,
+     "hp": 86
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 11,
+     "hp": 75
+    },
+    {
+     "type": "turn",
+     "turn": 2
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 38,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeA"
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 15,
+     "hp": 55
+    },
+    {
+     "type": "attack",
+     "actor": "slimeB",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 11,
+     "hp": 64
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 10,
+     "hp": 54
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "spikes",
+     "target": "aren",
+     "damage": 15,
+     "hp": 135
+    },
+    {
+     "type": "turn",
+     "turn": 3
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeB",
+     "damage": 40,
+     "hp": 15
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 16,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeB"
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 125
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "spikes",
+     "target": "lyse",
+     "damage": 16,
+     "hp": 38
+    },
+    {
+     "type": "turn",
+     "turn": 4
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "magic",
+     "actor": "kip",
+     "spell": "vent",
+     "name": "RAFALE",
+     "target": "slimeC",
+     "damage": 17,
+     "hp": 53
+    },
+    {
+     "type": "item",
+     "actor": "lyse",
+     "target": "lyse",
+     "heal": 40,
+     "hp": 78
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeC",
+     "damage": 15,
+     "hp": 38
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 11,
+     "hp": 67
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 115
+    },
+    {
+     "type": "turn",
+     "turn": 5
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeC",
+     "damage": 36,
+     "hp": 2
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeC",
+     "damage": 15,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeC"
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 105
+    },
+    {
+     "type": "turn",
+     "turn": 6
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 41,
+     "hp": 29
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeD",
+     "damage": 15,
+     "hp": 14
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 12,
+     "hp": 92
+    },
+    {
+     "type": "turn",
+     "turn": 7
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 35,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeD"
+    },
+    {
+     "type": "end",
+     "result": "victory"
+    }
+   ]
+  },
+  {
+   "seed": 2026,
+   "state": "VICTOIRE",
+   "turns": 7,
+   "log": [
+    {
+     "type": "turn",
+     "turn": 1
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 36,
+     "hp": 34
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeA",
+     "damage": 15,
+     "hp": 19
+    },
+    {
+     "type": "attack",
+     "actor": "slimeB",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 11,
+     "hp": 99
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 140
+    },
+    {
+     "type": "attack",
+     "actor": "slimeA",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 130
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 10,
+     "hp": 110
+    },
+    {
+     "type": "turn",
+     "turn": 2
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeA",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeA",
+     "damage": 40,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeA"
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 18,
+     "hp": 52
+    },
+    {
+     "type": "attack",
+     "actor": "slimeB",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 12,
+     "hp": 98
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 11,
+     "hp": 119
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "aren",
+     "damage": 10,
+     "hp": 109
+    },
+    {
+     "type": "turn",
+     "turn": 3
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeB",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeB",
+     "damage": 41,
+     "hp": 11
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeB",
+     "damage": 15,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeB"
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "slam",
+     "target": "lyse",
+     "damage": 10,
+     "hp": 89
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "spikes",
+     "target": "aren",
+     "damage": 15,
+     "hp": 94
+    },
+    {
+     "type": "turn",
+     "turn": 4
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeC",
+     "damage": 39,
+     "hp": 31
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeC",
+     "damage": 17,
+     "hp": 14
+    },
+    {
+     "type": "attack",
+     "actor": "slimeC",
+     "skill": "spikes",
+     "target": "kip",
+     "damage": 17,
+     "hp": 81
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 10,
+     "hp": 71
+    },
+    {
+     "type": "turn",
+     "turn": 5
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeC",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeC",
+     "damage": 18,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeC"
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeD",
+     "damage": 8,
+     "hp": 62
+    },
+    {
+     "type": "guard",
+     "actor": "slimeD"
+    },
+    {
+     "type": "turn",
+     "turn": 6
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 38,
+     "hp": 24
+    },
+    {
+     "type": "magic",
+     "actor": "aren",
+     "spell": "braise",
+     "name": "BRAISE",
+     "target": "slimeD",
+     "damage": 17,
+     "hp": 7
+    },
+    {
+     "type": "attack",
+     "actor": "slimeD",
+     "skill": "slam",
+     "target": "kip",
+     "damage": 12,
+     "hp": 59
+    },
+    {
+     "type": "turn",
+     "turn": 7
+    },
+    {
+     "type": "order",
+     "ids": [
+      "kip",
+      "lyse",
+      "aren",
+      "slimeD"
+     ]
+    },
+    {
+     "type": "combo",
+     "actors": [
+      "kip",
+      "lyse"
+     ],
+     "spells": [
+      "vent",
+      "eau"
+     ],
+     "name": "GEL",
+     "target": "slimeD",
+     "damage": 37,
+     "hp": 0
+    },
+    {
+     "type": "ko",
+     "target": "slimeD"
+    },
+    {
+     "type": "end",
+     "result": "victory"
+    }
+   ]
+  }
+ ]
+}

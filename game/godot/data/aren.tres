@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_stats.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hero_aren.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portrait_aren.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+id = &"aren"
+display_name = "AREN"
+side = 0
+slot = "H2"
+cell = Vector2i(6, 5)
+max_hp = 150
+max_mp = 40
+attack = 18
+defense = 10
+magic = 12
+agility = 12
+spells = PackedStringArray("braise")
+items = 2
+sprite_sheet = ExtResource("2")
+portrait = ExtResource("3")

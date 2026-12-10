@@ -1,9 +1,12 @@
-# Scène de combat isométrique (16 bits)
+# Combat d'EmberBorn : scène isométrique et prototype jouable (16 bits)
 
-Plateau de combat d'EmberBorn **sans personnage**, entièrement dessiné par le code : aucune image source.
+Plateau de combat d'EmberBorn entièrement dessiné par le code (aucune image source), et prototype jouable au tour par tour.
 
-- `battle.js` : sol isométrique en plongée (cases de 32 × 16 px, pente 2:1, soit 26,57°), zones ennemie (haut-gauche, rouge) et héros (bas-droite, bleu), ligne de partage, 8 cases pleines et numérotées qui représentent chacune un combattant, indicateur des ennemis groupés par type avec leur nombre (bas-gauche), carte du héros actif avec portrait, PV en grand et PM (bas-droite), jauge de PV au-dessus de l'ennemi survolé, police bitmap 5 × 7. Fonctionne dans le navigateur (`window.BATTLE`) et sous Node (`require`, sans le rendu).
-- `index.html` : page de la scène, avec quatre slimes bleus (`../slime/slime.js`) sur E1 à E4 et le héros bagarreur (`../hero/hero.js`) sur H2 (survol des cases, bascules grille, cases et braises avec les touches G, E, B). Ouvrir le fichier dans un navigateur suffit.
+- `battle.js` : sol isométrique en plongée (cases de 32 × 16 px, pente 2:1, soit 26,57°), zones ennemie (haut-gauche, rouge) et héros (bas-droite, bleu), ligne de partage, 8 cases pleines et numérotées qui représentent chacune un combattant, indicateur des ennemis groupés par type avec leur nombre (bas-gauche), carte du héros actif avec portrait, PV en grand et PM, bandeaux des autres héros (bas-droite), jauge de PV au-dessus de l'ennemi visé, tremblement d'écran, calques d'effets, police bitmap 5 × 7. Fonctionne dans le navigateur (`window.BATTLE`) et sous Node (`require`, sans le rendu).
+- `play.js` : contrôleur du prototype. Il relie la logique de `../combat/combat.js` à la scène : menu de commandes (Attaque, Magie, Garde, Potion), choix de la cible au clavier, à la souris ou au toucher, résolution du tour jouée événement par événement (animations, dégâts, bandeau du combo, K.-O.), victoire ou défaite, R pour rejouer.
+- `index.html` : la page jouable, avec Aren (H2), Lyse (H3) et Kip (H4) contre quatre slimes bleus (E1 à E4). Ouvrir le fichier dans un navigateur suffit.
+
+La logique de combat est dans `../combat/` (sans aucun dessin, testée sous Node) et sa traduction Godot 4 en 2.5D dans `../godot/`.
 
 Résolution logique 480 × 270, agrandie en entier par le CSS (`image-rendering: pixelated`).
 
