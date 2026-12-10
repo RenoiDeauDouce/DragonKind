@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scène de combat isométrique</title>
-<meta name="claude:search" content="Scène de combat de RPG au tour par tour, avec quatre slimes bleus animés côté ennemi, en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
+<meta name="claude:search" content="Scène de combat de RPG au tour par tour, avec quatre slimes bleus animés côté ennemi et un héros bagarreur vu de dos, en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec une case numérotée par combattant, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les cases ou les braises.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
@@ -56,7 +56,7 @@ code{overflow-wrap:anywhere}
 <body>
 <header class="band"><div class="wrap">
   <h1>Scène de combat isométrique</h1>
-  <p>Le plateau de combat d'EmberBorn avec quatre slimes bleus dans la zone ennemie&nbsp;: les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
+  <p>Le plateau de combat d'EmberBorn&nbsp;: quatre slimes bleus face au héros bagarreur, en pixel art 16 bits&nbsp;; les deux camps, une case par combattant et les panneaux, dessinés pixel par pixel par le code.</p>
 </div></header>
 
 <main class="band wrap" style="padding-top:0">
@@ -74,7 +74,7 @@ code{overflow-wrap:anywhere}
     <h2>Organisation du plateau</h2>
     <ul class="keys">
       <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Quatre slimes bleus occupent pour l'instant les cases E1 à E4.</span></li>
-      <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas.</span></li>
+      <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas. Le bagarreur aux cheveux sarcelle tient H2, en première ligne.</span></li>
       <li><span class="sw" style="background:#de7a36"></span><span><b>Cases des combattants.</b> Chaque case pleine et numérotée représente un combattant&nbsp;: E1 à E4 pour les ennemis, H1 à H4 pour les héros. La ligne de braise sépare les deux camps.</span></li>
       <li><span class="sw" style="background:#3f4868"></span><span><b>Panneaux.</b> La liste des ennemis reste en bas à gauche, du côté des ennemis, et les PV de l'équipe en bas à droite, du côté des héros&nbsp;; le centre du plateau reste libre. Les valeurs affichées sont factices.</span></li>
     </ul>
@@ -100,6 +100,7 @@ scene.start();</code></pre>
 </section>
 
 <script src="../slime/slime.js" charset="utf-8"></script>
+<script src="../hero/hero.js" charset="utf-8"></script>
 <script src="battle.js" charset="utf-8"></script>
 <script>
 {
@@ -110,6 +111,11 @@ scene.start();</code></pre>
   if (window.SLIME) {
     SLIMES.forEach(([id, ph]) => scene.place(id, B.slimeActor(window.SLIME, 'idle', { phase: ph })));
     scene.setEnemies(SLIMES.map(([id], n) => ({ slot: id, name: 'SLIME BLEU ' + 'ABCD'[n], hp: 1 })));
+  }
+  // Un seul héros pour l'instant : le bagarreur, en première ligne sur H2 (vu de dos en 3/4).
+  if (window.HERO) {
+    scene.place('H2', window.HERO.actor('idle'));
+    scene.setParty([{ slot: 'H2', name: 'H\u00c9ROS', hp: 132, hpMax: 150, mp: 24, mpMax: 40 }]);
   }
   scene.start();
   // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.
