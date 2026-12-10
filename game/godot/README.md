@@ -61,4 +61,4 @@ xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/captu
 
 ## Limites connues
 
-- Aren utilise le sprite généré avec SpriteCook (`assets/hero_aren_spritecook.png`, identifiants dans `assets/spritecook-assets.json`) : une seule image fixe, réduite à la densité de pixels du plateau, dont les 7 animations sont des déplacements et des teintes. De vraies animations dessinées restent à faire. Lyse, Kip et les slimes gardent les planches dessinées en code.
+- Aren utilise le sprite généré avec SpriteCook (`assets/hero_aren_spritecook.png`, identifiants dans `assets/spritecook-assets.json`) : une seule image fixe de 48 x 64 générée à la taille exacte (Pixel Engine), dont les 7 animations sont des déplacements et des teintes. De vraies animations dessinées restent à faire. Lyse, Kip et les slimes gardent les planches dessinées en code.

@@ -15,9 +15,9 @@ const SHEETS := {
 			"guard": [3, 6, 10, false], "hurt": [4, 6, 10, false], "ko": [5, 6, 7, false], "victory": [6, 4, 8, true],
 		},
 	},
-	# Héros généré avec SpriteCook : image de 48 x 64, pieds en (24, 61), mêmes animations que « hero ».
+	# Héros généré avec SpriteCook : cases de 56 x 64 (image de 48 x 64 et marge pour les élans), pieds en (28, 61).
 	"hero_tall": {
-		"size": Vector2i(48, 64), "foot": Vector2i(24, 61), "cols": 8,
+		"size": Vector2i(56, 64), "foot": Vector2i(28, 61), "cols": 8,
 		"anims": {
 			"idle": [0, 4, 6, true], "attack": [1, 8, 12, false], "magic": [2, 8, 10, false],
 			"guard": [3, 6, 10, false], "hurt": [4, 6, 10, false], "ko": [5, 6, 7, false], "victory": [6, 4, 8, true],
