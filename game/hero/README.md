@@ -2,12 +2,27 @@
 
 Héros de combat d'EmberBorn **entièrement dessiné par le code** : aucune image source. Vu de dos en 3/4, regard vers le haut-gauche (l'angle des héros sur le plateau de `../battle/`).
 
-Silhouette : grande chevelure sarcelle en pointes avec chignon cerclé d'or, veste jaune, écharpe rouge, pantalon noir bouffant, bandages, queue enroulée, bâton sur l'épaule droite, main gauche qui crépite d'étincelles rouges.
+Silhouette : grande chevelure sarcelle en mèches pointues avec chignon cerclé d'or, mèche-lame à droite, oreille et anneau d'or, veste jaune à couture centrale, écharpe rouge nouée sur la hanche, pantalon noir bouffant, bandages rayés, queue enroulée, bâton ferré sur l'épaule, magie de braise dans la main gauche.
 
-Image de 32 × 44 px, point d'appui au sol en `(16, 41)`, palette de 28 couleurs, animation `idle` de 4 images (souffle, queue, étincelles).
+- `hero.js` : palette de 39 couleurs, 7 animations décrites en poses JSON, moteur de rendu par parties (ombrage tramé, lignes de séparation, contour), portrait 32 × 32 pour l'interface. Navigateur (`window.HERO`) et Node (`require`).
+- `index.html` : planche (aperçu animé sur sa case, lecture image par image, planche complète, portrait, palette).
+
+Images de 48 × 58 px, pieds en `(24, 53)`.
+
+| Animation | Images | Contenu |
+|---|---|---|
+| `idle` | 4 | souffle, queue, étincelles |
+| `attack` | 8 | armé, bâton au-dessus de la tête, pas en avant, frappe avec impact, retour |
+| `magic` | 8 | main levée, orbe de braise qui grossit, éclat, fumée |
+| `guard` | 6 | bâton tenu à deux mains devant lui, onde de garde |
+| `hurt` | 6 | éclair, recul, étoiles, retour |
+| `ko` | 6 | chute à genoux, bâton lâché, assombrissement |
+| `victory` | 4 | bâton brandi, étincelles (en boucle) |
 
 ```js
-HERO.drawFrame(ctx, 'idle', i, x, y, 3);        // dessin net (sans lissage)
-const { w, h, data } = HERO.render('idle', i);  // index de palette, 255 = transparent
-scene.place('H2', HERO.actor('idle'));          // sur le plateau de combat
+HERO.drawFrame(ctx, 'attack', i, x, y, 3);       // dessin net (sans lissage)
+scene.place('H2', HERO.actor('idle'));           // sur le plateau de combat
+scene.setParty([{ slot: 'H2', name: 'HÉROS', hp: 132, hpMax: 150, mp: 24, mpMax: 40, portrait: HERO.portraitCanvas() }]);
 ```
+
+Pour retoucher une image, modifier sa pose dans `HERO.ANIMS` : `R` et `L` (mains, relatives aux épaules), `bat` (angle du bâton), `batFront` / `batTop` (profondeur du bâton), `crouch`, `lean`, `bx`, `by`, `tail`, `spark`, `fx`.

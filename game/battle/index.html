@@ -76,7 +76,7 @@ code{overflow-wrap:anywhere}
       <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Quatre slimes bleus occupent pour l'instant les cases E1 à E4.</span></li>
       <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas. Le bagarreur aux cheveux sarcelle tient H2, en première ligne.</span></li>
       <li><span class="sw" style="background:#de7a36"></span><span><b>Cases des combattants.</b> Chaque case pleine et numérotée représente un combattant&nbsp;: E1 à E4 pour les ennemis, H1 à H4 pour les héros. La ligne de braise sépare les deux camps.</span></li>
-      <li><span class="sw" style="background:#3f4868"></span><span><b>Panneaux.</b> La liste des ennemis reste en bas à gauche, du côté des ennemis, et les PV de l'équipe en bas à droite, du côté des héros&nbsp;; le centre du plateau reste libre. Les valeurs affichées sont factices.</span></li>
+      <li><span class="sw" style="background:#3f4868"></span><span><b>Interface.</b> En bas à gauche, l'indicateur des ennemis donne un type par ligne avec le nombre encore debout. En bas à droite, la carte du héros montre son portrait, ses PV en grand sur une barre longue et ses PM sur une fine barre. Survoler un ennemi affiche sa jauge de PV. Les valeurs sont factices.</span></li>
     </ul>
     <table>
       <thead><tr><th>Emplacement</th><th>Camp</th><th class="n">Case</th><th class="n">Appui (px)</th></tr></thead>
@@ -110,12 +110,12 @@ scene.start();</code></pre>
   const SLIMES = [['E1', 0], ['E2', 0.35], ['E3', 0.7], ['E4', 0.2]];
   if (window.SLIME) {
     SLIMES.forEach(([id, ph]) => scene.place(id, B.slimeActor(window.SLIME, 'idle', { phase: ph })));
-    scene.setEnemies(SLIMES.map(([id], n) => ({ slot: id, name: 'SLIME BLEU ' + 'ABCD'[n], hp: 1 })));
+    scene.setEnemies(SLIMES.map(([id], n) => ({ slot: id, name: 'SLIME BLEU', hp: [1, 0.7, 1, 0.4][n] })));
   }
   // Un seul héros pour l'instant : le bagarreur, en première ligne sur H2 (vu de dos en 3/4).
   if (window.HERO) {
     scene.place('H2', window.HERO.actor('idle'));
-    scene.setParty([{ slot: 'H2', name: 'H\u00c9ROS', hp: 132, hpMax: 150, mp: 24, mpMax: 40 }]);
+    scene.setParty([{ slot: 'H2', name: 'H\u00c9ROS', hp: 132, hpMax: 150, mp: 24, mpMax: 40, portrait: window.HERO.portraitCanvas() }]);
   }
   scene.start();
   // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.

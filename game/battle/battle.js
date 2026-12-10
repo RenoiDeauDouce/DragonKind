@@ -10,7 +10,7 @@
  *   scene.slots                      -> [{ id, side, c, r, size, x, y }] (x, y = point d'appui au sol, au centre de la case)
  *   scene.place(id, actor)           -> pose un acteur { draw(ctx, x, y, t) } sur l'emplacement
  *   scene.clear(id)                  -> retire l'acteur
- *   scene.setEnemies(list) / scene.setParty(list) -> données des panneaux
+ *   scene.setEnemies(list) / scene.setParty(list) -> données de l'interface (party[0] = héros actif, champ portrait facultatif : canvas 32 x 32)
  *   scene.set({ grid, markers, embers })           -> affichages
  *   scene.tileToScreen(c, r), scene.screenToTile(x, y)
  *   BATTLE.slimeActor(SLIME, anim, { phase, view }) -> acteur du slime de game/slime/slime.js (phase en secondes, view 'front' par défaut)
@@ -74,7 +74,7 @@
     6: '.###.#....#....####.#...##...#.###.', 7: '#####....#...#...#...#....#....#...', 8: '.###.#...##...#.###.#...##...#.###.',
     9: '.###.#...##...#.####....#....#.###.', '/': '....#...#....#...#...#....#...#....', ':': '.......#....#.........#....#.......',
     '.': '..........................##...##..', '-': '................###................', "'": '..#....#...#.......................',
-    '\u00c9': '...#.######....####.#....#....#####', '\u00c8': '.#...######....####.#....#....#####', ' ': '.'.repeat(35)
+    '\u00c9': '...#.######....####.#....#....#####', '\u00c8': '.#...######....####.#....#....#####', '\u00d7': '.....#...#.#.#...#...#.#.#...#.....', ' ': '.'.repeat(35)
   };
   const GLYPH = {};
   for (const k in G) GLYPH[k] = G[k].padEnd(35, '.');
@@ -85,6 +85,16 @@
     for (let n = 0; n < s.length; n++) {
       const g = GLYPH[s[n].toUpperCase()] || GLYPH[' '];
       for (let k = 0; k < 35; k++) if (g[k] === '#') ctx.fillRect(x + n * 6 + (k % 5), y + ((k / 5) | 0), 1, 1);
+    }
+  }
+
+  // Texte agrandi (chiffres des PV) : chaque pixel de la police devient un carré de k x k.
+  function drawTextBig(ctx, s, x, y, color, k, shadow) {
+    if (shadow) drawTextBig(ctx, s, x + 1, y + 1, shadow, k);
+    ctx.fillStyle = color;
+    for (let n = 0; n < s.length; n++) {
+      const g = GLYPH[s[n].toUpperCase()] || GLYPH[' '];
+      for (let q = 0; q < 35; q++) if (g[q] === '#') ctx.fillRect(x + n * 6 * k + (q % 5) * k, y + ((q / 5) | 0) * k, k, k);
     }
   }
 
@@ -185,7 +195,8 @@
   }
 
   // ---- Panneaux d'interface. ----
-  function panel(ctx, x, y, w, h, title, accent) {
+  function panel(ctx, x, y, w, h, title, accent, tx) {
+    tx = tx || 6;
     ctx.fillStyle = C.night0; ctx.fillRect(x - 1, y - 1, w + 2, h + 2);
     ctx.fillStyle = C.frame; ctx.fillRect(x, y, w, h);
     ctx.fillStyle = C.night2; ctx.fillRect(x + 1, y + 1, w - 2, h - 2);
@@ -193,9 +204,9 @@
     ctx.fillStyle = accent; // encoches aux quatre coins
     [[x, y], [x + w - 2, y], [x, y + h - 2], [x + w - 2, y + h - 2]].forEach(([a, b]) => ctx.fillRect(a, b, 2, 2));
     const tw = textWidth(title) + 8;
-    ctx.fillStyle = C.night0; ctx.fillRect(x + 6, y - 7, tw + 2, 12);
-    ctx.fillStyle = accent; ctx.fillRect(x + 7, y - 6, tw, 10);
-    drawText(ctx, title, x + 11, y - 5, C.night0);
+    ctx.fillStyle = C.night0; ctx.fillRect(x + tx, y - 7, tw + 2, 12);
+    ctx.fillStyle = accent; ctx.fillRect(x + tx + 1, y - 6, tw, 10);
+    drawText(ctx, title, x + tx + 5, y - 5, C.night0);
   }
   function bar(ctx, x, y, w, h, v, fg, bg) {
     ctx.fillStyle = C.night0; ctx.fillRect(x - 1, y - 1, w + 2, h + 2);
@@ -254,6 +265,7 @@
 
     function drawHoverTile() {
       if (!hover) return;
+      if (hover.id && byId[hover.id].side === 'enemy') return; // un ennemi visé montre sa jauge de PV à la place
       const p = tileToScreen(hover.i + 0.5, hover.j + 0.5);
       if (!hover.id) diamond(ctx, Math.round(p.x), Math.round(p.y), TW / 2, 'rgba(230,236,255,0.55)'); // une case d'emplacement est déjà surlignée sous l'acteur
       const label = (hover.id ? 'EMPLACEMENT ' + hover.id + '  ' : '') + 'C' + hover.i + ' R' + hover.j;
@@ -263,32 +275,59 @@
       drawText(ctx, label, x + 4, y + 2, hover.id ? C.ink : C.mute);
     }
 
+    // Indicateur des ennemis : un type par ligne, avec le nombre encore debout (comme « SLIME BLEU ×4 »).
     function drawEnemyPanel() {
-      const x = 8, y = 206, w = 172, h = 58;
+      const groups = [];
+      enemies.forEach((e) => {
+        let g = groups.find((q) => q.name === e.name);
+        if (!g) groups.push(g = { name: e.name, n: 0, slots: [] });
+        if (e.hp > 0) g.n++;
+        g.slots.push(e.slot);
+      });
+      const rows = groups.slice(0, 4), w = 150, h = 10 + rows.length * 11, x = 8, y = H - h - 8;
       panel(ctx, x, y, w, h, 'ENNEMIS', C.ember);
-      enemies.slice(0, 4).forEach((e, n) => {
-        const yy = y + 9 + n * 12, hl = hover && hover.id === e.slot;
+      rows.forEach((g, n) => {
+        const yy = y + 7 + n * 11, hl = hover && g.slots.includes(hover.id);
         if (hl) { ctx.fillStyle = C.red1; ctx.fillRect(x + 3, yy - 2, w - 6, 11); }
-        ctx.fillStyle = e.hp > 0 ? C.hpCrit : C.dim; ctx.fillRect(x + 7, yy + 1, 4, 4);
-        ctx.fillStyle = C.night0; ctx.fillRect(x + 7, yy + 5, 4, 1);
-        drawText(ctx, e.name, x + 15, yy, e.hp > 0 ? C.ink : C.dim, C.night0);
-        drawText(ctx, e.slot, x + w - 17, yy, hl ? C.emberHi : C.dim);
+        drawText(ctx, g.name, x + 8, yy, g.n > 0 ? C.ink : C.dim, C.night0);
+        const cnt = '×' + g.n;
+        drawText(ctx, cnt, x + w - 8 - textWidth(cnt), yy, g.n > 0 ? C.emberHi : C.dim, C.night0);
       });
     }
 
+    // Petite jauge de PV au-dessus d'un ennemi visé (survol).
+    function drawTargetGauge() {
+      if (!hover || !hover.id) return;
+      const s = byId[hover.id], e = enemies.find((q) => q.slot === hover.id);
+      if (!s || !e || s.side !== 'enemy') return;
+      const x = s.x - 12, y = s.y - 30;
+      bar(ctx, x, y, 24, 2, e.hp, hpColor(e.hp), C.hpBack);
+      ctx.fillStyle = C.emberHi; ctx.fillRect(s.x - 1, y - 5, 3, 1); ctx.fillRect(s.x, y - 4, 1, 1); // curseur
+    }
+
+    // Carte du héros actif : portrait qui déborde du cadre, PV en grands chiffres, barre de PV longue, PM en fine barre au ras du bord.
     function drawPartyPanel() {
-      const w = 200, h = 58, x = W - w - 8, y = 206;
-      panel(ctx, x, y, w, h, '\u00c9QUIPE', C.mp);
-      party.slice(0, 4).forEach((p, n) => {
-        const yy = y + 9 + n * 12, hl = hover && hover.id === p.slot, v = p.hp / p.hpMax;
-        if (hl) { ctx.fillStyle = C.blu1; ctx.fillRect(x + 3, yy - 2, w - 6, 11); }
-        drawText(ctx, p.name, x + 7, yy, hl ? C.emberHi : C.ink, C.night0);
-        bar(ctx, x + 40, yy + 1, 52, 4, v, hpColor(v), C.hpBack);
-        const num = String(p.hp).padStart(3, ' ') + '/' + String(p.hpMax).padStart(3, ' ');
-        drawText(ctx, num, x + 98, yy, v <= 0.25 ? C.hpCrit : C.ink, C.night0);
-        if (p.mpMax > 0) bar(ctx, x + 146, yy + 2, 46, 2, p.mp / p.mpMax, C.mp, C.mpBack);
-        else drawText(ctx, '-', x + 167, yy, C.dim);
-      });
+      const p = party[0]; if (!p) return;
+      const w = 172, h = 44, x = W - w - 8, y = H - h - 8, v = p.hp / p.hpMax, hl = hover && hover.id === p.slot;
+      panel(ctx, x, y, w, h, p.name, hl ? C.emberHi : C.mp, 44);
+      // Portrait : cadre 34 x 34 qui dépasse au-dessus du panneau.
+      const fx = x + 5, fy = y - 12;
+      ctx.fillStyle = C.night0; ctx.fillRect(fx - 1, fy - 1, 36, 36);
+      ctx.fillStyle = hl ? C.emberHi : C.ember; ctx.fillRect(fx, fy, 34, 34);
+      ctx.fillStyle = C.blu0; ctx.fillRect(fx + 1, fy + 1, 32, 32);
+      ctx.fillStyle = C.blu1; ctx.fillRect(fx + 1, fy + 1, 32, 12);
+      if (p.portrait) ctx.drawImage(p.portrait, fx + 1, fy + 1, 32, 32);
+      // PV : libellé, valeur en grand, maximum en petit, barre longue.
+      const tx = x + 46;
+      drawText(ctx, 'PV', tx, y + 9, C.emberHi, C.night0);
+      const hp = String(p.hp);
+      drawTextBig(ctx, hp, tx + 15, y + 5, v <= 0.25 ? C.hpCrit : C.ink, 2, C.night0);
+      drawText(ctx, '/' + p.hpMax, tx + 15 + hp.length * 12 + 2, y + 12, C.mute, C.night0);
+      bar(ctx, tx, y + 22, w - 46 - 8, 5, v, hpColor(v), C.hpBack);
+      // PM : libellé et valeur, fine barre au ras du bord inférieur.
+      drawText(ctx, 'PM', tx, y + 31, C.mp, C.night0);
+      drawText(ctx, p.mp + '/' + p.mpMax, tx + 15, y + 31, C.ink, C.night0);
+      bar(ctx, x + 3, y + h - 4, w - 6, 2, p.mpMax ? p.mp / p.mpMax : 0, C.mp, C.mpBack);
     }
 
     function frame(t) {
@@ -297,6 +336,7 @@
       drawMarkers(t);
       drawActors(t);
       drawHoverTile();
+      drawTargetGauge();
       drawEnemyPanel();
       drawPartyPanel();
     }
