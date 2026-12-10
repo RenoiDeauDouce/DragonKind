@@ -105,12 +105,12 @@
       ],
       "goods": "Grain, farine, bière",
       "tolls": [
-        "Seuil (Ambre)",
+        "Seuil (Val d'Ambre)",
         "Dents (Estoc)",
         "Gorge et Veines (Guilde des Courants)",
         "Descente (clans en bas, le Comptoir en haut)"
       ],
-      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
+      "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de l'Ambre et le fleuve jusqu'à Miellane."
     },
     {
       "name": "Route rouge",
@@ -126,7 +126,7 @@
       "tolls": [
         "Gorge (Guilde des Courants)"
       ],
-      "stakes": "Proie favorite de la la Bordée."
+      "stakes": "Proie favorite de la Bordée."
     },
     {
       "name": "Route du fer",
@@ -160,7 +160,7 @@
       "name": "Route du nord",
       "path": [
         "Suie-Havre",
-        "côte nord de Velmane ou nord de Hyldre à marée haute",
+        "Haut-Fond du Nord à pleine mer sur fonds plats, après transbordement ; sinon tour de Velmane par le sud",
         "Miellane"
       ],
       "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
@@ -269,7 +269,7 @@
   "organizations": [
     {
       "name": "Les Douze Parts",
-      "power": "Capital du Comptoir."
+      "power": "Voix au conseil du Comptoir. L'argent, lui, est dans les Obligations de Pierre."
     },
     {
       "name": "Banc des Changeurs",
@@ -296,7 +296,7 @@
       "power": "Quelques milliers d'ouvriers-acrobates loués au Comptoir pour les fronts de taille en paroi verticale que nul autre n'atteint. Logés à part sur le Plateau, ils rentrent au pays tous les deux ans et rapportent ce qu'ils ont vu."
     }
   ],
-  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+  "banking": "Lettres de change et prêts à intérêt chez les Changeurs du Val d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
   "taxation": [
     {
       "entity": "comptoir",
@@ -354,8 +354,8 @@
   ],
   "vulnerabilities": [
     "Le Comptoir : mono-ressource à durée limitée, grain importé",
-    "Ambre : dette, bois",
-    "Trois Maisons : numéraire",
+    "Val d'Ambre : dette en écus, bois",
+    "Hautes-Vallées : numéraire",
     "Guilde des Courants : pêche en déclin, secret unique",
     "Setar : fer et sel importés",
     "Volnar : grain d'hiver"

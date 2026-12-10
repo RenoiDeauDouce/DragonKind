@@ -2,7 +2,7 @@
   "layer": 4,
   "title": "Entités politiques",
   "status": "validated",
-  "balance_of_power": "Une puissance clairement en tête : la le Comptoir. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
+  "balance_of_power": "Une puissance clairement en tête : le Comptoir. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Il a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui le pousse vers les terres vives et donc vers les terres libres.",
   "major_powers": [
     {
       "entity_id": "comptoir",
@@ -18,12 +18,12 @@
         "Port-Salin (Côte des Os)"
       ],
       "origin": "Comptoir de sel gemme fondé il y a plus de deux siècles sur le monopole du Plateau. En 1202, il y a quarante-cinq ans, Ilsa Kessar y fait tourner la première machine à pierre rouge ; la conversion du sel à la pierre vive prend vingt ans, de 1202 à 1222, et le comptoir soumet les dernières seigneuries en 1227. Deux générations ont passé : le monde entier a intégré la pierre vive, et le sel ne fait plus qu'un dixième des recettes.",
-      "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
+      "what_holds_it_together": "Le rail, les salaires, la dette. Il détient environ 60 % de la dette publique de la République de Deux-Rives.",
       "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
       "internal_factions": [
         {
           "name": "Les Parts d'En-Bas",
-          "description": "Actionnaires d'origine ambrine : veulent du rendement, poussent à l'expansion outre-mer."
+          "description": "Porteurs d'Obligations de Pierre, surtout ambrins : ils détiennent l'argent du Comptoir sans y avoir de voix, veulent du rendement et poussent à l'expansion outre-mer."
         },
         {
           "name": "Les Maîtres de l'Eau",
@@ -38,8 +38,8 @@
           "description": "Organisations de mineurs et de cheminots Poumons-courts, tolérées, surveillées."
         },
         {
-          "name": "Le Comptoir du Sel",
-          "description": "Oligarchie marchande du sel, ancienne maîtresse du plateau. Elle administrait Gouffre-Blanc, le raffinage et l'exportation bien avant qu'Ilsa Kessar ne fonde sa compagnie. Absorbée en 1227, elle garde le monopole du sel, siège à deux des Douze Parts, et considère la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elle a raison, et c'est bien le problème."
+          "name": "Les Saliniers",
+          "description": "Vieilles familles du monopole du sel, qui tenaient seules le Comptoir avant qu'Ilsa Kessar n'y fasse tourner la première machine à pierre rouge. Elles gardent le raffinage et l'exportation du sel, tiennent encore plusieurs des Douze Parts, et considèrent la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elles ont raison, et c'est bien le problème."
         }
       ],
       "reactive_profile": {
@@ -101,7 +101,7 @@
           "risk_tolerance": "moderate",
           "centralization": "high",
           "pragmatism_vs_ideology": "pragmatic",
-          "notes": "Achète d'abord, endette ensuite, envoie ses capitaines en dernier. Ne déclare jamais la guerre : elle « protège une concession »."
+          "notes": "Achète d'abord, endette ensuite, envoie ses capitaines en dernier. Ne déclare jamais la guerre : il « protège une concession »."
         },
         "relationship_dispositions": [
           {
@@ -126,7 +126,7 @@
             "toward": "parlement",
             "stance": "predateur_patient",
             "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Vask vivant",
-            "would_shift_if": "Le Parlement trouvent un protecteur."
+            "would_shift_if": "Le Parlement trouve un protecteur."
           },
           {
             "toward": "bordee",
@@ -431,7 +431,7 @@
       "entity_id": "guilde_courants",
       "entity_name": "La Guilde des Courants",
       "rank": "Petite puissance de passage",
-      "territory": "Hyldre et leurs Rocs, la Gorge, les Dormantes.",
+      "territory": "Hyldre et ses Rocs, la Gorge, les Dormantes.",
       "population": "1,8 million",
       "capital": "Haut-Récif, le plus grand rocher toujours émergé",
       "major_cities": [
@@ -447,7 +447,7 @@
           {
             "priority": "garder_le_secret_des_veines",
             "rank": 1,
-            "notes": "Sans lui, la Guilde des Courants ne sont rien."
+            "notes": "Sans lui, la Guilde des Courants n'est rien."
           },
           {
             "priority": "nourrir_les_fermes",
@@ -482,7 +482,7 @@
             "pressure": "soudure_de_saison_rouge",
             "severity": "medium",
             "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
-            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perdent leurs équipages."
+            "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perd ses équipages."
           }
         ],
         "decision_tendencies": {
@@ -536,7 +536,7 @@
       "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
       "territory": "Côtes sud et est de Volnar, les Chaudières.",
       "population": "0,4 million",
-      "seat": "Cap-des-Voix, où le Dit se réunit chaque été. Port principal : Suie-Havre.",
+      "seat": "Cap-des-Voix, où le Parlement se réunit chaque été. Port principal : Suie-Havre.",
       "threat": "Depuis cinq ans, concessions du Comptoir et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
       "reactive_profile": {
         "strategic_priorities": [
@@ -636,7 +636,7 @@
       "territory": "Les soixante îles du Sillage.",
       "population": "0,8 million avec les Dormantes non tenues par la Guilde des Courants",
       "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
-      "threat": "Le Comptoir veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
+      "threat": "Le Comptoir veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; il finance une flotte de chasse ambrine.",
       "reactive_profile": {
         "strategic_priorities": [
           {
@@ -697,7 +697,7 @@
           {
             "toward": "triumvirat",
             "stance": "complice",
-            "basis": "(ancienne rivalité avec les Trois Maisons, désormais délégation du Triumvirat) Maison Estoc",
+            "basis": "Maison Estoc, alliée de circonstance du Sillage malgré ses lettres de marque",
             "would_shift_if": "Trahison d'Estoc."
           }
         ],

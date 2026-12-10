@@ -113,19 +113,19 @@
       "subgroups": [
         {
           "name": "Roseliens",
-          "region": "Sept Miroirs",
+          "region": "Sept Miroirs (le Mormarais)",
           "population": "9 millions",
           "description": "Paysannerie dense et prospère des roselières et des rives de lac, attachée à son eau plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
         },
         {
           "name": "Ambrins",
-          "region": "Rive d'Ambre",
+          "region": "Rive d'Ambre (le Val d'Ambre)",
           "population": "7,5 millions avec la côte ouest de la mer Fendue",
           "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."
         },
         {
           "name": "Haut-Riviens",
-          "region": "Rive Haute",
+          "region": "Rive Haute (les Hautes-Vallées)",
           "population": "4,5 millions avec la côte est de la mer Fendue",
           "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
         }

@@ -97,7 +97,7 @@
     {
       "former": "braise",
       "name_fr": "Kuln",
-      "name_en": "Tephra",
+      "name_en": "Kuln",
       "character": "Rancunier",
       "character_en": "Grudging",
       "behavior": "Patient, n'oublie aucune offense, se venge tard.",
@@ -108,7 +108,7 @@
     {
       "former": "orage",
       "name_fr": "Tesk",
-      "name_en": "Nimbus",
+      "name_en": "Tesk",
       "character": "Orgueilleux",
       "character_en": "Proud",
       "behavior": "Susceptible, exige la préséance.",
@@ -141,7 +141,7 @@
     {
       "former": "givre",
       "name_fr": "Vask",
-      "name_en": "Serac",
+      "name_en": "Vask",
       "character": "Scrupuleux",
       "character_en": "Exacting",
       "behavior": "S'en tient à la lettre, au mot près.",
@@ -502,11 +502,6 @@
           "from": "contenu",
           "description": "Porter secours à un naufragé est le seul acte qu'aucun Hyldre ne refuse, même à un ennemi, même en pleine course. Celui qui s'y dérobe est rayé des routiers : plus aucun pilote ne le guidera, ce qui revient à une condamnation à mort lente.",
           "player_sees": "visible : un pilote hyldre abandonne une poursuite pour repêcher un homme, au pire moment pour Grail."
-        },
-        {
-          "name": "La Marche",
-          "from": "contenu",
-          "description": "Aux grandes marées, on va à pied jusqu'aux ruines et on y laisse une pièce."
         }
       ],
       "taboos": [
@@ -582,11 +577,6 @@
       ],
       "possible_proof": "Aucune sur l'origine de la déchirure, d'où le report de la preuve sur chaque engagement.",
       "usages": [
-        {
-          "name": "Rompre à deux",
-          "from": "contenu",
-          "description": "On ne mange pas son pain sans en tendre la moitié."
-        },
         {
           "name": "Tout se signe",
           "from": "attitude",
@@ -722,11 +712,6 @@
           "description": "Après chaque crue, on cherche le trou qui l'a provoquée. Les signataires sont soupçonnés les premiers."
         },
         {
-          "name": "Le Premier Soleil",
-          "from": "contenu",
-          "description": "Fin de la longue nuit ; le Diseur récite les termes de la Trêve, mot pour mot."
-        },
-        {
           "name": "Le tour de parole",
           "from": "attitude",
           "description": "Au Parlement, nul ne peut être interrompu tant qu'il ne se répète pas. Couper la parole à qui ne s'est pas répété est la seule insulte publique qui se juge."
@@ -752,7 +737,7 @@
           "name": "Pas plus bas que la bêche",
           "from": "contenu",
           "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres.",
-          "player_sees": "visible : aucune cave dans un village volne, et des cairns partout."
+          "player_sees": "visible : aucune cave dans un village volne, sauf chez les signataires de concessions, et des cairns partout."
         },
         {
           "name": "Les contrats d'hiver",
@@ -792,7 +777,7 @@
         ],
         "metaphor_sources": "Glace, silence, mots exacts, hiver, feu sous la terre.",
         "conversational_rituals": {
-          "greeting": "Un silence, puis un constat sur le temps, toujours minimisé.",
+          "greeting": "Un long constat sur le temps, toujours minimisé, puis l'annonce de ce qu'on vient faire. Commencer par se taire serait une offense.",
           "deal_closing": "On répète les termes mot pour mot, chacun son tour.",
           "disagreement": "« Ce n'est pas tout à fait ce qui a été dit. »"
         },
@@ -813,7 +798,7 @@
       {
         "people": "Eyrins",
         "belief_name_fr": "la garde de l'Aîné",
-        "belief_name_en": "The Fold",
+        "belief_name_en": "The Elder's Keeping",
         "knowledge": "Ils sentent où est leur Aîné, le dragon vrai de leur aire.",
         "believed_content": {
           "type": "foi",
@@ -840,7 +825,7 @@
           {
             "name": "Le faux filon",
             "from": "attitude",
-            "description": "Enrôlés dans les mines, les prospecteurs indiquent de faux filons pour détourner les galeries de l'aire."
+            "description": "Embauchés dans les mines, les prospecteurs indiquent de faux filons pour détourner les galeries de l'aire."
           },
           {
             "name": "Le tour de l'Aîné",
@@ -853,7 +838,7 @@
       {
         "people": "Susurs",
         "belief_name_fr": "le chant",
-        "belief_name_en": "The Choir",
+        "belief_name_en": "The Song",
         "knowledge": "Les routes souterraines, apprises par le chant.",
         "believed_content": {
           "type": "certitude, en réalité préjugé",

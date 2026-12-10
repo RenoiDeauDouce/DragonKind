@@ -6,7 +6,7 @@
     "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Hyldre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
     "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
     "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir de Hyldre.",
-    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre sont un plateau continental ennoyé."
+    "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre est un plateau continental ennoyé."
   },
   "dragon_rule": {
     "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -169,7 +169,7 @@
           "length": "2 300 km de chaque côté",
           "key_passes": [
             {
-              "name": "Les Marches de la République de Deux-Rives",
+              "name": "Les Marches de l'Ambre",
               "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
             },
             {
@@ -285,7 +285,7 @@
       "natural_hazards": [
         "crues glaciaires soudaines quand un volcan s'éveille sous la glace : on les entend venir et la vallée a le temps de monter, les granges et les ponts non",
         "éruptions sous-glaciaires et nuages de cendres",
-        "avalanches de neige et de vasks",
+        "avalanches de neige et de séracs",
         "crevasses",
         "nuit polaire de trois mois",
         "blizzards"
@@ -442,7 +442,7 @@
           "months": "Fin d'été, 6 semaines",
           "weather": "Mer teintée de rouge.",
           "travel_impact": "Sans effet à terre.",
-          "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; disette de pêche.",
+          "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; pêche à l'arrêt.",
           "naval_impact": "Eau opaque : les hauts-fonds deviennent invisibles."
         }
       ]

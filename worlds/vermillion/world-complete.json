@@ -258,7 +258,7 @@
       ],
       "branches": {
         "ostranienne": "Kessar, Setar. Consonnes dures k, s, t ; voyelles brèves.",
-        "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
+        "velmee": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
         "marine": "Hyldre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
       }
     },
@@ -268,7 +268,7 @@
         "region": "le Plateau Ostranien",
         "capital": "Gouffre-Blanc",
         "polity": "Le Comptoir du Sel",
-        "older_institution": "Le Comptoir du Sel",
+        "older_institution": "Aucune distincte : le Comptoir du Sel est lui-même l'ancien monopole du sel, converti à la pierre vive à partir de 1202",
         "nickname": "les Craies",
         "branch": "ostranienne"
       },
@@ -303,7 +303,7 @@
         "region": "Hyldre, les hauts-fonds",
         "capital": "Haut-Récif",
         "polity": "La Guilde des Courants",
-        "nickname": "les Écumes",
+        "nickname": "les Pieds-Mouillés",
         "branch": "marine"
       }
     ],
@@ -397,7 +397,7 @@
       "kept": [
         [
           "l'Église de Deux-Rives",
-          "the Church of Miellane",
+          "the Church of Deux-Rives",
           "Nommée d'après son siège, comme l'Église de Rome"
         ],
         [
@@ -632,7 +632,7 @@
       "known_world": "Trois continents (Ostrane, Velmane, Volnar) se font face dans un même hémisphère, autour d'une mer de hauts-fonds, Hyldre. Un océan unique, la Vermeille, couvre le reste de la planète. L'hémisphère opposé est un océan ouvert, inexploré.",
       "name_origin": "Chaque fin d'été, un plancton rouge (le sang-de-mer) fleurit sur des milliers de kilomètres et teinte l'océan. Les marins ont nommé l'océan la Vermeille, puis le monde Vermillion.",
       "moon": "Une lune unique, grosse et proche, de période d'environ 30 jours. Elle soulève des marées très fortes : 3 à 5 m sur les côtes ouvertes, 12 à 15 m dans l'entonnoir de Hyldre.",
-      "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre sont un plateau continental ennoyé."
+      "tectonics": "Une plaque océanique plonge sous la côte ouest d'Ostrane (double cordillère et plateau). Velmane est déchirée par un rift jeune orienté nord-sud. Volnar est posée sur la dorsale océanique. Le Sillage est une chaîne de point chaud. Hyldre est un plateau continental ennoyé."
     },
     "dragon_rule": {
       "principle": "Les reliefs et les grands phénomènes sont originels (naturels). Les dragons vrais sont la cause unique de quelques événements spectaculaires, limités à leur territoire.",
@@ -795,7 +795,7 @@
             "length": "2 300 km de chaque côté",
             "key_passes": [
               {
-                "name": "Les Marches de la République de Deux-Rives",
+                "name": "Les Marches de l'Ambre",
                 "strategic_value": "Rampe naturelle en gradins sur la lèvre ouest, à hauteur du quatrième lac. Seule descente praticable pour des chariots lourds entre la Rive d'Ambre et les lacs."
               },
               {
@@ -911,7 +911,7 @@
         "natural_hazards": [
           "crues glaciaires soudaines quand un volcan s'éveille sous la glace : on les entend venir et la vallée a le temps de monter, les granges et les ponts non",
           "éruptions sous-glaciaires et nuages de cendres",
-          "avalanches de neige et de vasks",
+          "avalanches de neige et de séracs",
           "crevasses",
           "nuit polaire de trois mois",
           "blizzards"
@@ -1068,7 +1068,7 @@
             "months": "Fin d'été, 6 semaines",
             "weather": "Mer teintée de rouge.",
             "travel_impact": "Sans effet à terre.",
-            "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; disette de pêche.",
+            "agricultural_impact": "Poissons et coquillages impropres à la consommation dans les eaux rouges ; pêche à l'arrêt.",
             "naval_impact": "Eau opaque : les hauts-fonds deviennent invisibles."
           }
         ]
@@ -1787,19 +1787,19 @@
         "subgroups": [
           {
             "name": "Roseliens",
-            "region": "Sept Miroirs",
+            "region": "Sept Miroirs (le Mormarais)",
             "population": "9 millions",
             "description": "Paysannerie dense et prospère des roselières et des rives de lac, attachée à son eau plus qu'à tout souverain. Pain, bière, poisson de lac. Redoutent le Miroir-Mort et les nuits sans vent."
           },
           {
             "name": "Ambrins",
-            "region": "Rive d'Ambre",
+            "region": "Rive d'Ambre (le Val d'Ambre)",
             "population": "7,5 millions avec la côte ouest de la mer Fendue",
             "description": "Citadins, charpentiers de marine, marchands ; les plus lettrés du monde. Réputés procéduriers : tout se règle par contrat."
           },
           {
             "name": "Haut-Riviens",
-            "region": "Rive Haute",
+            "region": "Rive Haute (les Hautes-Vallées)",
             "population": "4,5 millions avec la côte est de la mer Fendue",
             "description": "Éleveurs de chevaux et maîtres de forge, organisés en maisons guerrières. Méprisent le commerce et en vivent."
           }
@@ -1933,7 +1933,7 @@
     "layer": 4,
     "title": "Entités politiques",
     "status": "validated",
-    "balance_of_power": "Une puissance clairement en tête : la le Comptoir. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Elle a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui la pousse vers les terres vives et donc vers les terres libres.",
+    "balance_of_power": "Une puissance clairement en tête : le Comptoir. Sa domination repose sur le rail, la pierre rouge et la dette des autres. Il a une date d'expiration : ses terres mortes seront épuisées en une génération, ce qui le pousse vers les terres vives et donc vers les terres libres.",
     "major_powers": [
       {
         "entity_id": "comptoir",
@@ -1949,12 +1949,12 @@
           "Port-Salin (Côte des Os)"
         ],
         "origin": "Comptoir de sel gemme fondé il y a plus de deux siècles sur le monopole du Plateau. En 1202, il y a quarante-cinq ans, Ilsa Kessar y fait tourner la première machine à pierre rouge ; la conversion du sel à la pierre vive prend vingt ans, de 1202 à 1222, et le comptoir soumet les dernières seigneuries en 1227. Deux générations ont passé : le monde entier a intégré la pierre vive, et le sel ne fait plus qu'un dixième des recettes.",
-        "what_holds_it_together": "Le rail, les salaires, la dette. Elle détient environ 60 % de la dette publique de la République de Deux-Rives.",
+        "what_holds_it_together": "Le rail, les salaires, la dette. Il détient environ 60 % de la dette publique de la République de Deux-Rives.",
         "what_threatens_it": "Épuisement des terres mortes en une génération ; dépendance au grain, au fer et au bois ; hostilité entre Vieux-Sel et Poumons-courts.",
         "internal_factions": [
           {
             "name": "Les Parts d'En-Bas",
-            "description": "Actionnaires d'origine ambrine : veulent du rendement, poussent à l'expansion outre-mer."
+            "description": "Porteurs d'Obligations de Pierre, surtout ambrins : ils détiennent l'argent du Comptoir sans y avoir de voix, veulent du rendement et poussent à l'expansion outre-mer."
           },
           {
             "name": "Les Maîtres de l'Eau",
@@ -1969,8 +1969,8 @@
             "description": "Organisations de mineurs et de cheminots Poumons-courts, tolérées, surveillées."
           },
           {
-            "name": "Le Comptoir du Sel",
-            "description": "Oligarchie marchande du sel, ancienne maîtresse du plateau. Elle administrait Gouffre-Blanc, le raffinage et l'exportation bien avant qu'Ilsa Kessar ne fonde sa compagnie. Absorbée en 1227, elle garde le monopole du sel, siège à deux des Douze Parts, et considère la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elle a raison, et c'est bien le problème."
+            "name": "Les Saliniers",
+            "description": "Vieilles familles du monopole du sel, qui tenaient seules le Comptoir avant qu'Ilsa Kessar n'y fasse tourner la première machine à pierre rouge. Elles gardent le raffinage et l'exportation du sel, tiennent encore plusieurs des Douze Parts, et considèrent la pierre rouge comme une lubie de passage qui finira par s'épuiser. Elles ont raison, et c'est bien le problème."
           }
         ],
         "reactive_profile": {
@@ -2032,7 +2032,7 @@
             "risk_tolerance": "moderate",
             "centralization": "high",
             "pragmatism_vs_ideology": "pragmatic",
-            "notes": "Achète d'abord, endette ensuite, envoie ses capitaines en dernier. Ne déclare jamais la guerre : elle « protège une concession »."
+            "notes": "Achète d'abord, endette ensuite, envoie ses capitaines en dernier. Ne déclare jamais la guerre : il « protège une concession »."
           },
           "relationship_dispositions": [
             {
@@ -2057,7 +2057,7 @@
               "toward": "parlement",
               "stance": "predateur_patient",
               "basis": "Gisement de pierre rouge sous la calotte, gardé par la glace d'un Vask vivant",
-              "would_shift_if": "Le Parlement trouvent un protecteur."
+              "would_shift_if": "Le Parlement trouve un protecteur."
             },
             {
               "toward": "bordee",
@@ -2362,7 +2362,7 @@
         "entity_id": "guilde_courants",
         "entity_name": "La Guilde des Courants",
         "rank": "Petite puissance de passage",
-        "territory": "Hyldre et leurs Rocs, la Gorge, les Dormantes.",
+        "territory": "Hyldre et ses Rocs, la Gorge, les Dormantes.",
         "population": "1,8 million",
         "capital": "Haut-Récif, le plus grand rocher toujours émergé",
         "major_cities": [
@@ -2378,7 +2378,7 @@
             {
               "priority": "garder_le_secret_des_veines",
               "rank": 1,
-              "notes": "Sans lui, la Guilde des Courants ne sont rien."
+              "notes": "Sans lui, la Guilde des Courants n'est rien."
             },
             {
               "priority": "nourrir_les_fermes",
@@ -2413,7 +2413,7 @@
               "pressure": "soudure_de_saison_rouge",
               "severity": "medium",
               "description": "Chaque année plus longue : six semaines de poisson séché, de prix qui doublent et de bagarres au port.",
-              "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perdent leurs équipages."
+              "breaking_point": "Deux saisons rouges de trois mois : les Rocs se vident vers le Sillage, et la Guilde des Courants perd ses équipages."
             }
           ],
           "decision_tendencies": {
@@ -2467,7 +2467,7 @@
         "status": "Terre libre, sans État, menacée. Acteur à part entière et non territoire à prendre.",
         "territory": "Côtes sud et est de Volnar, les Chaudières.",
         "population": "0,4 million",
-        "seat": "Cap-des-Voix, où le Dit se réunit chaque été. Port principal : Suie-Havre.",
+        "seat": "Cap-des-Voix, où le Parlement se réunit chaque été. Port principal : Suie-Havre.",
         "threat": "Depuis cinq ans, concessions du Comptoir et stations baleinières ambrines sur la côte sud. Les concessions ont été signées par des fermiers isolés, selon la Règle de l'Écrit ambrine, sans l'accord de l'assemblée. L'enjeu : sous la calotte dorment les terres mortes d'un ancien Kuln, plus riches que celles de Kessar ; pour les atteindre, il faut percer la glace d'un Vask vivant.",
         "reactive_profile": {
           "strategic_priorities": [
@@ -2567,7 +2567,7 @@
         "territory": "Les soixante îles du Sillage.",
         "population": "0,8 million avec les Dormantes non tenues par la Guilde des Courants",
         "seat": "Port-Sans-Roi, sur une île ancienne et basse au mouillage parfait",
-        "threat": "Le Comptoir veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; elle finance une flotte de chasse ambrine.",
+        "threat": "Le Comptoir veut les terres vives de Tête-Ardente et la fin des prises sur ses convois ; il finance une flotte de chasse ambrine.",
         "reactive_profile": {
           "strategic_priorities": [
             {
@@ -2628,7 +2628,7 @@
             {
               "toward": "triumvirat",
               "stance": "complice",
-              "basis": "(ancienne rivalité avec les Trois Maisons, désormais délégation du Triumvirat) Maison Estoc",
+              "basis": "Maison Estoc, alliée de circonstance du Sillage malgré ses lettres de marque",
               "would_shift_if": "Trahison d'Estoc."
             }
           ],
@@ -2723,16 +2723,16 @@
     "layer": 5,
     "title": "Gouvernement et lois",
     "status": "validated",
-    "dominant_philosophies": "Le contrat (le Comptoir, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+    "dominant_philosophies": "Le contrat (le Comptoir, le Val d'Ambre), la coutume (Setar, le Parlement), l'épreuve (les maisons des Hautes-Vallées, la Guilde des Courants, la Bordée). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
     "entities": [
       {
         "entity_id": "comptoir",
-        "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
-        "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
+        "government_type": "Compagnie-État. Douze Parts détiennent les voix et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
+        "succession": "Une Part se transmet par héritage et ne se vend pas ; le directeur est élu.",
         "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
         "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
         "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
-        "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+        "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins sont libres, mais n'ont d'autre droit que leur contrat. Les Fraternités du rail sont tolérées sans statut.",
         "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
         "signature_laws": [
           {
@@ -2754,6 +2754,7 @@
       },
       {
         "entity_id": "triumvirat",
+        "scope": "Fédération (gouvernement, règles des délégations, mandat impératif) et usages propres au Val d'Ambre (succession, droit, lois).",
         "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
         "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
         "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
@@ -2782,7 +2783,8 @@
       },
       {
         "entity_id": "triumvirat",
-        "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
+        "scope": "Délégation des Hautes-Vallées : usages propres aux trois maisons. Les règles fédérales sont dans l'entrée précédente.",
+        "government_type": "Délégation des Hautes-Vallées : trois maisons guerrières, Ferrande, Corvaine et Estoc, qui siègent à tour de rôle au Triumvirat et se gouvernent chacune par la coutume.",
         "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
         "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
         "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
@@ -2800,18 +2802,7 @@
             "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.",
             "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."
           }
-        ],
-        "delegation_rules": [
-          "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
-          "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
-          "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
-        ],
-        "imperative_mandate": {
-          "rule": "Le porte-parole des Hautes-Vallées ne peut déposer sa voix au Triumvirat que muni d'un parchemin de créance signé par au moins deux des Trois Maisons.",
-          "consequence": "Tant que les maisons se déchirent, la voix des Hautes-Vallées est gelée, et le Triumvirat décide à deux voix sur deux : le Val d'Ambre et le Mormarais gouvernent seuls.",
-          "exploit": "Les juristes du Val d'Ambre n'ont donc pas besoin de gagner un vote : il leur suffit d'acheter ou de bloquer une seule maison pour paralyser la délégation qui détient toute l'armée de la fédération.",
-          "origin": "Clause imposée par le Val d'Ambre au pacte fédéral, présentée alors comme une protection contre un porte-parole tyrannique."
-        }
+        ]
       },
       {
         "entity_id": "perchoir",
@@ -2837,7 +2828,7 @@
         "legal_system": "Droit de la mer coutumier, jugé par trois pilotes.",
         "bureaucracy": "Bureaux de péage à la Gorge et aux principales Veines.",
         "real_power": "Les familles qui détiennent les cartes des Veines.",
-        "rights": "Tout Hyldres né sur un Roc a voix aux assemblées de son rocher.",
+        "rights": "Tout Hyldre né sur un Roc a voix aux assemblées de son rocher.",
         "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
         "signature_laws": [
           {
@@ -3001,12 +2992,12 @@
         ],
         "goods": "Grain, farine, bière",
         "tolls": [
-          "Seuil (Ambre)",
+          "Seuil (Val d'Ambre)",
           "Dents (Estoc)",
           "Gorge et Veines (Guilde des Courants)",
           "Descente (clans en bas, le Comptoir en haut)"
         ],
-        "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de la République de Deux-Rives et le fleuve jusqu'à Miellane."
+        "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de l'Ambre et le fleuve jusqu'à Miellane."
       },
       {
         "name": "Route rouge",
@@ -3022,7 +3013,7 @@
         "tolls": [
           "Gorge (Guilde des Courants)"
         ],
-        "stakes": "Proie favorite de la la Bordée."
+        "stakes": "Proie favorite de la Bordée."
       },
       {
         "name": "Route du fer",
@@ -3056,7 +3047,7 @@
         "name": "Route du nord",
         "path": [
           "Suie-Havre",
-          "côte nord de Velmane ou nord de Hyldre à marée haute",
+          "Haut-Fond du Nord à pleine mer sur fonds plats, après transbordement ; sinon tour de Velmane par le sud",
           "Miellane"
         ],
         "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
@@ -3165,7 +3156,7 @@
     "organizations": [
       {
         "name": "Les Douze Parts",
-        "power": "Capital du Comptoir."
+        "power": "Voix au conseil du Comptoir. L'argent, lui, est dans les Obligations de Pierre."
       },
       {
         "name": "Banc des Changeurs",
@@ -3192,7 +3183,7 @@
         "power": "Quelques milliers d'ouvriers-acrobates loués au Comptoir pour les fronts de taille en paroi verticale que nul autre n'atteint. Logés à part sur le Plateau, ils rentrent au pays tous les deux ans et rapportent ce qu'ils ont vu."
       }
     ],
-    "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+    "banking": "Lettres de change et prêts à intérêt chez les Changeurs du Val d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
     "taxation": [
       {
         "entity": "comptoir",
@@ -3250,8 +3241,8 @@
     ],
     "vulnerabilities": [
       "Le Comptoir : mono-ressource à durée limitée, grain importé",
-      "Ambre : dette, bois",
-      "Trois Maisons : numéraire",
+      "Val d'Ambre : dette en écus, bois",
+      "Hautes-Vallées : numéraire",
       "Guilde des Courants : pêche en déclin, secret unique",
       "Setar : fer et sel importés",
       "Volnar : grain d'hiver"
@@ -3311,7 +3302,7 @@
       ],
       "reliability": "Environ un tir sur six échoue ; un sur trente blesse le tireur. Encore pire par temps humide, au froid extrême et en terre vive.",
       "makers": "Arsenaux du Comptoir à Trois-Fours ; quelques armuriers ambrins sous licence.",
-      "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. La délégation des Hautes-Vallées les méprisent, Setar les interdit sur les ponts.",
+      "spread": "Environ 1 500 tireurs chez le Comptoir, quelques centaines dans les compagnies soldées de la République de Deux-Rives, des pièces volées au Sillage. La délégation des Hautes-Vallées les méprise, Setar les interdit sur les ponts.",
       "consequence": "L'épée, la lance et l'arbalète restent les armes ordinaires. Une arme à feu est un coup de dé, pas un avantage acquis.",
       "open_question": "Résolue : voir 09-technology.json, firearms_near_quickblood."
     },
@@ -3368,7 +3359,7 @@
         "navy": "Pirogues et jonques du delta.",
         "fortifications": [
           "chaque pilier est une forteresse",
-          "Setar"
+          "Sept-Aiguilles"
         ],
         "funding": "Aucune : chacun s'équipe.",
         "weaknesses": "Incapable d'offensive commune ; manque de fer."
@@ -3402,13 +3393,13 @@
         "weaknesses": "Aucune discipline commune au-delà d'une saison."
       }
     ],
-    "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, le Comptoir 200, Trois Maisons 150. Rares, chères, décisives en reconnaissance et en coup de main.",
+    "vouivre_riders": "Environ 950 montures dressées dans le monde connu : Setar 600, le Comptoir 200, les maisons des Hautes-Vallées 150. Rares, chères, décisives en reconnaissance et en coup de main.",
     "recent_wars": [
       {
         "name": "Le Sabordage",
         "years_ago": 25,
         "cause": "Le Comptoir veut une route sûre vers la mer d'Hyldre.",
-        "outcome": "Elle prend le haut de la Descente des Nuées et bâtit Hauteporte.",
+        "outcome": "Il prend le haut de la Descente des Nuées et bâtit Hauteporte.",
         "resentment": "Les clans du Haut veulent la reprendre."
       },
       {
@@ -3421,12 +3412,12 @@
       {
         "name": "La Marée des Cent Coques",
         "years_ago": 7,
-        "cause": "Le Comptoir veut briser le sel marin et les péages des Guilde des Courants.",
-        "outcome": "La Guilde des Courants retirent leurs pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.",
+        "cause": "Le Comptoir veut briser le sel marin et les péages de la Guilde des Courants.",
+        "outcome": "La Guilde des Courants retire ses pilotes ; la flotte louée par le Comptoir se perd sur les bancs en une marée.",
         "resentment": "Le Comptoir cherche depuis à voler les cartes des Veines."
       }
     ],
-    "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (le Comptoir). Arbalètes et navires : Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
+    "arms_industry": "Fer et lames : forges de Hautfer (Ferrande). Armes à feu : Trois-Fours (le Comptoir). Arbalètes et navires : Val d'Ambre. Arcs composites et cordages : Setar. Lames d'obsidienne : Volnar.",
     "mercenaries": [
       "Compagnies soldées de la République de Deux-Rives",
       "Capitaines de concession du Comptoir",
@@ -3560,7 +3551,7 @@
       {
         "former": "braise",
         "name_fr": "Kuln",
-        "name_en": "Tephra",
+        "name_en": "Kuln",
         "character": "Rancunier",
         "character_en": "Grudging",
         "behavior": "Patient, n'oublie aucune offense, se venge tard.",
@@ -3571,7 +3562,7 @@
       {
         "former": "orage",
         "name_fr": "Tesk",
-        "name_en": "Nimbus",
+        "name_en": "Tesk",
         "character": "Orgueilleux",
         "character_en": "Proud",
         "behavior": "Susceptible, exige la préséance.",
@@ -3604,7 +3595,7 @@
       {
         "former": "givre",
         "name_fr": "Vask",
-        "name_en": "Serac",
+        "name_en": "Vask",
         "character": "Scrupuleux",
         "character_en": "Exacting",
         "behavior": "S'en tient à la lettre, au mot près.",
@@ -3965,11 +3956,6 @@
             "from": "contenu",
             "description": "Porter secours à un naufragé est le seul acte qu'aucun Hyldre ne refuse, même à un ennemi, même en pleine course. Celui qui s'y dérobe est rayé des routiers : plus aucun pilote ne le guidera, ce qui revient à une condamnation à mort lente.",
             "player_sees": "visible : un pilote hyldre abandonne une poursuite pour repêcher un homme, au pire moment pour Grail."
-          },
-          {
-            "name": "La Marche",
-            "from": "contenu",
-            "description": "Aux grandes marées, on va à pied jusqu'aux ruines et on y laisse une pièce."
           }
         ],
         "taboos": [
@@ -4045,11 +4031,6 @@
         ],
         "possible_proof": "Aucune sur l'origine de la déchirure, d'où le report de la preuve sur chaque engagement.",
         "usages": [
-          {
-            "name": "Rompre à deux",
-            "from": "contenu",
-            "description": "On ne mange pas son pain sans en tendre la moitié."
-          },
           {
             "name": "Tout se signe",
             "from": "attitude",
@@ -4185,11 +4166,6 @@
             "description": "Après chaque crue, on cherche le trou qui l'a provoquée. Les signataires sont soupçonnés les premiers."
           },
           {
-            "name": "Le Premier Soleil",
-            "from": "contenu",
-            "description": "Fin de la longue nuit ; le Diseur récite les termes de la Trêve, mot pour mot."
-          },
-          {
             "name": "Le tour de parole",
             "from": "attitude",
             "description": "Au Parlement, nul ne peut être interrompu tant qu'il ne se répète pas. Couper la parole à qui ne s'est pas répété est la seule insulte publique qui se juge."
@@ -4215,7 +4191,7 @@
             "name": "Pas plus bas que la bêche",
             "from": "contenu",
             "description": "Ni cave, ni puits, ni tombe creusée. Les morts reposent sous des tas de pierres.",
-            "player_sees": "visible : aucune cave dans un village volne, et des cairns partout."
+            "player_sees": "visible : aucune cave dans un village volne, sauf chez les signataires de concessions, et des cairns partout."
           },
           {
             "name": "Les contrats d'hiver",
@@ -4255,7 +4231,7 @@
           ],
           "metaphor_sources": "Glace, silence, mots exacts, hiver, feu sous la terre.",
           "conversational_rituals": {
-            "greeting": "Un silence, puis un constat sur le temps, toujours minimisé.",
+            "greeting": "Un long constat sur le temps, toujours minimisé, puis l'annonce de ce qu'on vient faire. Commencer par se taire serait une offense.",
             "deal_closing": "On répète les termes mot pour mot, chacun son tour.",
             "disagreement": "« Ce n'est pas tout à fait ce qui a été dit. »"
           },
@@ -4276,7 +4252,7 @@
         {
           "people": "Eyrins",
           "belief_name_fr": "la garde de l'Aîné",
-          "belief_name_en": "The Fold",
+          "belief_name_en": "The Elder's Keeping",
           "knowledge": "Ils sentent où est leur Aîné, le dragon vrai de leur aire.",
           "believed_content": {
             "type": "foi",
@@ -4303,7 +4279,7 @@
             {
               "name": "Le faux filon",
               "from": "attitude",
-              "description": "Enrôlés dans les mines, les prospecteurs indiquent de faux filons pour détourner les galeries de l'aire."
+              "description": "Embauchés dans les mines, les prospecteurs indiquent de faux filons pour détourner les galeries de l'aire."
             },
             {
               "name": "Le tour de l'Aîné",
@@ -4316,7 +4292,7 @@
         {
           "people": "Susurs",
           "belief_name_fr": "le chant",
-          "belief_name_en": "The Choir",
+          "belief_name_en": "The Song",
           "knowledge": "Les routes souterraines, apprises par le chant.",
           "believed_content": {
             "type": "certitude, en réalité préjugé",
@@ -4892,7 +4868,7 @@
           {
             "name": "an du Comptoir",
             "used_by": "Le Comptoir",
-            "year0Event": "Fondation de la compagnie (1202)",
+            "year0Event": "Première machine à pierre rouge (1202)",
             "currentYear": 45
           },
           {
@@ -4915,7 +4891,7 @@
         "name": "L'Âge d'azur",
         "name_en": "The Azure Age",
         "range": "Avant l'an 0 ; plusieurs millénaires",
-        "definition": "Une seule plaine habitée, là où sont aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
+        "definition": "Une seule plaine habitée, là où est aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
         "what_remains": "Des ruines sous l'eau, les inscriptions de Kessar, le chant des Susurs.",
         "how_known": "Légende. Les Hyldres en gardent des cartes."
       },
@@ -4931,7 +4907,7 @@
           },
           {
             "year": "vers 150",
-            "event": "Les premiers pilotes cartographient les Veines ; origine des Guilde des Courants."
+            "event": "Les premiers pilotes cartographient les Veines ; origine de la Guilde des Courants."
           },
           {
             "year": "vers 300",
@@ -5058,7 +5034,7 @@
       {
         "name": "Ilsa Kessar",
         "era": "Âge vermeil",
-        "role": "Ingénieure, ingénieure du Comptoir du Sel, qui le convertit du sel à la pierre vive. Morte en 1232.",
+        "role": "Ingénieure ambrine au service du Comptoir du Sel, qu'elle convertit du sel à la pierre vive. Morte en 1232.",
         "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
       }
     ],
@@ -5079,7 +5055,7 @@
       },
       {
         "past": "Ilsa Kessar",
-        "present": "Le Comptoir porte le nom d'une morte dont on trahit peut-être l'intention."
+        "present": "Le Comptoir se réclame d'une morte dont il trahit peut-être l'intention."
       }
     ],
     "open_mysteries": [
@@ -5243,7 +5219,7 @@
           {
             "path": "Les cartes des Veines sont volées",
             "likelihood": "selon le joueur",
-            "consequences": "La Guilde des Courants retirent leurs pilotes ; la mer devient impraticable."
+            "consequences": "La Guilde des Courants retire ses pilotes ; la mer devient impraticable."
           }
         ]
       },
@@ -5299,7 +5275,7 @@
           {
             "path": "Le forage est empêché",
             "likelihood": "selon le joueur",
-            "consequences": "Dit de Volnar alliées ; le Comptoir perd sa meilleure issue."
+            "consequences": "Le Parlement allié ; le Comptoir perd sa meilleure issue."
           },
           {
             "path": "Le forage a lieu",
@@ -6661,7 +6637,7 @@
       {
         "npc_id": "halvar",
         "name": "Halvar",
-        "title": "Diseur des Dit de Volnar",
+        "title": "Diseur du Parlement",
         "age": 72,
         "chapter": "Eaux Captives",
         "appearance": "Barbe blanche tressée, voix basse qui porte loin.",
@@ -7507,7 +7483,7 @@
         "outcomes": [
           {
             "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-            "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+            "consequences": "La Guilde des Courants sait enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
           },
           {
             "choice": "Grail remonte un objet de la ville",
@@ -7665,7 +7641,7 @@
               "Ressortir"
             ],
             "play": [
-              "Dévaler une avalanche de vasks sur un bouclier ou un traîneau",
+              "Dévaler une avalanche de séracs sur un bouclier ou un traîneau",
               "Grimper dans des cheminées de glace qui se referment"
             ]
           },
@@ -7987,7 +7963,7 @@
       "sea_routes_and_veins": {
         "precise": {
           "scope": "chenaux personnellement pilotés",
-          "who": "maîtres pilotes des Guilde des Courants"
+          "who": "maîtres pilotes de la Guilde des Courants"
         },
         "vague": {
           "scope": "existence des Veines et des péages",
@@ -8538,7 +8514,7 @@
   "consistency-report": {
     "title": "Audit de cohérence entre couches",
     "date": "2026-11-29",
-    "status": "Aucun point critique ouvert.",
+    "status": "Troisième passe du 2026-12-10 : l'audit scripté des couches 1 à 8 passe ; sept questions restent ouvertes pour l'auteur (third_pass.open_questions).",
     "checks_passed": [
       "Armées et population : toutes les forces permanentes restent sous 2 % de la population (le Comptoir 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
       "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
@@ -8803,6 +8779,227 @@
           "verdict": "visible",
           "scene": "Le parchemin de créance qui circule entre trois maisons et que nul ne signe : c'est le chapitre Lames de Fond."
         }
+      ]
+    },
+    "third_pass": {
+      "date": "2026-12-10",
+      "scope": "Couches 1 à 8, plus les renvois de la couche 10 (chronologie) et du lexique (names.json).",
+      "method": "Script rejouable tools/audit_layers.py : noms abandonnés et artefacts des renommages mécaniques, accord du lexique avec les couches, identifiants d'entités, routes et passages, totaux de population, rattachement des peuples aux délégations, usages en double, dates relatives confrontées aux années de la couche 10. Puis relecture croisée de chaque couche.",
+      "result_before": "47 échecs à la première exécution.",
+      "result_after": "0 échec.",
+      "note_on_earlier_passes": "Les deux premières passes datent d'avant les refontes du lexique du 2026-11-30 : les noms qu'elles citent (Trois Maisons comme puissance, Dit de Volnar) sont ceux de l'époque et ne sont pas corrigés ici.",
+      "fixed": [
+        {
+          "category": "noms",
+          "layers": [
+            1,
+            6
+          ],
+          "issue": "Le renommage mécanique avait changé « les Marches de l'Ambre » en « les Marches de la République de Deux-Rives ».",
+          "fix": "Nom d'origine rétabli dans la couche 1 et sur la route du grain."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            1,
+            14
+          ],
+          "issue": "Le renommage de l'espèce Sérac en Vask avait aussi touché le nom commun : « avalanches de vasks ».",
+          "fix": "« séracs » rétabli."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            4,
+            10
+          ],
+          "issue": "Le Comptoir du Sel figurait parmi ses propres factions internes, comme une oligarchie absorbée en 1227 par une compagnie qu'Ilsa Kessar aurait fondée. Or les couches 4 et 10 disent qu'Ilsa a converti le Comptoir lui-même, et 1227 est l'année où les dernières seigneuries se soumettent.",
+          "fix": "La faction devient « les Saliniers », vieilles familles du sel qui tiennent encore plusieurs Parts. L'an du Comptoir part de la première machine (1202), et non d'une fondation. Le lexique ne présente plus le Comptoir comme sa propre institution d'origine."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            4,
+            5,
+            6
+          ],
+          "issue": "Les Douze Parts étaient « héréditaires et invendables » et sans revenu en couche 4, mais vendables et détentrices du capital en couches 5 et 6.",
+          "fix": "Couches 5 et 6 alignées sur la couche 4 : les Parts donnent la voix, les Obligations l'argent. Les Parts d'En-Bas sont décrites comme porteurs d'Obligations, ce que dit déjà la constitution du Comptoir."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            5,
+            6,
+            7
+          ],
+          "issue": "« Ambre », « Trois Maisons » et « Dit de Volnar » restaient employés comme puissances distinctes après leur fusion dans la République de Deux-Rives et le Parlement.",
+          "fix": "Remplacés par le Val d'Ambre, les Hautes-Vallées ou leurs maisons, et le Parlement. Même correction dans les couches 11 et 12."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            5
+          ],
+          "issue": "Deux entrées portaient l'identifiant « triumvirat » avec le même gouvernement, les mêmes règles de délégation et le même mandat impératif.",
+          "fix": "Chaque entrée précise sa portée : la fédération et le Val d'Ambre d'un côté, les maisons des Hautes-Vallées de l'autre ; le doublon fédéral est retiré de la seconde."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            8
+          ],
+          "issue": "Les noms anglais de trois espèces de dragons (Tephra, Nimbus, Serac) et de deux croyances (The Fold, The Choir) dataient d'avant la refonte du lexique.",
+          "fix": "Kuln, Tesk et Vask en anglais comme en français ; The Elder's Keeping et The Song."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            "lexique"
+          ],
+          "issue": "Le lexique donnait aux Hyldres le surnom « les Écumes » et à la branche velmee le nom « rivaine », contre « les Pieds-Mouillés » et « velmee » en couche 3. L'Église s'appelait « de Deux-Rives » en français et « of Miellane » en anglais.",
+          "fix": "Lexique aligné sur la couche 3 et sur le nom français."
+        },
+        {
+          "category": "noms",
+          "layers": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            14
+          ],
+          "issue": "Accords hérités des noms pluriels ou féminins d'avant les renommages : « la le Comptoir », « le Comptoir… elle », « la Guilde des Courants sont », « le Parlement trouvent », « Hyldre et leurs Rocs », « Tout Hyldres ».",
+          "fix": "Accords corrigés."
+        },
+        {
+          "category": "géographie",
+          "layers": [
+            1,
+            6
+          ],
+          "issue": "La route du nord passait par la « côte nord de Velmane », alors que la couche 1 fait du Haut-Fond du Nord le seul accès nord de Hyldre, à pleine mer et sur fonds plats.",
+          "fix": "Tracé aligné sur la couche 1."
+        },
+        {
+          "category": "géographie",
+          "layers": [
+            7
+          ],
+          "issue": "Setar figurait parmi ses propres fortifications, à la place de l'ancienne Pont-Mère.",
+          "fix": "Remplacé par Sept-Aiguilles."
+        },
+        {
+          "category": "peuples",
+          "layers": [
+            3,
+            4
+          ],
+          "issue": "Les régions des sous-groupes velmes (Sept Miroirs, Rive d'Ambre, Rive Haute) ne nommaient pas les pays des délégations (Mormarais, Val d'Ambre, Hautes-Vallées), que la même couche emploie ailleurs.",
+          "fix": "Correspondance ajoutée entre parenthèses ; l'étendue exacte reste une question ouverte."
+        },
+        {
+          "category": "peuples",
+          "layers": [
+            8
+          ],
+          "issue": "Les Volnes saluaient « par un silence », alors que la refonte du 2026-12-01 fait du silence une offense chez eux. Trois usages figuraient en double (la Marche, Rompre à deux, le Premier Soleil). Le village volne sans cave contredisait la cave des signataires.",
+          "fix": "Salut réécrit, doublons retirés, exception des signataires ajoutée."
+        },
+        {
+          "category": "peuples",
+          "layers": [
+            1,
+            5,
+            8
+          ],
+          "issue": "Restes d'avant la passe de ton : « disette de pêche », Eyrins « enrôlés », Eyrins « sans aucun droit » alors que la Règle des Mues les dit libres.",
+          "fix": "Alignés sur la passe de ton."
+        },
+        {
+          "category": "chronologie",
+          "layers": [
+            10
+          ],
+          "issue": "Ilsa Kessar était « ingénieure, ingénieure du Comptoir du Sel », et le Comptoir « portait son nom », ce qui n'est plus vrai depuis que la polité s'appelle le Comptoir du Sel.",
+          "fix": "Rôle et conséquence présente réécrits."
+        }
+      ],
+      "open_questions": [
+        {
+          "topic": "chronologie",
+          "layers": [
+            4,
+            7,
+            10
+          ],
+          "question": "Quand les Hautes-Vallées ont-elles rejoint la République de Deux-Rives ?",
+          "detail": "La couche 4 date la République de 950, contre « les seigneurs de la rive d'en face ». La couche 7 dit que le Coup de filet (1235) n'est une prise interne que « depuis la fédération », et que les lettres de marque d'Estoc datent du temps où les deux rives étaient ennemies. Le pacte fédéral qui fait entrer les trois maisons est donc postérieur à 1235, mais la couche 10 ne le date pas.",
+          "proposal": "Ajouter le pacte fédéral à la couche 10, entre 1235 et 1245, et préciser en couche 4 que 950 est la date de l'alliance des villes, non celle de la fédération à trois."
+        },
+        {
+          "topic": "noms",
+          "layers": [
+            8,
+            10,
+            "lexique"
+          ],
+          "question": "Où siège l'Église : à Deux-Rives ou à Miellane ?",
+          "detail": "L'Église porte le nom de son siège, Deux-Rives, depuis que Deux-Rives a remplacé Miellane comme capitale. Mais Maelle, qui la fonde en 400, est aussi « fondatrice de Miellane », et la couche 10 parle du « schisme de Miellane »."
+        },
+        {
+          "topic": "peuples",
+          "layers": [
+            4,
+            5
+          ],
+          "question": "Quel statut ont les Roseliens qui vivent hors du Mormarais ?",
+          "detail": "La couche 5 dit que les Roseliens de la rive ouest paient l'impôt sans siéger et que ceux de la rive est sont protégés sans être représentés. C'était vrai quand Ambre et les Trois Maisons étaient deux puissances ; depuis, le Mormarais a sa délégation. S'agit-il de Roseliens établis sur les terres ambrines et haut-riviennes, sans voix dans ces délégations, ou d'un reste à supprimer ?"
+        },
+        {
+          "topic": "géographie",
+          "layers": [
+            1,
+            3,
+            4
+          ],
+          "question": "Les pays des délégations ont-ils l'étendue des rives de la couche 1 ?",
+          "detail": "La couche 1 découpe Velmane en Rive d'Ambre, Rive Haute et Sept Miroirs, puis nomme trois régions plus étroites : le Val d'Ambre (« basse vallée de l'Ambre »), les Hautes-Vallées (« vallées d'amont ») et le Mormarais (« cours moyen »). La couche 4 ajoute « la côte de la mer Fendue et les Dents » hors des trois pays, alors qu'Estoc, maison des Hautes-Vallées, tient la côte est et les Dents, et que les Ambrins comptent la côte ouest dans leur population."
+        },
+        {
+          "topic": "géographie",
+          "layers": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "question": "À quoi sert la pierre que Hyldre importe ?",
+          "detail": "Les couches 2, 4 et 6 font de la pierre une importation vitale de Hyldre, alors que la couche 8 dit que les Hyldres ne bâtissent jamais en pierre. Quais, lest, citernes des Rocs ?"
+        },
+        {
+          "topic": "géographie",
+          "layers": [
+            6
+          ],
+          "question": "La route bleue est-elle une route ou deux ?",
+          "detail": "Son tracé descend au delta, passe par les Hauts-Fonds, puis remonte à Gouffre-Blanc par la Descente. Il mêle la route officielle (par la Descente) et la contrebande (par le delta et la Guilde)."
+        },
+        {
+          "topic": "noms",
+          "layers": [
+            4
+          ],
+          "question": "Le nom « les Saliniers » convient-il ?",
+          "detail": "Nom plat proposé pour la faction des vieilles familles du sel, qui portait jusqu'ici le nom du Comptoir lui-même."
+        }
+      ],
+      "still_open_from_earlier": [
+        "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",
+        "Le test de visibilité joueur n'a été appliqué qu'à la couche 8 et aux cinq exemples de la couche 6 ; les mécanismes des couches 1 à 7 n'ont pas encore leur verdict."
       ]
     }
   }
