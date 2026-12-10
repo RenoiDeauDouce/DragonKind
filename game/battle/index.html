@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scène de combat isométrique</title>
+<meta name="claude:search" content="Décor d'une scène de combat de RPG au tour par tour en pixel art 16 bits, vue isométrique en plongée, dessiné entièrement par du code sur un canvas. Une grille coupée en diagonale sépare la zone rouge des ennemis en haut à gauche et la zone bleue des héros en bas à droite, avec des emplacements marqués, l'axe d'attaque animé, la liste des ennemis et les points de vie de l'équipe. On survole les cases pour lire leurs coordonnées et on masque la grille, les emplacements ou l'axe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* VOICE occasion : un écran de combat de RPG 16 bits, nocturne, braises dans l'air
+   IDEA l'écran de combat d'une console, livré comme une scène vide prête à recevoir ses acteurs
+   PICTURE le plateau isométrique rouge et bleu en pixels nets, en tête de page, sur toute la largeur
+   COLOUR fond nuit #12152a, panneaux #1e2236, rouge ennemi #93302a, bleu héros #2443b8, accent braise #de7a36
+   TYPE Pixelify Sans pour titres et étiquettes, Atkinson Hyperlegible pour le texte
+   LAYOUT titre court, scène large, commandes en ligne dessous, puis repères et API en deux colonnes */
+:root{color-scheme:dark;--bg:#12152a;--panel:#1e2236;--line:#2e3552;--ink:#e6ecff;--mute:#a9b2d6;--ember:#de7a36;--red:#e2685a;--blue:#4ea9f8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.pix{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:26px;line-height:1.1;margin:0 0 8px}
+p{margin:0}
+.band{padding:clamp(20px,3.4vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+header p{color:var(--mute);max-width:62ch}
+.stage{background:#0b0d18;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:grid;place-items:center}
+.stage canvas{image-rendering:pixelated;display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:crosshair;touch-action:none}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:12px}
+.bar label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.bar input{width:20px;height:20px;accent-color:var(--ember);margin:0}
+.bar kbd{font:500 14px "Pixelify Sans",monospace;color:var(--mute)}
+#readout{font:500 17px "Pixelify Sans",monospace;color:var(--ember);margin-left:auto;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+ul.keys{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.keys li{display:grid;grid-template-columns:18px 1fr;gap:12px;align-items:start;color:var(--mute)}
+ul.keys li b{color:var(--ink);font-weight:700}
+.sw{width:18px;height:18px;border-radius:3px;margin-top:3px;border:1px solid #ffffff22}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:400}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .pix{font-size:15px}
+pre{background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:10px 0}
+code{overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;background:var(--ember);color:#12152a;border:0;border-radius:4px;font:700 16px "Pixelify Sans",monospace;cursor:pointer}
+#copied{color:var(--ember);margin-left:10px}
+.note{color:var(--mute);font-size:15px;margin-top:14px}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#readout{margin-left:0;width:100%}.bar label{flex:1 1 40%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Scène de combat isométrique</h1>
+  <p>Le plateau de combat d'EmberBorn, sans personnage&nbsp;: zones, emplacements, axe d'attaque et panneaux, dessinés pixel par pixel par le code.</p>
+</div></header>
+
+<main class="band wrap" style="padding-top:0">
+  <div class="stage"><canvas id="scene" width="480" height="270" aria-label="Plateau isométrique : zone des ennemis en haut à gauche, zone des héros en bas à droite, liste des ennemis et points de vie de l'équipe en bas"></canvas></div>
+  <div class="bar" role="group" aria-label="Affichage">
+    <label><input type="checkbox" id="grid" checked> Grille <kbd>G</kbd></label>
+    <label><input type="checkbox" id="markers" checked> Emplacements <kbd>E</kbd></label>
+    <label><input type="checkbox" id="axis" checked> Axe d'attaque <kbd>A</kbd></label>
+    <label><input type="checkbox" id="embers" checked> Braises <kbd>B</kbd></label>
+    <span id="readout" role="status">Survolez une case</span>
+  </div>
+</main>
+
+<section class="band wrap two">
+  <div>
+    <h2>Organisation du plateau</h2>
+    <ul class="keys">
+      <li><span class="sw" style="background:#5c1622"></span><span><b>Zone ennemie, en haut à gauche.</b> Les ennemis y sont vus de face en 3/4 et regardent vers le bas-droite. Le plus gros (E1) se tient en retrait près du coin, les autres en avant.</span></li>
+      <li><span class="sw" style="background:#1f3190"></span><span><b>Zone des héros, en bas à droite.</b> Les héros sont vus de dos en 3/4 et regardent vers le haut-gauche. Leurs emplacements sont étagés en diagonale, du premier plan (H1) au fond (H4), pour qu'ils ne se masquent pas.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Ligne de partage et axe d'attaque.</b> La ligne de braise coupe le plateau en deux&nbsp;; les flèches au sol montrent l'unique axe d'attaque, du haut-gauche vers le bas-droite et retour.</span></li>
+      <li><span class="sw" style="background:#3f4868"></span><span><b>Panneaux.</b> La liste des ennemis reste en bas à gauche, du côté des ennemis, et les PV de l'équipe en bas à droite, du côté des héros&nbsp;; le centre du plateau reste libre. Les valeurs affichées sont factices.</span></li>
+    </ul>
+    <table>
+      <thead><tr><th>Emplacement</th><th>Camp</th><th class="n">Case</th><th class="n">Appui (px)</th></tr></thead>
+      <tbody id="slots"></tbody>
+    </table>
+  </div>
+  <div>
+    <h2>Poser un sprite</h2>
+    <p style="color:var(--mute)">Le fichier <code>battle.js</code> expose la scène et ses emplacements, sans dépendance. Un acteur est un objet <code>{ draw(ctx, x, y, t) }</code>&nbsp;: <code>(x, y)</code> est le point d'appui au sol, au centre de la case, en pixels logiques de l'écran de 480&nbsp;×&nbsp;270.</p>
+<pre><code id="snippet">&lt;script src="../slime/slime.js"&gt;&lt;/script&gt;
+&lt;script src="battle.js"&gt;&lt;/script&gt;
+const scene = BATTLE.createScene(canvas);
+scene.place('E2', BATTLE.slimeActor(SLIME, 'idle'));
+scene.setEnemies([{ slot: 'E2', name: 'SLIME BLEU', hp: 1 }]);
+scene.start();</code></pre>
+    <button class="copy" id="copy">Copier l'exemple</button><span id="copied" role="status"></span>
+    <p class="note">Les acteurs sont dessinés du fond vers le premier plan selon leur case. Le slime est calé sur sa ligne de sol (<code>y = 46</code> dans son image de 64&nbsp;×&nbsp;56), mais sa planche actuelle est en vue 3/4 dos&nbsp;: un ennemi devra être redessiné de face pour ce plateau.</p>
+  </div>
+</section>
+
+<script src="battle.js" charset="utf-8"></script>
+<script>
+{
+  const B = window.BATTLE, $ = (id) => document.getElementById(id);
+  const scene = B.createScene($('scene'));
+  scene.start();
+  // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.
+  const stage = $('scene').parentElement;
+  const fit = new ResizeObserver(() => {
+    const k = Math.floor(stage.clientWidth / B.W);
+    $('scene').style.width = k >= 1 ? (B.W * k) + 'px' : '100%';
+  });
+  fit.observe(stage);
+  const keys = { g: 'grid', e: 'markers', a: 'axis', b: 'embers' };
+  for (const k of Object.values(keys)) $(k).addEventListener('change', (ev) => scene.set({ [k]: ev.target.checked }));
+  addEventListener('keydown', (ev) => {
+    const k = keys[ev.key.toLowerCase()];
+    if (!k || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const box = $(k); box.checked = !box.checked; scene.set({ [k]: box.checked });
+  });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { scene.set({ embers: false }); $('embers').checked = false; }
+  scene.onHover((h) => {
+    $('readout').textContent = !h ? 'Survolez une case'
+      : (h.id ? 'Emplacement ' + h.id + ' · ' : '') + 'colonne ' + h.i + ', rangée ' + h.j + (h.i < B.SPLIT ? ' · ennemis' : ' · héros');
+  });
+  $('slots').innerHTML = scene.slots.map((s) =>
+    '<tr><td><span class="pix">' + s.id + '</span></td><td>' + (s.side === 'enemy' ? 'Ennemi' : 'Héros') + (s.size === 'L' ? ' (grand)' : s.size === 'S' ? ' (petit)' : '') +
+    '</td><td class="n">c' + s.c + ' r' + s.r + '</td><td class="n">' + s.x + ', ' + s.y + '</td></tr>').join('');
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('snippet').textContent); $('copied').textContent = 'Copié'; }
+    catch (e) { $('copied').textContent = 'Copie refusée par le navigateur'; }
+  });
+}
+</script>
+</body>
+</html>
