@@ -17,7 +17,15 @@ const SLOTS := {
 	"E1": Vector2i(1, 3), "E2": Vector2i(3, 2), "E3": Vector2i(3, 5), "E4": Vector2i(1, 6),
 	"H1": Vector2i(7, 7), "H2": Vector2i(6, 5), "H3": Vector2i(7, 3), "H4": Vector2i(6, 1),
 }
-const ELEMENT_COLORS := { "braise": Color("de7a36"), "eau": Color("4ea9f8"), "vent": Color("6fd07a"), "strike": Color("ffe7b8"), "heal": Color("9df0a0") }
+## Teintes des éclats, de la plus claire à la plus sombre (mêmes que play.js).
+const ELEMENT_COLORS := {
+	"braise": [Color("fff1b0"), Color("ffd36b"), Color("de7a36"), Color("93302a")],
+	"eau": [Color("e8fbff"), Color("bff4ff"), Color("4ea9f8"), Color("2443b8")],
+	"vent": [Color("f6ffe8"), Color("c9f5a8"), Color("6fd07a"), Color("2f8a5a")],
+	"strike": [Color("ffffff"), Color("ffe7b8"), Color("de7a36")],
+	"heal": [Color("f0ffe8"), Color("9df0a0"), Color("3fbf6a")],
+}
+const HEAL_COLOR := Color("9df0a0")
 const C := BattleHud.C
 
 @export var seed := 7
@@ -172,7 +180,7 @@ func _sync_ui() -> void:
 	hud.set_party(party, active)
 	var enemies := []
 	for e in manager.enemies:
-		enemies.append({ "name": e.display_name, "alive": shown[e.id].hp > 0 })
+		enemies.append({ "slot": e.slot, "name": e.display_name, "alive": shown[e.id].hp > 0 })
 	hud.set_enemies(enemies)
 
 
@@ -214,6 +222,8 @@ func _menu_rows() -> Array:
 
 func _refresh_menu() -> void:
 	_sync_ui()
+	if _phase != "target":
+		hud.set_target("")
 	if _phase not in ["menu", "spell", "target"]:
 		hud.hide_menu()
 		_highlight("")
@@ -226,6 +236,10 @@ func _refresh_menu() -> void:
 		var t := manager.get_battler(_target.list[_target.idx])
 		tip = ("SOIGNER : " if _target.side == "hero" else "CIBLE : ") + t.display_name
 		_highlight(t.slot)
+		if t.is_hero():
+			hud.set_target("")
+		else:
+			hud.set_target(t.slot, _foot(t.id), float(shown[t.id].hp) / t.max_hp)
 	else:
 		_highlight(h.slot)
 		if _phase == "spell":
@@ -251,6 +265,13 @@ func _combo_tip(h: Battler, spell: String) -> String:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseMotion:
+		_on_pointer_move(hud.to_logical(event.position))
+		return
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		_on_click(hud.to_logical(event.position)) # le toucher arrive aussi ici (émulation de la souris)
+		get_viewport().set_input_as_handled()
+		return
 	if event.is_action_pressed("restart") and _phase == "end":
 		restart()
 		return
@@ -271,6 +292,66 @@ func _unhandled_input(event: InputEvent) -> void:
 	else:
 		return
 	get_viewport().set_input_as_handled()
+
+
+# ---- Souris et toucher (mêmes règles que play.js) ----
+
+## Combattant vivant sous un point logique : boîte autour du sprite, le plus au premier plan l'emporte.
+func _battler_at(p: Vector2) -> Battler:
+	var best: Battler = null
+	var best_y := -INF
+	for b in manager.all:
+		if not b.is_alive():
+			continue
+		var f := _foot(b.id)
+		var top := f.y - (46.0 if b.is_hero() else 26.0)
+		if p.x >= f.x - 13 and p.x <= f.x + 13 and p.y <= f.y + 6 and p.y >= top and f.y > best_y:
+			best = b
+			best_y = f.y
+	return best
+
+
+func _on_pointer_move(p: Vector2) -> void:
+	if _phase != "menu" and _phase != "spell":
+		return
+	var row := hud.menu_row_at(p)
+	if row >= 0 and row != _menu_idx:
+		_menu_idx = row
+		_refresh_menu()
+
+
+func _on_click(p: Vector2) -> void:
+	if _phase == "end":
+		restart()
+		return
+	if _phase not in ["menu", "spell", "target"]:
+		return
+	var row := hud.menu_row_at(p)
+	if row >= 0 and _phase != "target":
+		_menu_idx = row
+		_confirm()
+		return
+	var b := _battler_at(p)
+	if b == null:
+		if _phase == "target" and row < 0:
+			_back()
+		return
+	if _phase == "target":
+		var n: int = _target.list.find(b.id)
+		if n >= 0:
+			_target.idx = n
+			_confirm()
+		return
+	if b.is_hero():
+		return
+	# Clic direct sur un ennemi depuis le menu : Attaque, ou le sort surligné dans le menu Magie.
+	_last_enemy = b.id
+	if _phase == "spell":
+		var r: Dictionary = _menu_rows()[_menu_idx]
+		if r.ok:
+			_commit({ "type": "magic", "spell": r.key, "target": b.id })
+	else:
+		_commit({ "type": "attack", "target": b.id })
 
 
 func _move(d: int) -> void:
@@ -428,14 +509,14 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			return await _wait(0.6, gen)
 		"item":
 			_set_acting(ev.actor)
-			hud.show_banner("POTION", "", ELEMENT_COLORS.heal, 0.9, true)
+			hud.show_banner("POTION", "", HEAL_COLOR, 0.9, true)
 			views[ev.actor].play("magic")
 			if not await _wait(0.42, gen):
 				return false
-			_burst(ev.target, ELEMENT_COLORS.heal, 0.5)
+			_burst(ev.target, ELEMENT_COLORS.heal, 12)
 			shown[ev.target].hp = ev.hp
 			_sync_ui()
-			_popup(ev.target, "+%d" % ev.heal, ELEMENT_COLORS.heal)
+			_popup(ev.target, "+%d" % ev.heal, HEAL_COLOR)
 			return await _wait(0.7, gen)
 		"attack":
 			_set_acting(ev.actor)
@@ -446,7 +527,7 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			if not await _wait(d * 0.55, gen):
 				return false
 			_hit(ev.target, ev.damage, ev.hp, 0.06 if ev.skill == "spikes" else 0.04, false)
-			_burst(ev.target, ELEMENT_COLORS.strike, 0.35)
+			_burst(ev.target, ELEMENT_COLORS.strike, 9)
 			return await _wait(maxf(0.35, d * 0.45 + 0.15), gen)
 		"magic":
 			_set_acting(ev.actor)
@@ -456,7 +537,7 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			var d: float = views[ev.actor].play("magic")
 			if not await _wait(d * 0.6, gen):
 				return false
-			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spell].element], 0.7)
+			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spell].element], 16)
 			_hit(ev.target, ev.damage, ev.hp, 0.04, false)
 			return await _wait(maxf(0.45, d * 0.4 + 0.2), gen)
 		"combo":
@@ -470,8 +551,8 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			var d: float = maxf(views[a1].play("magic"), views[a2].play("magic"))
 			if not await _wait(d * 0.6, gen):
 				return false
-			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[0]].element], 1.1)
-			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[1]].element], 0.8)
+			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[0]].element], 26)
+			get_tree().create_timer(0.12).timeout.connect(func(): if gen == _gen: _burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[1]].element], 20))
 			_hit(ev.target, ev.damage, ev.hp, 0.1, true)
 			return await _wait(1.0, gen)
 		"ko":
@@ -510,50 +591,18 @@ func _hit(id: StringName, dmg: int, hp: int, shake: float, big: bool) -> void:
 		_shake(shake, 0.18)
 
 
-## Chiffre qui monte au-dessus d'un combattant (Label3D en billboard, toujours visible).
+## Pieds d'un combattant à l'écran, en pixels logiques de l'interface (480 x 270).
+func _foot(id: StringName) -> Vector2:
+	return hud.to_logical(camera.unproject_position(views[id].global_position))
+
+
+## Chiffre qui monte au-dessus d'un combattant, dessiné par l'interface en police pixel.
 func _popup(id: StringName, text: String, color: Color, big: bool = false) -> void:
-	var l := Label3D.new()
-	l.text = text
-	l.modulate = color
-	l.outline_modulate = C.night0
-	l.font_size = 40 if big else 24
-	l.outline_size = 8
-	l.pixel_size = 0.012
-	l.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-	l.no_depth_test = true
-	l.render_priority = 10
-	l.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
-	var lift := 1.9 if manager.get_battler(id).is_hero() else 1.2
-	l.position = views[id].position + Vector3(0, lift, 0)
-	add_child(l)
-	var tw := create_tween()
-	tw.tween_property(l, "position:y", l.position.y + 0.5, 0.4).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
-	tw.tween_interval(0.3)
-	tw.tween_property(l, "modulate:a", 0.0, 0.3)
-	tw.tween_callback(l.queue_free)
+	var lift := 48.0 if manager.get_battler(id).is_hero() else 28.0
+	hud.popup(_foot(id) - Vector2(0, lift), text, color, big)
 
 
-## Éclat de couleur sur la cible : une sphère sans ombrage qui grossit et s'efface.
-func _burst(id: StringName, color: Color, radius: float) -> void:
-	var mi := MeshInstance3D.new()
-	var sm := SphereMesh.new()
-	sm.radius = radius
-	sm.height = radius * 2.0
-	sm.radial_segments = 12
-	sm.rings = 6
-	mi.mesh = sm
-	var m := StandardMaterial3D.new()
-	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	m.albedo_color = Color(color, 0.85)
-	m.no_depth_test = true
-	m.render_priority = 5
-	mi.material_override = m
-	var lift := 0.9 if manager.get_battler(id).is_hero() else 0.5
-	mi.position = views[id].position + Vector3(0, lift, 0)
-	mi.scale = Vector3.ONE * 0.2
-	add_child(mi)
-	var tw := create_tween().set_parallel()
-	tw.tween_property(mi, "scale", Vector3.ONE, 0.25).set_ease(Tween.EASE_OUT)
-	tw.tween_property(m, "albedo_color:a", 0.0, 0.45)
-	tw.chain().tween_callback(mi.queue_free)
+## Éclat pixelisé sur un combattant (rayon en pixels logiques).
+func _burst(id: StringName, colors: Array, radius: float) -> void:
+	var lift := 24.0 if manager.get_battler(id).is_hero() else 16.0
+	hud.burst(_foot(id) - Vector2(0, lift), colors, radius)

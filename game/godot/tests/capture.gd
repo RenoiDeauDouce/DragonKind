@@ -54,6 +54,22 @@ func _script() -> void:
 	for i in 10:
 		await create_timer(0.35).timeout
 		await _shot("05_resolution_%02d" % i)
+	# Souris : au tour suivant, clic sur le premier ennemi debout (attaque directe du héros actif).
+	while battle._phase == "busy":
+		await create_timer(0.2).timeout
+	var hero: StringName = battle._current
+	var foe: Battler = battle.manager.living_enemies()[0]
+	var k: float = battle.hud.scale_factor()
+	var at: Vector2 = battle.hud._origin() + (battle._foot(foe.id) - Vector2(0, 12)) * k
+	var click := InputEventMouseButton.new()
+	click.button_index = MOUSE_BUTTON_LEFT
+	click.pressed = true
+	click.position = at
+	Input.parse_input_event(click)
+	await process_frame
+	await process_frame
+	print("souris : ", hero, " -> ", battle.manager.get_battler(hero).command)
+	await _shot("06_apres_clic")
 	var guard := 0
 	while battle._phase != "end" and guard < 3000:
 		guard += 1

@@ -8,7 +8,7 @@ Portage Godot 4.3 du prototype de combat de `../battle/` : plateau en 3D vu par 
 
 Ouvrir le dossier `game/godot` dans Godot 4.3 ou plus récent, puis lancer la scène principale (F5). Le moteur de rendu est « Compatibilité », pour tourner aussi sur des machines modestes.
 
-Commandes : flèches haut et bas pour choisir, Entrée ou Espace pour valider, Échap pour revenir (jusqu'au héros précédent), flèches gauche et droite pour changer de cible, R pour rejouer à la fin. Une manette fonctionne aussi, par les actions `ui_*` de Godot. La souris n'est pas encore branchée dans cette version.
+Commandes : flèches haut et bas pour choisir, Entrée ou Espace pour valider, Échap pour revenir (jusqu'au héros précédent), flèches gauche et droite pour changer de cible, R pour rejouer à la fin. Une manette fonctionne aussi, par les actions `ui_*` de Godot. À la souris ou au toucher, un clic sur une ligne du menu la valide et un clic sur un slime l'attaque, ou lui lance le sort surligné.
 
 ## Architecture
 
@@ -23,7 +23,8 @@ game/godot/
     rng32.gd                 Rng32 : aléa mulberry32, mêmes tirages que la version JavaScript
     battle_scene.gd          contrôleur : plateau 3D, caméra, entrées, lecture animée des événements
     battler_view.gd          BattlerView : Sprite3D en billboard calé par les pieds, animations de la planche
-    battle_hud.gd            BattleHud (CanvasLayer) : ennemis, carte du héros, menu, file d'actions, bandeau
+    battle_hud.gd            BattleHud (CanvasLayer) : interface dessinée en pixels sur un écran logique de 480 x 270
+    pixel_font.gd            PixelFont : police bitmap 5 x 7 du prototype JavaScript
   data/                      une ressource .tres par combattant (aren, lyse, kip, slime_e1 à slime_e4)
   assets/                    planches de sprites exportées du prototype JavaScript, et sprites.json (tables d'animation)
   tests/
@@ -60,6 +61,4 @@ xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/captu
 
 ## Limites connues
 
-- Interface en police par défaut de Godot ; la police bitmap 5 × 7 du prototype n'est pas encore portée.
-- Pas de souris ni de toucher dans la version Godot.
-- Les éclats de sorts sont des sphères simples, en attendant des effets dessinés.
+- Les sprites sont les planches dessinées en code ; les planches générées avec SpriteCook ne sont pas encore intégrées.
