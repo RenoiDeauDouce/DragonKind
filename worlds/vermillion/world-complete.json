@@ -205,7 +205,6 @@
         6,
         7,
         8,
-        9,
         10,
         11,
         12,
@@ -214,7 +213,11 @@
       "dragonQuests": "validées",
       "audit": "terminé, trois passes",
       "knowledgeMap": "généré",
-      "complete": true
+      "complete": true,
+      "proposed": [
+        9
+      ],
+      "note": "Couche 9 refondue le 2026-12-10 pour s'aligner sur les couches 1 à 8 refondues ; à valider par l'auteur."
     },
     "hardConstraints": [
       "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
@@ -3023,11 +3026,11 @@
           "le Seuil",
           "puis route du grain"
         ],
-        "goods": "Barres, rails, armes",
+        "goods": "Barres, rails, armes, pierre grise des Lèvres",
         "tolls": [
           "Seuil"
         ],
-        "stakes": "Les Maisons vendent au Comptoir le fer de son rail."
+        "stakes": "Les Maisons vendent au Comptoir le fer de son rail. La pierre grise des carrières des Lèvres prend la même route : c'est elle qui propulse les armes à feu de Trois-Fours."
       },
       {
         "name": "Route du bois",
@@ -4431,7 +4434,15 @@
   "09-technology": {
     "layer": 9,
     "title": "Techniques et pouvoir draconique",
-    "status": "validated",
+    "status": "proposed",
+    "rebuild": {
+      "date": "2026-12-10",
+      "why": "Les couches 1, 3, 4, 6, 7 et 8 ont été refondues depuis la première version de cette couche : fédération à trois délégations, quatre pôles, cultures réécrites peuple par peuple, test de visibilité. La couche 9 parlait encore de « la Rive Haute » comme d'une puissance et d'« Ambre » comme d'un État, et ne disait rien de ce que chaque peuple refuse de faire.",
+      "kept": "Tout ce dont dépendent les couches 11 à 14 et combat-system.md reste tel quel : les cinq pierres, le sang-vif, ses cinq registres, ses trois coûts, les cinq malus de dette, les sept dragons vivants et les quêtes.",
+      "rebuilt": "Les techniques, désormais rangées par pôle et rattachées à ce que chaque peuple doit ; les centres d'innovation ; les écarts entre régions ; les effets en cascade.",
+      "visibility_rule": "Chaque technique porte un verdict du test de visibilité (voir consistency-report.json, player_visibility_test) : visible, visible par un détail avec la scène qui le montre, ou invisible. Une technique invisible n'est conservée que si elle rend une faction cohérente, et ne doit plus être étoffée."
+    },
+    "core_idea": "Personne ne manque de savoir-faire : chacun refuse une technique au nom de ce qu'il doit, et vit d'une autre qui contredit ce refus. Les Volnes dorment sur le plus grand gisement du monde et ne creusent pas plus bas qu'une bêche. Les Hyldres ne bâtissent pas en pierre et importent des meules. Les Haut-Riviens forgent les rails qu'ils refusent. Setar interdit de monter plus haut que le mât et vend la pierre qui allume la tour qui le dépasse. Seul le Comptoir ne refuse rien, sauf un chiffre.",
     "sources_of_extraordinary_capability": [
       {
         "source": "Les dragons vrais",
@@ -4513,7 +4524,8 @@
           "Ses poursuivants apprennent à l'encercler de pierres mêlées pour l'éteindre, ce qui oblige à se battre à l'épée.",
           "Une énigme peut demander d'amplifier un mécanisme ou d'étouffer un danger en choisissant la bonne pierre."
         ]
-      }
+      },
+      "in_daily_life_player_sees": "visible : Grail a grandi dans la boutique de taille de Bess à Trois-Fours ; chaque bourg du jeu a la sienne, et le prix de l'éclat monte d'une région à l'autre."
     },
     "quickblood": {
       "name_fr": "Sang-vif",
@@ -4629,6 +4641,11 @@
           "axis": "Les liens",
           "content": "Chaque croyance sur Grail confirmée ou réfutée ouvre ou ferme une faction (voir 08-culture.json, beliefs_about_grail)."
         }
+      ],
+      "costs_player_sees": [
+        "Débordement : visible, c'est la jauge de combat (combat-system.md).",
+        "Trace : visible, les patrouilles se multiplient et changent d'équipement sur la carte.",
+        "Dette : visible, le malus de l'espèce s'affiche pendant un nombre fixe de combats."
       ]
     },
     "dragon_quests": {
@@ -4690,61 +4707,523 @@
       "names": "Voir 12-npcs.json.",
       "lifespan": "Plusieurs millénaires. La Preneuse retenait déjà la mer à l'Âge d'azur."
     },
-    "technology": {
+    "technology_by_pole": [
+      {
+        "pole": "Ostrane",
+        "summary": "Le seul îlot industriel du monde, et à cent kilomètres de là le peuple qui tient le fil de ses signaux.",
+        "groups": [
+          {
+            "who": "Le Comptoir",
+            "owes": "Rien : tout s'achète (la doctrine du Comptoir).",
+            "refuses": "Le chiffre des réserves, seul nombre jamais affiché.",
+            "techniques": [
+              {
+                "technique": "Rail à vapeur",
+                "what": "Environ 2 200 km de voies sur le plateau, chaudières à pierre rouge. Une seule ligne hors d'Ostrane, la Voie Neuve, en chantier depuis 1245 entre Deux-Rives et le Seuil.",
+                "verdict": "visible",
+                "player_sees": "Grail prend le train ; sur Velmane, il voit le chantier de la Voie Neuve et ses charges de pierre grise."
+              },
+              {
+                "technique": "Hauts fourneaux et fonderies",
+                "what": "Trois-Fours fond le cuivre, l'étain, l'argent et le fer importé à la pierre rouge, sans fumée.",
+                "verdict": "visible",
+                "player_sees": "Trois-Fours, ville natale de Grail : des fourneaux qui rougeoient sans un panache."
+              },
+              {
+                "technique": "Armes à feu",
+                "what": "Depuis 1232, aux arsenaux de Trois-Fours. Propulseur de pierre grise stabilisée au soufre. Un tir sur six échoue, un sur trente blesse le tireur (07-military.json).",
+                "verdict": "visible",
+                "player_sees": "Un garde du rail épaule, et le coup ne part pas."
+              },
+              {
+                "technique": "Signaux à pierre bleue",
+                "what": "Lanternes de pierre bleue le long des voies et tour de signaux de Hauteporte, bâtie en 1222 au sommet de la Descente des Nuées.",
+                "verdict": "visible",
+                "player_sees": "Depuis les ponts de Setar, la tour de Hauteporte dépasse le mât d'offrande : c'est l'insulte que montre la couche 8."
+              },
+              {
+                "technique": "Le Tableau",
+                "what": "Chiffres du jour affichés dans chaque gare : tonnages, horaires, primes.",
+                "verdict": "visible",
+                "player_sees": "Visible dans chaque gare ; une case reste toujours vide."
+              },
+              {
+                "technique": "Presses du Comptoir",
+                "what": "Imprimerie de Gouffre-Blanc, qui ne tire que les bons du rail, les horaires et les règlements.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : un mineur montre à Grail deux bons identiques, dont un faux, et personne ne sait lequel."
+              },
+              {
+                "technique": "Raffinage du sel à la pierre rouge",
+                "what": "Sel blanchi et séché en four, moitié prix du sel de dalle.",
+                "verdict": "visible",
+                "player_sees": "Le sel servi à table dit qui l'on est (08-culture.json)."
+              },
+              {
+                "technique": "Écoles du rail",
+                "what": "Calcul, lecture des horaires, mécanique élémentaire pour les enfants des cheminots.",
+                "verdict": "invisible",
+                "player_sees": "Aucune scène prévue."
+              }
+            ]
+          },
+          {
+            "who": "Les Kessariens Vieux-Sel",
+            "owes": "L'eau, au plateau.",
+            "refuses": "Le bruit et le sel raffiné.",
+            "techniques": [
+              {
+                "technique": "Maîtrise de l'eau",
+                "what": "Captage des sources chaudes des Souffleurs, citernes de sel, prises d'eau scellées. Nulle prise sans le sceau d'un Maître de l'Eau (Charte de l'Eau).",
+                "verdict": "visible",
+                "player_sees": "Une prise d'eau fermée d'un sceau de cire que même les capitaines de concession n'osent pas briser."
+              },
+              {
+                "technique": "Jauges des sources",
+                "what": "Pieux gradués plantés dans chaque source, relevés en public à la Pesée des Sources.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : un Maître lit la jauge à voix haute et nomme un débiteur."
+              },
+              {
+                "technique": "Entailles de sel",
+                "what": "Comptes et dettes notés par encoches sur des tablettes de sel.",
+                "verdict": "visible",
+                "player_sees": "Une dette soldée se gratte devant témoins."
+              }
+            ],
+            "contradiction": "Les Vieux-Sel tiennent la pierre rouge pour une lubie bruyante, et l'eau chaude dont ils vivent sort d'un champ de geysers chauffé par un dragon mort."
+          },
+          {
+            "who": "Les Setariens",
+            "owes": "La préséance, à la cime.",
+            "refuses": "Bâtir plus haut que le mât ; les armes à feu sur les ponts ; remonter ce qui est tombé au fond.",
+            "techniques": [
+              {
+                "technique": "Ponts de corde et câbles porteurs",
+                "what": "Chaque alliance de clans est un pont tendu à deux. Les bois durs sont hissés des gouffres par câble, puis flottés.",
+                "verdict": "visible",
+                "player_sees": "Toute la traversée de Setar."
+              },
+              {
+                "technique": "Tambours de signalisation",
+                "what": "Nouvelles relayées de pilier en pilier depuis Cime-aux-Tambours, plus vite que les signaux du rail et sans pierre vive.",
+                "verdict": "visible",
+                "player_sees": "On entend une nouvelle arriver avant Grail."
+              },
+              {
+                "technique": "Récolte en paroi",
+                "what": "Seuls les Setariens cueillent la pierre bleue en paroi verticale, en terres vives du Tesk. Quelques milliers louent ce savoir au Comptoir sur les fronts de taille du plateau.",
+                "verdict": "visible",
+                "player_sees": "Des grimpeurs pendus au-dessus du vide, et la fête de leur retour."
+              },
+              {
+                "technique": "Dressage des vouivres",
+                "what": "Une vouivre se dresse dès l'œuf et ne porte que celui qu'elle a connu en naissant. Setar en dresse 600 et en a vendu 200 au Comptoir.",
+                "verdict": "visible",
+                "player_sees": "Chaque vouivre a son cavalier ; un étranger monte en croupe ou pas du tout."
+              },
+              {
+                "technique": "Outils attachés",
+                "what": "Tout outil porte une cordelette nouée au poignet ou à la ceinture, puisqu'on ne remonte rien du fond.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : un marteau qui glisse et reste pendu au poignet d'un charpentier."
+              },
+              {
+                "technique": "Cordelettes à nœuds et plantes médicinales",
+                "what": "Comptes en nœuds ; pharmacopée des forêts de nuages, la meilleure du monde.",
+                "verdict": "visible",
+                "player_sees": "Grail reçoit un nœud au lieu d'un contrat (08-culture.json) ; les remèdes s'achètent ici."
+              }
+            ],
+            "contradiction": "Setar ne bâtit rien au-dessus du mât et extrait la pierre bleue qui allume la tour de Hauteporte, plus haute que tous ses mâts."
+          }
+        ]
+      },
+      {
+        "pole": "Velmane",
+        "summary": "Une langue, trois façons de prouver une promesse, et trois façons de faire. Chaque délégation possède la technique qui manque aux deux autres.",
+        "groups": [
+          {
+            "who": "Le Val d'Ambre (Ambrins)",
+            "owes": "La promesse tenue en entier, prouvée par l'écrit.",
+            "refuses": "La parole non écrite.",
+            "techniques": [
+              {
+                "technique": "Imprimerie",
+                "what": "Seules presses du monde à imprimer autre chose que des bons : contrats à blancs, formulaires de notaires, cartes, almanachs. Les plus lettrés du monde lisent ce qu'ils signent.",
+                "verdict": "visible",
+                "player_sees": "Silas Orme tend un contrat imprimé où ne restent à remplir que le nom et la date."
+              },
+              {
+                "technique": "Chantiers navals de Chenaie",
+                "what": "120 navires de haute mer et les arsenaux de la flotte. Le chêne de marine s'épuise : chaque quille neuve est plus courte.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : une quille en chantier faite de deux fûts mis bout à bout, que les charpentiers montrent du doigt."
+              },
+              {
+                "technique": "Arsenaux fédéraux",
+                "what": "Lances, armures et fers à cheval de toute la fédération, stockés en territoire ambrin et distribués campagne par campagne (07-military.json).",
+                "verdict": "visible",
+                "player_sees": "Un cavalier haut-rivien arrive avec son cheval et repart armé par un commis ambrin."
+              },
+              {
+                "technique": "Armuriers sous licence",
+                "what": "Quelques ateliers montent des armes à feu sous licence du Comptoir, avec sa pierre grise.",
+                "verdict": "invisible",
+                "player_sees": "Aucune scène prévue."
+              },
+              {
+                "technique": "Cartographie et mascaret",
+                "what": "Cartographes de Miellane ; les bateliers remontent l'Ambre sur le mascaret.",
+                "verdict": "visible",
+                "player_sees": "Une barque qui remonte le fleuve sur la vague, à contre-courant."
+              }
+            ]
+          },
+          {
+            "who": "Les Hautes-Vallées (Haut-Riviens)",
+            "owes": "La promesse tenue en entier, prouvée par le serment.",
+            "refuses": "Le rail, qui rendrait la cavalerie inutile et ruinerait le péage des Dents ; les armes à feu, qu'ils méprisent.",
+            "techniques": [
+              {
+                "technique": "Forges de Hautfer",
+                "what": "Le meilleur fer du monde, forgé au charbon de bois des forêts du nord : Ferrande n'achète pas de pierre rouge au Comptoir à qui elle vend ses rails. Personne n'a jamais vérifié ce qu'elle garde.",
+                "verdict": "visible",
+                "player_sees": "Hautfer est la seule ville du jeu où les forges fument : dans un monde qui brûle sans fumée, le panache noir désigne les Hautes-Vallées de loin."
+              },
+              {
+                "technique": "Haras",
+                "what": "Chevaux de selle et de guerre de Corvaine ; 30 000 cavaliers.",
+                "verdict": "visible",
+                "player_sees": "Les haras de Corvelande."
+              },
+              {
+                "technique": "Navires de course d'Estoc",
+                "what": "35 navires légers armés pour la course aux Dents.",
+                "verdict": "visible",
+                "player_sees": "Une prise ambrine déclarée échouée sous les yeux de Grail."
+              }
+            ],
+            "contradiction": "Les Hautes-Vallées refusent le rail et en forgent les rails. Chaque barre vendue au Comptoir finance la maison qui jure qu'il ne passera jamais."
+          },
+          {
+            "who": "Le Mormarais (Roseliens)",
+            "owes": "La promesse tenue en entier, prouvée par le travail fait.",
+            "refuses": "Bâtir sur plan : on ne dessine pas ce qui n'a pas encore tenu une crue.",
+            "techniques": [
+              {
+                "technique": "Digues et vannes de roselière",
+                "what": "Chaque bassin entretient sa digue en commun, sans plan ni registre. Le savoir est dans les mains de ceux qui viennent.",
+                "verdict": "visible",
+                "player_sees": "La corvée de digue, à laquelle Grail peut prendre part (08-culture.json)."
+              },
+              {
+                "technique": "Portages de la Chaîne",
+                "what": "Rampes à rouleaux et treuils qui font franchir aux barges les trois chutes entre les lacs.",
+                "verdict": "visible",
+                "player_sees": "Une barge à grain halée hors de l'eau par tout un village."
+              },
+              {
+                "technique": "Greniers sur pilotis et batellerie",
+                "what": "Le grain du monde est gardé au-dessus de l'eau et descendu en barges.",
+                "verdict": "visible",
+                "player_sees": "Les barges exemptées qui passent les Dents sans payer (06-economy.json)."
+              }
+            ],
+            "contradiction": "Le peuple qui nourrit le monde n'a aucun plan de ses propres digues. Ce qu'il sait faire ne se transmet qu'en venant, ce qui le rend indispensable et impossible à copier."
+          },
+          {
+            "who": "L'Église de Deux-Rives",
+            "owes": "Le monde recousu.",
+            "refuses": "Rien en propre.",
+            "techniques": [
+              {
+                "technique": "Mesure des bornes",
+                "what": "Bornes appariées de part et d'autre du rift, et chaînes d'arpenteur qui mesurent chaque année l'écart des deux rives au centimètre.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : au Jour des Bornes, la chaîne tendue au-dessus du rift et la foule qui attend le chiffre."
+              }
+            ]
+          }
+        ],
+        "grey_stone": {
+          "where": "Carrières des Lèvres, le long du rift, en terres mortes pour l'essentiel. Le seul gisement de pierre grise du monde.",
+          "who_uses_it": "Les charges de mine du Comptoir, les armes à feu de Trois-Fours, les charges du chantier de la Voie Neuve, les coins à fendre de chaque foyer.",
+          "route": "Par la route du fer : lacs, le Seuil, puis la mer.",
+          "consequence": "Les armes à feu du Comptoir sont propulsées par une pierre de Velmane, achetée au Seuil. Personne au Triumvirat n'en a encore fait un argument.",
+          "player_sees": "visible par un détail : les caisses de pierre grise du chantier de la Voie Neuve portent la marque d'une carrière des Lèvres, et chaque charge fait trembler la lèvre (11-tensions.json).",
+          "verdict": "visible par un détail"
+        }
+      },
+      {
+        "pole": "Volnar",
+        "summary": "L'île la plus riche en pierre vive du monde, et la moins équipée.",
+        "groups": [
+          {
+            "who": "Les Volnes",
+            "owes": "La glace intacte, aux Vasks.",
+            "refuses": "Creuser plus bas qu'un fer de bêche : ni mine, ni puits, ni cave.",
+            "techniques": [
+              {
+                "technique": "Maisons sur sol chaud",
+                "what": "Dans les Chaudières, on bâtit à même le sol volcanique, sans fondation ni cave ; la chaleur monte par un plancher de pierres plates.",
+                "verdict": "visible",
+                "player_sees": "Aucune cave dans un village volne, et des maisons tièdes en plein hiver sans un seul poêle."
+              },
+              {
+                "technique": "Lampes à huile de baleine",
+                "what": "Les Volnes achètent peu d'éclats : l'huile éclaire, le sol chauffe.",
+                "verdict": "visible",
+                "player_sees": "Les maisons volnes sont éclairées à l'huile ; une lampe bleue à une fenêtre désigne un signataire de concession."
+              },
+              {
+                "technique": "Voiliers à patins, skis, attelages de chiens",
+                "what": "Transport et guerre d'hiver sur les fjords gelés.",
+                "verdict": "visible",
+                "player_sees": "La course sur glace."
+              },
+              {
+                "technique": "Obsidienne",
+                "what": "Lames, outils de chirurgie et verre, levés à flanc de carrière aux Veilleurs et sur la Traverse de Suie, jamais en profondeur.",
+                "verdict": "visible",
+                "player_sees": "Les lames noires des fermiers armés."
+              },
+              {
+                "technique": "Les Écouteurs",
+                "what": "La mémoire tient lieu d'écriture : les Écouteurs retiennent chaque séance mot pour mot.",
+                "verdict": "visible",
+                "player_sees": "Le Diseur et ses Écouteurs à Cap-des-Voix."
+              }
+            ],
+            "contradiction": "Volnar recouvre le plus grand gisement de pierre rouge intact du monde, et ses habitants s'éclairent à l'huile de baleine. Le seul trou creusé sur l'île est la cave d'un signataire, et elle ne sert qu'à montrer qu'il n'y croit plus."
+          }
+        ]
+      },
+      {
+        "pole": "Les Hauts-Fonds",
+        "summary": "La technique la plus précise du monde, et la plus secrète.",
+        "groups": [
+          {
+            "who": "Les Hyldres",
+            "owes": "La terre prêtée, à l'astre pâle.",
+            "refuses": "Bâtir en pierre ; copier un routier.",
+            "techniques": [
+              {
+                "technique": "Tables de marée",
+                "what": "Exactes à quelques minutes, gravées et recopiées dans toutes les familles de pilotes.",
+                "verdict": "visible",
+                "player_sees": "Un pilote annonce l'heure du flot à la minute, et la mer lui obéit."
+              },
+              {
+                "technique": "Routiers et signes de pilote",
+                "what": "Le livre de chenaux d'une famille, transmis à un seul héritier ; les signes de pilote forment une écriture à part.",
+                "verdict": "visible par un détail",
+                "player_sees": "visible par un détail : un pilote referme son routier dès que Grail s'approche."
+              },
+              {
+                "technique": "Bateaux à fond plat",
+                "what": "300 coques qui se posent sur le sable à basse mer et repartent au flot.",
+                "verdict": "visible",
+                "player_sees": "Une flotte entière échouée à sec, à l'heure dite, puis à flot."
+              },
+              {
+                "technique": "Moulins à marée",
+                "what": "Bassins de retenue remplis au flot, vidés au jusant.",
+                "verdict": "visible",
+                "player_sees": "Des roues qui tournent dans un sens le matin et dans l'autre le soir."
+              },
+              {
+                "technique": "Plongée à la pierre noire",
+                "what": "Ceintures de lest qui s'allègent en remontant ; renflouage des coques échouées. Les Dormantins plongent aux perles en apnée.",
+                "verdict": "visible",
+                "player_sees": "Un plongeur ceinturé de pierre noire."
+              },
+              {
+                "technique": "Maisons démontables",
+                "what": "Bois importé, os de baleine, toile : une maison se démonte en une marée.",
+                "verdict": "visible",
+                "player_sees": "Les villes d'Hyldre ne ressemblent à aucune autre (08-culture.json)."
+              }
+            ],
+            "contradiction": "Les Hyldres ne bâtissent pas en pierre et en importent pourtant : la seule pierre taillée qu'ils admettent est la meule des moulins à marée, parce qu'elle tourne et qu'on peut la rouler à bord."
+          }
+        ]
+      },
+      {
+        "pole": "Hors des pôles",
+        "groups": [
+          {
+            "who": "La Bordée (le Sillage)",
+            "owes": "Rien : l'Accord du Sillage interdit tout roi et ne parle pas de dette.",
+            "refuses": "Rien, faute de rien produire.",
+            "techniques": [
+              {
+                "technique": "Radoub de crique",
+                "what": "Carénage sur les plages des îles, avec les pièces prises sur les convois.",
+                "verdict": "visible",
+                "player_sees": "Un navire couché sur le flanc dans une crique, coque à nu."
+              },
+              {
+                "technique": "Armes de prise",
+                "what": "Armes à feu volées aux convois, plus capricieuses encore que celles du Comptoir faute de soufre frais.",
+                "verdict": "invisible",
+                "player_sees": "Aucune scène prévue au-delà du combat ordinaire."
+              },
+              {
+                "technique": "Le Fanal comme amer",
+                "what": "Les capitaines se guident sur la lueur de Tête-Ardente.",
+                "verdict": "visible",
+                "player_sees": "La lueur rouge à l'horizon, de nuit, sur toute la mer du Sillage."
+              }
+            ]
+          },
+          {
+            "who": "Les Eyrins et les Susurs",
+            "techniques": [
+              {
+                "technique": "Prospection eyrine",
+                "what": "Les Eyrins sentent la pierre vive à plusieurs dizaines de mètres à travers la roche et en distinguent la variété.",
+                "verdict": "visible",
+                "player_sees": "Rikk pointe un filon avant qu'on ait creusé."
+              },
+              {
+                "technique": "Maçonnerie à la salive et à la cendre",
+                "what": "Nichées troglodytes creusées et maçonnées par les Eyrins.",
+                "verdict": "visible",
+                "player_sees": "Une nichée vue de l'intérieur."
+              },
+              {
+                "technique": "Écholocation et filets susurs",
+                "what": "Les Susurs se repèrent au son dans le noir complet et aménagent corniches et filets au lieu de bâtir.",
+                "verdict": "visible",
+                "player_sees": "Siss guide Grail dans la Nuit de la Sourde sans lumière."
+              }
+            ]
+          },
+          {
+            "who": "Les adeptes de la Parenté",
+            "refuses": "Toute pierre vive.",
+            "techniques": [
+              {
+                "technique": "Maisons froides",
+                "what": "Ni chaufferette, ni glacière, ni lampe bleue.",
+                "verdict": "visible",
+                "player_sees": "Une maison sombre et froide au milieu d'une rue éclairée trahit un adepte."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "technology_summary": {
       "established": [
-        "Hauts fourneaux à pierre rouge",
-        "Rail à vapeur sur Kessar (environ 2 200 km de voies)",
-        "Imprimerie en Ambre",
-        "Voiliers de haute mer",
+        "Rail à vapeur sur Kessar (environ 2 200 km), et la Voie Neuve en chantier sur Velmane",
+        "Hauts fourneaux à pierre rouge à Trois-Fours ; forges au charbon de bois à Hautfer",
+        "Imprimerie au Val d'Ambre ; presses à bons du Comptoir à Gouffre-Blanc",
+        "Voiliers de haute mer (Val d'Ambre) et bateaux à fond plat (Hyldre)",
         "Tables de marée et sondage",
         "Moulins à marée à Hyldre",
-        "Ponts de corde et câbles porteurs à Setar",
-        "Chauffage par le sol à Volnar"
+        "Ponts de corde, câbles porteurs et tambours à Setar",
+        "Digues et portages au Mormarais",
+        "Maisons sur sol chaud à Volnar"
       ],
       "recent_and_unstable": [
-        "Armes à feu propulsées à la pierre grise (un raté sur six, un accident sur trente)",
+        "Armes à feu propulsées à la pierre grise, depuis 1232 (un raté sur six, un accident sur trente)",
         "Signaux lumineux à pierre bleue le long du rail"
       ],
       "absent": [
         "Navires à vapeur : une chaudière s'emballe en mer",
-        "Télégraphe",
-        "Vol mécanique : on ne vole qu'à dos de vouivre"
+        "Télégraphe : on a les tambours de Setar, les signaux du rail et les pilotes hyldres",
+        "Vol mécanique : on ne vole qu'à dos de vouivre",
+        "Poudre noire : les nitrates servent d'engrais et de salaison, c'est la pierre grise qui propulse",
+        "Soin surnaturel"
       ],
       "firearms_near_quickblood": "Une arme à feu à moins d'une vingtaine de pas d'un usage du sang-vif se dérègle : elle part seule ou éclate si le registre est Immel, elle fait long feu sinon.",
-      "wyvern_riding": "Une vouivre se dresse dès l'œuf et ne porte que celui qu'elle a connu en naissant. Environ 950 montures dressées dans le monde.",
-      "navigation": "La boussole s'affole près des terres vives ; on navigue aux amers, à la sonde et aux tables.",
-      "medicine": "Plantes de Setar, chirurgie à l'obsidienne, conservation à la pierre blanche. Aucun soin surnaturel.",
-      "innovation_centers": [
-        {
-          "place": "Gouffre-Blanc",
-          "field": "Ingénieurs du rail et des fonderies ; arsenaux de Trois-Fours"
-        },
-        {
-          "place": "Miellane",
-          "field": "Imprimeurs, juristes, cartographes"
-        },
-        {
-          "place": "Setar",
-          "field": "Câbles, ponts, dressage des vouivres"
-        },
-        {
-          "place": "Haut-Récif",
-          "field": "Hydrographes et pilotes"
-        }
-      ],
-      "regional_gaps": "Le Comptoir a une génération d'avance en mécanique. La Rive Haute forge mieux que quiconque mais refuse le rail. Setar et Volnar importent presque tout leur métal."
+      "wyvern_riding": "Une vouivre se dresse dès l'œuf et ne porte que celui qu'elle a connu en naissant. Environ 950 montures dressées dans le monde : Setar 600, le Comptoir 200, les maisons des Hautes-Vallées 150.",
+      "navigation": "La boussole s'affole près des terres vives ; on navigue aux amers, à la sonde et aux tables. Le Fanal sert d'amer à tout le Sillage.",
+      "medicine": "Plantes de Setar, chirurgie à l'obsidienne de Volnar, conservation des remèdes à la pierre blanche. Aucun soin surnaturel."
     },
+    "innovation_centers": [
+      {
+        "place": "Trois-Fours et Gouffre-Blanc",
+        "who": "Le Comptoir",
+        "field": "Rail, fonderies, armes à feu, presses à bons."
+      },
+      {
+        "place": "Miellane et Chenaie",
+        "who": "Le Val d'Ambre",
+        "field": "Imprimerie, droit, cartographie, construction navale."
+      },
+      {
+        "place": "Hautfer",
+        "who": "Les Hautes-Vallées, maison Ferrande",
+        "field": "Fer et armes blanches. Ne publie rien et ne montre pas ses comptes."
+      },
+      {
+        "place": "Sept-Aiguilles et Cime-aux-Tambours",
+        "who": "Le Grand Perchoir",
+        "field": "Câbles, ponts, tambours, dressage des vouivres, remèdes."
+      },
+      {
+        "place": "Haut-Récif",
+        "who": "La Guilde des Courants",
+        "field": "Hydrographie, tables de marée, pilotage. Rien ne sort des familles."
+      }
+    ],
+    "regional_gaps": [
+      {
+        "gap": "Le Comptoir a une génération d'avance en mécanique.",
+        "why": "Il est seul à brûler de la pierre rouge en grande quantité, et ses terres mortes s'épuisent en une génération : son avance a une date d'expiration."
+      },
+      {
+        "gap": "Les Hautes-Vallées forgent le meilleur fer et plafonnent au charbon de bois.",
+        "why": "Ferrande n'achète pas de pierre rouge au Comptoir. Ce refus la garde indépendante, et la garde lente."
+      },
+      {
+        "gap": "Le Val d'Ambre écrit, imprime et construit des navires, mais ne forge ni ne nourrit.",
+        "why": "La fédération a réparti les techniques entre les délégations : aucune ne peut se passer des deux autres, ce qui est exactement ce que dit le pacte."
+      },
+      {
+        "gap": "Setar importe presque tout son métal et détient la seule pierre sans laquelle le rail roule à l'aveugle.",
+        "why": "Pas de fer ni de sel sur ses piliers ; la pierre bleue ne pousse qu'en terres vives du Tesk."
+      },
+      {
+        "gap": "Volnar est la terre la plus riche en pierre vive et la moins équipée.",
+        "why": "La Trêve interdit de creuser. C'est un choix, et non un retard."
+      },
+      {
+        "gap": "La Guilde des Courants a la technique la plus précise du monde et ne l'exporte pas.",
+        "why": "Son pouvoir est le secret des Veines : la diffuser serait abdiquer."
+      }
+    ],
     "ripple_effects": {
-      "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de Lever le Fond.",
-      "economic": "L'éclat de ménage est une dépense de chaque foyer ; l'tailleur de vif est un commerce de chaque village. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État.",
-      "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Le Comptoir est née de cette équation.",
-      "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et payés le tiers d'un humain. Les adeptes de la Parenté, qui refusent d'user de la pierre vive, se reconnaissent à leur maison froide et sans lampe.",
-      "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la doctrine du Comptoir.",
+      "military": "La pierre vive équipe tout le monde, donc aucune armée n'en tire un avantage décisif. Les armes à feu restent un coup de dé. Les vouivres donnent la reconnaissance et le coup de main. Aucun humain n'a de pouvoir : un dragon vrai reste hors de portée de toute armée, d'où l'interdit de Lever le Fond. La fédération arme ses cavaliers dans des arsenaux ambrins, et seul le fer de Ferrande, jamais vérifié, pourrait les armer ailleurs.",
+      "economic": "L'éclat de ménage est une dépense de chaque foyer ; le tailleur de vif est un commerce de chaque bourg. L'épuisement des terres mortes est une crise du quotidien avant d'être une crise d'État. Chaque délégation de Velmane vend la technique qui manque aux autres, et la Voie Neuve dépend à la fois du fer de Ferrande, de la pierre rouge du Comptoir, de la pierre grise des Lèvres et de la pierre bleue de Setar.",
+      "political": "Qui tient une terre morte tient un revenu ; qui convoite une terre vive risque un dragon. Setar tient le rail par ses signaux, Ferrande tient l'armée fédérale par son fer, la Guilde tient la mer par ses routiers : trois petites prises sur de plus grands qu'elles.",
+      "social": "Les Eyrins, seuls capables de sentir la pierre, sont à la fois indispensables et payés le tiers d'un humain. Les adeptes de la Parenté se reconnaissent à leur maison froide. Sur Volnar, une lampe bleue désigne un signataire de concession.",
+      "knowledge": "Tout le monde sait se servir d'un éclat ; presque personne ne sait d'où vient la pierre au juste. Le lien entre pierre vive et dragon vivant est connu des mineurs et des Eyrins, nié par la doctrine du Comptoir. Chaque peuple ignore les techniques des autres : personne n'a vu à la fois un routier, une digue roselienne et un front de taille.",
       "hard_constraints": [
         "Un humain ne peut pas tuer seul un dragon vrai",
         "Aucun pouvoir ne traverse les distances : il faut voyager",
         "La mort est définitive",
         "Un secret reste un secret : aucune divination"
+      ]
+    },
+    "player_visibility_summary": {
+      "visible": "La grande majorité : rail, armes à feu, signaux, ponts, tambours, vouivres, digues, portages, moulins à marée, fonds plats, sol chaud, lampes à huile, maisons froides de la Parenté.",
+      "visible_by_a_detail": [
+        "Presses du Comptoir : le faux bon",
+        "Jauges des sources : la Pesée",
+        "Outils attachés de Setar : le marteau pendu au poignet",
+        "Chêne de marine épuisé : la quille en deux fûts",
+        "Mesure des bornes : la chaîne au-dessus du rift",
+        "Routiers : le livre refermé",
+        "Pierre grise des Lèvres : la marque sur les caisses de la Voie Neuve"
+      ],
+      "invisible_kept_frozen": [
+        "Écoles du rail : expliquent que les fils de cheminots lisent les horaires",
+        "Armuriers ambrins sous licence : expliquent les tireurs des compagnies soldées",
+        "Armes de prise du Sillage : expliquent ses tireurs"
       ]
     }
   },
@@ -9001,6 +9480,92 @@
         "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",
         "Le test de visibilité joueur n'a été appliqué qu'à la couche 8 et aux cinq exemples de la couche 6 ; les mécanismes des couches 1 à 7 n'ont pas encore leur verdict."
       ]
+    },
+    "fourth_pass": {
+      "date": "2026-12-10",
+      "scope": "Refonte de la couche 9 après celle des couches 1, 3, 4, 6, 7 et 8.",
+      "method": "Relecture des couches 1 à 8 telles que la troisième passe les a corrigées, puis tools/audit_layers.py étendu à la couche 9 : noms abandonnés, polités dissoutes et artefacts de renommage contrôlés comme pour les couches 1 à 8, verdict de visibilité et scène obligatoires sur chaque technique, concordance des dragons vivants avec la couche 12.",
+      "issues_found_and_fixed": [
+        {
+          "severity": "important",
+          "issue": "La couche 9 décrivait encore les pouvoirs d'avant la fédération : « la Rive Haute » comme puissance, « Ambre » comme État.",
+          "layers": [
+            4,
+            9
+          ],
+          "fix": "Techniques rangées par pôle et par délégation : Val d'Ambre, Hautes-Vallées, Mormarais."
+        },
+        {
+          "severity": "important",
+          "issue": "Aucune couche ne disait d'où vient la pierre grise des armes à feu du Comptoir, alors que le chantier de la Voie Neuve en consomme (couche 11).",
+          "layers": [
+            2,
+            6,
+            7,
+            9,
+            11
+          ],
+          "fix": "Carrières des Lèvres, acheminées par la route du fer jusqu'au Seuil. Couche 6 complétée en une ligne."
+        },
+        {
+          "severity": "important",
+          "issue": "« Imprimerie en Ambre » ignorait que les bons du rail sont imprimés (couche 6).",
+          "layers": [
+            6,
+            9
+          ],
+          "fix": "Deux imprimeries : le Val d'Ambre, et les presses à bons du Comptoir à Gouffre-Blanc."
+        },
+        {
+          "severity": "mineur",
+          "issue": "Les cultures refondues en couche 8 posaient des interdits techniques (ne pas creuser, ne pas bâtir en pierre, rien au-dessus du mât) que la couche 9 ignorait.",
+          "layers": [
+            8,
+            9
+          ],
+          "fix": "Chaque groupe porte désormais ce qu'il doit, ce qu'il refuse et la contradiction qui en découle."
+        },
+        {
+          "severity": "mineur",
+          "issue": "Les Hyldres importent de la pierre (couche 2) alors qu'ils refusent de bâtir en pierre (couche 8).",
+          "layers": [
+            2,
+            8,
+            9
+          ],
+          "fix": "Seule pierre taillée admise : la meule des moulins à marée."
+        },
+        {
+          "severity": "mineur",
+          "issue": "Répartition des vouivres attribuée aux « Trois Maisons », puissance dissoute.",
+          "layers": [
+            7,
+            9
+          ],
+          "fix": "Attribuée aux maisons des Hautes-Vallées, comme en couche 7."
+        },
+        {
+          "severity": "mineur",
+          "issue": "Coquille « l'tailleur de vif ».",
+          "layers": [
+            9
+          ],
+          "fix": "Corrigée."
+        }
+      ],
+      "answers_to_third_pass": [
+        {
+          "question": "Usage de la pierre importée par Hyldre, alors que les Hyldres ne bâtissent pas en pierre (question 5).",
+          "answer": "Les meules des moulins à marée : seule pierre taillée qu'un Hyldre admette, parce qu'elle tourne et qu'on peut la rouler à bord. Proposé en couche 9, à valider."
+        }
+      ],
+      "kept_unchanged": "Pierres vives, sang-vif, registres, coûts, malus de dette, dragons vivants et quêtes : les couches 11 à 14 et combat-system.md en dépendent.",
+      "visibility": "Toutes les techniques de la couche 9 portent un verdict. Trois sont invisibles et gelées : écoles du rail, armuriers ambrins sous licence, armes de prise du Sillage.",
+      "open_points_for_the_author": [
+        "La couche 9 repasse au statut proposé tant que l'auteur ne l'a pas validée.",
+        "Le Triumvirat n'a pas encore vu que les armes à feu du Comptoir dépendent d'une pierre de Velmane. Laisser ce levier dormant, ou en faire une scène du chapitre Mer Croisée ?"
+      ],
+      "result": "0 échec à tools/audit_layers.py, contrôles de la couche 9 compris."
     }
   }
 }

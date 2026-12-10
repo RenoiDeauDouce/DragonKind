@@ -488,5 +488,91 @@
       "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",
       "Le test de visibilité joueur n'a été appliqué qu'à la couche 8 et aux cinq exemples de la couche 6 ; les mécanismes des couches 1 à 7 n'ont pas encore leur verdict."
     ]
+  },
+  "fourth_pass": {
+    "date": "2026-12-10",
+    "scope": "Refonte de la couche 9 après celle des couches 1, 3, 4, 6, 7 et 8.",
+    "method": "Relecture des couches 1 à 8 telles que la troisième passe les a corrigées, puis tools/audit_layers.py étendu à la couche 9 : noms abandonnés, polités dissoutes et artefacts de renommage contrôlés comme pour les couches 1 à 8, verdict de visibilité et scène obligatoires sur chaque technique, concordance des dragons vivants avec la couche 12.",
+    "issues_found_and_fixed": [
+      {
+        "severity": "important",
+        "issue": "La couche 9 décrivait encore les pouvoirs d'avant la fédération : « la Rive Haute » comme puissance, « Ambre » comme État.",
+        "layers": [
+          4,
+          9
+        ],
+        "fix": "Techniques rangées par pôle et par délégation : Val d'Ambre, Hautes-Vallées, Mormarais."
+      },
+      {
+        "severity": "important",
+        "issue": "Aucune couche ne disait d'où vient la pierre grise des armes à feu du Comptoir, alors que le chantier de la Voie Neuve en consomme (couche 11).",
+        "layers": [
+          2,
+          6,
+          7,
+          9,
+          11
+        ],
+        "fix": "Carrières des Lèvres, acheminées par la route du fer jusqu'au Seuil. Couche 6 complétée en une ligne."
+      },
+      {
+        "severity": "important",
+        "issue": "« Imprimerie en Ambre » ignorait que les bons du rail sont imprimés (couche 6).",
+        "layers": [
+          6,
+          9
+        ],
+        "fix": "Deux imprimeries : le Val d'Ambre, et les presses à bons du Comptoir à Gouffre-Blanc."
+      },
+      {
+        "severity": "mineur",
+        "issue": "Les cultures refondues en couche 8 posaient des interdits techniques (ne pas creuser, ne pas bâtir en pierre, rien au-dessus du mât) que la couche 9 ignorait.",
+        "layers": [
+          8,
+          9
+        ],
+        "fix": "Chaque groupe porte désormais ce qu'il doit, ce qu'il refuse et la contradiction qui en découle."
+      },
+      {
+        "severity": "mineur",
+        "issue": "Les Hyldres importent de la pierre (couche 2) alors qu'ils refusent de bâtir en pierre (couche 8).",
+        "layers": [
+          2,
+          8,
+          9
+        ],
+        "fix": "Seule pierre taillée admise : la meule des moulins à marée."
+      },
+      {
+        "severity": "mineur",
+        "issue": "Répartition des vouivres attribuée aux « Trois Maisons », puissance dissoute.",
+        "layers": [
+          7,
+          9
+        ],
+        "fix": "Attribuée aux maisons des Hautes-Vallées, comme en couche 7."
+      },
+      {
+        "severity": "mineur",
+        "issue": "Coquille « l'tailleur de vif ».",
+        "layers": [
+          9
+        ],
+        "fix": "Corrigée."
+      }
+    ],
+    "answers_to_third_pass": [
+      {
+        "question": "Usage de la pierre importée par Hyldre, alors que les Hyldres ne bâtissent pas en pierre (question 5).",
+        "answer": "Les meules des moulins à marée : seule pierre taillée qu'un Hyldre admette, parce qu'elle tourne et qu'on peut la rouler à bord. Proposé en couche 9, à valider."
+      }
+    ],
+    "kept_unchanged": "Pierres vives, sang-vif, registres, coûts, malus de dette, dragons vivants et quêtes : les couches 11 à 14 et combat-system.md en dépendent.",
+    "visibility": "Toutes les techniques de la couche 9 portent un verdict. Trois sont invisibles et gelées : écoles du rail, armuriers ambrins sous licence, armes de prise du Sillage.",
+    "open_points_for_the_author": [
+      "La couche 9 repasse au statut proposé tant que l'auteur ne l'a pas validée.",
+      "Le Triumvirat n'a pas encore vu que les armes à feu du Comptoir dépendent d'une pierre de Velmane. Laisser ce levier dormant, ou en faire une scène du chapitre Mer Croisée ?"
+    ],
+    "result": "0 échec à tools/audit_layers.py, contrôles de la couche 9 compris."
   }
 }

@@ -136,11 +136,11 @@
         "le Seuil",
         "puis route du grain"
       ],
-      "goods": "Barres, rails, armes",
+      "goods": "Barres, rails, armes, pierre grise des Lèvres",
       "tolls": [
         "Seuil"
       ],
-      "stakes": "Les Maisons vendent au Comptoir le fer de son rail."
+      "stakes": "Les Maisons vendent au Comptoir le fer de son rail. La pierre grise des carrières des Lèvres prend la même route : c'est elle qui propulse les armes à feu de Trois-Fours."
     },
     {
       "name": "Route du bois",
