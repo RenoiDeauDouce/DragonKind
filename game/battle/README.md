@@ -35,4 +35,4 @@ scene.set({ grid: true, markers: true, embers: true });
 scene.start();
 ```
 
-Les ennemis doivent être vus de face en 3/4 (regard vers le bas-droite) et les héros de dos en 3/4 (regard vers le haut-gauche). La planche actuelle du slime est en vue 3/4 dos : elle se pose correctement, mais l'angle est celui d'un héros. Les noms et valeurs des panneaux sont factices.
+Les ennemis doivent être vus de face en 3/4 (regard vers le bas-droite) et les héros de dos en 3/4 (regard vers le haut-gauche). `slimeActor` dessine le slime en vue 3/4 face (`view: 'front'`) ; `view: 'back'` redonne la vue de dos. Les noms et valeurs des panneaux sont factices.

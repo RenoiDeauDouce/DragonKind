@@ -13,7 +13,7 @@
  *   scene.setEnemies(list) / scene.setParty(list) -> données des panneaux
  *   scene.set({ grid, markers, embers })           -> affichages
  *   scene.tileToScreen(c, r), scene.screenToTile(x, y)
- *   BATTLE.slimeActor(SLIME, anim, { phase }) -> acteur prêt pour le slime de game/slime/slime.js (phase : décalage en secondes)
+ *   BATTLE.slimeActor(SLIME, anim, { phase, view }) -> acteur du slime de game/slime/slime.js (phase en secondes, view 'front' par défaut)
  * Fonctionne dans le navigateur (window.BATTLE) et sous Node (module.exports, sans le rendu). */
 (function (root) {
   'use strict';
@@ -336,12 +336,13 @@
   // Acteur pour le slime de game/slime/slime.js : son point d'appui est (CX, BASE) dans l'image 64 x 56.
   function slimeActor(SLIME, anim, opts) {
     const a = SLIME.ANIMS[anim || 'idle'], scale = (opts && opts.scale) || 1, phase = (opts && opts.phase) || 0;
+    const view = (opts && opts.view) || 'front'; // ennemi : vu de face 3/4, regard vers le bas-droite
     return {
       anim: anim || 'idle',
       draw(ctx, x, y, t) {
         const n = a.frames.length, k = Math.floor((t + phase) * a.fps);
         const i = a.loop ? k % n : Math.min(k, n - 1);
-        SLIME.drawFrame(ctx, this.anim, i, x - SLIME.CX * scale, y - SLIME.BASE * scale, scale);
+        SLIME.drawFrame(ctx, this.anim, i, x - SLIME.CX * scale, y - SLIME.BASE * scale, scale, view);
       }
     };
   }
