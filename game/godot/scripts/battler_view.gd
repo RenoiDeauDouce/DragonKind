@@ -95,6 +95,14 @@ func lunge_toward(target: Vector3, distance: float, time: float) -> void:
 	tw.tween_property(self, "position", _home, time * 0.5).set_ease(Tween.EASE_IN)
 
 
+## Éclair blanc à l'impact : les couleurs claires saturent au blanc, le contour reste sombre.
+func flash() -> void:
+	sprite.modulate = Color(4, 4, 4, sprite.modulate.a)
+	var tw := create_tween()
+	tw.tween_interval(0.05)
+	tw.tween_property(sprite, "modulate", Color(1, 1, 1, sprite.modulate.a), 0.1)
+
+
 func fade_out(time: float) -> void:
 	create_tween().tween_property(sprite, "modulate:a", 0.0, time)
 

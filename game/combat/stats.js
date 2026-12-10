@@ -11,7 +11,7 @@
     ],
     enemies: [
       { id: 'slimeA', name: 'SLIME BLEU', slot: 'E1', c: 1, r: 3, hp: 70, atk: 15, def: 6, agi: 9, ai: 'slime' },
-      { id: 'slimeB', name: 'SLIME BLEU', slot: 'E2', c: 3, r: 2, hp: 70, atk: 15, def: 6, agi: 11, ai: 'slime' },
+      { id: 'slimeB', name: 'SLIME BLEU', slot: 'E2', c: 2, r: 1, hp: 70, atk: 15, def: 6, agi: 11, ai: 'slime' },
       { id: 'slimeC', name: 'SLIME BLEU', slot: 'E3', c: 3, r: 5, hp: 70, atk: 15, def: 6, agi: 10, ai: 'slime' },
       { id: 'slimeD', name: 'SLIME BLEU', slot: 'E4', c: 1, r: 6, hp: 70, atk: 15, def: 6, agi: 8, ai: 'slime' }
     ]

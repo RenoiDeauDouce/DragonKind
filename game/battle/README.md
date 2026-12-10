@@ -17,7 +17,7 @@ Résolution logique 480 × 270, agrandie en entier par le CSS (`image-rendering:
 | Emplacement | Camp | Case | Appui (px) |
 |---|---|---|---|
 | E1 | ennemi, grand, en retrait | c1 r3 | 192, 70 |
-| E2 | ennemi | c3 r2 | 240, 78 |
+| E2 | ennemi, en retrait pour rester visible derrière H2 | c2 r1 | 240, 62 |
 | E3 | ennemi | c3 r5 | 192, 102 |
 | E4 | ennemi | c1 r6 | 144, 94 |
 | H1 | héros, petit, premier plan | c7 r7 | 224, 150 |

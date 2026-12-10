@@ -14,7 +14,7 @@ const HERO_FILES := ["res://data/aren.tres", "res://data/lyse.tres", "res://data
 const ENEMY_FILES := ["res://data/slime_e1.tres", "res://data/slime_e2.tres", "res://data/slime_e3.tres", "res://data/slime_e4.tres"]
 ## Emplacements du plateau (mêmes cases que battle.js) ; H1 reste libre pour un compagnon.
 const SLOTS := {
-	"E1": Vector2i(1, 3), "E2": Vector2i(3, 2), "E3": Vector2i(3, 5), "E4": Vector2i(1, 6),
+	"E1": Vector2i(1, 3), "E2": Vector2i(2, 1), "E3": Vector2i(3, 5), "E4": Vector2i(1, 6),
 	"H1": Vector2i(7, 7), "H2": Vector2i(6, 5), "H3": Vector2i(7, 3), "H4": Vector2i(6, 1),
 }
 ## Teintes des éclats, de la plus claire à la plus sombre (mêmes que play.js).
@@ -47,6 +47,11 @@ var _gen := 0
 var _queue_ids: Array = []
 var _acting: StringName = &""
 var _slot_tiles := {} # emplacement -> matériau de bordure (pour surligner la cible)
+var fx: BattleFx
+var audio: BattleAudio
+var _cam_home := Vector3.ZERO
+var _cam_size := 0.0
+const CAM_V_OFFSET := -1.46
 
 
 func _ready() -> void:
@@ -54,6 +59,10 @@ func _ready() -> void:
 	_build_camera()
 	hud = BattleHud.new()
 	add_child(hud)
+	fx = BattleFx.new()
+	add_child(fx)
+	audio = BattleAudio.new()
+	add_child(audio)
 	manager = BattleManager.new()
 	add_child(manager)
 	restart()
@@ -126,17 +135,49 @@ func _build_camera() -> void:
 	add_child(camera)
 	camera.look_at(center, Vector3.UP)
 	camera.size = 270.0 / (32.0 / sqrt(2.0)) # 270 pixels logiques de haut, 32 pixels par diagonale de case
-	camera.v_offset = -1.46 # remonte le plateau, pour laisser la place de l'interface en bas
+	camera.v_offset = CAM_V_OFFSET # remonte le plateau, pour laisser la place de l'interface en bas
 	camera.near = 0.1
 	camera.far = 100.0
+	_cam_home = camera.position
+	_cam_size = camera.size
 
 
+## Tremblement : la caméra glisse dans son propre plan, sans toucher au cadrage du zoom (h_offset, v_offset).
 func _shake(strength: float, time: float) -> void:
+	var basis := camera.global_transform.basis
 	var tw := create_tween()
-	var steps := int(time / 0.03)
-	for i in steps:
-		tw.tween_property(camera, "h_offset", randf_range(-strength, strength), 0.03)
-	tw.tween_property(camera, "h_offset", 0.0, 0.03)
+	for i in int(time / 0.03):
+		var o := basis.x * randf_range(-strength, strength) + basis.y * randf_range(-strength, strength) * 0.5
+		tw.tween_property(camera, "position", _cam_home + o, 0.03)
+	tw.tween_property(camera, "position", _cam_home, 0.03)
+
+
+## Zoom de caméra vers un point du plateau (combo), puis retour au cadrage de base avec zoom_out().
+func _zoom_to(world: Vector3, factor: float, time: float) -> void:
+	var local := camera.global_transform.basis.inverse() * (world - Vector3(COLS / 2.0, 0.0, ROWS / 2.0))
+	var tw := create_tween().set_parallel().set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	tw.tween_property(camera, "size", _cam_size * factor, time)
+	tw.tween_property(camera, "h_offset", lerpf(0.0, local.x, 0.6), time)
+	tw.tween_property(camera, "v_offset", lerpf(CAM_V_OFFSET, local.y, 0.6), time)
+
+
+func _zoom_out(time: float) -> void:
+	var tw := create_tween().set_parallel().set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+	tw.tween_property(camera, "size", _cam_size, time)
+	tw.tween_property(camera, "h_offset", 0.0, time)
+	tw.tween_property(camera, "v_offset", CAM_V_OFFSET, time)
+
+
+## Arrêt sur image au moment de l'impact : le temps du jeu ralentit presque à l'arrêt pendant quelques images.
+func _hit_stop(seconds: float) -> void:
+	Engine.time_scale = 0.05
+	await get_tree().create_timer(seconds, true, false, true).timeout
+	Engine.time_scale = 1.0
+
+
+## Point d'impact d'un combattant (milieu du corps), pour les particules.
+func _body(id: StringName) -> Vector3:
+	return views[id].position + Vector3(0, 0.9 if manager.get_battler(id).is_hero() else 0.45, 0)
 
 
 # ---- Mise en place ----
@@ -167,6 +208,11 @@ func restart() -> void:
 		shown[b.id] = { "hp": b.hp, "mp": b.mp }
 		n += 1
 	_last_enemy = &""
+	Engine.time_scale = 1.0
+	camera.size = _cam_size
+	camera.h_offset = 0.0
+	camera.v_offset = CAM_V_OFFSET
+	audio.start_music()
 	hud.hide_banner()
 	hud.hide_order()
 	_sync_ui()
@@ -356,6 +402,7 @@ func _on_click(p: Vector2) -> void:
 
 
 func _move(d: int) -> void:
+	audio.play("move")
 	if _phase == "target":
 		_target.idx = posmod(_target.idx + d, _target.list.size())
 	else:
@@ -365,6 +412,7 @@ func _move(d: int) -> void:
 
 func _confirm() -> void:
 	var h := manager.get_battler(_current)
+	audio.play("confirm")
 	match _phase:
 		"menu":
 			var r: Dictionary = _menu_rows()[_menu_idx]
@@ -417,6 +465,7 @@ func _open_target(side: String, cmd: Dictionary) -> void:
 
 
 func _back() -> void:
+	audio.play("back")
 	match _phase:
 		"target":
 			_phase = _target.from
@@ -503,6 +552,7 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			if not manager.get_battler(ev.actor).is_hero():
 				views[ev.actor].play("defense", true)
 			_popup(ev.actor, "GARDE", C.mp)
+			audio.play("guard")
 			return await _wait(0.65, gen)
 		"fizzle":
 			_set_acting(ev.actor)
@@ -515,6 +565,8 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			if not await _wait(0.42, gen):
 				return false
 			_burst(ev.target, ELEMENT_COLORS.heal, 12)
+			fx.spawn("heal", _body(ev.target))
+			audio.play("heal")
 			shown[ev.target].hp = ev.hp
 			_sync_ui()
 			_popup(ev.target, "+%d" % ev.heal, HEAL_COLOR)
@@ -529,16 +581,21 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 				return false
 			_hit(ev.target, ev.damage, ev.hp, 0.06 if ev.skill == "spikes" else 0.04, false)
 			_burst(ev.target, ELEMENT_COLORS.strike, 9)
+			fx.spawn("strike", _body(ev.target), ev.skill == "spikes")
+			audio.play("heavy" if ev.skill == "spikes" else "hit")
 			return await _wait(maxf(0.35, d * 0.45 + 0.15), gen)
 		"magic":
 			_set_acting(ev.actor)
 			shown[ev.actor].mp -= BattleManager.SPELLS[ev.spell].cost
 			_sync_ui()
 			hud.show_banner(ev.name, "", C.mp, 0.9, true)
+			audio.play("cast")
 			var d: float = views[ev.actor].play("magic")
 			if not await _wait(d * 0.6, gen):
 				return false
 			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spell].element], 16)
+			fx.spawn(BattleManager.SPELLS[ev.spell].element, _body(ev.target))
+			audio.play("hit", 1.3)
 			_hit(ev.target, ev.damage, ev.hp, 0.04, false)
 			return await _wait(maxf(0.45, d * 0.4 + 0.2), gen)
 		"combo":
@@ -549,17 +606,25 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 			shown[a2].mp -= BattleManager.SPELLS[ev.spells[1]].cost
 			_sync_ui()
 			hud.show_banner("COMBO !", ev.name, C.ember_hi, 1.5, true)
+			audio.play("combo")
+			_zoom_to(_body(ev.target), 0.72, 0.35)
 			var d: float = maxf(views[a1].play("magic"), views[a2].play("magic"))
 			if not await _wait(d * 0.6, gen):
 				return false
+			fx.spawn(ev.name, _body(ev.target), true)
+			audio.play("heavy")
 			_burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[0]].element], 26)
 			get_tree().create_timer(0.12).timeout.connect(func(): if gen == _gen: _burst(ev.target, ELEMENT_COLORS[BattleManager.SPELLS[ev.spells[1]].element], 20))
 			_hit(ev.target, ev.damage, ev.hp, 0.1, true)
-			return await _wait(1.0, gen)
+			if not await _wait(0.75, gen):
+				return false
+			_zoom_out(0.35)
+			return await _wait(0.4, gen)
 		"ko":
 			var b := manager.get_battler(ev.target)
 			var d: float = views[ev.target].play("ko", true)
 			_popup(ev.target, "K.-O.", C.hp_crit)
+			audio.play("ko")
 			if not b.is_hero():
 				if not await _wait(d, gen):
 					return false
@@ -575,8 +640,12 @@ func _play_event(ev: Dictionary, gen: int) -> bool:
 				for h in manager.living_heroes():
 					views[h.id].play("victory", true)
 				hud.show_banner("VICTOIRE !", "R : REJOUER", C.ember_hi, 0.0)
+				audio.stop_music()
+				audio.play("victory")
 			else:
 				hud.show_banner("DÉFAITE", "R : REJOUER", C.hp_crit, 0.0)
+				audio.stop_music()
+				audio.play("defeat")
 	return true
 
 
@@ -588,6 +657,8 @@ func _hit(id: StringName, dmg: int, hp: int, shake: float, big: bool) -> void:
 	var v: BattlerView = views[id]
 	if v.anim != "guard" and v.anim != "defense" and hp > 0:
 		v.play("hurt")
+	v.flash()
+	_hit_stop(0.12 if big else 0.06)
 	if shake > 0.0:
 		_shake(shake, 0.18)
 

@@ -23,6 +23,8 @@ game/godot/
     rng32.gd                 Rng32 : aléa mulberry32, mêmes tirages que la version JavaScript
     battle_scene.gd          contrôleur : plateau 3D, caméra, entrées, lecture animée des événements
     battler_view.gd          BattlerView : Sprite3D en billboard calé par les pieds, animations de la planche
+    battle_fx.gd             BattleFx : gerbes de particules en pixels par élément et par combo (CPUParticles3D)
+    battle_audio.gd          BattleAudio : bruitages et musique de combat synthétisés au lancement, sans fichier audio
     battle_hud.gd            BattleHud (CanvasLayer) : interface dessinée en pixels sur un écran logique de 480 x 270
     pixel_font.gd            PixelFont : police bitmap 5 x 7 du prototype JavaScript
   data/                      une ressource .tres par combattant (aren, lyse, kip, slime_e1 à slime_e4)
@@ -31,6 +33,7 @@ game/godot/
     test_combat.gd           10 tests de la logique, sans fenêtre
     parity.json              trois combats complets de référence, produits par game/combat/parity.js
     capture.gd               joue un tour au clavier simulé et enregistre des captures
+    export_audio.gd          exporte les sons synthétisés en .wav pour les écouter
 ```
 
 La séparation suit trois couches. Les **données** (`CharacterStats`, en `.tres`) ne bougent pas pendant le combat. La **logique** (`BattleManager` et `Battler`) ne connaît ni la scène ni l'affichage : `resolve_turn()` renvoie une liste d'événements (`attack`, `magic`, `combo`, `guard`, `item`, `ko`, `end`…) avec les mêmes clés qu'en JavaScript. La **présentation** (`battle_scene.gd`, `BattlerView`, `BattleHud`) joue ces événements un par un avec des `await` et des `Tween`, en suivant ses propres valeurs affichées de PV et de PM.
@@ -43,6 +46,13 @@ Machine à états : `COMMANDES` (chaque héros vivant choisit Attaque, Magie, Ga
 - **Caméra.** Orthographique, placée sur la diagonale de la grille avec une plongée de 30° : une case s'affiche en losange 2:1, exactement comme dans le prototype. La hauteur visible correspond à 270 pixels logiques, si bien qu'un pixel de sprite vaut un pixel du plateau.
 - **Sprites.** `Sprite3D` en billboard complet, filtrage au plus proche, `pixel_size` = √2 / 32. Le point d'appui (les pieds) est posé sur le centre de la case par `offset`.
 - **Sol.** Les matériaux du sol sont transparents et dessinés avant les sprites (`render_priority` négative), sans écrire de profondeur : l'ombre des sprites, sous la ligne des pieds, n'est jamais coupée par le sol.
+
+## Sensations
+
+- **Impact.** Au coup, la cible passe au blanc une fraction de seconde (`BattlerView.flash`), le jeu marque un arrêt sur image (`Engine.time_scale` presque nul pendant 60 à 120 ms) et l'écran tremble.
+- **Particules.** Chaque élément a sa gerbe (braise qui monte, onde qui retombe, rafale qui tourbillonne) et chaque combo la sienne, doublée : cendres, éclats de gel, nuage de vapeur. Les particules sont des carrés de 2 pixels du plateau, pour rester dans le style.
+- **Caméra.** Pendant un combo, elle zoome à 72 % sur la cible, puis revient au cadrage de base.
+- **Son.** Bruitages (menu, coup, coup lourd, sort, combo, soin, garde, K.-O., victoire, défaite) et une boucle de combat de 8 mesures en La mineur à 140 bpm, synthétisés en code par `BattleAudio`. Pour les écouter hors du jeu : `godot --headless --path game/godot -s res://tests/export_audio.gd -- /dossier`.
 
 ## Tests
 

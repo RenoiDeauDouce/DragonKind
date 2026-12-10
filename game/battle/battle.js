@@ -36,7 +36,7 @@
   // héros étagés en diagonale du premier plan (bas-gauche) vers le fond (haut-droite).
   const SLOTS = [
     { id: 'E1', side: 'enemy', c: 1, r: 3, size: 'L' },
-    { id: 'E2', side: 'enemy', c: 3, r: 2, size: 'M' },
+    { id: 'E2', side: 'enemy', c: 2, r: 1, size: 'M' },
     { id: 'E3', side: 'enemy', c: 3, r: 5, size: 'M' },
     { id: 'E4', side: 'enemy', c: 1, r: 6, size: 'M' },
     { id: 'H1', side: 'hero', c: 7, r: 7, size: 'S' },

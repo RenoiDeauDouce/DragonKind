@@ -51,8 +51,8 @@ func _script() -> void:
 	await _shot("04_magie_kip")
 	await _press("ui_accept")
 	await _press("ui_accept")                     # Kip : Rafale -> combo Gel
-	for i in 10:
-		await create_timer(0.35).timeout
+	for i in 24:
+		await create_timer(0.15).timeout
 		await _shot("05_resolution_%02d" % i)
 	# Souris : au tour suivant, clic sur le premier ennemi debout (attaque directe du héros actif).
 	while battle._phase == "busy":
