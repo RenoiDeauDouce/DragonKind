@@ -118,7 +118,7 @@
         {
           "name": "an du Comptoir",
           "used_by": "Le Comptoir",
-          "year0Event": "Fondation de la compagnie (1202)",
+          "year0Event": "Première machine à pierre rouge (1202)",
           "currentYear": 45
         },
         {
@@ -141,7 +141,7 @@
       "name": "L'Âge d'azur",
       "name_en": "The Azure Age",
       "range": "Avant l'an 0 ; plusieurs millénaires",
-      "definition": "Une seule plaine habitée, là où sont aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
+      "definition": "Une seule plaine habitée, là où est aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
       "what_remains": "Des ruines sous l'eau, les inscriptions de Kessar, le chant des Susurs.",
       "how_known": "Légende. Les Hyldres en gardent des cartes."
     },
@@ -157,7 +157,7 @@
         },
         {
           "year": "vers 150",
-          "event": "Les premiers pilotes cartographient les Veines ; origine des Guilde des Courants."
+          "event": "Les premiers pilotes cartographient les Veines ; origine de la Guilde des Courants."
         },
         {
           "year": "vers 300",
@@ -284,7 +284,7 @@
     {
       "name": "Ilsa Kessar",
       "era": "Âge vermeil",
-      "role": "Ingénieure, ingénieure du Comptoir du Sel, qui le convertit du sel à la pierre vive. Morte en 1232.",
+      "role": "Ingénieure ambrine au service du Comptoir du Sel, qu'elle convertit du sel à la pierre vive. Morte en 1232.",
       "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
     }
   ],
@@ -305,7 +305,7 @@
     },
     {
       "past": "Ilsa Kessar",
-      "present": "Le Comptoir porte le nom d'une morte dont on trahit peut-être l'intention."
+      "present": "Le Comptoir se réclame d'une morte dont il trahit peut-être l'intention."
     }
   ],
   "open_mysteries": [

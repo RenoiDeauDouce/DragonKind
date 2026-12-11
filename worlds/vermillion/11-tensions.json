@@ -150,7 +150,7 @@
         {
           "path": "Les cartes des Veines sont volées",
           "likelihood": "selon le joueur",
-          "consequences": "La Guilde des Courants retirent leurs pilotes ; la mer devient impraticable."
+          "consequences": "La Guilde des Courants retire ses pilotes ; la mer devient impraticable."
         }
       ]
     },
@@ -206,7 +206,7 @@
         {
           "path": "Le forage est empêché",
           "likelihood": "selon le joueur",
-          "consequences": "Dit de Volnar alliées ; le Comptoir perd sa meilleure issue."
+          "consequences": "Le Parlement allié ; le Comptoir perd sa meilleure issue."
         },
         {
           "path": "Le forage a lieu",

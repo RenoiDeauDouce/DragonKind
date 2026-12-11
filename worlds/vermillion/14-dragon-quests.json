@@ -276,7 +276,7 @@
       "outcomes": [
         {
           "choice": "Grail rapporte ce qu'il a vu, sans rien remonter",
-          "consequences": "La Guilde des Courants savent enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
+          "consequences": "La Guilde des Courants sait enfin d'où part le rouge : les scories du Comptoir à Port-Salin. La Gorge reste ouverte contre l'arrêt des rejets."
         },
         {
           "choice": "Grail remonte un objet de la ville",
@@ -434,7 +434,7 @@
             "Ressortir"
           ],
           "play": [
-            "Dévaler une avalanche de vasks sur un bouclier ou un traîneau",
+            "Dévaler une avalanche de séracs sur un bouclier ou un traîneau",
             "Grimper dans des cheminées de glace qui se referment"
           ]
         },

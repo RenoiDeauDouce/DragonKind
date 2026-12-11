@@ -2,16 +2,16 @@
   "layer": 5,
   "title": "Gouvernement et lois",
   "status": "validated",
-  "dominant_philosophies": "Le contrat (le Comptoir, Ambre), la coutume (Setar, Dit de Volnar), l'épreuve (Trois Maisons, Guilde des Courants, Sillage). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
+  "dominant_philosophies": "Le contrat (le Comptoir, le Val d'Ambre), la coutume (Setar, le Parlement), l'épreuve (les maisons des Hautes-Vallées, la Guilde des Courants, la Bordée). L'état de droit est fort là où il sert les puissants : la loi écrite est l'arme préférée des ennemis perfides.",
   "entities": [
     {
       "entity_id": "comptoir",
-      "government_type": "Compagnie-État. Douze Parts détiennent le capital et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
-      "succession": "Une Part se transmet par héritage ou se vend ; le directeur est élu.",
+      "government_type": "Compagnie-État. Douze Parts détiennent les voix et élisent un directeur général sans limite de mandat, révocable à huit Parts sur douze.",
+      "succession": "Une Part se transmet par héritage et ne se vend pas ; le directeur est élu.",
       "legal_system": "Règlement de compagnie écrit, tribunaux de concession tenus par les capitaines. Peines : amendes, retenues sur salaire, travail forcé, « redescente ».",
       "bureaucracy": "Très développée : bureaux du rail, de l'eau, des concessions, du recensement. L'impôt est prélevé sur le salaire avant paiement.",
       "real_power": "Les Parts d'En-Bas pour l'argent, les capitaines de concession pour la force. Les Maîtres de l'Eau gardent un veto réel : par la charte de fondation, eux seuls peuvent ouvrir une prise d'eau.",
-      "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins n'ont aucun droit. Les Fraternités du rail sont tolérées sans statut.",
+      "rights": "La terre appartient au Comptoir ; on ne possède que son bail. Les Eyrins sont libres, mais n'ont d'autre droit que leur contrat. Les Fraternités du rail sont tolérées sans statut.",
       "corruption": "Faible en bas (tout est compté), massive en haut (concessions attribuées entre Parts).",
       "signature_laws": [
         {
@@ -33,6 +33,7 @@
     },
     {
       "entity_id": "triumvirat",
+      "scope": "Fédération (gouvernement, règles des délégations, mandat impératif) et usages propres au Val d'Ambre (succession, droit, lois).",
       "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
       "succession": "Élection par les Bancs, à la majorité des sièges ; les sièges s'achètent par la cotisation.",
       "legal_system": "Droit écrit des contrats, juges professionnels, appel possible. Le contrat prime la loi.",
@@ -61,7 +62,8 @@
     },
     {
       "entity_id": "triumvirat",
-      "government_type": "Fédération de trois pays. Le Triumvirat siège à Deux-Rives : une délégation par pays, deux voix sur trois pour décider. Chaque délégation se gouverne comme elle l'entend, et les trois le font différemment.",
+      "scope": "Délégation des Hautes-Vallées : usages propres aux trois maisons. Les règles fédérales sont dans l'entrée précédente.",
+      "government_type": "Délégation des Hautes-Vallées : trois maisons guerrières, Ferrande, Corvaine et Estoc, qui siègent à tour de rôle au Triumvirat et se gouvernent chacune par la coutume.",
       "succession": "À l'Épreuve : l'héritier est l'enfant, fils ou fille, qui remporte l'épreuve d'armes de sa maison, tenue à ses dix-huit ans. Les trois héritières actuelles sont des filles du même âge.",
       "legal_system": "Coutume orale, justice rendue par le chef de maison. Droit de défi.",
       "bureaucracy": "Presque inexistante : redevances en nature, levées d'hommes.",
@@ -79,18 +81,7 @@
           "text": "Qui a mangé à une table n'y peut être frappé avant trois jours.",
           "reveals": "Permet à des ennemis de négocier, et aux plus rusés de gagner du temps."
         }
-      ],
-      "delegation_rules": [
-        "Val d'Ambre : les Bancs élisent un Premier Syndic pour six ans.",
-        "Mormarais : chaque bassin de roselière envoie un parlementaire tiré au sort parmi les propriétaires.",
-        "Hautes-Vallées : les Trois Maisons siègent à tour de rôle, et l'héritier de chacune est désigné par l'Épreuve."
-      ],
-      "imperative_mandate": {
-        "rule": "Le porte-parole des Hautes-Vallées ne peut déposer sa voix au Triumvirat que muni d'un parchemin de créance signé par au moins deux des Trois Maisons.",
-        "consequence": "Tant que les maisons se déchirent, la voix des Hautes-Vallées est gelée, et le Triumvirat décide à deux voix sur deux : le Val d'Ambre et le Mormarais gouvernent seuls.",
-        "exploit": "Les juristes du Val d'Ambre n'ont donc pas besoin de gagner un vote : il leur suffit d'acheter ou de bloquer une seule maison pour paralyser la délégation qui détient toute l'armée de la fédération.",
-        "origin": "Clause imposée par le Val d'Ambre au pacte fédéral, présentée alors comme une protection contre un porte-parole tyrannique."
-      }
+      ]
     },
     {
       "entity_id": "perchoir",
@@ -116,7 +107,7 @@
       "legal_system": "Droit de la mer coutumier, jugé par trois pilotes.",
       "bureaucracy": "Bureaux de péage à la Gorge et aux principales Veines.",
       "real_power": "Les familles qui détiennent les cartes des Veines.",
-      "rights": "Tout Hyldres né sur un Roc a voix aux assemblées de son rocher.",
+      "rights": "Tout Hyldre né sur un Roc a voix aux assemblées de son rocher.",
       "corruption": "Échouages provoqués, tolérés tant qu'ils ne visent pas un navire piloté par un maître.",
       "signature_laws": [
         {

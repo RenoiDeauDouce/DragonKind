@@ -17,7 +17,7 @@
     ],
     "branches": {
       "ostranienne": "Kessar, Setar. Consonnes dures k, s, t ; voyelles brèves.",
-      "rivaine": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
+      "velmee": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
       "marine": "Hyldre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
     }
   },
@@ -27,7 +27,7 @@
       "region": "le Plateau Ostranien",
       "capital": "Gouffre-Blanc",
       "polity": "Le Comptoir du Sel",
-      "older_institution": "Le Comptoir du Sel",
+      "older_institution": "Aucune distincte : le Comptoir du Sel est lui-même l'ancien monopole du sel, converti à la pierre vive à partir de 1202",
       "nickname": "les Craies",
       "branch": "ostranienne"
     },
@@ -62,7 +62,7 @@
       "region": "Hyldre, les hauts-fonds",
       "capital": "Haut-Récif",
       "polity": "La Guilde des Courants",
-      "nickname": "les Écumes",
+      "nickname": "les Pieds-Mouillés",
       "branch": "marine"
     }
   ],
@@ -156,7 +156,7 @@
     "kept": [
       [
         "l'Église de Deux-Rives",
-        "the Church of Miellane",
+        "the Church of Deux-Rives",
         "Nommée d'après son siège, comme l'Église de Rome"
       ],
       [
