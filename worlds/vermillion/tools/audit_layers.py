@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit de cohérence des couches 1 à 8 de Vermillion.
+"""Audit de cohérence des couches 1 à 9 de Vermillion.
 
 Rejoue mécaniquement les contrôles de l'audit (consistency-report.json) :
 noms, géographie, peuples et chronologie. Sortie : une ligne par échec,
@@ -16,9 +16,10 @@ ROOT = Path(__file__).resolve().parent.parent
 LAYERS = [
     "01-geography", "02-resources", "03-peoples", "04-politics",
     "05-government", "06-economy", "07-military", "08-culture",
+    "09-technology",
 ]
-# Les couches 9 à 14 ne sont lues que pour les artefacts de renommage.
-OTHER = ["09-technology", "10-history", "11-tensions", "12-npcs",
+# Les couches 10 à 14 ne sont lues que pour les artefacts de renommage.
+OTHER = ["10-history", "11-tensions", "12-npcs",
          "13-secrets", "14-dragon-quests", "knowledge-map", "names"]
 
 # Noms abandonnés lors des refontes du lexique (7cafd84, 32c478f, 8d638e5, 1408917).
@@ -189,7 +190,27 @@ def main():
                 fail("peuples", f"08-culture {c['name']}", f"usage « {u['name']} » en double")
             seen.add(u["name"])
 
-    # 6. Chronologie : chaque « il y a N ans » tombe sur une année de la couche 10.
+    # 6. Couche 9 : test de visibilité et dragons.
+    verdicts = {"visible", "visible par un détail", "invisible"}
+    l9 = data["09-technology"]
+    for pole in l9["technology_by_pole"]:
+        for group in pole["groups"]:
+            for t in group["techniques"]:
+                if t.get("verdict") not in verdicts:
+                    fail("visibilité", f"09-technology {group['who']}", f"« {t['technique']} » sans verdict valide")
+                if not t.get("player_sees"):
+                    fail("visibilité", f"09-technology {group['who']}", f"« {t['technique']} » sans scène")
+        if "grey_stone" in pole and pole["grey_stone"].get("verdict") not in verdicts:
+            fail("visibilité", "09-technology grey_stone", "sans verdict valide")
+    l9_living = sum(d["count"] for d in l9["true_dragons"]["distribution"])
+    if l9_living != len(data["12-npcs"]["true_dragons"]):
+        fail("géographie", "09-technology true_dragons", f"{l9_living} dragons vivants contre {len(data['12-npcs']['true_dragons'])} en couche 12")
+    kinds_l12 = sorted(d["kind"] for d in data["12-npcs"]["true_dragons"])
+    kinds_l9 = sorted(d["kind"] for d in l9["true_dragons"]["distribution"] for _ in range(d["count"]))
+    if kinds_l9 != kinds_l12:
+        fail("géographie", "09-technology true_dragons", "espèces discordantes avec la couche 12")
+
+    # 7. Chronologie : chaque « il y a N ans » tombe sur une année de la couche 10.
     hist = data["10-history"]
     now = hist["calendar"]["currentDate"]["year"]
     years = set()

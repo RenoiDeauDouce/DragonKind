@@ -204,7 +204,6 @@
       6,
       7,
       8,
-      9,
       10,
       11,
       12,
@@ -213,7 +212,11 @@
     "dragonQuests": "validées",
     "audit": "terminé, trois passes",
     "knowledgeMap": "généré",
-    "complete": true
+    "complete": true,
+    "proposed": [
+      9
+    ],
+    "note": "Couche 9 refondue le 2026-12-10 pour s'aligner sur les couches 1 à 8 refondues ; à valider par l'auteur."
   },
   "hardConstraints": [
     "Le monde doit rester réalisable par une seule personne (développement, direction artistique et direction de jeu) : cinq puissances simples à lire, cinq peuples humains et deux espèces non humaines, trois frictions, une vingtaine de personnages clés au plus.",
