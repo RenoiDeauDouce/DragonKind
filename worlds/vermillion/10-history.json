@@ -12,7 +12,7 @@
         "name_en": "Springtide",
         "days": 30,
         "season": "printemps",
-        "notes": "Grande marée de printemps ; la Marche des Marégens."
+        "notes": "Grande marée de printemps ; la Marche des Hyldres."
       },
       {
         "number": 2,
@@ -84,7 +84,7 @@
         "name_en": "Longmoon",
         "days": 30,
         "season": "hiver",
-        "notes": "Solstice d'hiver ; longue nuit à Givrefeu."
+        "notes": "Solstice d'hiver ; longue nuit à Volnar."
       },
       {
         "number": 11,
@@ -92,7 +92,7 @@
         "name_en": "Palemoon",
         "days": 30,
         "season": "hiver",
-        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Givrefeu en fin de lune."
+        "notes": "Le plus froid de l'année ; fête du Premier Soleil à Volnar en fin de lune."
       },
       {
         "number": 12,
@@ -116,14 +116,14 @@
       },
       "alternative": [
         {
-          "name": "an de la Compagnie",
-          "used_by": "Kessar",
-          "year0Event": "Fondation de la compagnie (1202)",
+          "name": "an du Comptoir",
+          "used_by": "Le Comptoir",
+          "year0Event": "Première machine à pierre rouge (1202)",
           "currentYear": 45
         },
         {
           "name": "an de l'Alliance",
-          "used_by": "l'Ambre",
+          "used_by": "la République de Deux-Rives",
           "year0Event": "Union des villes marchandes (950)",
           "currentYear": 297
         }
@@ -141,15 +141,15 @@
       "name": "L'Âge d'azur",
       "name_en": "The Azure Age",
       "range": "Avant l'an 0 ; plusieurs millénaires",
-      "definition": "Une seule plaine habitée, là où sont aujourd'hui les Estrans. Une seule religion, le Dû. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
-      "what_remains": "Des ruines sous l'eau, les inscriptions du Haut-Sel, le chant des Susurs.",
-      "how_known": "Légende. Les Marégens en gardent des cartes."
+      "definition": "Une seule plaine habitée, là où est aujourd'hui Hyldre. Une seule religion, ce qu'on doit. La mer est basse et l'eau claire. Cet âge a duré des millénaires, soit des centaines de générations.",
+      "what_remains": "Des ruines sous l'eau, les inscriptions de Kessar, le chant des Susurs.",
+      "how_known": "Légende. Les Hyldres en gardent des cartes."
     },
     {
       "name": "L'Âge d'écume",
       "name_en": "The Foam Age",
       "range": "0 à 400",
-      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; le Dû se fragmente avec eux. Les Marégens sont ceux qui sont restés sur l'eau.",
+      "definition": "La Dernière Marée : la mer monte et garde la plaine. Les survivants se dispersent et deviennent les cinq peuples humains ; ce qu'on doit se fragmente avec eux. Les Hyldres sont ceux qui sont restés sur l'eau.",
       "key_events": [
         {
           "year": 0,
@@ -157,11 +157,11 @@
         },
         {
           "year": "vers 150",
-          "event": "Les premiers pilotes cartographient les Veines ; origine des Sondeurs."
+          "event": "Les premiers pilotes cartographient les Veines ; origine de la Guilde des Courants."
         },
         {
           "year": "vers 300",
-          "event": "Premiers ponts entre piliers ; origine de la Cordée."
+          "event": "Premiers ponts entre piliers ; origine de Setar."
         }
       ],
       "how_known": "Traditions orales divergentes."
@@ -170,15 +170,15 @@
       "name": "L'Âge de nacre",
       "name_en": "The Pearl Age",
       "range": "400 à 930",
-      "definition": "Une couronne unit Deux-Rives, le Royaume Entier, et fonde l'Église du Raccord. Âge d'éclat et de grands travaux.",
+      "definition": "Une couronne unit Velmane, le Royaume Entier, et fonde l'Église de Deux-Rives. Âge d'éclat et de grands travaux.",
       "key_events": [
         {
           "year": 400,
-          "event": "Maelle la Couseuse réunit les deux rives par serment et fonde le Raccord."
+          "event": "Maelle la Couseuse réunit les deux rives par serment et fonde l'Église de Deux-Rives."
         },
         {
           "year": 440,
-          "event": "Prendre le Large : ceux du nord refusent les mines de la couronne et partent pour Givrefeu, menés par Tarn le Diseur."
+          "event": "Prendre le Large : ceux du nord refusent les mines de la couronne et partent pour Volnar, menés par Tarn le Diseur."
         },
         {
           "year": "vers 700",
@@ -199,28 +199,28 @@
         },
         {
           "year": 950,
-          "event": "Les villes marchandes s'unissent : naissance de l'Ambre."
+          "event": "Les villes marchandes s'unissent : naissance de la République de Deux-Rives."
         },
         {
           "year": "vers 960",
-          "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Lames. Le schisme du Raccord se fige."
+          "event": "Les capitaines du roi restent maîtres de leurs terres : origine des Trois Maisons. Le schisme de Miellane se fige."
         },
         {
           "year": "1000 à 1200",
-          "event": "Seigneuries du Haut-Sel ; essor du commerce marégen ; longue rivalité des rives."
+          "event": "Seigneuries de Kessar ; essor du commerce hyldre ; longue rivalité des rives."
         }
       ],
-      "how_known": "Archives écrites de l'Ambre à partir de 950."
+      "how_known": "Archives écrites de la République de Deux-Rives à partir de 950."
     },
     {
       "name": "L'Âge vermeil",
       "name_en": "The Vermeil Age",
       "range": "1202 à aujourd'hui",
-      "definition": "La première machine à pierre rouge, le rail, Kessar.",
+      "definition": "La première machine à pierre rouge, le rail, le Comptoir.",
       "key_events": [
         {
           "year": 1202,
-          "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge et fonde la compagnie qui porte son nom."
+          "event": "Ilsa Kessar, ingénieure ambrine, fait tourner la première machine à pierre rouge pour le compte du Comptoir du Sel, vieux monopole salinier du Plateau."
         },
         {
           "year": 1207,
@@ -228,11 +228,11 @@
         },
         {
           "year": 1222,
-          "event": "Le Sabordage : Kessar prend le haut de la Descente des Nuées."
+          "event": "Le Sabordage : Le Comptoir prend le haut de la Descente des Nuées."
         },
         {
           "year": 1227,
-          "event": "Les dernières seigneuries du Haut-Sel se soumettent."
+          "event": "Les dernières seigneuries de Kessar se soumettent."
         },
         {
           "year": 1232,
@@ -240,7 +240,7 @@
         },
         {
           "year": 1235,
-          "event": "Le Coup de filet : l'Ambre s'empare du Seuil."
+          "event": "Le Coup de filet : la République de Deux-Rives s'empare du Seuil."
         },
         {
           "year": 1240,
@@ -248,7 +248,7 @@
         },
         {
           "year": 1242,
-          "event": "Premières concessions sur Givrefeu."
+          "event": "Premières concessions sur Volnar."
         },
         {
           "year": 1245,
@@ -266,7 +266,7 @@
     {
       "name": "Maelle la Couseuse",
       "era": "Âge de nacre",
-      "role": "Première reine du Royaume Entier, fondatrice du Raccord.",
+      "role": "Première reine du Royaume Entier, fondatrice de Miellane.",
       "memory": "Sainte pour les deux obédiences, qui se disputent son héritage."
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "Ilsa Kessar",
       "era": "Âge vermeil",
-      "role": "Ingénieure, fondatrice de la compagnie. Morte en 1232.",
-      "memory": "Kessar la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
+      "role": "Ingénieure ambrine au service du Comptoir du Sel, qu'elle convertit du sel à la pierre vive. Morte en 1232.",
+      "memory": "Le Comptoir la vénère comme fondatrice. Elle voulait une machine, pas un empire ; les Douze Parts se réclament d'elle pour faire ce qu'elle n'aurait peut-être pas voulu."
     }
   ],
   "cause_effect_chains": [
-    "Dernière Marée → dispersion → cinq peuples et cinq morceaux du Dû.",
-    "Mines du Royaume Entier → Prendre le Large → la Trêve des Givrins → refus actuel des concessions.",
+    "Dernière Marée → dispersion → cinq peuples et cinq morceaux de ce qu'on doit.",
+    "Mines du Royaume Entier → Prendre le Large → la Trêve des Volnes → refus actuel des concessions.",
     "Serment rompu de 930 → schisme écrit contre serment → Règle de l'Écrit et droit de défi → le Coup de filet de 1235.",
     "Machine d'Ilsa Kessar → la Montaison → épuisement des terres mortes → pression sur les terres vives et les terres libres."
   ],
@@ -301,16 +301,16 @@
     },
     {
       "past": "Prendre le Large",
-      "present": "Voir des mines s'ouvrir à Givrefeu, c'est voir revenir ce que les Givrins ont fui il y a huit siècles."
+      "present": "Voir des mines s'ouvrir à Volnar, c'est voir revenir ce que les Volnes ont fui il y a huit siècles."
     },
     {
       "past": "Ilsa Kessar",
-      "present": "Kessar porte le nom d'une morte dont on trahit peut-être l'intention."
+      "present": "Le Comptoir se réclame d'une morte dont il trahit peut-être l'intention."
     }
   ],
   "open_mysteries": [
     "Ce qui a causé la Dernière Marée",
-    "Qui a gravé les inscriptions du Haut-Sel",
+    "Qui a gravé les inscriptions de Kessar",
     "Quand et pourquoi l'Endormi est mort",
     "Pourquoi la saison rouge s'allonge",
     "Ce qu'Orvan a réellement fait en 930"

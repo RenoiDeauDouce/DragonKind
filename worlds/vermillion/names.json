@@ -1,1039 +1,385 @@
 {
-  "title": "Lexique bilingue de Vermillion",
-  "status": "validated",
-  "rules": [
-    "Une faction garde la même initiale en français et en anglais ; sept initiales différentes (K, A, T, C, S, F, B).",
-    "Lieux et peuples : noms imagés, traduits par paires.",
-    "Noms propres inventés (continents, villes, maisons, espèces) : identiques dans les deux langues, sans accent.",
-    "Un événement se nomme par une image, jamais par « guerre de » ou « affaire de ».",
-    "La mer nomme ce qui appartient à tous : lunes, âges, chapitres, étapes et événements de la chronique commune. Chaque peuple garde ses propres images pour ce qui lui est propre (le tissu pour les Rivains)."
-  ],
-  "factions": [
+  "title": "Lexique de Vermillion",
+  "status": "refonte du 2026-11-30, noms arrêtés par l'auteur",
+  "language": "fr / en",
+  "engine": {
+    "principle": "Moteur de dérivation inversé, arrêté par l'auteur : les PEUPLES portent les noms opaques, les RÉGIONS restent descriptives, les CAPITALES sont des composés évocateurs, les ENTITÉS POLITIQUES des noms d'institution. Aucun nom n'est inventé seul.",
+    "rule_by_category": [
+      "Lieux : racine opaque de deux syllabes, ou toponyme descriptif pour les villes secondaires.",
+      "Peuples : dérivés mécaniquement de la racine régionale.",
+      "Entités politiques : nom de la capitale, nom de la région, ou mot parfaitement plat.",
+      "Dragons, espèces : mot court et opaque de la langue où l'espèce est la plus présente.",
+      "Dragons, individus : épithète populaire.",
+      "Religions : nom du siège, ou nom donné par les adversaires.",
+      "Lois : premiers mots, ou nom de l'institution.",
+      "Abstractions : presque aucune. Quatre au total dans tout le monde.",
+      "Chapitres et étapes : registre de production, jamais prononcé dans le monde."
+    ],
+    "branches": {
+      "ostranienne": "Kessar, Setar. Consonnes dures k, s, t ; voyelles brèves.",
+      "velmee": "Velmane, Volnar. Liquides l, r, m, n ; nasales. Leur parenté encode le départ des Volnes il y a huit siècles.",
+      "marine": "Hyldre. La plus ouverte et liquide, comme la branche la plus proche du parler ancien."
+    }
+  },
+  "roots": [
     {
-      "id": "kessar",
-      "fr": "Kessar",
-      "en": "Kessar",
-      "nickname_fr": "le Guichet",
-      "nickname_en": "the Till",
-      "former": "Régie du Haut-Sel"
+      "people": "les Kessariens",
+      "region": "le Plateau Ostranien",
+      "capital": "Gouffre-Blanc",
+      "polity": "Le Comptoir du Sel",
+      "older_institution": "Aucune distincte : le Comptoir du Sel est lui-même l'ancien monopole du sel, converti à la pierre vive à partir de 1202",
+      "nickname": "les Craies",
+      "branch": "ostranienne"
     },
     {
-      "id": "ambre",
-      "fr": "l'Ambre",
-      "en": "Amber",
-      "nickname_fr": "les Bancs",
-      "nickname_en": "the Benches",
-      "former": "République d'Ambre"
+      "people": "les Setariens",
+      "region": "les Tours Ostraniennes",
+      "capital": "Sept-Aiguilles",
+      "polity": "Le Grand Perchoir",
+      "assembly": "le Grand Nœud",
+      "nickname": "les Perchés",
+      "branch": "ostranienne"
     },
     {
-      "id": "trois_lames",
-      "fr": "les Trois Lames",
-      "en": "the Three Blades",
-      "houses": [
-        "Ferrande",
-        "Corvaine",
-        "Estoc"
-      ],
-      "former": "Maisons Hautes"
+      "people": "les Velmes",
+      "region": "Velmane, le continent de l'est",
+      "capital": "Deux-Rives (république) ; Hautfer (maisons)",
+      "polity": "La République de Deux-Rives ; La délégation des Hautes-Vallées",
+      "subgroups": "Haut-Riviens, Roseliens, Ambrins",
+      "nickname": "les Deux-Faces",
+      "branch": "velmee"
     },
     {
-      "id": "cordee",
-      "fr": "la Cordée",
-      "en": "the Cordee",
-      "former": "Ligue des Ponts"
+      "people": "les Volnes",
+      "region": "Volnar, l'île du nord",
+      "capital": "Cap-des-Voix",
+      "polity": "Le Parlement",
+      "nickname": "les Grandes-Gueules",
+      "branch": "velmee, rameau isolé depuis huit siècles"
     },
     {
-      "id": "sondeurs",
-      "fr": "les Sondeurs",
-      "en": "the Sounders",
-      "former": "Pilotie"
-    },
-    {
-      "id": "fermes_franches",
-      "fr": "les Fermes Franches",
-      "en": "the Free Steads",
-      "assembly_fr": "le Dit",
-      "assembly_en": "the Telling",
-      "former": "Fermes Libres de Givrefeu"
-    },
-    {
-      "id": "bordee",
-      "fr": "la Bordée",
-      "en": "the Broadside",
-      "former": "Confrérie de la Traîne"
+      "people": "les Hyldres",
+      "region": "Hyldre, les hauts-fonds",
+      "capital": "Haut-Récif",
+      "polity": "La Guilde des Courants",
+      "nickname": "les Pieds-Mouillés",
+      "branch": "marine"
     }
   ],
-  "places": [
-    [
-      "Vermillion",
-      "Vermillion"
-    ],
-    [
-      "la Vermeille",
-      "the Vermeil"
-    ],
-    [
-      "Ostrane",
-      "Ostrane"
-    ],
-    [
-      "Deux-Rives",
-      "Twinshore"
-    ],
-    [
-      "Givrefeu",
-      "Frostfire"
-    ],
-    [
-      "le Haut-Sel",
-      "Highsalt"
-    ],
-    [
-      "les Mille Piliers",
-      "the Thousand Pillars"
-    ],
-    [
-      "les Estrans",
-      "the Strands"
-    ],
-    [
-      "les Sept Miroirs",
-      "the Seven Mirrors"
-    ],
-    [
-      "la mer Fendue",
-      "the Cleft Sea"
-    ],
-    [
-      "la mer de Verre",
-      "the Glass Sea"
-    ],
-    [
-      "le Sillage",
-      "the Wake"
-    ],
-    [
-      "les Dormantes",
-      "the Sleepers"
-    ],
-    [
-      "les Esquilles",
-      "the Splinters"
-    ],
-    [
-      "les Rocs",
-      "the Rocks"
-    ],
-    [
-      "le Miroir-Mort",
-      "Dead Mirror"
-    ],
-    [
-      "le Miroir-Blanc",
-      "White Mirror"
-    ],
-    [
-      "le Seuil",
-      "the Sill"
-    ],
-    [
-      "les Dents",
-      "the Teeth"
-    ],
-    [
-      "la Gorge",
-      "the Gullet"
-    ],
-    [
-      "les Veines",
-      "the Veins"
-    ],
-    [
-      "la Descente des Nuées",
-      "the Cloudfall"
-    ],
-    [
-      "la Brèche aux Salines",
-      "Saltgap"
-    ],
-    [
-      "la Porte Basse",
-      "Low Gate"
-    ],
-    [
-      "le Pas du Condamné",
-      "Deadman's Step"
-    ],
-    [
-      "la Cordillère du Couchant",
-      "the Sunset Range"
-    ],
-    [
-      "la Cordillère du Levant",
-      "the Sunrise Range"
-    ],
-    [
-      "le Trône-Fumant",
-      "the Smoking Throne"
-    ],
-    [
-      "la Sourde",
-      "the Hush"
-    ],
-    [
-      "la Nuit de la Sourde",
-      "the Hush's Night"
-    ],
-    [
-      "la Blanche-Morte",
-      "the Deadwhite"
-    ],
-    [
-      "les Souffleurs",
-      "the Breathers"
-    ],
-    [
-      "les Courants-Montants",
-      "the Risers"
-    ],
-    [
-      "la Côte des Os",
-      "the Bone Coast"
-    ],
-    [
-      "les Lèvres",
-      "the Lips"
-    ],
-    [
-      "les Marches de l'Ambre",
-      "the Amber Steps"
-    ],
-    [
-      "la Chaîne",
-      "the Chain"
-    ],
-    [
-      "l'Ambre (fleuve)",
-      "the Amber (river)"
-    ],
-    [
-      "la Rive d'Ambre",
-      "Amber Shore"
-    ],
-    [
-      "la Rive Haute",
-      "High Shore"
-    ],
-    [
-      "les Sources-Mères",
-      "the Mother Springs"
-    ],
-    [
-      "la Grande Calotte",
-      "the Great Cap"
-    ],
-    [
-      "la Traverse de Suie",
-      "Soot Road"
-    ],
-    [
-      "les Chaudières",
-      "the Cauldrons"
-    ],
-    [
-      "les Veilleurs",
-      "the Watchers"
-    ],
-    [
-      "la Furieuse",
-      "the Fury"
-    ],
-    [
-      "les Sandres",
-      "the Blacksands"
-    ],
-    [
-      "Tête-Ardente",
-      "Emberhead"
-    ]
-  ],
-  "cities": [
-    [
-      "Souffleterre",
-      "Blowhold"
-    ],
-    [
-      "Miroir",
-      "Mirror"
-    ],
-    [
-      "Hauteporte",
-      "Highgate"
-    ],
-    [
-      "Trois-Fours",
-      "Three Kilns"
-    ],
-    [
-      "Port-Salin",
-      "Saltport"
-    ],
-    [
-      "Miellane",
-      "Miellane"
-    ],
-    [
-      "Chenaie",
-      "Oakyard"
-    ],
-    [
-      "Seuil-Neuf",
-      "Newsill"
-    ],
-    [
-      "Marches-d'Ambre",
-      "Amberstep"
-    ],
-    [
-      "Hautfer",
-      "Highiron"
-    ],
-    [
-      "Corvelande",
-      "Corvelande"
-    ],
-    [
-      "Roc-aux-Dents",
-      "Toothrock"
-    ],
-    [
-      "la Haute-Table",
-      "the High Table"
-    ],
-    [
-      "Pont-Mère",
-      "Motherbridge"
-    ],
-    [
-      "Cime-aux-Tambours",
-      "Drumcrest"
-    ],
-    [
-      "Basse-Sourde",
-      "Lowhush"
-    ],
-    [
-      "Hautroc",
-      "Highrock"
-    ],
-    [
-      "Gorge-Gardée",
-      "Gulletwatch"
-    ],
-    [
-      "Veine-Close",
-      "Closevein"
-    ],
-    [
-      "Perle",
-      "Pearl"
-    ],
-    [
-      "Suie-Havre",
-      "Soothaven"
-    ],
-    [
-      "le Champ du Dit",
-      "the Telling Field"
-    ],
-    [
-      "Port-Sans-Roi",
-      "Kingless Port"
-    ]
-  ],
-  "peoples_and_species": [
-    [
-      "Saliers",
-      "Salters"
-    ],
-    [
-      "Vieux-Sel",
-      "Old Salt"
-    ],
-    [
-      "Poumons-courts",
-      "Shortlungs"
-    ],
-    [
-      "Perchés",
-      "the Perched"
-    ],
-    [
-      "Marégens",
-      "Tidefolk"
-    ],
-    [
-      "Dormantins",
-      "Sleeper divers"
-    ],
-    [
-      "Rivains",
-      "Shorefolk"
-    ],
-    [
-      "Lacustres",
-      "Lakers"
-    ],
-    [
-      "Ambrins",
-      "Amberfolk"
-    ],
-    [
-      "Hauts-Riviens",
-      "Highshorers"
-    ],
-    [
-      "Givrins",
-      "Frostfolk"
-    ],
-    [
-      "gens du Sillage",
-      "Wakefolk"
-    ],
-    [
-      "Eyrins (injure : les Mues)",
-      "Eyrins (slur: Sheds)"
-    ],
-    [
-      "Susurs",
-      "Susurs"
-    ]
-  ],
-  "dragons_and_stone": [
-    [
-      "vouivre",
-      "wyvern"
-    ],
-    [
-      "drake",
-      "drake"
-    ],
-    [
-      "dragon vrai",
-      "true dragon"
-    ],
-    [
-      "pierre vive",
-      "quickstone"
-    ],
-    [
-      "pierre rouge",
-      "red quickstone"
-    ],
-    [
-      "pierre blanche",
-      "white quickstone"
-    ],
-    [
-      "pierre grise",
-      "grey quickstone"
-    ],
-    [
-      "pierre bleue",
-      "blue quickstone"
-    ],
-    [
-      "pierre noire",
-      "black quickstone"
-    ],
-    [
-      "terres vives",
-      "quicklands"
-    ],
-    [
-      "terres mortes",
-      "deadlands"
-    ],
-    [
-      "l'Aîné",
-      "the Elder"
-    ],
-    [
-      "nichée",
-      "clutch"
-    ],
-    [
-      "sang-de-mer",
-      "seablood"
-    ],
-    [
-      "saison rouge",
-      "red season"
-    ],
-    [
-      "sang-vif",
-      "quickblood"
-    ],
-    [
-      "éclat",
-      "shard"
-    ],
-    [
-      "le débordement",
-      "the overflow"
-    ],
-    [
-      "la trace",
-      "the trace"
-    ],
-    [
-      "la dette",
-      "the debt"
-    ],
-    [
-      "tailleur de vif",
-      "quickcutter"
-    ]
-  ],
-  "events": [
-    [
-      "la Dernière Marée",
-      "the Last Tide"
-    ],
-    [
-      "Prendre le Large",
-      "Taking to Sea"
-    ],
-    [
-      "la Montaison",
-      "the Red Run"
-    ],
-    [
-      "le Sabordage",
-      "the Scuttling"
-    ],
-    [
-      "le Coup de filet",
-      "the Haul"
-    ],
-    [
-      "la Marée des Cent Coques",
-      "the Hundred-Hull Tide"
-    ],
-    [
-      "la Voie Neuve",
-      "the New Line"
-    ],
-    [
-      "Lever le Fond",
-      "Raising the Deep"
-    ],
-    [
-      "le Solde (fête)",
-      "the Settling (festival)"
-    ],
-    [
-      "le Royaume Entier",
-      "the Whole Kingdom"
-    ],
-    [
-      "l'Échéance (nom savant de la Dernière Marée, employé par les lettrés et la Parenté)",
-      "the Reckoning (scholarly name of the Last Tide)"
-    ]
-  ],
-  "laws_and_institutions": [
-    [
-      "les Douze Parts",
-      "the Twelve Shares"
-    ],
-    [
-      "les Maîtres de l'Eau",
-      "the Water Masters"
-    ],
-    [
-      "Loi du Souffle",
-      "Law of Breath"
-    ],
-    [
-      "Règle des Mues",
-      "Rule of Sheds"
-    ],
-    [
-      "Charte de l'Eau",
-      "Water Charter"
-    ],
-    [
-      "Règle de l'Écrit",
-      "Rule of Writ"
-    ],
-    [
-      "Succession à l'Épreuve",
-      "Succession by Trial"
-    ],
-    [
-      "Droit de défi",
-      "Right of Challenge"
-    ],
-    [
-      "Loi de l'Hôte",
-      "Guest Law"
-    ],
-    [
-      "Loi des Trois Jours",
-      "Three Days' Law"
-    ],
-    [
-      "la descente",
-      "the lowering"
-    ],
-    [
-      "le Grand Nœud",
-      "the Great Knot"
-    ],
-    [
-      "Droit d'échouage",
-      "Right of Grounding"
-    ],
-    [
-      "Loi de la Glace qui Parle",
-      "Law of the Speaking Ice"
-    ],
-    [
-      "l'Accord du Sillage",
-      "the Wake Accord"
-    ]
-  ],
-  "money": [
-    [
-      "écu",
-      "shield"
-    ],
-    [
-      "sou",
-      "bit"
-    ],
-    [
-      "bon du rail",
-      "rail scrip"
-    ]
+  "no_root": [
+    {
+      "name": "Le Sillage",
+      "why": "Archipel d'exilés mêlés : pas de peuple, donc pas de racine. Sa confrérie, La Bordée, porte un mot plat, comme il se doit."
+    }
   ],
   "dragon_kinds": [
-    {
-      "fr": "Téphra",
-      "en": "Tephra",
-      "character_fr": "le Rancunier",
-      "character_en": "the Grudging",
-      "former": "braise"
-    },
-    {
-      "fr": "Nimbe",
-      "en": "Nimbus",
-      "character_fr": "l'Orgueilleux",
-      "character_en": "the Proud",
-      "former": "orage"
-    },
-    {
-      "fr": "Hadal",
-      "en": "Hadal",
-      "character_fr": "le Possessif",
-      "character_en": "the Possessive",
-      "former": "abysse"
-    },
-    {
-      "fr": "Horst",
-      "en": "Horst",
-      "character_fr": "l'Intransigeant",
-      "character_en": "the Unbending",
-      "former": "faille"
-    },
-    {
-      "fr": "Sérac",
-      "en": "Serac",
-      "character_fr": "le Scrupuleux",
-      "character_en": "the Exacting",
-      "former": "givre"
-    }
-  ],
-  "beliefs": [
     [
-      "le Dû",
-      "the Due"
+      "Kuln",
+      "ember",
+      "braise",
+      "Kessar",
+      "Rancunier"
     ],
     [
-      "le Compte",
-      "the Tally"
+      "Tesk",
+      "storm",
+      "orage",
+      "Setar",
+      "Orgueilleux"
     ],
     [
-      "la Mesure",
-      "the Measure"
+      "Immel",
+      "rift",
+      "faille",
+      "Velmane",
+      "Intransigeant"
     ],
     [
-      "les Deux Sens",
-      "the Two Ways"
+      "Vask",
+      "frost",
+      "givre",
+      "Volnar",
+      "Scrupuleux"
     ],
     [
-      "l'Astre prêteur",
-      "the Lending Star"
-    ],
-    [
-      "l'astre pâle",
-      "the pale star"
-    ],
-    [
-      "le Raccord",
-      "the Mending"
-    ],
-    [
-      "les Couseurs",
-      "the Menders"
-    ],
-    [
-      "le Décousu",
-      "the Unstitched"
-    ],
-    [
-      "la Trêve",
-      "the Truce"
-    ],
-    [
-      "la Lâchée",
-      "the Loosing"
-    ],
-    [
-      "le Giron",
-      "the Fold"
-    ],
-    [
-      "le Chœur",
-      "the Choir"
-    ],
-    [
-      "la Parenté",
-      "the Kinship"
-    ],
-    [
-      "l'Endormi",
-      "the Sleeper-Below"
-    ],
-    [
-      "la Pesée des Sources",
-      "the Weighing of Springs"
-    ],
-    [
-      "la Nuit des Lanternes",
-      "the Night of Lanterns"
-    ],
-    [
-      "la Marche",
-      "the Walk"
-    ],
-    [
-      "le Jour des Bornes",
-      "Marker Day"
-    ],
-    [
-      "le Premier Soleil",
-      "First Sun"
-    ],
-    [
-      "le Jour du Bilan",
-      "Reckoning Day"
+      "Alve",
+      "abyss",
+      "abysse",
+      "Hyldre",
+      "Possessif"
     ]
   ],
-  "ages": [
-    [
-      "L'Âge d'azur",
-      "The Azure Age"
-    ],
-    [
-      "L'Âge d'écume",
-      "The Foam Age"
-    ],
-    [
-      "L'Âge de nacre",
-      "The Pearl Age"
-    ],
-    [
-      "L'Âge de sel",
-      "The Salt Age"
-    ],
-    [
-      "L'Âge vermeil",
-      "The Vermeil Age"
-    ]
-  ],
-  "months": [
-    [
-      "Vive-Eau",
-      "Springtide"
-    ],
-    [
-      "Frai",
-      "Spawning"
-    ],
-    [
-      "Mer-Belle",
-      "Fairsea"
-    ],
-    [
-      "Pleine-Mer",
-      "Highwater"
-    ],
-    [
-      "Lune-Rousse",
-      "Russetmoon"
-    ],
-    [
-      "Carmin",
-      "Carmine"
-    ],
-    [
-      "Mer-Rendue",
-      "Yielding"
-    ],
-    [
-      "Houle",
-      "Swell"
-    ],
-    [
-      "Embruns",
-      "Spindrift"
-    ],
-    [
-      "Lune-Longue",
-      "Longmoon"
-    ],
-    [
-      "Lune-Pâle",
-      "Palemoon"
-    ],
-    [
-      "Eaux-Neuves",
-      "Newwater"
-    ]
-  ],
-  "chapters": [
-    [
-      "Basses Eaux",
-      "Low Water"
-    ],
-    [
-      "Sang-de-Mer",
-      "Seablood"
-    ],
-    [
-      "Eaux Captives",
-      "Captive Waters"
-    ],
-    [
-      "Grand Frais",
-      "Gale Warning"
-    ],
-    [
-      "Lames de Fond",
-      "Groundswell"
-    ],
-    [
-      "Mer Croisée",
-      "Cross Sea"
-    ],
-    [
-      "le Chalut (fil)",
-      "the Trawl (thread)"
-    ],
-    [
-      "le Brûlot (fil)",
-      "the Fireship (thread)"
-    ],
-    [
-      "Mer de Verre (quête isolée)",
-      "Glass Sea (side quest)"
-    ]
-  ],
-  "chapter_stages": [
-    [
-      "Larguer",
-      "Cast Off"
-    ],
-    [
-      "Tenir le cap",
-      "Hold Course"
-    ],
-    [
-      "Essuyer le grain",
-      "Weather the Squall"
-    ],
-    [
-      "Toucher terre",
-      "Landfall"
-    ]
-  ],
-  "characters": [
-    [
-      "Bess",
-      "Tailleuse de vif"
-    ],
-    [
-      "Rikk",
-      "Pisteur eyrin"
-    ],
-    [
-      "Anselme Dorn",
-      "Lettré de la Parenté"
-    ],
-    [
-      "Corvin Halde",
-      "Directeur général de Kessar"
-    ],
-    [
-      "Maud Kessar",
-      "Ingénieure, détentrice d'une Part"
-    ],
-    [
-      "Ansel Rusk",
-      "Capitaine de concession"
-    ],
-    [
-      "Yma Tarsal",
-      "Maîtresse de l'Eau"
-    ],
-    [
-      "Silas Orme",
-      "Juriste"
-    ],
-    [
-      "Ysolde Ferrande",
-      "Héritière de la maison Ferrande"
-    ],
-    [
-      "Brune Corvaine",
-      "Héritière de la maison Corvaine"
-    ],
-    [
-      "Mahaut Estoc",
-      "Héritière de la maison Estoc"
-    ],
-    [
-      "Tavi des Tambours",
-      "Ancienne de Cime-aux-Tambours"
-    ],
-    [
-      "Oren du Delta",
-      "Chef de clan marchand"
-    ],
-    [
-      "Siss",
-      "Messager susur"
-    ],
-    [
-      "Edda Marne",
-      "Maîtresse pilote"
-    ],
-    [
-      "Coll Varech",
-      "Naufrageur"
-    ],
-    [
-      "Halvar",
-      "Diseur des Fermes Franches"
-    ],
-    [
-      "Signe",
-      "Fermière"
-    ],
-    [
-      "Isha Vell",
-      "Capitaine, voix de la Bordée"
-    ]
-  ],
-  "dragon_names": [
+  "dragon_individuals": [
     [
       "Vieille-Braise",
       "Old Ember",
-      "Téphra"
+      "Kuln"
     ],
     [
       "Le Fanal",
       "The Beacon",
-      "Téphra"
+      "Kuln"
     ],
     [
       "La Retenue",
       "The Withheld",
-      "Sérac"
+      "Vask"
     ],
     [
       "Blanc-Silence",
       "Whitehush",
-      "Sérac"
+      "Vask"
     ],
     [
       "L'Entier",
       "The Whole One",
-      "Horst"
+      "Immel"
     ],
     [
       "L'Aïeul des Cimes",
       "Grandfather Crest",
-      "Nimbe"
+      "Tesk"
     ],
     [
       "La Preneuse",
       "The Taker",
-      "Hadal"
+      "Alve"
     ],
     [
       "L'Endormi",
       "The Sleeper-Below",
-      "Téphra (mort)"
+      "Kuln, mort"
     ]
   ],
-  "main_plot": [
+  "named_abstractions": {
+    "count": 4,
+    "kept": [
+      [
+        "l'Église de Deux-Rives",
+        "the Church of Deux-Rives",
+        "Nommée d'après son siège, comme l'Église de Rome"
+      ],
+      [
+        "la Trêve",
+        "the Truce",
+        "C'est un traité ; les traités portent ce genre de nom"
+      ],
+      [
+        "la Parenté",
+        "the Kinship",
+        "Hérésie nommée par ses adversaires"
+      ],
+      [
+        "la pierre vive",
+        "quickstone",
+        "Matière, donc nom de matière"
+      ]
+    ],
+    "removed": [
+      "le Dû",
+      "le Compte",
+      "la Mesure",
+      "les Deux Sens",
+      "l'Astre prêteur",
+      "le Giron",
+      "le Chœur",
+      "le débordement",
+      "la trace",
+      "la dette"
+    ],
+    "why_removed": "Termes de conception ou descriptions promues en noms propres. Personne ne nomme ainsi sa propre croyance, et le Dû ne peut pas avoir de nom puisque personne ne sait que les cinq croyances partagent une racine."
+  },
+  "production_labels": {
+    "note": "Registre de production, jamais prononcé dans le monde.",
+    "chapters": [
+      "Basses Eaux",
+      "Sang-de-Mer",
+      "Eaux Captives",
+      "Grand Frais",
+      "Lames de Fond",
+      "Mer Croisée",
+      "le Chalut",
+      "le Brûlot",
+      "Mer de Verre"
+    ],
+    "stages": [
+      "Larguer",
+      "Tenir le cap",
+      "Essuyer le grain",
+      "Toucher terre"
+    ],
+    "design_terms": [
+      "débordement",
+      "trace",
+      "dette"
+    ]
+  },
+  "unchanged": [
+    "Vermillion",
+    "Grail",
+    "Bess",
+    "Rikk",
+    "Siss",
+    "les Eyrins",
+    "les Susurs",
+    "Miellane",
+    "Hautfer",
+    "Corvelande",
+    "Roc-aux-Dents",
+    "Trois-Fours",
+    "Hauteporte",
+    "Chenaie",
+    "Seuil-Neuf",
+    "Haut-Récif",
+    "Port-Sans-Roi",
+    "Suie-Havre",
+    "le Sillage",
+    "La Bordée",
+    "les lunes",
+    "les cinq âges",
+    "les événements"
+  ],
+  "cities": [
     [
-      "Je ne suis pas d'ici",
-      "Not From Here"
+      "Gouffre-Blanc",
+      "capitale kessarienne, bâtie autour du cratère de sel"
     ],
     [
-      "Ce n'est pas à moi",
-      "Not Mine"
+      "Sept-Aiguilles",
+      "cité setarienne des sept aiguilles reliées"
     ],
     [
-      "D'autres l'ont porté",
-      "Others Bore It"
+      "Deux-Rives",
+      "grande ville marchande du Val d'Ambre, siège de la délégation ambrine, sur les deux berges de l'Ambre"
     ],
     [
-      "Ils sont devenus eux",
-      "They Became Them"
+      "Hautfer",
+      "siège de la maison Ferrande"
     ],
     [
-      "La dette court toujours",
-      "The Debt Still Runs"
+      "Haut-Récif",
+      "capitale hyldre"
     ],
     [
-      "les Garants",
-      "the Sureties"
+      "Cap-des-Voix",
+      "lieu d'assemblée des Volnes"
     ],
     [
-      "le gage",
-      "the pledge"
+      "Trois-Fours",
+      "ville natale de Grail"
     ],
     [
-      "la Galerie Neuf",
-      "Gallery Nine"
+      "Hauteporte",
+      "tête de la Descente des Nuées"
+    ],
+    [
+      "Corvelande",
+      "siège de la maison Corvaine"
+    ],
+    [
+      "Roc-aux-Dents",
+      "siège de la maison Estoc"
+    ],
+    [
+      "Miellane",
+      "port de la Rive d'Ambre"
+    ],
+    [
+      "Suie-Havre",
+      "port de Volnar"
+    ],
+    [
+      "Port-Sans-Roi",
+      "port de La Bordée"
     ]
   ],
-  "parts": [
+  "polities": [
     [
-      "Amont",
-      "Upstream"
+      "Le Comptoir du Sel",
+      "the Salt Counter",
+      "Kessar ; oligarchie à monopole, née du sel, convertie à la pierre vive"
     ],
     [
-      "Estran",
-      "Strand"
+      "Le Grand Perchoir",
+      "the High Roost",
+      "Setar ; conseil des tours"
     ],
     [
-      "Grand Large",
-      "Far Offing"
+      "La République de Deux-Rives",
+      "the Republic of Deux-Rives",
+      "Velmane ; gouvernée par le Triumvirat, trois délégations"
+    ],
+    [
+      "Le Parlement",
+      "the Parliament",
+      "Volnar ; assemblée délibérante de Cap-des-Voix"
+    ],
+    [
+      "La Guilde des Courants",
+      "the Guild of Currents",
+      "les Hauts-Fonds ; pilotes et courtiers"
+    ],
+    [
+      "La Bordée",
+      "the Broadside",
+      "le Sillage ; assemblée de capitaines"
+    ]
+  ],
+  "peoples_and_species": [
+    [
+      "Kessariens",
+      "Kessarians",
+      "les Craies"
+    ],
+    [
+      "Setariens",
+      "Setarians",
+      "les Perchés"
+    ],
+    [
+      "Velmes",
+      "Velmes",
+      "les Deux-Faces"
+    ],
+    [
+      "Volnes",
+      "Volnes",
+      "les Grandes-Gueules"
+    ],
+    [
+      "Hyldres",
+      "Hyldres",
+      "les Pieds-Mouillés"
+    ],
+    [
+      "Haut-Riviens",
+      "Highriverfolk",
+      "délégation des Hautes-Vallées"
+    ],
+    [
+      "Roseliens",
+      "Reedfolk",
+      "délégation du Mormarais"
+    ],
+    [
+      "Ambrins",
+      "Amberfolk",
+      "délégation du Val d'Ambre"
+    ],
+    [
+      "gens du Sillage",
+      "Wakefolk",
+      ""
+    ],
+    [
+      "Eyrins",
+      "Eyrins",
+      ""
+    ],
+    [
+      "Susurs",
+      "Susurs",
+      ""
     ]
   ]
 }
