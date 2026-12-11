@@ -1,4 +1,4 @@
-# DragonKind
+# EmberBorn
 
 A collection of third-party Claude Code skills and one plugin for worldbuilding and game design, kept together for personal use. **None of this content was written by the owner of this repository.** Each part comes from the upstream project listed below, under that project's licence. Licence texts are in [`licenses/`](licenses/).
 
