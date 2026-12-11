@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="CharacterStats" load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://scripts/character_stats.gd" id="1"]
-[ext_resource type="Texture2D" path="res://assets/hero_aren_pixelwright.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/hero_aren_spritecook_v1.png" id="2"]
 [ext_resource type="Texture2D" path="res://assets/portrait_aren.png" id="3"]
 
 [resource]
@@ -21,4 +21,4 @@ spells = PackedStringArray("braise")
 items = 2
 sprite_sheet = ExtResource("2")
 portrait = ExtResource("3")
-sheet_kind = "hero_pw"
+sheet_kind = "hero_sc1"

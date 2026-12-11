@@ -25,6 +25,14 @@ const SHEETS := {
 	},
 	# Héros dessiné dans Pixelwright (personnage articulé, vue 3/4 dos) : cases de 72 x 72, pieds en (36, 70).
 	# Les durées d'image de Pixelwright sont ramenées à des pas de 50 ms (20 images par seconde), images répétées.
+	# Première version SpriteCook (variante 2 réduite, celle que Yoh a retenue) : image de 48 x 64, pieds en (24, 61).
+	"hero_sc1": {
+		"size": Vector2i(48, 64), "foot": Vector2i(24, 61), "cols": 8,
+		"anims": {
+			"idle": [0, 4, 6, true], "attack": [1, 8, 12, false], "magic": [2, 8, 10, false],
+			"guard": [3, 6, 10, false], "hurt": [4, 6, 10, false], "ko": [5, 6, 7, false], "victory": [6, 4, 8, true],
+		},
+	},
 	"hero_pw": {
 		"size": Vector2i(72, 72), "foot": Vector2i(36, 70), "cols": 26,
 		"anims": {
