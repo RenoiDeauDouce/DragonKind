@@ -244,8 +244,13 @@ func _draw_party_panel(ci: CanvasItem) -> void:
 	_rect(ci, fx, fy, 34, 34, C.ember)
 	_rect(ci, fx + 1, fy + 1, 32, 32, C.blu0)
 	_rect(ci, fx + 1, fy + 1, 32, 12, C.blu1)
-	if p.portrait:
+	if p.get("portrait"):
 		ci.draw_texture_rect(p.portrait, Rect2(fx + 1, fy + 1, 32, 32), false)
+	elif p.has("color"):
+		# Portrait du prototype : la tête et le corps du héros en formes simples, à sa couleur.
+		var col: Color = p.color
+		ci.draw_rect(Rect2(fx + 9, fy + 20, 16, 13), col.darkened(0.15))
+		ci.draw_circle(Vector2(fx + 17, fy + 14), 7.0, col.lightened(0.35))
 	# PV : libellé, valeur en grand, maximum en petit, barre longue ; PM : valeur et fine barre au ras du bord.
 	var tx := x + 46
 	_text(ci, "PV", tx, y + 9, C.ember_hi, C.night0)

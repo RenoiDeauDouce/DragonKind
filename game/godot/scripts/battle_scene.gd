@@ -56,6 +56,16 @@ const CAM_V_OFFSET := -1.46
 
 func _ready() -> void:
 	_build_board()
+	# Lumière des formes (le sol est sans éclairage) : venue du haut-gauche, comme dans les sprites.
+	var sun := DirectionalLight3D.new()
+	sun.rotation_degrees = Vector3(-55, -60, 0)
+	add_child(sun)
+	var env := WorldEnvironment.new()
+	env.environment = Environment.new()
+	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	env.environment.ambient_light_color = Color("8090c0")
+	env.environment.ambient_light_energy = 0.6
+	add_child(env)
 	_build_camera()
 	hud = BattleHud.new()
 	add_child(hud)
@@ -66,6 +76,14 @@ func _ready() -> void:
 	manager = BattleManager.new()
 	add_child(manager)
 	restart()
+
+
+## Couleur de chaque combattant en mode formes : une teinte par héros, bleu pour les slimes.
+const SHAPE_COLORS := { &"aren": Color("e0a23a"), &"lyse": Color("c95fa8"), &"kip": Color("55b86a") }
+
+
+func shape_color(b: Battler) -> Color:
+	return SHAPE_COLORS.get(b.id, Color("3f7fd6"))
 
 
 # ---- Plateau 3D ----
@@ -201,8 +219,8 @@ func restart() -> void:
 	for b in manager.all:
 		var v := BattlerView.new()
 		add_child(v)
-		var kind: String = b.stats.sheet_kind if b.stats.sheet_kind != "" else ("hero" if b.is_hero() else "slime")
-		v.setup(b.stats.sprite_sheet, kind, phases[n % 4] if not b.is_hero() else n * 0.37)
+		# Prototype en formes géométriques (demande de Yoh, 2026-12-11) ; les planches restent dans les .tres.
+		v.setup_shape(b.is_hero(), shape_color(b), phases[n % 4] if not b.is_hero() else n * 0.37)
 		v.set_home(cell_center(SLOTS[b.slot]))
 		views[b.id] = v
 		shown[b.id] = { "hp": b.hp, "mp": b.mp }
@@ -222,7 +240,7 @@ func restart() -> void:
 func _sync_ui() -> void:
 	var party := []
 	for h in manager.heroes:
-		party.append({ "name": h.display_name, "hp": shown[h.id].hp, "max_hp": h.max_hp, "mp": shown[h.id].mp, "max_mp": h.max_mp, "portrait": h.stats.portrait })
+		party.append({ "name": h.display_name, "hp": shown[h.id].hp, "max_hp": h.max_hp, "mp": shown[h.id].mp, "max_mp": h.max_mp, "color": shape_color(h) })
 	var active := maxi(0, manager.heroes.find(manager.get_battler(_acting if _acting != &"" and manager.get_battler(_acting).is_hero() else _current)))
 	hud.set_party(party, active)
 	var enemies := []

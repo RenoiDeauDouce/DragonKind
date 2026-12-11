@@ -1,6 +1,6 @@
 # EmberBorn, combat en 2.5D (Godot 4)
 
-Portage Godot 4.3 du prototype de combat de `../battle/` : plateau en 3D vu par une caméra isométrique fixe, combattants en sprites 2D en billboard, logique traduite de `../combat/combat.js` en GDScript.
+Portage Godot 4.3 du prototype de combat de `../battle/` : plateau en 3D vu par une caméra isométrique fixe, combattants en formes géométriques simples (maquette du prototype), logique traduite de `../combat/combat.js` en GDScript.
 
 ![Combo Gel dans la scène Godot](docs/capture_combo.png)
 
@@ -71,4 +71,5 @@ xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/captu
 
 ## Limites connues
 
-- Aren utilise la première version SpriteCook, retenue par Yoh (`assets/hero_aren_spritecook_v1.png`, type `hero_sc1` : 48 x 64, pieds en (24, 61)), dont les 7 animations sont des déplacements et des teintes. La version Pixelwright articulée (`assets/hero_aren_pixelwright.png`, type `hero_pw`) et le sprite SpriteCook natif 48 x 64 (`assets/hero_aren_spritecook.png`, type `hero_tall`) restent dans le dépôt : changer `sheet_kind` et `sprite_sheet` dans `data/aren.tres` pour les essayer.
+- **Formes géométriques (2026-12-11).** Le prototype n'affiche plus de sprites : chaque héros est un cylindre surmonté d'une sphère avec un cône pour arme (Aren ambre, Lyse magenta, Kip vert), chaque slime une sphère aplatie bleue avec deux yeux. `BattlerView.setup_shape` les construit et anime les sept actions par le code (penchée, saut, rotation, écrasement, teinte), aux durées des planches. Une lumière directionnelle éclaire les formes, le sol reste sans éclairage. Le portrait de la carte du héros est dessiné de la même façon. Pour revenir aux sprites, rappeler `setup(b.stats.sprite_sheet, kind, phase)` dans `battle_scene.gd` : les planches et les `.tres` sont intacts.
+- Planches en réserve : Aren utilise la première version SpriteCook, retenue par Yoh (`assets/hero_aren_spritecook_v1.png`, type `hero_sc1` : 48 x 64, pieds en (24, 61)), dont les 7 animations sont des déplacements et des teintes. La version Pixelwright articulée (`assets/hero_aren_pixelwright.png`, type `hero_pw`) et le sprite SpriteCook natif 48 x 64 (`assets/hero_aren_spritecook.png`, type `hero_tall`) restent dans le dépôt : changer `sheet_kind` et `sprite_sheet` dans `data/aren.tres` pour les essayer.
