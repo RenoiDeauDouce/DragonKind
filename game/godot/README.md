@@ -71,4 +71,4 @@ xvfb-run godot --path game/godot --rendering-driver opengl3 -s res://tests/captu
 
 ## Limites connues
 
-- Aren utilise le sprite généré avec SpriteCook (`assets/hero_aren_spritecook.png`, identifiants dans `assets/spritecook-assets.json`) : une seule image fixe de 48 x 64 générée à la taille exacte (Pixel Engine), dont les 7 animations sont des déplacements et des teintes. De vraies animations dessinées restent à faire. Lyse, Kip et les slimes gardent les planches dessinées en code.
+- Aren utilise la planche dessinée dans Pixelwright (`assets/hero_aren_pixelwright.png`, type `hero_pw` de `battler_view.gd`) : un personnage articulé (tête, torse, jambes, bâton, queue, aura, traînée, décharge de chi) en vue 3/4 dos, cases de 72 x 72, pieds en (36, 70), 7 animations posées dans Pixelwright (attente, attaque, magie, garde, blessure, K.-O., victoire) puis ramenées à 20 images par seconde. L'ancien sprite SpriteCook (`assets/hero_aren_spritecook.png`) reste dans le dépôt. Lyse, Kip et les slimes gardent les planches dessinées en code, plus petites qu'Aren : à redessiner à la même échelle.
