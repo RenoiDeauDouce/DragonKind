@@ -1,8 +1,8 @@
-/* Slime bleu de combat, style SNES 16 bits, vue 3/4 dos.
+/* Slime bleu de combat, style SNES 16 bits, en vue 3/4 dos (par défaut) ou 3/4 face (view = 'front').
  * Tout le pixel art est calculé par ce fichier : aucune image source.
  * API : SLIME.PALETTE (32 couleurs), SLIME.ANIMS (7 animations de 9 images),
- *       SLIME.render(anim, i) -> { w, h, data } (index de palette, 255 = transparent),
- *       SLIME.toImageData(frame), SLIME.drawFrame(ctx, anim, i, x, y, scale),
+ *       SLIME.render(anim, i, view) -> { w, h, data } (index de palette, 255 = transparent),
+ *       SLIME.toImageData(frame), SLIME.drawFrame(ctx, anim, i, x, y, scale, view),
  *       SLIME.buildSheet() -> canvas de la planche complète (9 colonnes x 7 lignes).
  * Fonctionne dans le navigateur (window.SLIME) et sous Node (module.exports). */
 (function (root) {
@@ -81,8 +81,10 @@
   function rng(seed) { let s = (seed * 16807 + 12345) % 2147483647 || 1; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
   const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 
-  function render(anim, i) {
+  function render(anim, i, view) {
     const d = Object.assign({}, D, ANIMS[anim].frames[i]);
+    const front = view === 'front'; // vue de face 3/4, regard vers le bas-droite (ennemi en combat)
+    if (front && !d.face && !d.empty) d.face = 'calm';
     d.h *= 1.2; d.wl *= 0.95; d.wr *= 0.95; // proportions globales du sprite
     const N = FW * FH, M = new Uint8Array(N), out = new Uint8Array(N).fill(T);
     const at = (x, y) => (x < 0 || y < 0 || x >= FW || y >= FH ? 0 : M[y * FW + x]);
@@ -155,13 +157,16 @@
         if (d.dim) l = l - 2 * d.dim;
         out[k] = l >= 10 && !d.dim ? WHITE : RAMP[clamp(l, 0, 9)];
       }
-      // Visage (garde et blessure seulement).
+      // Visage : garde et blessure en vue de dos ; toujours visible en vue de face, décalé vers la droite (3/4).
       if (d.face) {
-        const ex = Math.round((bx0 + bx1) / 2 + d.lean * 0.4), ey = Math.round(by0 + bh * 0.5);
+        const ex = Math.round((bx0 + bx1) / 2 + d.lean * 0.4 + (front ? bw * 0.12 : 0)), ey = Math.round(by0 + bh * (front ? 0.52 : 0.5));
         const px = (x, y, c) => { if (at(x, y)) out[y * FW + x] = c; };
         for (const s of [-1, 1]) {
-          const x0 = ex + s * 4 - (s < 0 ? 1 : 0);
-          if (d.face === 'angry') {
+          const x0 = ex + s * (front ? (s < 0 ? 3 : 4) : 4) - (s < 0 ? 1 : 0); // en 3/4, l'œil gauche se rapproche du centre
+          if (d.face === 'calm') {
+            for (let j = -1; j <= 1; j++) { px(x0, ey + j, OUTLINE); px(x0 + 1, ey + j, OUTLINE); }
+            px(x0, ey - 1, WHITE);
+          } else if (d.face === 'angry') {
             px(x0, ey, OUTLINE); px(x0 + 1, ey, OUTLINE); px(x0, ey + 1, OUTLINE); px(x0 + 1, ey + 1, OUTLINE);
             px(s < 0 ? x0 : x0 + 1, ey, 9);
             px(s < 0 ? x0 - 1 : x0 + 2, ey - 2, OUTLINE); px(x0, ey - 1, OUTLINE); px(x0 + 1, ey - 1, OUTLINE);
@@ -172,7 +177,8 @@
             px(x0 - 1, ey, OUTLINE); px(x0, ey, OUTLINE); px(x0 + 1, ey, OUTLINE);
           }
         }
-        if (d.face !== 'angry') { px(ex - 1, ey + 3, OUTLINE); px(ex, ey + 2, OUTLINE); px(ex + 1, ey + 3, OUTLINE); }
+        if (d.face === 'calm') { px(ex, ey + 3, 2); px(ex + 1, ey + 3, 2); }
+        else if (d.face !== 'angry') { px(ex - 1, ey + 3, OUTLINE); px(ex, ey + 2, OUTLINE); px(ex + 1, ey + 3, OUTLINE); }
       }
       // Ombre au sol, puis contour extérieur.
       const sw = (bx1 - bx0) / 2 + 2, sc = (bx0 + bx1 + 1) / 2;
@@ -217,15 +223,15 @@
     return id;
   }
   const cache = {};
-  function frameCanvas(anim, i) {
-    const key = anim + i; if (cache[key]) return cache[key];
+  function frameCanvas(anim, i, view) {
+    const key = anim + i + (view || 'back'); if (cache[key]) return cache[key];
     const c = document.createElement('canvas'); c.width = FW; c.height = FH;
-    c.getContext('2d').putImageData(toImageData(render(anim, i)), 0, 0);
+    c.getContext('2d').putImageData(toImageData(render(anim, i, view)), 0, 0);
     return (cache[key] = c);
   }
-  function drawFrame(ctx, anim, i, x, y, scale) {
+  function drawFrame(ctx, anim, i, x, y, scale, view) {
     ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(frameCanvas(anim, i), x, y, FW * (scale || 1), FH * (scale || 1));
+    ctx.drawImage(frameCanvas(anim, i, view), x, y, FW * (scale || 1), FH * (scale || 1));
   }
   function buildSheet() {
     const c = document.createElement('canvas'); c.width = FW * 9; c.height = FH * ORDER.length;

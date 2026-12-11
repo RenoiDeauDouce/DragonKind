@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_stats.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hero_lyse.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portrait_lyse.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+id = &"lyse"
+display_name = "LYSE"
+side = 0
+slot = "H3"
+cell = Vector2i(7, 3)
+max_hp = 110
+max_mp = 60
+attack = 11
+defense = 7
+magic = 17
+agility = 14
+spells = PackedStringArray("eau", "vent")
+items = 1
+sprite_sheet = ExtResource("2")
+portrait = ExtResource("3")
