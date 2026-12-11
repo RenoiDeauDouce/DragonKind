@@ -2,80 +2,80 @@
   "layer": 6,
   "title": "Économie et commerce",
   "status": "validated",
-  "development_level": "Économie marchande préindustrielle, avec un îlot industriel sur le Haut-Sel (rail, fonderies). Inégalités fortes. Le protectionnisme par péage est la norme.",
+  "development_level": "Économie marchande préindustrielle, avec un îlot industriel sur Kessar (rail, fonderies). Inégalités fortes. Le protectionnisme par péage est la norme.",
   "currencies": [
     {
       "name": "Écu",
-      "issuer": "l'Ambre",
-      "material": "Argent, extrait presque entièrement du Haut-Sel",
+      "issuer": "la République de Deux-Rives",
+      "material": "Argent, extrait presque entièrement de Kessar",
       "subdivision": "1 écu = 20 sous",
       "acceptance": "Partout dans le monde connu ; monnaie de référence.",
-      "notes": "Kessar tient la source du métal de la monnaie d'autrui.",
+      "notes": "Le Comptoir tient la source du métal de la monnaie d'autrui.",
       "game_role": "Seule monnaie jouable."
     },
     {
       "name": "Bon du rail",
-      "issuer": "Kessar",
+      "issuer": "Le Comptoir",
       "material": "Papier imprimé",
-      "acceptance": "Valeur pleine dans les magasins de Kessar seulement ; décote de 30 à 50 % ailleurs.",
+      "acceptance": "Valeur pleine dans les magasins du Comptoir seulement ; décote de 30 à 50 % ailleurs.",
       "notes": "Les salaires du plateau sont payés en bons. Contrefaçon active.",
       "game_role": "Élément de récit seulement : explique la dépendance et la colère des mineurs. Ce n'est pas une monnaie jouable ; l'écu est la seule monnaie des systèmes de jeu."
     },
     {
       "name": "Perle",
       "issuer": "Aucun ; pêchée aux Dormantes",
-      "acceptance": "Grosse monnaie aux Estrans et au Sillage ; une perle ronde vaut 5 à 40 écus."
+      "acceptance": "Grosse monnaie à Hyldre et au Sillage ; une perle ronde vaut 5 à 40 écus."
     },
     {
       "name": "Brique de sel",
       "issuer": "Aucun",
-      "acceptance": "Mille Piliers et Haut-Sel rural ; une brique vaut environ 2 sous."
+      "acceptance": "Setar et Kessar rural ; une brique vaut environ 2 sous."
     },
     {
       "name": "Troc et comptes de mémoire",
       "issuer": "Aucun",
-      "acceptance": "Givrefeu ; les dettes sont récitées au Dit."
+      "acceptance": "Volnar ; les dettes sont récitées au Parlement."
     }
   ],
   "labor_anchors": [
     {
-      "region": "Haut-Sel (villes minières)",
+      "region": "Kessar (villes minières)",
       "currency": "bons du rail",
       "daily_common_wage": "8 sous en bons",
       "purchasing_power_notes": "Tout coûte le double ; pouvoir d'achat réel proche de 4 sous. Loyer et eau retenus sur la paie."
     },
     {
-      "region": "Estrans",
+      "region": "les Hauts-Fonds",
       "currency": "écu",
       "daily_common_wage": "5 sous",
       "purchasing_power_notes": "Vie chère : bois, grain et eau douce importés."
     },
     {
-      "region": "Rive d'Ambre",
+      "region": "Val d'Ambre",
       "currency": "écu",
       "daily_common_wage": "4 sous",
       "purchasing_power_notes": "Référence. Un repas simple : un demi-sou. Une nuit d'auberge : 1 sou. Une épée ordinaire : 3 écus. Un cheval de selle : 15 écus."
     },
     {
-      "region": "Sept Miroirs",
+      "region": "Mormarais",
       "currency": "écu",
       "daily_common_wage": "3 sous",
       "purchasing_power_notes": "Nourriture très bon marché."
     },
     {
-      "region": "Rive Haute",
+      "region": "Hautes-Vallées",
       "currency": "écu, redevances en nature",
       "daily_common_wage": "2 sous, nourri et logé",
       "purchasing_power_notes": "Peu de numéraire en circulation."
     },
     {
-      "region": "Mille Piliers",
+      "region": "Setar",
       "currency": "briques de sel, riz",
       "daily_common_wage": "Équivalent de 2 sous",
       "purchasing_power_notes": "Le sel et le fer y valent le double."
     },
     {
-      "region": "Givrefeu",
+      "region": "Volnar",
       "currency": "troc",
       "daily_common_wage": "Équivalent de 3 sous en poisson et laine",
       "purchasing_power_notes": "Le grain et le bois y valent le triple en hiver."
@@ -96,26 +96,26 @@
         "mer Fendue",
         "les Dents",
         "la Gorge",
-        "Veines des Estrans",
+        "Veines de Hyldre",
         "Basse-Sourde",
         "basse Sourde",
         "pied de la Descente des Nuées",
         "Hauteporte",
-        "rail jusqu'à Souffleterre"
+        "rail jusqu'à Gouffre-Blanc"
       ],
       "goods": "Grain, farine, bière",
       "tolls": [
-        "Seuil (Ambre)",
+        "Seuil (Val d'Ambre)",
         "Dents (Estoc)",
-        "Gorge et Veines (Sondeurs)",
-        "Descente (clans en bas, Kessar en haut)"
+        "Gorge et Veines (Guilde des Courants)",
+        "Descente (clans en bas, le Comptoir en haut)"
       ],
       "stakes": "Nourrit le plateau. Variante lente et limitée : par les Marches de l'Ambre et le fleuve jusqu'à Miellane."
     },
     {
       "name": "Route rouge",
       "path": [
-        "Souffleterre",
+        "Gouffre-Blanc",
         "Brèche aux Salines",
         "Port-Salin",
         "océan par le sud d'Ostrane",
@@ -124,9 +124,9 @@
       ],
       "goods": "Pierre rouge, cuivre, étain, argent, sel gemme",
       "tolls": [
-        "Gorge (Sondeurs)"
+        "Gorge (Guilde des Courants)"
       ],
-      "stakes": "Proie favorite de la la Bordée."
+      "stakes": "Proie favorite de la Bordée."
     },
     {
       "name": "Route du fer",
@@ -140,15 +140,15 @@
       "tolls": [
         "Seuil"
       ],
-      "stakes": "Les Maisons vendent à Kessar le fer de son rail."
+      "stakes": "Les Maisons vendent au Comptoir le fer de son rail."
     },
     {
       "name": "Route du bois",
       "path": [
-        "gouffres des Mille Piliers",
+        "gouffres de Setar",
         "câbles et flottage",
         "Basse-Sourde",
-        "chantiers des Estrans et de Chenaie"
+        "chantiers de Hyldre et de Chenaie"
       ],
       "goods": "Bois durs, ébène-fer",
       "tolls": [
@@ -160,17 +160,34 @@
       "name": "Route du nord",
       "path": [
         "Suie-Havre",
-        "côte nord de Deux-Rives ou nord des Estrans à marée haute",
+        "Haut-Fond du Nord à pleine mer sur fonds plats, après transbordement ; sinon tour de Velmane par le sud",
         "Miellane"
       ],
       "goods": "Huile, soufre, obsidienne, fourrures contre grain et bois",
       "tolls": [],
       "stakes": "Fermée aux ports du nord six mois par an."
+    },
+    {
+      "name": "Route bleue",
+      "path": [
+        "sommets de Setar",
+        "câbles et portage",
+        "Basse-Sourde",
+        "delta",
+        "Hauts-Fonds",
+        "Gouffre-Blanc par la Descente"
+      ],
+      "goods": "Pierre bleue",
+      "tolls": [
+        "Descente des Nuées",
+        "delta"
+      ],
+      "stakes": "Officiellement monopole du Comptoir. La moitié passe en réalité par la Guilde des Courants, à deux fois le prix."
     }
   ],
   "exports_imports": [
     {
-      "entity": "kessar",
+      "entity": "comptoir",
       "exports": [
         "pierre rouge",
         "métaux et argent",
@@ -183,33 +200,21 @@
       ]
     },
     {
-      "entity": "ambre",
+      "entity": "triumvirat",
       "exports": [
-        "grain de la rive ouest",
-        "navires et fret",
-        "vin et huile"
+        "grain du Mormarais",
+        "navires et fret du Val d'Ambre",
+        "fer et chevaux des Hautes-Vallées"
       ],
       "imports": [
         "pierre rouge",
-        "métaux",
+        "métaux et argent",
         "bois de marine"
-      ]
-    },
-    {
-      "entity": "trois_lames",
-      "exports": [
-        "fer et armes",
-        "chevaux",
-        "grain de la rive est"
       ],
-      "imports": [
-        "argent",
-        "sel",
-        "étoffes"
-      ]
+      "note": "Une fédération exporte ce que chaque délégation produit, et importe ce qu'aucune n'a."
     },
     {
-      "entity": "cordee",
+      "entity": "perchoir",
       "exports": [
         "bois",
         "épices et thé",
@@ -222,7 +227,7 @@
       ]
     },
     {
-      "entity": "sondeurs",
+      "entity": "guilde_courants",
       "exports": [
         "pilotage et péages",
         "sel marin",
@@ -235,7 +240,7 @@
       ]
     },
     {
-      "entity": "fermes_franches",
+      "entity": "parlement",
       "exports": [
         "huile de baleine",
         "soufre et obsidienne",
@@ -264,11 +269,11 @@
   "organizations": [
     {
       "name": "Les Douze Parts",
-      "power": "Capital de Kessar."
+      "power": "Voix au conseil du Comptoir. L'argent, lui, est dans les Obligations de Pierre."
     },
     {
       "name": "Banc des Changeurs",
-      "power": "Banque et crédit de l'Ambre ; relais de Kessar."
+      "power": "Banque et crédit de la République de Deux-Rives ; relais du Comptoir."
     },
     {
       "name": "Familles de pilotes",
@@ -279,50 +284,52 @@
       "power": "Mineurs et cheminots ; caisses de secours, capacité de grève."
     },
     {
-      "name": "Loueurs de Mues",
-      "power": "Trafiquants d'Eyrins prospecteurs ; légaux sur le plateau, clandestins ailleurs."
+      "name": "Courtiers de nichée",
+      "power": "Placent les prospecteurs eyrins auprès des concessions et gardent la moitié de leur paie au passage. Parfaitement légaux sur le plateau, mal vus partout ailleurs."
     },
     {
       "name": "Tailleurs de vif",
       "power": "Détaillants de pierre vive présents dans chaque bourg ; premiers témoins de la hausse des prix."
+    },
+    {
+      "name": "Grimpeurs setariens",
+      "power": "Quelques milliers d'ouvriers-acrobates loués au Comptoir pour les fronts de taille en paroi verticale que nul autre n'atteint. Logés à part sur le Plateau, ils rentrent au pays tous les deux ans et rapportent ce qu'ils ont vu."
     }
   ],
-  "banking": "Lettres de change et prêts à intérêt chez les Changeurs d'Ambre. Kessar prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
+  "banking": "Lettres de change et prêts à intérêt chez les Changeurs du Val d'Ambre. Le Comptoir prête aux États. Ailleurs : crédit de boutique et dettes de parole.",
   "taxation": [
     {
-      "entity": "kessar",
+      "entity": "comptoir",
       "method": "Retenue sur salaire, loyer, eau ; monopole des magasins."
     },
     {
-      "entity": "ambre",
-      "method": "Douanes, droit de timbre sur les contrats, dîme du grain des Lacustres."
-    },
-    {
-      "entity": "trois_lames",
-      "method": "Redevances en nature, corvées, levée d'hommes ; péage des Dents."
-    },
-    {
-      "entity": "cordee",
+      "entity": "perchoir",
       "method": "Droit de pont et de câble, perçu par chaque clan."
     },
     {
-      "entity": "sondeurs",
+      "entity": "guilde_courants",
       "method": "Péage au tonnage et pilotage obligatoire."
+    },
+    {
+      "entity": "triumvirat",
+      "method": "Aucun impôt fédéral. Chaque délégation verse une part annuelle votée au Triumvirat, et chacune la verse dans sa propre monnaie de pouvoir."
     }
   ],
   "economic_classes": "Actionnaires et changeurs au sommet ; armateurs, maîtres de forge, chefs de clan et maîtres pilotes ensuite ; paysans propriétaires des lacs au milieu ; mineurs endettés, journaliers et matelots en bas ; Eyrins et Susurs hors de l'échelle.",
   "black_markets": [
     "Pierre vive volée ou extraite sans concession, vendue sous le prix",
-    "Location et vente d'Eyrins prospecteurs hors du plateau",
+    "Contrats de prospection passés directement avec une nichée, sans courtier et sans retenue",
     "Œufs et jeunes vouivres",
     "Copies des cartes des Veines",
     "Faux bons du rail",
-    "Armes à feu hors des arsenaux autorisés"
+    "Armes à feu hors des arsenaux autorisés",
+    "Pierre bleue setarienne vendue hors registre du Comptoir"
   ],
   "crises_in_progress": [
     {
-      "name": "Dette ambrine",
-      "description": "Les intérêts absorbent un quart des recettes de l'Ambre ; Kessar peut exiger des gages."
+      "name": "La dette fédérale",
+      "description": "Contractée auprès du Comptoir par le seul Val d'Ambre, au nom des trois. Les intérêts absorbent un quart des recettes fédérales. Les Hautes-Vallées et le Mormarais soutiennent qu'ils n'ont jamais voté ces termes ; le Val d'Ambre répond qu'ils ont voté la part qui les paie.",
+      "the_other_side": "Vu du Val d'Ambre : il paie, il est rançonné par un allié, et son capital est adossé à un gisement qui meurt. Il n'étrangle pas la fédération, il se noie avec elle et tente de la tirer au sec par le rail."
     },
     {
       "name": "Hausse de la pierre rouge",
@@ -334,15 +341,60 @@
     },
     {
       "name": "La Voie Neuve",
-      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée de Kessar."
+      "description": "Le rail court-circuiterait les Dents, ruinerait la maison Estoc et mettrait le grain des lacs à portée du Comptoir."
+    },
+    {
+      "name": "Les péages intérieurs",
+      "description": "Les Dents, tenues par Estoc, taxent les navires ambrins. La Voie Neuve les contournerait par la terre : c'est la vraie raison pour laquelle Estoc combat le rail, et personne ne le dit en séance."
+    },
+    {
+      "name": "Le taux du fer",
+      "description": "Les juristes ambrins fixent seuls le prix auquel ils rachètent le fer des Hautes-Vallées pour servir la dette fédérale. Les Trois Maisons parlent de vol ; chaque séance s'y enlise."
     }
   ],
   "vulnerabilities": [
-    "Kessar : mono-ressource à durée limitée, grain importé",
-    "Ambre : dette, bois",
-    "Trois Lames : numéraire",
-    "Sondeurs : pêche en déclin, secret unique",
-    "Cordée : fer et sel importés",
-    "Givrefeu : grain d'hiver"
-  ]
+    "Le Comptoir : mono-ressource à durée limitée, grain importé",
+    "Val d'Ambre : dette en écus, bois",
+    "Hautes-Vallées : numéraire",
+    "Guilde des Courants : pêche en déclin, secret unique",
+    "Setar : fer et sel importés",
+    "Volnar : grain d'hiver"
+  ],
+  "federal_finance": {
+    "name": "La part",
+    "name_en": "the share",
+    "principle": "Le Triumvirat ne lève pas d'impôt. Il vote chaque année la part que doit chaque délégation, et chacune s'acquitte dans ce qu'elle possède.",
+    "shares": [
+      {
+        "delegation": "Val d'Ambre",
+        "pays_in": "Écus. Douanes, droit de timbre sur les contrats, part des armateurs.",
+        "grievance": "Verse les trois quarts du numéraire et n'a qu'une voix sur trois."
+      },
+      {
+        "delegation": "Mormarais",
+        "pays_in": "Grain, batellerie, entretien des digues.",
+        "grievance": "Nourrit la fédération et ne pèse qu'au moment des votes serrés."
+      },
+      {
+        "delegation": "Hautes-Vallées",
+        "pays_in": "Hommes et chevaux. Fer livré aux arsenaux.",
+        "grievance": "Paie en vies et trouve que cela vaut plus que de l'argent."
+      }
+    ],
+    "the_flaw": "La dette fédérale est libellée en écus. Seul le Val d'Ambre peut la servir, donc seul le Val d'Ambre négocie avec le Comptoir, au nom des trois. Les deux autres délégations découvrent les termes après signature.",
+    "internal_tolls": "Le pacte n'a jamais aboli les péages intérieurs. La maison Estoc perçoit donc les Dents sur les navires du Val d'Ambre, qui siège au même conseil qu'elle. C'est légal, et c'est la plaie la plus citée dans les séances.",
+    "conversion": {
+      "mechanism": "Les délégations qui paient en nature ne peuvent pas servir une dette libellée en écus. Les Bancs du Val d'Ambre rachètent donc le fer brut des Hautes-Vallées et le grain du Mormarais, puis versent les écus au Comptoir pour le compte des trois.",
+      "the_rate": "Le taux de rachat est fixé chaque année par les juristes ambrins, au motif qu'eux seuls connaissent les cours de la mer.",
+      "the_grievance": "Les Hautes-Vallées accusent le Val d'Ambre de sous-évaluer leur fer d'un bon tiers, donc de gonfler mécaniquement ce qu'elles doivent. Le Val d'Ambre répond que le fer brut ne vaut rien sans les navires qui l'emportent. La querelle revient à chaque séance et n'a jamais été tranchée, parce que la trancher exigerait deux voix sur trois.",
+      "who_profits": "À chaque conversion, les Bancs prélèvent une commission de courtage. Plus la dette dure, plus elle rapporte à celui qui la sert."
+    },
+    "the_grain_exemption": {
+      "name": "L'exemption des barges",
+      "rule": "Les barges à grain du Mormarais passent les Dents sans péage. Estoc ne les prend jamais en mer.",
+      "why": "Sans quoi la course d'Estoc étranglerait le commerce fluvial des Roseliens autant que celui des armateurs ambrins.",
+      "effect": "L'alliance objective des seigneurs de guerre des Hautes-Vallées et des paysans-bateliers du Mormarais contre les banquiers du Val d'Ambre ne tient pas à un calcul politique : elle tient à une exemption qui vaut, chaque année, davantage que la part du Mormarais.",
+      "status": "Jamais écrite. Jamais niée. Les armateurs ambrins la soupçonnent et n'ont aucune preuve."
+    }
+  }
 }

@@ -1,12 +1,12 @@
 {
   "title": "Audit de cohérence entre couches",
   "date": "2026-11-29",
-  "status": "Aucun point critique ouvert.",
+  "status": "Troisième passe du 2026-12-10 : l'audit scripté des couches 1 à 8 passe ; sept questions restent ouvertes pour l'auteur (third_pass.open_questions).",
   "checks_passed": [
-    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (Kessar 1,3 %, Ambre 0,6 %, Trois Lames 0,7 %, Sondeurs 0,3 %). Cordée et Fermes Franches n'ont que des milices de défense.",
-    "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Deux-Rives concordent entre les couches 3 et 4.",
+    "Armées et population : toutes les forces permanentes restent sous 2 % de la population (le Comptoir 1,3 %, Ambre 0,6 %, Trois Maisons 0,7 %, Guilde des Courants 0,3 %). Setar et Dit de Volnar n'ont que des milices de défense.",
+    "Population : les peuples totalisent 32 millions, plus 0,45 million d'Eyrins et de Susurs ; les sous-totaux de Velmane concordent entre les couches 3 et 4.",
     "Ressources et commerce : chaque exportation correspond à une ressource de la couche 2, chaque importation à un manque.",
-    "Ressources et armées : fer des Trois Lames, chevaux de la Rive Haute, bois de marine de l'Ambre, vouivres des Perchés.",
+    "Ressources et armées : fer des Trois Maisons, chevaux de la Rive Haute, bois de marine de la République de Deux-Rives, vouivres des Setariens.",
     "Routes : le grain, la pierre rouge, le fer et le bois suivent des voies praticables décrites en couche 1.",
     "Chronologie : toutes les dates relatives des couches 3 à 7 concordent avec les années de la couche 10 (1202, 1207, 1222, 1227, 1232, 1235, 1240, 1242, 1245).",
     "Âges des personnages : Grail né en 1228, l'année de la Galerie Neuf ; Maud a connu Ilsa ; Tavi avait 45 ans au Sabordage ; les héritières ont passé l'Épreuve à 18 ans.",
@@ -25,18 +25,18 @@
     },
     {
       "severity": "critique",
-      "issue": "Kessar a besoin de pierre rouge, mais les dragons vivants de Givrefeu sont des Séracs, qui produisent de la pierre blanche.",
+      "issue": "Le Comptoir a besoin de pierre rouge, mais les dragons vivants de Volnar sont des Vasks, qui produisent de la pierre blanche.",
       "layers": [
         2,
         4,
         9,
         11
       ],
-      "fix": "Sous la calotte dorment les terres mortes d'un très ancien Téphra, le plus grand gisement rouge intact ; pour l'atteindre, il faut percer la glace que tient un Sérac vivant. Le dilemme du chapitre Eaux Captives en sort renforcé."
+      "fix": "Sous la calotte dorment les terres mortes d'un très ancien Kuln, le plus grand gisement rouge intact ; pour l'atteindre, il faut percer la glace que tient un Vask vivant. Le dilemme du chapitre Eaux Captives en sort renforcé."
     },
     {
       "severity": "important",
-      "issue": "La route du nord entrait dans les Estrans par un côté que la couche 1 ne décrivait pas.",
+      "issue": "La route du nord entrait dans Hyldre par un côté que la couche 1 ne décrivait pas.",
       "layers": [
         1,
         6
@@ -68,11 +68,11 @@
       "layers": [
         9
       ],
-      "fix": "Le second Téphra et le second Sérac donnent la pleine maîtrise du registre."
+      "fix": "Le second Kuln et le second Vask donnent la pleine maîtrise du registre."
     },
     {
       "severity": "mineur",
-      "issue": "La pierre noire du fond de la mer Fendue supposait un Hadal de plus.",
+      "issue": "La pierre noire du fond de la mer Fendue supposait un Alve de plus.",
       "layers": [
         2
       ],
@@ -108,18 +108,385 @@
     "structural_result": "Aucune référence cassée : factions, personnages, dragons, chapitres et parties concordent.",
     "score": "8 sur 10 avant corrections (note de l'auteur de l'audit sur son propre travail).",
     "fixed": [
-      "Durée de la soumission du Haut-Sel : vingt-cinq ans et non vingt.",
-      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Marégens sont ceux qui sont restés.",
+      "Durée de la soumission de Kessar : vingt-cinq ans et non vingt.",
+      "Origine des peuples : les cinq peuples humains descendent des survivants de la plaine ; les Hyldres sont ceux qui sont restés.",
       "Langues : trois branches d'un même parler ancien, et non trois familles.",
       "Eyrins : le pacte a duré des millénaires, ce qui rend leur transformation plausible.",
       "Usages du soufre et des nitrates définis ; aucune poudre noire dans ce monde.",
       "Neuf renvois périmés remplacés par des renvois aux fichiers concernés.",
-      "Formulation des visées de Kessar sur Givrefeu alignée sur le gisement rouge sous la glace."
+      "Formulation des visées du Comptoir sur Volnar alignée sur le gisement rouge sous la glace."
     ],
     "still_open": [
-      "Le détail des sept quêtes de dragon reste à écrire.",
-      "La correction sur la pierre rouge de Givrefeu reste à confirmer par l'auteur.",
+      "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",
       "Le risque de proximité avec la boucle des Zelda N64 se jouera à la conception des niveaux."
+    ]
+  },
+  "tone_pass": {
+    "date": "2026-11-29",
+    "decision": "L'auteur a choisi le ton de ses références visuelles : plus léger. Les enjeux et la trame sont conservés ; c'est le registre qui change.",
+    "principle": "On remplace la cruauté par l'injustice ordinaire, et la mort par la ruine. Les factions restent dangereuses, les lois restent perfides, personne ne devient gentil.",
+    "changes": [
+      {
+        "layer": 3,
+        "was": "Eyrins enrôlés de force, vendus et loués",
+        "now": "Eyrins embauchés, payés le tiers d'un humain, roulés sur des contrats qu'ils ne savent pas lire, et qui le rendent bien"
+      },
+      {
+        "layer": 5,
+        "was": "Règle des Mues : tout Eyrin trouvé sur une concession lui appartient",
+        "now": "Un Eyrin ne peut être embauché que par le concessionnaire où sa nichée est recensée : une entrave à la concurrence présentée comme une protection"
+      },
+      {
+        "layer": 5,
+        "was": "Peine volnee : la mise hors la loi",
+        "now": "Le retrait du Dit : le Diseur cesse de vous nommer, donc vos droits et vos dettes ne sont plus dits. On ne vous chasse pas, on vous oublie à voix haute."
+      },
+      {
+        "layer": 6,
+        "was": "Loueurs de Mues, trafiquants d'Eyrins",
+        "now": "Courtiers de nichée, qui gardent la moitié de la paie"
+      },
+      {
+        "layer": "2, 4, 11, 14",
+        "was": "Famine et disette",
+        "now": "Pénurie : pain sec, chômage, prix doublés, galeries fermées. Personne ne meurt de faim."
+      },
+      {
+        "layer": "1, 8, 11",
+        "was": "La Lâchée emporte une vallée",
+        "now": "On l'entend venir et l'on a le temps de monter : elle emporte granges, ponts et bêtes, et il faut dix ans pour s'en remettre"
+      },
+      {
+        "layer": 12,
+        "was": "Corvin Halde ment froidement au nom du bien commun",
+        "now": "Il a arrondi un chiffre il y a six ans et ment depuis par incapacité à revenir en arrière"
+      },
+      {
+        "layer": 12,
+        "was": "Silas Orme dépouille les illettrés",
+        "now": "Il reste perfide, mais signe trop de contrats pour se rappeler ce qu'il a mis dans chacun : c'est ainsi qu'il se fait prendre"
+      },
+      {
+        "layer": 12,
+        "was": "Rikk porte un collier de fer au numéro de concession",
+        "now": "Plaque de cuivre au numéro de contrat, qu'il fait tourner quand il s'ennuie ; sous contrat de sept ans qu'il n'a pas lu"
+      },
+      {
+        "layer": 12,
+        "was": "Grail redoute le débordement",
+        "now": "Il le redoute toujours, et il en plaisante d'autant plus qu'il y pense tout le temps"
+      }
+    ],
+    "unchanged": [
+      "La trame principale et ses cinq révélations",
+      "Les six chapitres et leurs enjeux",
+      "Les profils réactifs et les points de rupture",
+      "Les secrets de la couche 13",
+      "La Dernière Marée, qui reste une catastrophe"
+    ],
+    "cascade_checked": [
+      "1 vers 2 et 11",
+      "3 vers 4, 5 et 8",
+      "5 vers 6",
+      "11 vers 12",
+      "12 vers 13 et 14"
+    ],
+    "later_decisions": [
+      {
+        "date": "2026-11-30",
+        "decision": "Gens-animaux à la manière de Final Fantasy IX : présents, sans explication et sans nom collectif.",
+        "cascade": "Couche 3 (ajout), carte des savoirs (une règle de non-savoir). Aucune autre couche touchée : ils n'ont ni territoire, ni faction, ni place dans ce qu'on doit."
+      },
+      {
+        "date": "2026-11-30",
+        "decision": "Caméra inspirée de Breath of Fire IV.",
+        "cascade": "Annule l'incohérence que j'avais signalée sur Setar : la rotation par quarts de tour résout l'occultation. La couche 1 reste inchangée. Deux risques de conception sont consignés dans art-direction-3d.md : imprécision des quarts de tour en espace serré, et désorientation en ville."
+      },
+      {
+        "date": "2026-11-30",
+        "decision": "Combat à l'arrêt, au tour par tour, sur le terrain.",
+        "cascade": "Refonte de l'étreinte dans 14-dragon-quests.json, révision de la liste d'animations dans grail-model-sheet.md, nouveau fichier combat-system.md. Écart assumé par rapport au brief d'origine, qui demandait l'action avant tout : l'action passe dans l'exploration et les énigmes."
+      },
+      {
+        "date": "2026-11-30",
+        "decision": "Adversaires visibles sur le terrain, et points d'éclat communs à l'équipe.",
+        "cascade": "combat-system.md seulement."
+      },
+      {
+        "date": "2026-11-30",
+        "decision": "Les sept quêtes de dragon sont validées.",
+        "cascade": "Aucune : elles étaient déjà cohérentes avec les couches 11, 12 et 13, et leur étreinte a été mise à jour avant validation."
+      }
+    ]
+  },
+  "player_visibility_test": {
+    "added": "2026-12-01",
+    "rule": "Tout mécanisme ajouté à une couche doit répondre à une question : qu'est-ce que le joueur en voit ?",
+    "why": "Grail est un tailleur de vif de dix-neuf ans, vu de loin en caméra isométrique, dans des dialogues courts. Un monde enrichi dans une dimension que le jeu ne montre pas est du travail perdu, et pour une personne seule le temps est la ressource rare.",
+    "three_verdicts": [
+      {
+        "verdict": "visible",
+        "meaning": "Le joueur le rencontre en jeu, sans qu'on le lui explique.",
+        "keep": "Tel quel."
+      },
+      {
+        "verdict": "visible par un détail",
+        "meaning": "Invisible en soi, mais une scène ou un objet le rend perceptible.",
+        "keep": "Garder, en notant la scène qui le montre."
+      },
+      {
+        "verdict": "invisible",
+        "meaning": "Aucune scène possible.",
+        "keep": "Garder seulement si cela rend une faction cohérente quand elle agit ; ne jamais l'étoffer davantage."
+      }
+    ],
+    "worked_examples": [
+      {
+        "mechanism": "Le taux du fer",
+        "verdict": "visible par un détail",
+        "scene": "Une file de charrettes haut-riviennes refoulées à la pesée ambrine, et le charretier qui compte et recompte."
+      },
+      {
+        "mechanism": "Les Obligations de Pierre",
+        "verdict": "visible par un détail",
+        "scene": "L'affichage du Jour du Bilan, et la foule qui lit les colonnes."
+      },
+      {
+        "mechanism": "L'exemption des barges",
+        "verdict": "visible par un détail",
+        "scene": "Une barge à grain qui passe les Dents sans payer, sous les yeux de Grail et d'un armateur qui blêmit."
+      },
+      {
+        "mechanism": "Le courtage des Bancs",
+        "verdict": "invisible",
+        "scene": "Aucune. Conservé pour la cohérence des Bancs, à ne plus développer."
+      },
+      {
+        "mechanism": "Le mandat impératif",
+        "verdict": "visible",
+        "scene": "Le parchemin de créance qui circule entre trois maisons et que nul ne signe : c'est le chapitre Lames de Fond."
+      }
+    ]
+  },
+  "third_pass": {
+    "date": "2026-12-10",
+    "scope": "Couches 1 à 8, plus les renvois de la couche 10 (chronologie) et du lexique (names.json).",
+    "method": "Script rejouable tools/audit_layers.py : noms abandonnés et artefacts des renommages mécaniques, accord du lexique avec les couches, identifiants d'entités, routes et passages, totaux de population, rattachement des peuples aux délégations, usages en double, dates relatives confrontées aux années de la couche 10. Puis relecture croisée de chaque couche.",
+    "result_before": "47 échecs à la première exécution.",
+    "result_after": "0 échec.",
+    "note_on_earlier_passes": "Les deux premières passes datent d'avant les refontes du lexique du 2026-11-30 : les noms qu'elles citent (Trois Maisons comme puissance, Dit de Volnar) sont ceux de l'époque et ne sont pas corrigés ici.",
+    "fixed": [
+      {
+        "category": "noms",
+        "layers": [
+          1,
+          6
+        ],
+        "issue": "Le renommage mécanique avait changé « les Marches de l'Ambre » en « les Marches de la République de Deux-Rives ».",
+        "fix": "Nom d'origine rétabli dans la couche 1 et sur la route du grain."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          1,
+          14
+        ],
+        "issue": "Le renommage de l'espèce Sérac en Vask avait aussi touché le nom commun : « avalanches de vasks ».",
+        "fix": "« séracs » rétabli."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          4,
+          10
+        ],
+        "issue": "Le Comptoir du Sel figurait parmi ses propres factions internes, comme une oligarchie absorbée en 1227 par une compagnie qu'Ilsa Kessar aurait fondée. Or les couches 4 et 10 disent qu'Ilsa a converti le Comptoir lui-même, et 1227 est l'année où les dernières seigneuries se soumettent.",
+        "fix": "La faction devient « les Saliniers », vieilles familles du sel qui tiennent encore plusieurs Parts. L'an du Comptoir part de la première machine (1202), et non d'une fondation. Le lexique ne présente plus le Comptoir comme sa propre institution d'origine."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          4,
+          5,
+          6
+        ],
+        "issue": "Les Douze Parts étaient « héréditaires et invendables » et sans revenu en couche 4, mais vendables et détentrices du capital en couches 5 et 6.",
+        "fix": "Couches 5 et 6 alignées sur la couche 4 : les Parts donnent la voix, les Obligations l'argent. Les Parts d'En-Bas sont décrites comme porteurs d'Obligations, ce que dit déjà la constitution du Comptoir."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          5,
+          6,
+          7
+        ],
+        "issue": "« Ambre », « Trois Maisons » et « Dit de Volnar » restaient employés comme puissances distinctes après leur fusion dans la République de Deux-Rives et le Parlement.",
+        "fix": "Remplacés par le Val d'Ambre, les Hautes-Vallées ou leurs maisons, et le Parlement. Même correction dans les couches 11 et 12."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          5
+        ],
+        "issue": "Deux entrées portaient l'identifiant « triumvirat » avec le même gouvernement, les mêmes règles de délégation et le même mandat impératif.",
+        "fix": "Chaque entrée précise sa portée : la fédération et le Val d'Ambre d'un côté, les maisons des Hautes-Vallées de l'autre ; le doublon fédéral est retiré de la seconde."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          8
+        ],
+        "issue": "Les noms anglais de trois espèces de dragons (Tephra, Nimbus, Serac) et de deux croyances (The Fold, The Choir) dataient d'avant la refonte du lexique.",
+        "fix": "Kuln, Tesk et Vask en anglais comme en français ; The Elder's Keeping et The Song."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          "lexique"
+        ],
+        "issue": "Le lexique donnait aux Hyldres le surnom « les Écumes » et à la branche velmee le nom « rivaine », contre « les Pieds-Mouillés » et « velmee » en couche 3. L'Église s'appelait « de Deux-Rives » en français et « of Miellane » en anglais.",
+        "fix": "Lexique aligné sur la couche 3 et sur le nom français."
+      },
+      {
+        "category": "noms",
+        "layers": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          14
+        ],
+        "issue": "Accords hérités des noms pluriels ou féminins d'avant les renommages : « la le Comptoir », « le Comptoir… elle », « la Guilde des Courants sont », « le Parlement trouvent », « Hyldre et leurs Rocs », « Tout Hyldres ».",
+        "fix": "Accords corrigés."
+      },
+      {
+        "category": "géographie",
+        "layers": [
+          1,
+          6
+        ],
+        "issue": "La route du nord passait par la « côte nord de Velmane », alors que la couche 1 fait du Haut-Fond du Nord le seul accès nord de Hyldre, à pleine mer et sur fonds plats.",
+        "fix": "Tracé aligné sur la couche 1."
+      },
+      {
+        "category": "géographie",
+        "layers": [
+          7
+        ],
+        "issue": "Setar figurait parmi ses propres fortifications, à la place de l'ancienne Pont-Mère.",
+        "fix": "Remplacé par Sept-Aiguilles."
+      },
+      {
+        "category": "peuples",
+        "layers": [
+          3,
+          4
+        ],
+        "issue": "Les régions des sous-groupes velmes (Sept Miroirs, Rive d'Ambre, Rive Haute) ne nommaient pas les pays des délégations (Mormarais, Val d'Ambre, Hautes-Vallées), que la même couche emploie ailleurs.",
+        "fix": "Correspondance ajoutée entre parenthèses ; l'étendue exacte reste une question ouverte."
+      },
+      {
+        "category": "peuples",
+        "layers": [
+          8
+        ],
+        "issue": "Les Volnes saluaient « par un silence », alors que la refonte du 2026-12-01 fait du silence une offense chez eux. Trois usages figuraient en double (la Marche, Rompre à deux, le Premier Soleil). Le village volne sans cave contredisait la cave des signataires.",
+        "fix": "Salut réécrit, doublons retirés, exception des signataires ajoutée."
+      },
+      {
+        "category": "peuples",
+        "layers": [
+          1,
+          5,
+          8
+        ],
+        "issue": "Restes d'avant la passe de ton : « disette de pêche », Eyrins « enrôlés », Eyrins « sans aucun droit » alors que la Règle des Mues les dit libres.",
+        "fix": "Alignés sur la passe de ton."
+      },
+      {
+        "category": "chronologie",
+        "layers": [
+          10
+        ],
+        "issue": "Ilsa Kessar était « ingénieure, ingénieure du Comptoir du Sel », et le Comptoir « portait son nom », ce qui n'est plus vrai depuis que la polité s'appelle le Comptoir du Sel.",
+        "fix": "Rôle et conséquence présente réécrits."
+      }
+    ],
+    "open_questions": [
+      {
+        "topic": "chronologie",
+        "layers": [
+          4,
+          7,
+          10
+        ],
+        "question": "Quand les Hautes-Vallées ont-elles rejoint la République de Deux-Rives ?",
+        "detail": "La couche 4 date la République de 950, contre « les seigneurs de la rive d'en face ». La couche 7 dit que le Coup de filet (1235) n'est une prise interne que « depuis la fédération », et que les lettres de marque d'Estoc datent du temps où les deux rives étaient ennemies. Le pacte fédéral qui fait entrer les trois maisons est donc postérieur à 1235, mais la couche 10 ne le date pas.",
+        "proposal": "Ajouter le pacte fédéral à la couche 10, entre 1235 et 1245, et préciser en couche 4 que 950 est la date de l'alliance des villes, non celle de la fédération à trois."
+      },
+      {
+        "topic": "noms",
+        "layers": [
+          8,
+          10,
+          "lexique"
+        ],
+        "question": "Où siège l'Église : à Deux-Rives ou à Miellane ?",
+        "detail": "L'Église porte le nom de son siège, Deux-Rives, depuis que Deux-Rives a remplacé Miellane comme capitale. Mais Maelle, qui la fonde en 400, est aussi « fondatrice de Miellane », et la couche 10 parle du « schisme de Miellane »."
+      },
+      {
+        "topic": "peuples",
+        "layers": [
+          4,
+          5
+        ],
+        "question": "Quel statut ont les Roseliens qui vivent hors du Mormarais ?",
+        "detail": "La couche 5 dit que les Roseliens de la rive ouest paient l'impôt sans siéger et que ceux de la rive est sont protégés sans être représentés. C'était vrai quand Ambre et les Trois Maisons étaient deux puissances ; depuis, le Mormarais a sa délégation. S'agit-il de Roseliens établis sur les terres ambrines et haut-riviennes, sans voix dans ces délégations, ou d'un reste à supprimer ?"
+      },
+      {
+        "topic": "géographie",
+        "layers": [
+          1,
+          3,
+          4
+        ],
+        "question": "Les pays des délégations ont-ils l'étendue des rives de la couche 1 ?",
+        "detail": "La couche 1 découpe Velmane en Rive d'Ambre, Rive Haute et Sept Miroirs, puis nomme trois régions plus étroites : le Val d'Ambre (« basse vallée de l'Ambre »), les Hautes-Vallées (« vallées d'amont ») et le Mormarais (« cours moyen »). La couche 4 ajoute « la côte de la mer Fendue et les Dents » hors des trois pays, alors qu'Estoc, maison des Hautes-Vallées, tient la côte est et les Dents, et que les Ambrins comptent la côte ouest dans leur population."
+      },
+      {
+        "topic": "géographie",
+        "layers": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "question": "À quoi sert la pierre que Hyldre importe ?",
+        "detail": "Les couches 2, 4 et 6 font de la pierre une importation vitale de Hyldre, alors que la couche 8 dit que les Hyldres ne bâtissent jamais en pierre. Quais, lest, citernes des Rocs ?"
+      },
+      {
+        "topic": "géographie",
+        "layers": [
+          6
+        ],
+        "question": "La route bleue est-elle une route ou deux ?",
+        "detail": "Son tracé descend au delta, passe par les Hauts-Fonds, puis remonte à Gouffre-Blanc par la Descente. Il mêle la route officielle (par la Descente) et la contrebande (par le delta et la Guilde)."
+      },
+      {
+        "topic": "noms",
+        "layers": [
+          4
+        ],
+        "question": "Le nom « les Saliniers » convient-il ?",
+        "detail": "Nom plat proposé pour la faction des vieilles familles du sel, qui portait jusqu'ici le nom du Comptoir lui-même."
+      }
+    ],
+    "still_open_from_earlier": [
+      "La correction sur la pierre rouge de Volnar reste à confirmer par l'auteur.",
+      "Le test de visibilité joueur n'a été appliqué qu'à la couche 8 et aux cinq exemples de la couche 6 ; les mécanismes des couches 1 à 7 n'ont pas encore leur verdict."
     ]
   }
 }
