@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slime bleu de combat</title>
+<meta name="claude:search" content="Visionneuse d'animations d'un slime bleu en pixel art 16 bits façon SNES, entièrement dessiné par du code JavaScript sur un canvas. On choisit parmi sept animations de combat de neuf images (attente, défense, glissade, écrasement, pics, blessure, K.-O.), on les lit image par image et on voit la planche complète et la palette de 32 couleurs. Sprite sheet, ennemi de RPG au tour par tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* VOICE occasion : une scène de combat de RPG 16 bits, calme et nocturne
+   IDEA l'écran de combat d'une console SNES, avec la planche du sprite rangée dessous comme dans un kit de développement
+   PICTURE la scène de combat en pixels nets, le slime au centre sur son cercle de combat
+   COLOUR fond nuit #12152a, panneaux #1e2236, bleus du slime, accent cyan #8fdcfd pour la sélection
+   TYPE Pixelify Sans pour titres et étiquettes, Atkinson Hyperlegible pour le texte
+   LAYOUT laptop : scène large à gauche, sélecteur et commandes à droite ; téléphone : titre, scène, commandes */
+:root{color-scheme:dark;--bg:#12152a;--panel:#1e2236;--line:#2e3552;--ink:#e6ecff;--mute:#a9b2d6;--acc:#8fdcfd;--blue:#3d8cf3}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.pix{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;letter-spacing:0}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0}
+h2{font-size:26px;line-height:1.1;margin:0 0 6px}
+p{margin:0}
+.band{padding:clamp(20px,3.4vw,44px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+header p{color:var(--mute);max-width:60ch}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;padding-top:0}
+.stage{background:#070811;border:1px solid var(--line);border-radius:6px;overflow:hidden;position:relative}
+.stage canvas{image-rendering:pixelated;display:block;width:100%;height:auto;aspect-ratio:144/84}
+.hud{position:absolute;left:10px;top:8px;font:500 15px "Pixelify Sans",monospace;color:var(--acc)}
+.strip{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;margin-top:10px}
+.strip button{padding:0;aspect-ratio:64/56;background:var(--panel);border:1px solid var(--line);border-radius:4px;cursor:pointer;position:relative}
+.strip button canvas{width:100%;height:100%;image-rendering:pixelated;display:block}
+.strip button span{position:absolute;left:4px;top:1px;font:500 13px "Pixelify Sans",monospace;color:var(--mute)}
+.strip button[aria-current=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.anims{display:grid;gap:6px}
+.anims button{display:grid;grid-template-columns:28px 1fr;align-items:center;gap:10px;text-align:left;min-height:44px;padding:6px 10px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:4px;font:16px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.anims button kbd{font:700 15px "Pixelify Sans",monospace;color:var(--mute);text-align:center}
+.anims button:hover{background:#262b44}
+.anims button[aria-pressed=true]{border-color:var(--acc);background:#1b2c4a}
+.anims button[aria-pressed=true] kbd{color:var(--acc)}
+.ctl{display:flex;gap:6px}
+.ctl button{flex:1;min-height:44px;background:#262b44;color:var(--ink);border:1px solid var(--line);border-radius:4px;cursor:pointer;display:grid;place-items:center}
+.ctl button:hover{background:#2f3656}
+.ctl svg{width:18px;height:18px;fill:currentColor}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mute)}
+input[type=range]{flex:1;accent-color:var(--blue);height:28px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:8px 18px}
+.num{font:500 15px "Pixelify Sans",monospace;color:var(--ink);white-space:nowrap;width:4.5em;text-align:right}
+.sheet{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 12px;min-width:620px}
+.sheet-labs{display:grid;grid-template-rows:repeat(7,1fr)}
+.sheet .lab{font:500 15px "Pixelify Sans",monospace;color:var(--mute);display:flex;align-items:center;white-space:nowrap}
+.scroll{overflow-x:auto;background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px}
+#sheet{image-rendering:pixelated;display:block;width:100%;height:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.pal{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:10px}
+.pal div{aspect-ratio:1;border-radius:3px;border:1px solid #ffffff14;position:relative}
+.pal div span{position:absolute;inset:auto 0 -18px;font-size:11px;color:var(--mute);text-align:center;display:none}
+.note{color:var(--mute);font-size:15px;margin-top:22px}
+pre{background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:10px 0}
+.copy{min-height:44px;padding:0 16px;background:var(--acc);color:#0e1030;border:0;border-radius:4px;font:700 16px "Pixelify Sans",monospace;cursor:pointer}
+#copied{color:var(--acc);margin-left:10px}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.anims{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.strip{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.stage{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Slime bleu de combat</h1>
+  <p>Sept animations de neuf images, en 32&nbsp;couleurs, dessinées pixel par pixel par le code (aucune image source).</p>
+</div></header>
+
+<main class="band main wrap">
+  <section>
+    <div class="stage" id="stageBox"><canvas id="stage" width="144" height="84" aria-label="Scène de combat avec le slime animé"></canvas><div class="hud" id="hud"></div></div>
+    <div class="strip" id="strip" aria-label="Images de l'animation"></div>
+  </section>
+  <aside class="panel">
+    <div class="anims" id="anims" role="group" aria-label="Animations"></div>
+    <div class="ctl">
+      <button id="prev" aria-label="Image précédente"><svg viewBox="0 0 16 16"><path d="M3 2h2v12H3zM14 2v12L6 8z"/></svg></button>
+      <button id="play" aria-label="Lecture ou pause"><svg viewBox="0 0 16 16" id="playIco"></svg></button>
+      <button id="next" aria-label="Image suivante"><svg viewBox="0 0 16 16"><path d="M11 2h2v12h-2zM2 2v12l8-6z"/></svg></button>
+    </div>
+    <label for="fps">Vitesse <input type="range" id="fps" min="2" max="20" step="1"><span class="num" id="fpsVal"></span></label>
+    <div class="row">
+      <label><input type="checkbox" id="loop" checked> En boucle</label>
+      <label><input type="checkbox" id="scene" checked> Décor</label>
+    </div>
+    <p class="note" style="margin:0">Raccourcis&nbsp;: touches 1 à 7, espace, flèches gauche et droite.</p>
+  </aside>
+</main>
+
+<section class="band wrap">
+  <h2>Planche complète</h2>
+  <p style="color:var(--mute);margin-bottom:12px">Une ligne par animation, neuf images de 64&nbsp;×&nbsp;56&nbsp;px. Clic droit sur la planche pour l'enregistrer en PNG.</p>
+  <div class="scroll"><div class="sheet" id="sheetBox"></div></div>
+</section>
+
+<section class="band wrap two">
+  <div>
+    <h2>Palette de 32&nbsp;couleurs</h2>
+    <p style="color:var(--mute)">Rampe du slime en dix bleus, puis les tons chauds, les gris et les fonds de l'interface.</p>
+    <div class="pal" id="pal"></div>
+    <p class="note" id="palHex"></p>
+  </div>
+  <div>
+    <h2>Utiliser dans le jeu</h2>
+    <p style="color:var(--mute)">Le fichier <code>slime.js</code> expose les données et le moteur de rendu, sans dépendance.</p>
+<pre><code>&lt;script src="slime.js"&gt;&lt;/script&gt;
+const a = SLIME.ANIMS.slam;          // fps, loop, 9 images
+const i = Math.floor(t * a.fps) % 9;
+SLIME.drawFrame(ctx, 'slam', i, x, y, 3);
+// ou les pixels bruts, en index de palette :
+const { w, h, data } = SLIME.render('slam', i);</code></pre>
+    <button class="copy" id="copy">Copier les données JSON</button><span id="copied" role="status"></span>
+  </div>
+</section>
+
+<script src="slime.js"></script>
+<script>
+{
+  const S = window.SLIME, $ = (id) => document.getElementById(id);
+  const st = { anim: 'idle', i: 0, playing: true, fps: S.ANIMS.idle.fps, loop: true, scene: true, acc: 0, last: 0 };
+  const VW = 144, VH = 84, off = document.createElement('canvas'); off.width = VW; off.height = VH;
+  const g = off.getContext('2d'), stage = $('stage'), sg = stage.getContext('2d');
+  const P = S.PALETTE;
+
+  // Décor : ciel de nuit en bandes, collines, sol en damier, cercle de combat.
+  function scene() {
+    const bands = [27, 26, 30, 25, 25, 24];
+    bands.forEach((c, k) => { g.fillStyle = P[c]; g.fillRect(0, k * 7, VW, 7); });
+    g.fillStyle = P[1];
+    for (let x = 0; x < VW; x++) { const h = 10 + Math.round(5 * Math.sin(x / 17) + 3 * Math.sin(x / 7 + 1)); g.fillRect(x, 42 - h, 1, h); }
+    g.fillStyle = P[0];
+    for (let x = 0; x < VW; x++) { const h = 6 + Math.round(4 * Math.sin(x / 11 + 2)); g.fillRect(x, 42 - h, 1, h); }
+    [[14, 6], [41, 3], [77, 10], [109, 5], [133, 13], [25, 18], [95, 20]].forEach(([x, y]) => { g.fillStyle = P[9]; g.fillRect(x, y, 1, 1); });
+    for (let y = 42; y < VH; y++) {
+      const z = (y - 38) / 46, tile = Math.max(3, Math.round(4 + z * 18));
+      for (let x = 0; x < VW; x++) {
+        const u = Math.floor((x - VW / 2) / tile + 100), v = Math.floor(Math.log(y - 38) * 3.2);
+        g.fillStyle = P[(u + v) & 1 ? 24 : 25]; g.fillRect(x, y, 1, 1);
+      }
+    }
+    for (let y = 60; y < 80; y++) for (let x = 20; x < 124; x++) {
+      const e = ((x - 72) / 46) ** 2 + ((y - 71) / 7) ** 2;
+      if (e > 0.82 && e <= 1) { g.fillStyle = P[29]; g.fillRect(x, y, 1, 1); }
+    }
+  }
+  function checker() {
+    for (let y = 0; y < VH; y += 6) for (let x = 0; x < VW; x += 6) { g.fillStyle = (x + y) / 6 & 1 ? '#1a1d30' : '#15182a'; g.fillRect(x, y, 6, 6); }
+  }
+
+  function draw() {
+    g.clearRect(0, 0, VW, VH);
+    st.scene ? scene() : checker();
+    S.drawFrame(g, st.anim, st.i, (VW - S.FW) / 2, 70 - S.BASE, 1);
+    const k = Math.max(1, Math.ceil($('stageBox').clientWidth * (window.devicePixelRatio || 1) / VW));
+    if (stage.width !== VW * k) { stage.width = VW * k; stage.height = VH * k; }
+    sg.imageSmoothingEnabled = false; sg.drawImage(off, 0, 0, VW * k, VH * k);
+    $('hud').textContent = S.ANIMS[st.anim].label + '  ' + (st.i + 1) + '/9';
+    [...$('strip').children].forEach((b, n) => b.setAttribute('aria-current', n === st.i));
+  }
+
+  function select(a) {
+    st.anim = a; st.i = 0; st.acc = 0; st.fps = S.ANIMS[a].fps; st.loop = S.ANIMS[a].loop || st.loopForced;
+    $('fps').value = st.fps; $('fpsVal').textContent = st.fps + ' img/s'; $('loop').checked = st.loop;
+    [...$('anims').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.a === a));
+    $('strip').innerHTML = '';
+    for (let n = 0; n < 9; n++) {
+      const b = document.createElement('button'), c = document.createElement('canvas'); c.width = S.FW; c.height = S.FH;
+      S.drawFrame(c.getContext('2d'), a, n, 0, 0, 1);
+      b.append(c); const s = document.createElement('span'); s.textContent = n + 1; b.append(s);
+      b.setAttribute('aria-label', 'Image ' + (n + 1));
+      b.onclick = () => { setPlay(false); st.i = n; draw(); };
+      $('strip').append(b);
+    }
+    setPlay(true); draw();
+  }
+  function setPlay(on) {
+    st.playing = on;
+    $('playIco').innerHTML = on ? '<path d="M3 2h4v12H3zM9 2h4v12H9z"/>' : '<path d="M3 2v12l11-6z"/>';
+  }
+  function step(d) { setPlay(false); st.i = (st.i + d + 9) % 9; draw(); }
+
+  function tick(t) {
+    const dt = st.last ? (t - st.last) / 1000 : 0; st.last = t;
+    if (st.playing) {
+      st.acc += dt;
+      const per = 1 / st.fps;
+      while (st.acc >= per) {
+        st.acc -= per;
+        if (st.i < 8) st.i++;
+        else if (st.loop) st.i = 0;
+        else if (!st.held) { st.held = true; st.acc = -0.8; break; }
+        else { st.held = false; st.i = 0; }
+        draw();
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+
+  $('anims').innerHTML = S.ORDER.map((a, n) => '<button data-a="' + a + '" aria-pressed="false"><kbd>' + (n + 1) + '</kbd><span>' + S.ANIMS[a].label + '</span></button>').join('');
+  $('anims').onclick = (e) => { const b = e.target.closest('button'); if (b) select(b.dataset.a); };
+  $('play').onclick = () => setPlay(!st.playing);
+  $('prev').onclick = () => step(-1);
+  $('next').onclick = () => step(1);
+  $('fps').oninput = (e) => { st.fps = +e.target.value; $('fpsVal').textContent = st.fps + ' img/s'; };
+  $('loop').onchange = (e) => { st.loop = e.target.checked; st.loopForced = e.target.checked; };
+  $('scene').onchange = (e) => { st.scene = e.target.checked; draw(); };
+  addEventListener('keydown', (e) => {
+    if (e.target.matches('input')) return;
+    const n = +e.key; if (n >= 1 && n <= 7) select(S.ORDER[n - 1]);
+    else if (e.key === ' ') { e.preventDefault(); setPlay(!st.playing); }
+    else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  });
+  const ro = new ResizeObserver(() => draw()); ro.observe($('stageBox'));
+
+  // Planche complète : 2 px par pixel, étiquettes en HTML.
+  const sheet = S.buildSheet(), sk = 2, sc = document.createElement('canvas');
+  sc.id = 'sheet'; sc.width = sheet.width * sk; sc.height = sheet.height * sk;
+  const sx = sc.getContext('2d'); sx.imageSmoothingEnabled = false;
+  sx.fillStyle = '#070811'; sx.fillRect(0, 0, sc.width, sc.height);
+  sx.strokeStyle = '#1e2236';
+  for (let c = 1; c < 9; c++) { sx.beginPath(); sx.moveTo(c * S.FW * sk + 0.5, 0); sx.lineTo(c * S.FW * sk + 0.5, sc.height); sx.stroke(); }
+  for (let r = 1; r < 7; r++) { sx.beginPath(); sx.moveTo(0, r * S.FH * sk + 0.5); sx.lineTo(sc.width, r * S.FH * sk + 0.5); sx.stroke(); }
+  sx.drawImage(sheet, 0, 0, sc.width, sc.height);
+  const labs = document.createElement('div');
+  S.ORDER.forEach((a) => { const d = document.createElement('div'); d.className = 'lab'; d.textContent = S.ANIMS[a].label; labs.append(d); });
+  labs.className = 'sheet-labs';
+  $('sheetBox').append(labs, sc);
+
+  $('pal').innerHTML = P.map((c, n) => '<div style="background:' + c + '" title="' + n + ' ' + c + '"></div>').join('');
+  $('pal').onmouseover = (e) => { const d = e.target.closest('#pal div'); if (d) $('palHex').textContent = 'Index ' + d.title.replace(' ', ' : '); };
+  $('palHex').textContent = 'Survolez une couleur pour voir son index et sa valeur.';
+
+  $('copy').onclick = async () => {
+    const data = JSON.stringify({ frameSize: [S.FW, S.FH], baseline: S.BASE, palette: P, order: S.ORDER, anims: S.ANIMS }, null, 1);
+    try { await navigator.clipboard.writeText(data); $('copied').textContent = 'Copié.'; }
+    catch (err) { $('copied').textContent = 'Copie refusée par le navigateur.'; }
+  };
+
+  select('idle'); requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
