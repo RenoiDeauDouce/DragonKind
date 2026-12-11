@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planche du héros bagarreur</title>
+<meta name="claude:search" content="Planche de sprites 16 bits d'un héros de RPG vu de dos en 3/4, dessiné entièrement par du code JavaScript : chevelure sarcelle en pointes, veste jaune, écharpe rouge, bâton sur l'épaule et magie de braise. Sept animations de combat (attente, coup de bâton, magie, garde, blessure, K.-O., victoire) à lire image par image, la planche complète, le portrait de l'interface et la palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* VOICE occasion : la planche d'un personnage de RPG 16 bits, nocturne, comme un kit de développement
+   IDEA la feuille de sprites d'un studio, avec l'aperçu animé sur sa case de combat
+   PICTURE le héros vu de dos, grand, sur sa case bleue, puis la planche complète
+   COLOUR fond nuit #12152a, panneaux #1e2236, sarcelle #3a87a0, jaune #f5c842, accent braise #e03a4e
+   TYPE Pixelify Sans pour titres et étiquettes, Atkinson Hyperlegible pour le texte
+   LAYOUT laptop : aperçu large à gauche, animations à droite ; téléphone : titre, aperçu, commandes, planche */
+:root{color-scheme:dark;--bg:#12152a;--panel:#1e2236;--line:#2e3552;--ink:#e6ecff;--mute:#a9b2d6;--acc:#f5c842;--ember:#e03a4e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;margin:0}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;text-wrap:balance}
+h2{font-size:26px;line-height:1.1;margin-bottom:8px}
+p{margin:0}
+.band{padding:clamp(20px,3.4vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header p{color:var(--mute);max-width:62ch;margin-top:8px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;padding-top:0}
+.stage{background:#070811;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;overflow:hidden}
+.stage canvas{image-rendering:pixelated;display:block;width:min(100%,640px);height:auto}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:10px}
+.strip button{padding:0;background:var(--panel);border:1px solid var(--line);border-radius:4px;cursor:pointer;aspect-ratio:48/58}
+.strip button canvas{width:100%;height:100%;image-rendering:pixelated;display:block}
+.strip button[aria-current=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:12px;align-self:start}
+.anims{display:grid;gap:6px}
+.anims button{display:grid;grid-template-columns:24px 1fr;align-items:center;gap:10px;text-align:left;min-height:44px;padding:6px 10px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:4px;font:16px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.anims button kbd{font:700 15px "Pixelify Sans",monospace;color:var(--mute)}
+.anims button[aria-pressed=true]{border-color:var(--acc);background:#2a2a3a}
+.anims button[aria-pressed=true] kbd{color:var(--acc)}
+.ctl{display:flex;gap:6px}
+.ctl button{flex:1;min-height:44px;background:#262b44;color:var(--ink);border:1px solid var(--line);border-radius:4px;cursor:pointer;font:700 16px "Pixelify Sans",monospace}
+.note{color:var(--mute);font-size:15px}
+.scroll{overflow-x:auto;background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px}
+.sheet{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 12px;min-width:640px}
+.labs{display:grid}
+.labs span{font:500 15px "Pixelify Sans",monospace;color:var(--mute);display:flex;align-items:center;white-space:nowrap}
+#sheet{image-rendering:pixelated;display:block;width:100%;height:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.por{display:flex;gap:16px;align-items:center}
+.por canvas{width:128px;height:128px;image-rendering:pixelated;border:2px solid #e8a33a;background:#142040;border-radius:2px}
+.pal{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin-top:10px}
+.pal div{aspect-ratio:1;border-radius:3px;border:1px solid #ffffff14}
+pre{background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:10px 0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:900px){.main,.two{grid-template-columns:minmax(0,1fr)}.anims{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}}
+@media(max-width:520px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Planche du héros bagarreur</h1>
+  <p>Vu de dos en 3/4, tourné vers les ennemis, comme sur le plateau de combat. Sept animations dessinées pixel par pixel par le code, à partir de poses décrites en JSON.</p>
+</div></header>
+
+<main class="band main wrap">
+  <section>
+    <div class="stage"><canvas id="stage" width="160" height="132" aria-label="Aperçu animé du héros sur sa case de combat"></canvas></div>
+    <div class="strip" id="strip" aria-label="Images de l'animation"></div>
+  </section>
+  <aside class="panel">
+    <div class="anims" id="anims" role="group" aria-label="Animations"></div>
+    <div class="ctl">
+      <button id="prev" aria-label="Image précédente">◀</button>
+      <button id="play" aria-label="Lecture ou pause">❚❚</button>
+      <button id="next" aria-label="Image suivante">▶</button>
+    </div>
+    <p class="note" id="info" role="status"></p>
+    <p class="note">Raccourcis&nbsp;: touches 1 à 7, espace, flèches gauche et droite.</p>
+  </aside>
+</main>
+
+<section class="band wrap">
+  <h2>Planche complète</h2>
+  <p class="note" style="margin-bottom:12px">Une ligne par animation, images de 48&nbsp;×&nbsp;58&nbsp;px, pieds en (24,&nbsp;53). Clic droit sur la planche pour l'enregistrer en PNG.</p>
+  <div class="scroll"><div class="sheet"><div class="labs" id="labs"></div><canvas id="sheet"></canvas></div></div>
+</section>
+
+<section class="band wrap two">
+  <div>
+    <h2>Portrait de l'interface</h2>
+    <div class="por"><canvas id="por" width="32" height="32" aria-label="Portrait du héros, 32 par 32 pixels"></canvas>
+      <p class="note">Buste de 3/4 en 32&nbsp;×&nbsp;32&nbsp;px, utilisé par la carte du héros en bas à droite de l'écran de combat, à côté de ses PV et PM.</p></div>
+    <h2 style="margin-top:24px">Palette de 39&nbsp;couleurs</h2>
+    <div class="pal" id="pal"></div>
+  </div>
+  <div>
+    <h2>Utiliser dans le jeu</h2>
+<pre><code>&lt;script src="hero.js"&gt;&lt;/script&gt;
+HERO.drawFrame(ctx, 'attack', i, x, y, 3);
+scene.place('H2', HERO.actor('idle'));
+scene.setParty([{ slot: 'H2', name: 'HÉROS', hp: 132,
+  hpMax: 150, mp: 24, mpMax: 40,
+  portrait: HERO.portraitCanvas() }]);</code></pre>
+    <p class="note">Pour retoucher une image, modifier sa pose dans <code>HERO.ANIMS</code>&nbsp;: <code>R</code> et <code>L</code> (mains), <code>bat</code> (angle du bâton), <code>crouch</code>, <code>lean</code>, <code>bx</code>, <code>by</code>, <code>fx</code>.</p>
+  </div>
+</section>
+
+<script src="hero.js" charset="utf-8"></script>
+<script>
+{
+  const Hh = window.HERO, $ = (id) => document.getElementById(id);
+  const st = { anim: 'idle', i: 0, playing: true, acc: 0, last: 0 };
+  const stage = $('stage'), g = stage.getContext('2d'); g.imageSmoothingEnabled = false;
+  function tile() {
+    g.fillStyle = '#0b0d18'; g.fillRect(0, 0, 160, 132);
+    const cx = 80, cy = 112; // case bleue 32 x 16 sous les pieds, agrandie x2
+    g.fillStyle = '#1f3190';
+    for (let yo = 0; yo < 16; yo++) { const hw = 64 - 4 * yo; g.fillRect(cx - hw, cy - 1 - yo, 2 * hw, 1); g.fillRect(cx - hw, cy + yo, 2 * hw, 1); }
+  }
+  function draw() {
+    tile();
+    Hh.drawFrame(g, st.anim, st.i, 80 - Hh.CX * 2, 112 - Hh.BASE * 2, 2);
+    const A = Hh.ANIMS[st.anim];
+    $('info').textContent = A.label + ' · image ' + (st.i + 1) + ' sur ' + A.frames.length + ' · ' + A.fps + ' images/s';
+    [...$('strip').children].forEach((b, k) => b.setAttribute('aria-current', k === st.i));
+  }
+  function setAnim(a) {
+    st.anim = a; st.i = 0; st.acc = 0;
+    $('strip').innerHTML = '';
+    Hh.ANIMS[a].frames.forEach((_, k) => {
+      const b = document.createElement('button'); b.setAttribute('aria-label', 'Image ' + (k + 1));
+      const c = document.createElement('canvas'); c.width = Hh.FW; c.height = Hh.FH; c.getContext('2d').drawImage(Hh.frameCanvas(a, k), 0, 0);
+      b.appendChild(c); b.onclick = () => { st.i = k; st.playing = false; $('play').textContent = '▶'; draw(); };
+      $('strip').appendChild(b);
+    });
+    [...$('anims').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.a === a));
+    draw();
+  }
+  $('anims').innerHTML = Hh.ORDER.map((a, k) => '<button data-a="' + a + '"><kbd>' + (k + 1) + '</kbd><span>' + Hh.ANIMS[a].label + '</span></button>').join('');
+  $('anims').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setAnim(b.dataset.a); });
+  const step = (d) => { const n = Hh.ANIMS[st.anim].frames.length; st.i = (st.i + d + n) % n; draw(); };
+  $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+  $('play').onclick = () => { st.playing = !st.playing; $('play').textContent = st.playing ? '❚❚' : '▶'; };
+  addEventListener('keydown', (e) => {
+    if (e.key >= '1' && e.key <= '7') setAnim(Hh.ORDER[+e.key - 1]);
+    else if (e.key === ' ') { e.preventDefault(); $('play').click(); }
+    else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { st.playing = false; $('play').textContent = '▶'; }
+  function loop(now) {
+    if (st.playing) {
+      const A = Hh.ANIMS[st.anim]; st.acc += (now - (st.last || now)) / 1000;
+      if (st.acc >= 1 / A.fps) { st.acc = 0; st.i = (st.i + 1) % A.frames.length; draw(); }
+    }
+    st.last = now; requestAnimationFrame(loop);
+  }
+  setAnim('idle'); requestAnimationFrame(loop);
+  const sh = Hh.buildSheet(); $('sheet').width = sh.width; $('sheet').height = sh.height; $('sheet').getContext('2d').drawImage(sh, 0, 0);
+  $('labs').style.gridTemplateRows = 'repeat(' + Hh.ORDER.length + ',1fr)';
+  $('labs').innerHTML = Hh.ORDER.map((a) => '<span>' + Hh.ANIMS[a].label + '</span>').join('');
+  $('por').getContext('2d').drawImage(Hh.portraitCanvas(), 0, 0);
+  $('pal').innerHTML = Hh.PALETTE.map((c) => '<div style="background:' + c + '" title="' + c + '"></div>').join('');
+}
+</script>
+</body>
+</html>

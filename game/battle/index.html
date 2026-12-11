@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combat d'EmberBorn, prototype jouable</title>
+<meta name="claude:search" content="Prototype jouable d'un combat de RPG au tour par tour en pixel art 16 bits, vue isométrique : trois héros vus de dos contre quatre slimes bleus. Menu de commandes Attaque, Magie, Garde, Potion, choix de la cible, résolution dans l'ordre d'Agilité, combos élémentaires quand deux sorts compatibles se suivent, dégâts animés, victoire ou défaite. Jouable au clavier, à la souris et au tactile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* VOICE occasion : un écran de combat de RPG 16 bits, nocturne, braises dans l'air
+   IDEA l'écran de combat d'une console, livré comme une scène vide prête à recevoir ses acteurs
+   PICTURE le plateau isométrique rouge et bleu en pixels nets, en tête de page, sur toute la largeur
+   COLOUR fond nuit #12152a, panneaux #1e2236, rouge ennemi #93302a, bleu héros #2443b8, accent braise #de7a36
+   TYPE Pixelify Sans pour titres et étiquettes, Atkinson Hyperlegible pour le texte
+   LAYOUT titre court, scène large, commandes en ligne dessous, puis repères et API en deux colonnes */
+:root{color-scheme:dark;--bg:#12152a;--panel:#1e2236;--line:#2e3552;--ink:#e6ecff;--mute:#a9b2d6;--ember:#de7a36;--red:#e2685a;--blue:#4ea9f8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.pix{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:26px;line-height:1.1;margin:0 0 8px}
+p{margin:0}
+.band{padding:clamp(20px,3.4vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+header p{color:var(--mute);max-width:62ch}
+.stage{background:#0b0d18;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:grid;place-items:center}
+.stage canvas{image-rendering:pixelated;display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:crosshair;touch-action:none}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:12px}
+.bar label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;background:var(--panel);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.bar input{width:20px;height:20px;accent-color:var(--ember);margin:0}
+.bar kbd{font:500 14px "Pixelify Sans",monospace;color:var(--mute)}
+#readout{font:500 17px "Pixelify Sans",monospace;color:var(--ember);margin-left:auto;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+ul.keys{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.keys li{display:grid;grid-template-columns:18px 1fr;gap:12px;align-items:start;color:var(--mute)}
+ul.keys li b{color:var(--ink);font-weight:700}
+.sw{width:18px;height:18px;border-radius:3px;margin-top:3px;border:1px solid #ffffff22}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:400}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .pix{font-size:15px}
+pre{background:#070811;border:1px solid var(--line);border-radius:6px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:10px 0}
+code{overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;background:var(--ember);color:#12152a;border:0;border-radius:4px;font:700 16px "Pixelify Sans",monospace;cursor:pointer}
+#copied{color:var(--ember);margin-left:10px}
+.note{color:var(--mute);font-size:15px;margin-top:14px}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#readout{margin-left:0;width:100%}.bar label{flex:1 1 40%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Combat d'EmberBorn, prototype jouable</h1>
+  <p>Trois héros contre quatre slimes bleus, au tour par tour. On choisit les commandes de chaque héros, puis le tour se résout dans l'ordre d'Agilité. Deux sorts compatibles lancés à la suite fusionnent en combo.</p>
+</div></header>
+
+<main class="band wrap" style="padding-top:0">
+  <div class="stage"><canvas id="scene" width="480" height="270" tabindex="0" aria-label="Combat au tour par tour : ennemis en haut à gauche, héros en bas à droite, menu de commandes en bas au centre" aria-describedby="help"></canvas></div>
+  <div class="bar" role="group" aria-label="Affichage">
+    <button class="copy" id="restart">Recommencer <kbd style="color:#12152a">R</kbd></button>
+    <label><input type="checkbox" id="grid" checked> Grille <kbd>G</kbd></label>
+    <label><input type="checkbox" id="markers" checked> Cases <kbd>E</kbd></label>
+    <label><input type="checkbox" id="embers" checked> Braises <kbd>B</kbd></label>
+    <span id="readout" role="status" aria-live="polite"></span>
+  </div>
+</main>
+
+<section class="band wrap two">
+  <div>
+    <h2>Commandes</h2>
+    <ul class="keys" id="help">
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Choisir.</b> Flèches haut et bas, ou W et S. En visée, les flèches gauche et droite passent aussi d'une cible à l'autre.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Valider, revenir.</b> Entrée, Espace ou Z pour valider&nbsp;; Échap, Retour arrière ou X pour revenir, jusqu'au héros précédent.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Souris et tactile.</b> Un clic sur une ligne du menu la valide. Un clic sur un slime l'attaque directement, ou lui lance le sort surligné dans le menu Magie.</span></li>
+    </ul>
+    <h2 style="margin-top:24px">Les héros</h2>
+    <table>
+      <thead><tr><th>Héros</th><th>Sorts</th><th class="n">PV</th><th class="n">PM</th><th class="n">Agilité</th></tr></thead>
+      <tbody id="heroes"></tbody>
+    </table>
+  </div>
+  <div>
+    <h2>Règles du tour</h2>
+    <ul class="keys">
+      <li><span class="sw" style="background:#2443b8"></span><span><b>Agilité.</b> Une fois les commandes choisies, toutes les actions, ennemis compris, sont triées par Agilité décroissante. À égalité, les héros passent d'abord. La file s'affiche en haut de l'écran pendant la résolution.</span></li>
+      <li><span class="sw" style="background:#de7a36"></span><span><b>Combo.</b> Quand deux sorts de héros se suivent dans la file, sans ennemi entre eux, et forment une paire compatible, ils fusionnent en un sort 1,8 fois plus fort qui frappe la cible du second. Braise et Rafale donnent Tempête de cendres, Onde et Rafale donnent Gel, Braise et Onde donnent Vapeur. Le menu Magie annonce le combo possible.</span></li>
+      <li><span class="sw" style="background:#4ea9f8"></span><span><b>Garde.</b> Elle divise par deux les dégâts reçus pendant tout le tour, quel que soit l'ordre.</span></li>
+      <li><span class="sw" style="background:#93302a"></span><span><b>Cible tombée.</b> Si la cible est déjà à terre, l'action se reporte sur l'adversaire le plus proche sur la grille.</span></li>
+    </ul>
+    <p class="note">La logique vit dans <code>game/combat/combat.js</code>, sans aucun dessin, et se teste sous Node. Le projet Godot de <code>game/godot/</code> en est la traduction en GDScript.</p>
+  </div>
+</section>
+
+<script src="../slime/slime.js" charset="utf-8"></script>
+<script src="../hero/hero.js" charset="utf-8"></script>
+<script src="../combat/combat.js" charset="utf-8"></script>
+<script src="../combat/stats.js" charset="utf-8"></script>
+<script src="battle.js" charset="utf-8"></script>
+<script src="play.js" charset="utf-8"></script>
+<script>
+{
+  const B = window.BATTLE, $ = (id) => document.getElementById(id);
+  const canvas = $('scene'), scene = B.createScene(canvas);
+  const game = window.PLAY.create(scene, canvas, { HERO, SLIME, COMBAT, STATS, seed: 7 });
+  window.GAME = game;
+  scene.start();
+  // Agrandissement entier (x2, x3...) pour garder chaque pixel net ; sous 480 px, la scène occupe toute la largeur.
+  const stage = canvas.parentElement;
+  new ResizeObserver(() => {
+    const k = Math.floor(stage.clientWidth / B.W);
+    canvas.style.width = k >= 1 ? (B.W * k) + 'px' : '100%';
+  }).observe(stage);
+  const keys = { g: 'grid', e: 'markers', b: 'embers' };
+  for (const k of Object.values(keys)) $(k).addEventListener('change', (ev) => scene.set({ [k]: ev.target.checked }));
+  addEventListener('keydown', (ev) => {
+    const k = keys[ev.key.toLowerCase()];
+    if (!k || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const box = $(k); box.checked = !box.checked; scene.set({ [k]: box.checked });
+  });
+  // Les flèches et l'espace pilotent le menu, pas le défilement de la page.
+  addEventListener('keydown', (ev) => { if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(ev.key) && ev.target === document.body) ev.preventDefault(); }, { capture: true });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { scene.set({ embers: false }); $('embers').checked = false; }
+  $('restart').addEventListener('click', () => { game.restart(); canvas.focus(); });
+  // Annonce de l'état du combat, pour savoir où l'on en est sans regarder le canvas.
+  let said = '';
+  setInterval(() => {
+    const c = game.combat, h = c.get(game.current);
+    const text = game.phase === 'end' ? (c.state === COMBAT.STATE.VICTORY ? 'Victoire au tour ' + c.turn + '.' : 'Défaite.') + ' R pour rejouer.'
+      : game.phase === 'busy' ? 'Tour ' + c.turn + ' : résolution.'
+      : 'Tour ' + c.turn + ' : ' + h.name.charAt(0) + h.name.slice(1).toLowerCase() + ' choisit sa commande.';
+    if (text !== said) $('readout').textContent = said = text;
+  }, 250);
+  $('heroes').innerHTML = STATS.heroes.map((h) => '<tr><td><span class="pix">' + h.name + '</span></td><td>' +
+    h.spells.map((s) => COMBAT.SPELLS[s].name.charAt(0) + COMBAT.SPELLS[s].name.slice(1).toLowerCase() + ' (' + COMBAT.SPELLS[s].cost + ' PM)').join(', ') +
+    '</td><td class="n">' + h.hp + '</td><td class="n">' + h.mp + '</td><td class="n">' + h.agi + '</td></tr>').join('');
+}
+</script>
+</body>
+</html>

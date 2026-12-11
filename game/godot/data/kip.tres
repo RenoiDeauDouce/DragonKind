@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_stats.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hero_kip.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portrait_kip.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+id = &"kip"
+display_name = "KIP"
+side = 0
+slot = "H4"
+cell = Vector2i(6, 1)
+max_hp = 120
+max_mp = 45
+attack = 14
+defense = 8
+magic = 14
+agility = 16
+spells = PackedStringArray("vent")
+items = 1
+sprite_sheet = ExtResource("2")
+portrait = ExtResource("3")

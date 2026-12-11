@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_stats.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/slime_front.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"slimeB"
+display_name = "SLIME BLEU"
+side = 1
+slot = "E2"
+cell = Vector2i(2, 1)
+max_hp = 70
+max_mp = 0
+attack = 15
+defense = 6
+magic = 0
+agility = 11
+spells = PackedStringArray()
+items = 0
+sprite_sheet = ExtResource("2")
